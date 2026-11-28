@@ -198,5 +198,10 @@
     "slug": "klimahouse",
     "reason": "Fuar sayfası ürün gruplarını ve ziyaretçi profilini yazmıyor; yalnız tarih, organizatör ve menü bağlantıları var",
     "date": "2026-11-28"
+  },
+  {
+    "slug": "athens-fashion-trade-show",
+    "reason": "Resmî site yalnız tarih, saat ve ürün gruplarını veriyor; organizatör adı ve katılım adımları yok, üç dilde yeterli rehber çıkmıyor.",
+    "date": "2026-11-28"
   }
 ]
