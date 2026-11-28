@@ -203,5 +203,35 @@
     "slug": "athens-fashion-trade-show",
     "reason": "Resmî site yalnız tarih, saat ve ürün gruplarını veriyor; organizatör adı ve katılım adımları yok, üç dilde yeterli rehber çıkmıyor.",
     "date": "2026-11-28"
+  },
+  {
+    "slug": "spoga-horse",
+    "reason": "Resmî fuar sitesi açılmıyor (alan adı çözümlenemedi); kayıtlı kaynak Koelnmesse genel takvimi",
+    "date": "2026-11-28"
+  },
+  {
+    "slug": "bouwbeurs",
+    "reason": "Resmî site sayfa içeriği yerine yalnız başlık döndürdü; fuar bilgisi okunamadı",
+    "date": "2026-11-28"
+  },
+  {
+    "slug": "cityscape-global",
+    "reason": "Resmî site erişimi reddediyor (HTTP 403); bilgi okunamadı",
+    "date": "2026-11-28"
+  },
+  {
+    "slug": "comex-global-technology-show",
+    "reason": "Kaynak sayfada yalnız tarih var; organizatör, mekân, sektör ve katılım adımları yok",
+    "date": "2026-11-28"
+  },
+  {
+    "slug": "aircraft-interiors-me-and-mro-middle-east",
+    "reason": "Resmî sayfa organizatör ve tarih dışında ürün grubu, ziyaretçi sayısı ve katılım adımı vermiyor; fuarın kendi sitesi açılmıyor",
+    "date": "2026-11-28"
+  },
+  {
+    "slug": "ciff-copenhagen-international-fashion-fair",
+    "reason": "Resmî site ürün grubu, ziyaretçi profili ve katılım adımlarını yazmıyor",
+    "date": "2026-11-28"
   }
 ]
