@@ -248,5 +248,15 @@
     "slug": "mido",
     "reason": "Resmî sayfada yalnız tarih, yer ve ödül başlıkları var; ürün kapsamı ve katılımcı süreci yok",
     "date": "2026-11-29"
+  },
+  {
+    "slug": "ime-west-plastec-west-westpack-d-and-m-west",
+    "reason": "imengineeringwest.com 301 ile mdmwest.com'a yönleniyor; fuarlar.json adresi güncellenmeli (kullanıcı/oturum kararı)",
+    "date": "2026-11-29"
+  },
+  {
+    "slug": "batibouw",
+    "reason": "batibouw.com/fr yenileme sayfası: organizatör, kapsam, ziyaretçi ve katılımcı süreci yok, yalnız tarih ve Brussels Expo yazıyor",
+    "date": "2026-11-29"
   }
 ]
