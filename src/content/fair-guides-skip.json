@@ -258,5 +258,20 @@
     "slug": "batibouw",
     "reason": "batibouw.com/fr yenileme sayfası: organizatör, kapsam, ziyaretçi ve katılımcı süreci yok, yalnız tarih ve Brussels Expo yazıyor",
     "date": "2026-11-29"
+  },
+  {
+    "slug": "r-t",
+    "reason": "messe-stuttgart.de/r-t ana sayfası tarih, alan, ürün grubu ve katılımcı bilgisi vermiyor; haber bölümü hata gösteriyor",
+    "date": "2026-11-29"
+  },
+  {
+    "slug": "eurocis",
+    "reason": "fuarlar.json adresi Messe Düsseldorf genel fuar listesi; eurocis.com/en 404 veriyor, fuara özel resmî sayfa okunamadı",
+    "date": "2026-11-29"
+  },
+  {
+    "slug": "magic-las-vegas-sourcing-at-magic",
+    "reason": "magicfashionevents.com HTTP 403 veriyor, sayfa okunamadı",
+    "date": "2026-11-29"
   }
 ]

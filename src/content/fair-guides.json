@@ -8528,5 +8528,472 @@
         }
       ]
     }
+  },
+  {
+    "name": "ILM",
+    "slugs": [
+      "ilm-internationale-lederwarenmesse"
+    ],
+    "updated": "2026-11-29",
+    "sources": [
+      "https://www.ilm-offenbach.de/en",
+      "https://www.ilm-offenbach.de/en/exhibiting"
+    ],
+    "tr": {
+      "intro": "ILM, Offenbach'taki Messe Offenbach'ta yılda iki kez düzenlenen uluslararası deri ürünleri, seyahat eşyası, çanta modası ve aksesuar fuarıdır. 165. baskı 13–15 Şubat 2027'de yapılıyor.",
+      "sections": [
+        {
+          "h": "Hangi ürünler sergileniyor?",
+          "p": "Fuar deri ürünlerini, seyahat eşyasını (bavul, trolley, uçuş kasası), çantaları, okul çantalarını ve kemer, eldiven, cüzdan, şemsiye gibi aksesuarları kapsıyor. ILM Accessories bölümü aksesuarlara, ürün yeniliklerine ve ek ürün gruplarına ayrılmış."
+        },
+        {
+          "h": "Tarih ve fuar alanı",
+          "p": "13–15 Şubat 2027, Messe Offenbach. Resmî site fuarı 75 yılı aşkın geçmişi olan bir buluşma olarak tanıtıyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Alıcılar, perakendeciler ve tasarımcılar gibi uluslararası uzman ziyaretçiler geliyor. Standlarda görüşmek için önceden randevu gerekmiyor."
+        },
+        {
+          "h": "ILM'de stand açmak",
+          "p": "Stand talebi sitedeki çevrim içi formla yapılıyor. İki seçenek var: kendi tasarımınızı kurduğunuz bireysel stand ve genişletilebilir modüler sistem stand. Resmî site ayrıca içerik üretimi, danışmanlık, sosyal medya ve fuar içi reklam alanı gibi tanıtım seçenekleri sunuyor. Deri ve çanta standında ürünün dokusu ve rengi ışığa duyarlı olduğundan aydınlatma ve vitrin düzeni tasarımın merkezinde olmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "ILM is the international trade fair for leather goods, travel articles, handbag fashion and accessories, held twice a year at Messe Offenbach. The 165th edition takes place on 13–15 February 2027.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "The fair covers leather goods, travel articles (suitcases, trolleys, flight cases), bags, school bags and accessories such as belts, gloves, wallets and umbrellas. The ILM Accessories segment is dedicated to accessories, product innovations and additional assortments."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "13–15 February 2027 at Messe Offenbach. The official site presents the fair as an event with more than 75 years of history."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "International trade visitors such as buyers, retailers and designers attend. No prior appointment is needed to visit exhibitors."
+        },
+        {
+          "h": "Exhibiting at ILM",
+          "p": "Stands are requested through an online form on the official site. There are two options: an individual stand that you design yourself, and a modular, extendable system stand. The site also lists promotion options such as content production, consulting, social media and advertising space within the fair. On a leather and bag stand, texture and colour react strongly to light, so lighting and display layout should drive the design."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die ILM ist die internationale Fachmesse für Lederwaren, Reiseartikel, Taschenmode und Accessoires und findet zweimal im Jahr auf dem Messegelände Offenbach statt. Die 165. Ausgabe läuft vom 13. bis 15. Februar 2027.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Die Messe deckt Lederwaren, Reiseartikel (Koffer, Trolleys, Flightcases), Taschen, Schulranzen und Accessoires wie Gürtel, Handschuhe, Geldbörsen und Schirme ab. Das Segment ILM Accessoires widmet sich Accessoires, Produktneuheiten und ergänzenden Sortimenten."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "13. bis 15. Februar 2027 auf der Messe Offenbach. Die offizielle Website stellt die Messe als Treffpunkt mit mehr als 75 Jahren Geschichte vor."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Es kommen internationale Fachbesucher wie Einkäufer, Händler und Designer. Für Gespräche an den Ständen ist keine vorherige Terminvereinbarung nötig."
+        },
+        {
+          "h": "Ausstellen auf der ILM",
+          "p": "Der Standwunsch wird über ein Online-Formular auf der offiziellen Website eingereicht. Es gibt zwei Varianten: den Individualstand, den Sie selbst gestalten, und einen modularen, erweiterbaren Systemstand. Die Seite nennt außerdem Werbeoptionen wie Content-Produktion, Beratung, Social Media und Werbeflächen auf dem Gelände. Bei Leder- und Taschenständen reagieren Oberfläche und Farbe empfindlich auf Licht, daher sollten Beleuchtung und Präsentation die Gestaltung bestimmen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "ABUP Home & Gift",
+    "slugs": [
+      "abup-home-and-gift-and-textil"
+    ],
+    "updated": "2026-11-29",
+    "sources": [
+      "https://www.abup.com.br/"
+    ],
+    "tr": {
+      "intro": "ABUP Show Home · Gift · Têxtil · Decor, Brezilya Züccaciye ve Hediyelik Eşya Şirketleri Derneği ABUP'un São Paulo'da düzenlediği ticari fuardır. 14–17 Şubat 2027'de Distrito Anhembi'de yapılıyor.",
+      "sections": [
+        {
+          "h": "Hangi ürünler sergileniyor?",
+          "p": "Ev dekorasyonu, yatak-masa-banyo tekstili, dekoratif tekstil, evcil hayvan aksesuarları, hediyelik eşya, sanat, Brezilya tasarımı, züccaciye ve sofra ürünleri sergileniyor. Katılımcı filtrelerinde aroma, hizmet, mobilya ve parti ürünleri de yer alıyor."
+        },
+        {
+          "h": "Tarih, saat ve adres",
+          "p": "14–17 Şubat 2027, Distrito Anhembi, Av. Olavo Fontoura 1209, Santana, São Paulo. Fuar 14–16 Şubat'ta 10:00–20:00, 17 Şubat'ta 10:00–18:00 arasında açık."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Ev eşyası ve züccaciye perakendecileri, pet shop'lar, süpermarketler, otel ve yiyecek-içecek işletmeleri, etkinlik yapımcıları ile mimarlık, tasarım ve peyzaj profesyonelleri hedefleniyor. Fuarda perakende satış yapılamıyor, 14 yaşından küçükler giremiyor."
+        },
+        {
+          "h": "ABUP Show'da stand açmak",
+          "p": "Katılım süreci sitedeki 'Como expor' sayfasında anlatılıyor. Üyeler ve stand yapımcıları için CAEX birimine feiras@abup.com.br adresinden ulaşılıyor. Ev ve hediyelik eşya standında ürünler ayrı yaşam senaryoları içinde, masa, raf ve duvar düzeniyle gösterildiğinde ziyaretçi ürünü kendi mağazasında düşünebilir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "ABUP Show Home · Gift · Têxtil · Decor is a trade fair organised in São Paulo by ABUP, the Brazilian Association of Housewares and Gift Companies. It runs on 14–17 February 2027 at Distrito Anhembi.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "The fair presents home decor, bed, table and bath textiles, decorative textiles, pet accessories, gifts, art, Brazilian design, housewares and tableware. The exhibitor filters also list aromas, services, furniture and party goods."
+        },
+        {
+          "h": "Dates, hours and venue",
+          "p": "14–17 February 2027 at Distrito Anhembi, Av. Olavo Fontoura 1209, Santana, São Paulo. Opening hours are 10:00–20:00 on 14–16 February and 10:00–18:00 on 17 February."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "The fair targets housewares and home-goods retailers, pet shops, supermarkets, hospitality and food-service businesses, event producers, and architecture, design and landscaping professionals. Retail sales are not allowed and visitors under 14 are not admitted."
+        },
+        {
+          "h": "Exhibiting at ABUP Show",
+          "p": "The participation process is explained on the 'Como expor' page of the official site. Members and stand builders can reach the CAEX unit at feiras@abup.com.br. On a home and gift stand, products work best when shown in separate living scenes, with table, shelf and wall arrangements that let a buyer picture them in their own shop."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die ABUP Show Home · Gift · Têxtil · Decor ist eine Fachmesse in São Paulo, die der brasilianische Verband für Haushaltswaren und Geschenkartikel ABUP veranstaltet. Sie findet vom 14. bis 17. Februar 2027 im Distrito Anhembi statt.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Gezeigt werden Wohndekoration, Bett-, Tisch- und Badtextilien, Dekotextilien, Heimtierzubehör, Geschenkartikel, Kunst, brasilianisches Design, Haushaltswaren und Tischkultur. Die Ausstellerfilter nennen außerdem Aromen, Dienstleistungen, Möbel und Partyartikel."
+        },
+        {
+          "h": "Termin, Öffnungszeiten und Gelände",
+          "p": "14. bis 17. Februar 2027 im Distrito Anhembi, Av. Olavo Fontoura 1209, Santana, São Paulo. Geöffnet ist am 14. bis 16. Februar von 10:00 bis 20:00 Uhr und am 17. Februar von 10:00 bis 18:00 Uhr."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Angesprochen werden Händler für Haushalts- und Wohnwaren, Zoofachgeschäfte, Supermärkte, Hotellerie und Gastronomie, Eventveranstalter sowie Fachleute aus Architektur, Design und Landschaftsbau. Der Verkauf an Endkunden ist nicht erlaubt, Besucher unter 14 Jahren haben keinen Zutritt."
+        },
+        {
+          "h": "Ausstellen auf der ABUP Show",
+          "p": "Der Teilnahmeprozess wird auf der Seite 'Como expor' der offiziellen Website erklärt. Mitglieder und Standbauer erreichen die Einheit CAEX unter feiras@abup.com.br. Auf einem Stand für Wohnen und Geschenke wirken Produkte am besten in getrennten Wohnszenen, mit Tisch-, Regal- und Wandarrangements, in denen sich der Einkäufer die Ware im eigenen Geschäft vorstellen kann."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Wine Paris",
+    "slugs": [
+      "wine-paris"
+    ],
+    "updated": "2026-11-29",
+    "sources": [
+      "https://wineparis.com/opening-hours-access-and-map",
+      "https://wineparis.com/about-the-show",
+      "https://wineparis.com/exhibit"
+    ],
+    "tr": {
+      "intro": "Wine Paris, Vinexposium'un düzenlediği uluslararası şarap fuarıdır. 2027 baskısı 15–17 Şubat'ta Paris Expo Porte de Versailles'da yapılıyor.",
+      "sections": [
+        {
+          "h": "Hangi ürünler sergileniyor?",
+          "p": "Wine Paris her menşeden ve tarzdan şarabı kapsıyor. Fuarla birlikte anılan Be Spirits Paris sert içkileri, hazır kokteylleri (RTD), birayı, elma şarabını ve miksoloji içeceklerini; The Other Sip Paris alkolsüz ve düşük alkollü şarap, sert içki, bira ve RTD ürünlerini sunuyor."
+        },
+        {
+          "h": "Tarih, saat ve alan",
+          "p": "15–17 Şubat 2027, Paris Expo Porte de Versailles. Fuar 15 ve 16 Şubat'ta 09:00–19:00, 17 Şubat'ta 09:00–17:00 arasında açık. Bir önceki baskı 9–11 Şubat 2026'da yapıldı."
+        },
+        {
+          "h": "Wine Paris'te stand açmak",
+          "p": "Stand rezervasyonu sitedeki katılımcı bağlantısından yapılıyor. Kayıtlı katılımcılar müşteri alanından katılımcı rozeti hazırlayabiliyor, özel afiş ve ek ekipman sipariş edebiliyor. Resmî site, hazırlığın erkenden başlamasını öneriyor. Şarap standında tadım, depolama ve alıcılarla görüşme alanı birlikte düşünülmeli; ürün sırası marka hikâyesini taşıyan bir akışla kurulmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Wine Paris is an international wine show organised by Vinexposium. The 2027 edition takes place on 15–17 February at Paris Expo Porte de Versailles.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "Wine Paris covers wines of every origin and style. The shows presented alongside it are Be Spirits Paris, for spirits, ready-to-drink beverages, beer, cider and mixology drinks, and The Other Sip Paris, for alcohol-free and low-alcohol wines, spirits, beers and RTDs."
+        },
+        {
+          "h": "Dates, hours and venue",
+          "p": "15–17 February 2027 at Paris Expo Porte de Versailles. Opening hours are 9am–7pm on 15 and 16 February and 9am–5pm on 17 February. The previous edition was held on 9–11 February 2026."
+        },
+        {
+          "h": "Exhibiting at Wine Paris",
+          "p": "Stands are booked through the exhibitor link on the official site. Registered exhibitors use a client area to produce exhibitor badges, order custom banners and buy extra equipment. The organiser advises starting preparation early. A wine stand has to plan tasting, storage and a buyer meeting area together, and the product sequence should follow the story of the brand."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Wine Paris ist eine internationale Weinmesse, die Vinexposium veranstaltet. Die Ausgabe 2027 findet vom 15. bis 17. Februar auf dem Paris Expo Porte de Versailles statt.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Wine Paris umfasst Weine aller Herkunft und Stilrichtungen. Parallel präsentiert werden Be Spirits Paris mit Spirituosen, Ready-to-drink-Getränken, Bier, Cidre und Mixology-Getränken sowie The Other Sip Paris mit alkoholfreien und alkoholarmen Weinen, Spirituosen, Bieren und RTDs."
+        },
+        {
+          "h": "Termin, Öffnungszeiten und Gelände",
+          "p": "15. bis 17. Februar 2027 auf dem Paris Expo Porte de Versailles. Geöffnet ist am 15. und 16. Februar von 9 bis 19 Uhr und am 17. Februar von 9 bis 17 Uhr. Die vorherige Ausgabe fand vom 9. bis 11. Februar 2026 statt."
+        },
+        {
+          "h": "Ausstellen auf der Wine Paris",
+          "p": "Die Standbuchung läuft über den Ausstellerlink auf der offiziellen Website. Registrierte Aussteller erstellen im Kundenbereich Ausstellerausweise, bestellen individuelle Banner und zusätzliche Ausstattung. Der Veranstalter empfiehlt, früh mit der Vorbereitung zu beginnen. Ein Weinstand muss Verkostung, Lager und Gesprächsbereich für Einkäufer gemeinsam planen, und die Reihenfolge der Produkte sollte der Geschichte der Marke folgen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Anuga Select Ibérica",
+    "slugs": [
+      "anuga-select-iberica-intersicop"
+    ],
+    "updated": "2026-11-29",
+    "sources": [
+      "https://www.ifema.es/en/anuga-select-iberica",
+      "https://www.ifema.es/en/anuga-select-iberica/what-is"
+    ],
+    "tr": {
+      "intro": "Anuga Select Ibérica, Koelnmesse ile IFEMA MADRID'in ittifakıyla Anuga markasını İspanya'ya getiren gıda fuarıdır. İlk baskı 16–18 Şubat 2027'de IFEMA MADRID'de yapılıyor.",
+      "sections": [
+        {
+          "h": "Hangi ürünler sergileniyor?",
+          "p": "Fuar iki IFEMA etkinliğini birleştiriyor: et sektörünün değer zincirini kapsayan Meat Attraction ile fırın, dondurma ve kahve sektörlerine odaklanan Bakery & Ice Cream Attraction (eski adıyla InterSICOP). Ürün alanları arasında soğuk ve taze gıda, süt ürünleri, içecekler, dondurulmuş gıda, seçkin gıda, sıcak içecekler, organik ve yan sanayi var."
+        },
+        {
+          "h": "Tarih ve fuar alanı",
+          "p": "16–18 Şubat 2027, IFEMA MADRID, dört salon. Organizatöre göre fuar Madrid'de düzenlenen ilk genel gıda fuarı. Temmuz 2026 haberinde yedi ay önce 400'den fazla katılımcının onaylandığı bildirildi."
+        },
+        {
+          "h": "Ziyaretçi ve program",
+          "p": "Site profesyonel kayıt ve profesyonel geçiş sunuyor; ziyaret gerekçeleri tedarikçi ve müşteri bulmak, iş ilişkisi kurmak ve pazar eğilimlerini izlemek. Eş zamanlı BICA 2027 yarışması zanaatkâr fırın, pastane ve dondurma ustalarını öne çıkarıyor."
+        },
+        {
+          "h": "Anuga Select Ibérica'da stand açmak",
+          "p": "Başvuru sitedeki 'I want to exhibit' bölümünden yapılıyor; Expo Zone, marka tanıtımı ve katılımcı hizmetleri ayrı sayfalarda anlatılıyor. Gıda standında ürün gruplarını ayrı bölgelere ayırmak, tadım için ayrılmış tezgâh ve soğutma ihtiyacını baştan çizime katmak gerekir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Anuga Select Ibérica brings the Anuga brand to Spain through an alliance between Koelnmesse and IFEMA MADRID. The first edition runs on 16–18 February 2027 at IFEMA MADRID.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "The fair combines two IFEMA events: Meat Attraction, covering the meat value chain, and Bakery & Ice Cream Attraction (formerly InterSICOP), focused on bakery, ice cream and coffee. Product areas include chilled and fresh food, dairy, drinks, frozen food, fine food, hot beverages, organic and the auxiliary industry."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "16–18 February 2027 at IFEMA MADRID, across four halls. According to the organiser it is the first general food fair in Madrid. A July 2026 news item reported more than 400 confirmed exhibitors seven months before the event."
+        },
+        {
+          "h": "Visitors and programme",
+          "p": "The site offers professional registration and professional passes, with reasons to visit such as finding suppliers and clients, building business relationships and following market trends. The concurrent BICA 2027 competition highlights artisan bakery, pastry and ice-cream talent."
+        },
+        {
+          "h": "Exhibiting at Anuga Select Ibérica",
+          "p": "Applications go through the 'I want to exhibit' section, and the Expo Zone, brand promotion and exhibitor services each have their own pages. On a food stand it helps to separate product groups into zones and to plan counter space and cooling for tastings from the first drawing."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Anuga Select Ibérica bringt die Marke Anuga durch eine Allianz von Koelnmesse und IFEMA MADRID nach Spanien. Die erste Ausgabe findet vom 16. bis 18. Februar 2027 auf dem IFEMA MADRID statt.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Die Messe verbindet zwei IFEMA-Veranstaltungen: Meat Attraction, die die Wertschöpfungskette der Fleischbranche abdeckt, und Bakery & Ice Cream Attraction (früher InterSICOP) mit Schwerpunkt auf Bäckerei, Speiseeis und Kaffee. Zu den Produktbereichen zählen Frische- und Kühlprodukte, Milchprodukte, Getränke, Tiefkühlkost, Feinkost, Heißgetränke, Bio und die Zulieferindustrie."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "16. bis 18. Februar 2027 auf dem IFEMA MADRID in vier Hallen. Laut Veranstalter ist es die erste allgemeine Lebensmittelmesse in Madrid. Eine Meldung vom Juli 2026 nannte sieben Monate vor Beginn mehr als 400 bestätigte Aussteller."
+        },
+        {
+          "h": "Besucher und Programm",
+          "p": "Die Website bietet Fachbesucher-Registrierung und Fachbesucher-Pässe an; als Gründe für den Besuch werden die Suche nach Lieferanten und Kunden, der Aufbau von Geschäftsbeziehungen und das Verfolgen von Markttrends genannt. Der parallele Wettbewerb BICA 2027 rückt handwerkliche Bäcker, Konditoren und Eismacher in den Mittelpunkt."
+        },
+        {
+          "h": "Ausstellen auf der Anuga Select Ibérica",
+          "p": "Die Anmeldung läuft über den Bereich 'I want to exhibit'; Expo Zone, Markenwerbung und Ausstellerservices haben eigene Seiten. Auf einem Lebensmittelstand lohnt es sich, Produktgruppen in Zonen zu trennen und Thekenfläche sowie Kühlung für Verkostungen von der ersten Zeichnung an einzuplanen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "BIOFACH",
+    "slugs": [
+      "biofach"
+    ],
+    "updated": "2026-11-29",
+    "sources": [
+      "https://www.biofach.de/en"
+    ],
+    "tr": {
+      "intro": "BIOFACH, NürnbergMesse'nin düzenlediği ve 1990'dan beri yapılan, kendini dünyanın önde gelen organik gıda fuarı olarak tanıtan fuardır. 2027 baskısı 16–19 Şubat'ta Nürnberg'de yapılıyor.",
+      "sections": [
+        {
+          "h": "Program ve içerik",
+          "p": "Fuar alanında BIOFACH Kongresi, özel gösteriler, ödüllü bir Innovation Stage, forum ve Hosted Buyer Programı yer alıyor. Programın başlıkları 'Future of food', 'Future of retail' ve 'Future of out-of-home catering'."
+        },
+        {
+          "h": "Tarih ve saatler",
+          "p": "16, 17 ve 18 Şubat 2027'de 09:00–18:00, 19 Şubat 2027'de 09:00–17:00; yer Nürnberg Fuar Merkezi. Resmî site kat planı ile ulaşım ve otel bilgisini ayrı sayfalarda veriyor."
+        },
+        {
+          "h": "BIOFACH'ta stand açmak",
+          "p": "Katılımcı bölümü stand rezervasyonu, stand planlama (hizmet siparişi, stand yapımı, süreler, lojistik, yönetmelikler, hizmet ortakları), tanıtım ve dijital etkinlik platformunda şirket profili yönetimini kapsıyor. Katılımcılar için bir sohbet botu da var. Organik gıda standında ürün sertifikaları ve içerik bilgisinin okunur biçimde yer alması, tadım noktasının ziyaretçi akışını kesmeyecek köşeye konması önemli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "BIOFACH, organised by NürnbergMesse and held since 1990, presents itself as the world's leading organic trade fair. The 2027 edition takes place on 16–19 February in Nuremberg.",
+      "sections": [
+        {
+          "h": "Programme and content",
+          "p": "The fair includes the BIOFACH Congress, special shows, an Innovation Stage with awards, a forum and the Hosted Buyer Programme. The programme themes are 'Future of food', 'Future of retail' and 'Future of out-of-home catering'."
+        },
+        {
+          "h": "Dates and hours",
+          "p": "Opening hours are 09:00–18:00 on 16, 17 and 18 February 2027 and 09:00–17:00 on 19 February 2027, at the Nuremberg Exhibition Centre. The official site gives the floor plan and travel and hotel information on separate pages."
+        },
+        {
+          "h": "Exhibiting at BIOFACH",
+          "p": "The exhibitor section covers stand booking, stand planning (service orders, construction, deadlines, logistics, regulations, service partners), promotion and managing the company profile on the digital event platform. There is also an exhibitor chatbot. On an organic food stand, certifications and ingredient information should be easy to read, and the tasting point belongs in a corner that does not block visitor flow."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die BIOFACH, veranstaltet von der NürnbergMesse und seit 1990 durchgeführt, versteht sich als weltweit führende Bio-Messe. Die Ausgabe 2027 findet vom 16. bis 19. Februar in Nürnberg statt.",
+      "sections": [
+        {
+          "h": "Programm und Inhalte",
+          "p": "Zur Messe gehören der BIOFACH Kongress, Sonderschauen, eine Innovation Stage mit Preisen, ein Forum und das Hosted-Buyer-Programm. Die Themen des Programms lauten 'Future of food', 'Future of retail' und 'Future of out-of-home catering'."
+        },
+        {
+          "h": "Termin und Öffnungszeiten",
+          "p": "Geöffnet ist am 16., 17. und 18. Februar 2027 von 09:00 bis 18:00 Uhr und am 19. Februar 2027 von 09:00 bis 17:00 Uhr im Messezentrum Nürnberg. Hallenplan sowie Anreise- und Hotelinformationen stehen auf der offiziellen Website auf eigenen Seiten."
+        },
+        {
+          "h": "Ausstellen auf der BIOFACH",
+          "p": "Der Ausstellerbereich umfasst Standbuchung, Standplanung (Serviceaufträge, Standbau, Fristen, Logistik, Vorschriften, Servicepartner), Bewerbung des Auftritts und die Pflege des Firmenprofils auf der digitalen Eventplattform. Außerdem gibt es einen Aussteller-Chatbot. Auf einem Bio-Stand sollten Zertifikate und Inhaltsangaben gut lesbar sein, und die Verkostungsstelle gehört in eine Ecke, die den Besucherfluss nicht blockiert."
+        }
+      ]
+    }
+  },
+  {
+    "name": "E-world energy & water",
+    "slugs": [
+      "e-world-energy-and-water"
+    ],
+    "updated": "2026-11-29",
+    "sources": [
+      "https://www.e-world-essen.com/en/"
+    ],
+    "tr": {
+      "intro": "E-world energy & water, Messe Essen ve con|energy'nin düzenlediği, kendini Avrupa'nın önde gelen enerji fuarı olarak tanıtan buluşmadır. 2027 baskısı 16–18 Şubat'ta Essen'de yapılıyor.",
+      "sections": [
+        {
+          "h": "Konular ve program",
+          "p": "2027'nin odak başlığı 'Resilient Infrastructure'. Program; enerjinin geleceğine dair uzman forumları, doğalgazın dönüşümdeki rolü ve Avrupa enerji sektörünün geleceği gibi konuları içeriyor. Öğrenciler için ücretsiz Career Day de düzenleniyor."
+        },
+        {
+          "h": "Tarih ve fuar alanı",
+          "p": "16–18 Şubat 2027, Messe Essen. Organizatöre göre 10–12 Şubat 2026 baskısında 1.100'den fazla katılımcı ve altı tam dolu salon vardı. 2027 için alanın Haziran 2026'da %85'i, Ekim 2026'da %90'ı rezerve edilmişti."
+        },
+        {
+          "h": "E-world'de stand açmak",
+          "p": "Katılımcı bölümü genel bakış, stand alanları ve fiyatlar, sponsorluklar ve katılımcı fuar hizmetlerinden oluşuyor. 2027 için yeniden rezervasyon 2026 başında açıldı. Enerji fuarı standı çoğunlukla görüşme ağırlıklı çalışır: kapalı toplantı alanı, ekran ve sunum yüzeyi plana baştan girmeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "E-world energy & water, organised by Messe Essen and con|energy, presents itself as Europe's leading energy trade fair. The 2027 edition takes place on 16–18 February in Essen.",
+      "sections": [
+        {
+          "h": "Topics and programme",
+          "p": "The 2027 focus topic is 'Resilient Infrastructure'. The programme includes expert forums on future energy questions, the role of natural gas in the transition and the future of European energy. A Career Day with free admission for students is also held."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "16–18 February 2027 at Messe Essen. According to the organiser, the 10–12 February 2026 edition had more than 1,100 exhibitors and six fully booked halls. For 2027, 85% of the space was booked by June 2026 and 90% by October 2026."
+        },
+        {
+          "h": "Exhibiting at E-world",
+          "p": "The exhibitor section covers an overview, exhibition spaces and rates, sponsorships and exhibitor fair services. Rebooking for 2027 opened in early 2026. Energy fair stands are mostly meeting-driven, so an enclosed meeting area, screens and a presentation surface belong in the plan from the start."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die E-world energy & water, veranstaltet von Messe Essen und con|energy, versteht sich als Europas führende Energiefachmesse. Die Ausgabe 2027 findet vom 16. bis 18. Februar in Essen statt.",
+      "sections": [
+        {
+          "h": "Themen und Programm",
+          "p": "Das Schwerpunktthema 2027 lautet 'Resilient Infrastructure'. Das Programm umfasst Expertenforen zu Zukunftsfragen der Energie, zur Rolle von Erdgas in der Transformation und zur Zukunft der europäischen Energiewirtschaft. Außerdem gibt es einen Career Day mit freiem Eintritt für Studierende."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "16. bis 18. Februar 2027 auf der Messe Essen. Laut Veranstalter zählte die Ausgabe vom 10. bis 12. Februar 2026 mehr als 1.100 Aussteller und sechs voll belegte Hallen. Für 2027 waren im Juni 2026 85 % und im Oktober 2026 90 % der Fläche gebucht."
+        },
+        {
+          "h": "Ausstellen auf der E-world",
+          "p": "Der Ausstellerbereich umfasst Überblick, Ausstellungsflächen und Preise, Sponsoring und Aussteller-Messeservice. Die Wiederbuchung für 2027 begann Anfang 2026. Stände auf Energiemessen sind meist gesprächsorientiert, daher gehören ein geschlossener Besprechungsbereich, Bildschirme und eine Präsentationsfläche von Anfang an in die Planung."
+        }
+      ]
+    }
+  },
+  {
+    "name": "elektrotechnik",
+    "slugs": [
+      "elektrotechnik"
+    ],
+    "updated": "2026-11-29",
+    "sources": [
+      "https://www.messe-elektrotechnik.de/en/"
+    ],
+    "tr": {
+      "intro": "elektrotechnik, Dortmund Fuar Merkezi'nde düzenlenen bina, enerji ve endüstri teknolojisi fuarıdır; sitesi onu 'elektrik çözümlerinin sektör buluşması' olarak tanıtıyor. 2027 baskısı 16–18 Şubat'ta yapılıyor.",
+      "sections": [
+        {
+          "h": "Hangi ürünler sergileniyor?",
+          "p": "Bina sistemleri: akıllı binalar, bina otomasyonu, iklimlendirme, aydınlatma, dijital planlama ve kontrol. Enerji teknolojisi: fotovoltaik, enerji depolama, şalt cihazları, şarj altyapısı, enerji yönetimi. Endüstri teknolojisi: otomasyon, sensör, kontrol ve ölçüm teknolojisi, pano imalatı ve endüstriyel prosesler."
+        },
+        {
+          "h": "Hedef kitle ve program",
+          "p": "Fuar elektrik zanaatları, sanayi, planlama ve enerji tedariki alanlarındaki uzman ziyaretçilere hitap ediyor. Teknik ve kavramsal destekçisi FEH NRW; ortaklar arasında GIH, ZVEI, DEBV ve KNX Germany var. Program yapay zekâ uygulamaları, genç yetenekler, test ve denetim gibi konularda uzman forumları ve konferanslar içeriyor."
+        },
+        {
+          "h": "elektrotechnik'te stand açmak",
+          "p": "Başvuru üç yolla yapılabiliyor: girişsiz çevrim içi kayıt, mevcut girişle çevrim içi kayıt ve elektrotechnik@messe-dortmund.de adresine e-postayla gönderilen PDF form. Sitede stand fiyat hesaplayıcısı da var. Teknik ürün standında ürünlerin çalışır halde gösterilebilmesi için elektrik besleme noktaları ve demo masalarının yeri baştan planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "elektrotechnik is a trade show for building, energy and industrial technology at the Dortmund Exhibition Centre, described on its site as the industry meeting for electrical solutions. The 2027 edition runs on 16–18 February.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "Building systems: smart buildings, building automation, HVAC, lighting, digital planning and control. Energy technology: photovoltaics, energy storage, switchgear, charging infrastructure and energy management. Industrial technology: automation, sensors, control and measurement technology, control panel construction and industrial processes."
+        },
+        {
+          "h": "Audience and programme",
+          "p": "The fair is aimed at trade visitors from the electrical trades, industry, planning and energy supply. FEH NRW is the technical and conceptual sponsor, and partners include GIH, ZVEI, DEBV and KNX Germany. The programme includes expert forums and conferences on topics such as AI applications, young talent, and testing and inspection."
+        },
+        {
+          "h": "Exhibiting at elektrotechnik",
+          "p": "There are three ways to register: online without a login, online with an existing login, or a PDF form sent to elektrotechnik@messe-dortmund.de. The site also offers a booth price calculator. On a technical stand, power supply points and demo tables should be planned from the start so products can be shown running."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die elektrotechnik ist eine Fachmesse für Gebäude-, Energie- und Industrietechnik im Messezentrum Dortmund und bezeichnet sich als Branchentreff für elektrische Lösungen. Die Ausgabe 2027 findet vom 16. bis 18. Februar statt.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Gebäudesysteme: Smart Buildings, Gebäudeautomation, Klima- und Heiztechnik, Beleuchtung, digitale Planung und Steuerung. Energietechnik: Photovoltaik, Energiespeicher, Schaltanlagen, Ladeinfrastruktur und Energiemanagement. Industrietechnik: Automation, Sensorik, Steuerungs-, Regelungs- und Messtechnik, Schaltschrankbau und industrielle Prozesse."
+        },
+        {
+          "h": "Zielgruppe und Programm",
+          "p": "Die Messe richtet sich an Fachbesucher aus dem Elektrohandwerk, der Industrie, der Planung und der Energieversorgung. Fachlicher und ideeller Träger ist der FEH NRW; zu den Partnern zählen GIH, ZVEI, DEBV und KNX Deutschland. Das Programm umfasst Expertenforen und Konferenzen zu Themen wie KI-Anwendungen, Nachwuchs sowie Prüfung und Inspektion."
+        },
+        {
+          "h": "Ausstellen auf der elektrotechnik",
+          "p": "Die Anmeldung ist auf drei Wegen möglich: online ohne Login, online mit bestehendem Login oder per PDF-Formular an elektrotechnik@messe-dortmund.de. Außerdem gibt es einen Standpreisrechner. Auf einem Technikstand sollten Stromanschlüsse und Demotische von Anfang an eingeplant werden, damit Produkte im Betrieb gezeigt werden können."
+        }
+      ]
+    }
   }
 ]
