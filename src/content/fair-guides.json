@@ -7360,5 +7360,589 @@
         }
       ]
     }
+  },
+  {
+    "name": "TISE",
+    "slugs": [
+      "tise-the-international-surface-event"
+    ],
+    "updated": "2026-11-29",
+    "sources": [
+      "https://www.intlsurfaceevent.com/"
+    ],
+    "tr": {
+      "intro": "TISE (The International Surface Event), ABD'nin Las Vegas kentinde düzenlenen zemin kaplaması, doğal taş ve seramik fuarıdır. Organizatörü Informa Markets'tır. Fuar perakendeciler, distribütörler, taş işleme profesyonelleri, mimarlar ve tasarımcılar, uygulamacılar ile müteahhitler olmak üzere altı meslek grubuna yöneliktir.",
+      "sections": [
+        {
+          "h": "TISE'de hangi ürünler sergileniyor?",
+          "p": "Fuar yumuşak ve sert zemin malzemeleri, doğal taş ve seramik, uygulama araç ve ürünleri, taş işleme makineleri ile sürdürülebilir ve tasarım odaklı yüzeyleri kapsıyor. Salon SURFACES ve STONE bölümlerine ayrılıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Sergi salonu 2–4 Şubat 2027 tarihlerinde, eğitim programı ise 1–4 Şubat 2027 tarihlerinde Mandalay Bay Convention Center'da açık olacak. Sonraki fuar 1–3 Şubat 2028 olarak duyurulmuş durumda."
+        },
+        {
+          "h": "Program ve katılımcılar",
+          "p": "Organizatöre göre 2027 fuarında 600'den fazla katılımcı yer alıyor. 80'den fazla oturumluk eğitim programı, Innovation Zone, konuşmalar, ürün gösterimleri ve uygulamacılar için ulusal yarışma düzenleniyor."
+        },
+        {
+          "h": "TISE'de stand açmak",
+          "p": "Stand başvurusu sitedeki stand rezervasyon formu ve 2027 stand satış portalı üzerinden yapılıyor. Zemin, taş ve seramik fuarında ürünün dokusu ve rengi ışıkta okunur, bu yüzden stand tasarımında numune duvarları, aydınlatma ve ziyaretçinin malzemeye dokunabileceği alanlar öne çıkar."
+        }
+      ]
+    },
+    "en": {
+      "intro": "TISE (The International Surface Event) is the flooring, stone and tile trade show held in Las Vegas, USA. It is organised by Informa Markets and aimed at six professional groups: retailers and dealers, distributors, fabricators and stone professionals, architects and designers, installers, and contractors and builders.",
+      "sections": [
+        {
+          "h": "What is on show at TISE?",
+          "p": "The show covers soft and hard surface materials, stone and tile, installation tools and products, stone fabrication equipment, and sustainable and design-led surfaces. The floor is organised into SURFACES and STONE neighborhoods."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The exhibit hall is open on 2–4 February 2027 and the education programme runs on 1–4 February 2027 at the Mandalay Bay Convention Center. The next edition is listed for 1–3 February 2028."
+        },
+        {
+          "h": "Programme and exhibitors",
+          "p": "According to the organiser, more than 600 exhibitors take part in 2027. The programme includes over 80 education sessions, an Innovation Zone, keynotes, hands-on product demonstrations and a national Installer of the Year competition."
+        },
+        {
+          "h": "Exhibiting at TISE",
+          "p": "Booth requests go through the Book a Booth form and the 2027 booth sales portal on the show site. Colour and texture have to read well under light at a surfaces show, so stand design leans on sample walls, careful lighting and areas where visitors can handle the material."
+        }
+      ]
+    },
+    "de": {
+      "intro": "TISE (The International Surface Event) ist die Fachmesse für Bodenbeläge, Naturstein und Fliesen in Las Vegas, USA. Veranstalter ist Informa Markets. Die Messe richtet sich an sechs Berufsgruppen: Händler, Distributoren, Steinverarbeiter, Architekten und Designer, Verleger sowie Bauunternehmer.",
+      "sections": [
+        {
+          "h": "Was wird auf der TISE gezeigt?",
+          "p": "Gezeigt werden weiche und harte Oberflächen, Naturstein und Fliesen, Verlegewerkzeuge und -produkte, Maschinen für die Steinverarbeitung sowie nachhaltige und gestalterisch geprägte Oberflächen. Die Halle gliedert sich in die Bereiche SURFACES und STONE."
+        },
+        {
+          "h": "Termin und Ort",
+          "p": "Die Ausstellung ist vom 2. bis 4. Februar 2027 geöffnet, das Weiterbildungsprogramm läuft vom 1. bis 4. Februar 2027 im Mandalay Bay Convention Center. Die nächste Ausgabe ist für den 1. bis 3. Februar 2028 angekündigt."
+        },
+        {
+          "h": "Programm und Aussteller",
+          "p": "Laut Veranstalter nehmen 2027 mehr als 600 Aussteller teil. Das Programm umfasst über 80 Fortbildungssitzungen, eine Innovation Zone, Keynotes, Produktvorführungen und einen nationalen Wettbewerb für Verleger."
+        },
+        {
+          "h": "Ausstellen auf der TISE",
+          "p": "Standanfragen laufen über das Formular Book a Booth und das Stand-Verkaufsportal 2027 auf der Messeseite. Farbe und Struktur müssen im Licht überzeugen, deshalb setzt der Standbau auf Musterwände, gezielte Beleuchtung und Flächen, auf denen Besucher das Material anfassen können."
+        }
+      ]
+    }
+  },
+  {
+    "name": "FFCR Stockholm",
+    "slugs": [
+      "ffcr-stockholm"
+    ],
+    "updated": "2026-11-29",
+    "sources": [
+      "https://www.ffcr.se"
+    ],
+    "tr": {
+      "intro": "FFCR, Easyfairs tarafından düzenlenen ve kendisini İsveç'in en büyük restoran fuarı olarak tanıtan bir restoran ve yiyecek-içecek sektörü fuarıdır. 2027'de 20. yılını kutlayan fuarın Stockholm edisyonu iki gün sürüyor.",
+      "sections": [
+        {
+          "h": "FFCR'de neler var?",
+          "p": "Fuar yeni ürünleri, akıllı çözümleri ve sektör gelişmelerini bir araya getiriyor. Program kapsamında tanınmış şeflerle canlı mutfak, sahne programı, Innovation Awards ve 3 Şubat 2027'de FFCR Stockholm'de ilk kez verilecek White Guide Awards 2027 yer alıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Stockholm edisyonu 3–4 Şubat 2027 tarihlerinde Kistamässan'da yapılıyor. Fuarın diğer edisyonları 22–23 Eylül 2027'de Malmömässan'da (Malmö) ve 29–30 Ağustos 2028'de Göteborg'da planlanıyor."
+        },
+        {
+          "h": "Katılımcılar ve ziyaretçiler",
+          "p": "Organizatöre göre Stockholm 2027'de yaklaşık 300 katılımcı yer alıyor. Fuar restoran sektöründen ziyaretçilere yönelik; giriş bileti ve kayıt site üzerinden yapılıyor."
+        },
+        {
+          "h": "FFCR'de stand açmak",
+          "p": "Stand rezervasyonu, stand paketleri ve katılımcı bilgileri sitenin Bli utställare bölümünde, kayıtlı katılımcılar için MyEasyfairs portalında yer alıyor. Yiyecek-içecek fuarında ürünün tadılması ve sunulması satışı belirlediği için stand planında servis tezgâhı, soğutma ve ikram alanı baştan hesaplanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "FFCR is a restaurant and foodservice trade fair organised by Easyfairs, presented as Sweden's largest restaurant show. It celebrates its 20th year in 2027, and the Stockholm edition runs for two days.",
+      "sections": [
+        {
+          "h": "What is on at FFCR?",
+          "p": "The fair brings together new products, smart solutions and industry news. The programme includes a live kitchen with well-known chefs and creators, a stage programme, the Innovation Awards and the White Guide Awards 2027, which premiere at FFCR Stockholm on 3 February 2027."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The Stockholm edition takes place on 3–4 February 2027 at Kistamässan. Further editions are planned for 22–23 September 2027 at Malmömässan in Malmö and 29–30 August 2028 in Gothenburg."
+        },
+        {
+          "h": "Exhibitors and visitors",
+          "p": "According to the organiser, nearly 300 exhibitors take part in Stockholm 2027. The fair is aimed at visitors from the restaurant industry, with tickets and registration handled on the show site."
+        },
+        {
+          "h": "Exhibiting at FFCR",
+          "p": "Stand booking, stand packages and exhibitor information are in the Bli utställare section of the site, with the MyEasyfairs portal for booked exhibitors. At a foodservice fair, tasting and serving drive the sales conversation, so a stand plan needs a serving counter, cooling and a hosting area from the start."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die FFCR ist eine Fachmesse für Gastronomie und Foodservice von Easyfairs und wird als Schwedens größte Restaurantmesse vorgestellt. 2027 feiert sie ihr 20-jähriges Bestehen, die Stockholmer Ausgabe dauert zwei Tage.",
+      "sections": [
+        {
+          "h": "Was bietet die FFCR?",
+          "p": "Die Messe zeigt neue Produkte, smarte Lösungen und Branchennachrichten. Zum Programm gehören eine Live-Küche mit bekannten Köchen, ein Bühnenprogramm, die Innovation Awards und die White Guide Awards 2027, die am 3. Februar 2027 auf der FFCR Stockholm Premiere haben."
+        },
+        {
+          "h": "Termin und Ort",
+          "p": "Die Stockholmer Ausgabe findet am 3. und 4. Februar 2027 im Kistamässan statt. Weitere Ausgaben sind für den 22. und 23. September 2027 im Malmömässan in Malmö und den 29. und 30. August 2028 in Göteborg geplant."
+        },
+        {
+          "h": "Aussteller und Besucher",
+          "p": "Laut Veranstalter nehmen an der FFCR Stockholm 2027 knapp 300 Aussteller teil. Die Messe richtet sich an Besucher aus der Gastronomie, Tickets und Registrierung laufen über die Messeseite."
+        },
+        {
+          "h": "Ausstellen auf der FFCR",
+          "p": "Standbuchung, Standpakete und Ausstellerinformationen stehen im Bereich Bli utställare, gebuchte Aussteller nutzen das Portal MyEasyfairs. Auf einer Foodservice-Messe entscheiden Verkostung und Anrichten das Gespräch, deshalb braucht der Standplan von Beginn an Servicetheke, Kühlung und einen Bewirtungsbereich."
+        }
+      ]
+    }
+  },
+  {
+    "name": "FRUIT LOGISTICA",
+    "slugs": [
+      "fruit-logistica"
+    ],
+    "updated": "2026-11-29",
+    "sources": [
+      "https://www.fruitlogistica.com/en/"
+    ],
+    "tr": {
+      "intro": "FRUIT LOGISTICA, Messe Berlin tarafından Berlin'de düzenlenen, kendisini taze meyve ve sebze işinin dünyadaki önde gelen fuarı olarak tanıtan bir ticaret fuarıdır. Fuar tohumdan satış noktasına kadar bütün taze ürün zincirini kapsıyor. 2027 edisyonu 3–5 Şubat 2027 tarihlerinde yapılıyor.",
+      "sections": [
+        {
+          "h": "FRUIT LOGISTICA'da hangi alanlar var?",
+          "p": "Fuar üç ana bölümden oluşuyor: Fresh Produce, Machinery & Technology ve Logistics. Bunların yanında Innovation Zone, Startup World, Smart Agri alanı ve 2027'de yeni olan Buyers Club bulunuyor."
+        },
+        {
+          "h": "Program ve ziyaretçiler",
+          "p": "Fuar günleri beş sahnede konuşmalar, Fruitful Friday, Innovation Award ve Organic Route gibi etkinlikler yapılıyor. Ziyaretçi grubu alıcılar, üreticiler, perakendeciler, tedarikçiler, teknoloji sağlayıcıları ve lojistik uzmanlarından oluşuyor; fuar ticari ziyaretçilere yönelik ve bilet çevrimiçi alınıyor."
+        },
+        {
+          "h": "Tarihler",
+          "p": "2027 edisyonu üç gün sürüyor: 3–5 Şubat 2027, Berlin."
+        },
+        {
+          "h": "FRUIT LOGISTICA'da stand açmak",
+          "p": "Katılımcı süreci sitede stand başvurusu, stand kirası hesaplayıcısı, stand inşaatı ve yönetmelikler, trafik ve lojistik, SSS ve zaman çizelgesi başlıklarıyla anlatılıyor; girişimler için ayrı bir kayıt yolu da var. Taze ürün fuarında ürün stand üzerinde taze görünmeli: soğutmalı vitrin, numune hazırlama alanı ve alıcıyla oturulacak görüşme köşesi stand planının ana unsurları olur."
+        }
+      ]
+    },
+    "en": {
+      "intro": "FRUIT LOGISTICA is the trade show held in Berlin by Messe Berlin and presented as the world's leading show for the fresh produce business. It covers the whole fresh produce chain from seed to point of sale. The 2027 edition runs on 3–5 February 2027.",
+      "sections": [
+        {
+          "h": "Which areas does FRUIT LOGISTICA cover?",
+          "p": "The show has three core segments: Fresh Produce, Machinery & Technology, and Logistics. Alongside them sit the Innovation Zone, Startup World, a Smart Agri area and the Buyers Club, which is new for 2027."
+        },
+        {
+          "h": "Programme and visitors",
+          "p": "Speakers appear on five stages, and the programme includes Fruitful Friday, the Innovation Award and the Organic Route. Visitors are buyers, growers, retailers, suppliers, technology providers and logistics experts; the show is for trade visitors and tickets are bought online."
+        },
+        {
+          "h": "Dates",
+          "p": "The 2027 edition lasts three days: 3–5 February 2027 in Berlin."
+        },
+        {
+          "h": "Exhibiting at FRUIT LOGISTICA",
+          "p": "The exhibitor process on the site runs through stand registration, a stand rental price calculator, stand construction and regulations, traffic and logistics, an FAQ and a timeline, with a separate registration route for startups. Produce has to look fresh on the stand, so refrigerated display, a sample preparation area and a seated meeting corner for buyers shape the stand plan."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die FRUIT LOGISTICA ist die Fachmesse der Messe Berlin, die sich als weltweit führende Messe für das Fruchthandelsgeschäft versteht. Sie deckt die gesamte Frischeprodukt-Kette vom Samen bis zum Point of Sale ab. Die Ausgabe 2027 findet vom 3. bis 5. Februar 2027 in Berlin statt.",
+      "sections": [
+        {
+          "h": "Welche Bereiche deckt die FRUIT LOGISTICA ab?",
+          "p": "Die Messe hat drei Kernsegmente: Fresh Produce, Machinery & Technology und Logistics. Dazu kommen die Innovation Zone, die Startup World, ein Smart-Agri-Bereich und der Buyers Club, der 2027 neu ist."
+        },
+        {
+          "h": "Programm und Besucher",
+          "p": "Auf fünf Bühnen sprechen Experten, zum Programm gehören Fruitful Friday, der Innovation Award und die Organic Route. Besucher sind Einkäufer, Erzeuger, Händler, Zulieferer, Technologieanbieter und Logistikexperten; die Messe richtet sich an Fachbesucher, Tickets gibt es online."
+        },
+        {
+          "h": "Termin",
+          "p": "Die Ausgabe 2027 dauert drei Tage: 3. bis 5. Februar 2027 in Berlin."
+        },
+        {
+          "h": "Ausstellen auf der FRUIT LOGISTICA",
+          "p": "Der Ausstellerprozess auf der Messeseite umfasst Standanmeldung, einen Mietpreisrechner, Standbau und Vorschriften, Verkehr und Logistik, FAQ und Zeitplan, für Startups gibt es einen eigenen Anmeldeweg. Frische Ware muss am Stand frisch wirken, daher prägen Kühlpräsentation, ein Bereich zur Probenvorbereitung und eine Sitzecke für Einkäufergespräche den Standplan."
+        }
+      ]
+    }
+  },
+  {
+    "name": "INTERGIFT",
+    "slugs": [
+      "intergift"
+    ],
+    "updated": "2026-11-29",
+    "sources": [
+      "https://www.ifema.es/en/intergift/faqs"
+    ],
+    "tr": {
+      "intro": "INTERGIFT, Madrid'de IFEMA MADRID'de düzenlenen dekorasyon ve hediye fuarıdır. 2027 edisyonu 3–6 Şubat 2027 tarihlerinde, 9 ve 10 numaralı pavyonlarda yapılıyor. Fuar bir profesyonel etkinliktir; yalnızca sektör profesyonelleri kayıt olabiliyor.",
+      "sections": [
+        {
+          "h": "INTERGIFT'te hangi alanlar var?",
+          "p": "Fuar Editores Textiles, Home & Design, Deco, Gifts ve EmocionArte alanlarına ayrılıyor; ev tekstili, ev ve tasarım ürünleri, dekorasyon ve hediye kategorilerini kapsıyor."
+        },
+        {
+          "h": "Ziyaretçi kaydı",
+          "p": "Ziyaretçiler profesyonel kayıt yaptırıyor ve her e-posta adresi için tek giriş kartı veriliyor. 16 yaş üstü katılımcıların profesyonel kayıt formunu doldurup ücretini ödemesi gerekiyor. Katılımcılar Expo Zone üzerinden davet kodu üretebiliyor; ziyaretçi bu kodu kayıt sırasında girerek indirim alıyor."
+        },
+        {
+          "h": "Fuar alanı ve erişim",
+          "p": "Fuar IFEMA MADRID'de yapılıyor. Hareket kısıtı olan ziyaretçilerin erişim talebi 48 saat önce iletilmeli; manuel tekerlekli sandalyeler ücretsiz."
+        },
+        {
+          "h": "INTERGIFT'te stand açmak",
+          "p": "Başvuru, sitedeki Katılım Başvurusu formundan yapılıyor; Katılımcı Rehberi alanları, ücretleri ve mevcut planları anlatıyor. Başvurudan sonra fuar ekibi kişisel danışmanlık için iletişime geçiyor. Giriş kartları, davetiyeler ve vize destek mektupları Expo Zone üzerinden yönetiliyor. Dekorasyon ve hediye fuarında ürün raf düzeninde satılacağı gibi sergilenmeli: açık raflar, ışıklı vitrin ve alıcının ürünü eline alabileceği bir masa stand planının temelini oluşturur."
+        }
+      ]
+    },
+    "en": {
+      "intro": "INTERGIFT is the decoration and gift event held at IFEMA MADRID in Madrid. The 2027 edition runs on 3–6 February 2027 in pavilions 9 and 10. It is a professional event, and only sector professionals may register.",
+      "sections": [
+        {
+          "h": "Which areas does INTERGIFT have?",
+          "p": "The fair is divided into Editores Textiles, Home & Design, Deco, Gifts and EmocionArte, covering home textiles, home and design products, decoration and gift categories."
+        },
+        {
+          "h": "Visitor registration",
+          "p": "Visitors register through professional registration, with one pass per email address. Attendees over 16 must complete and pay for professional registration. Exhibitors can generate invitation codes in Expo Zone, and visitors enter the code during registration to receive a discount."
+        },
+        {
+          "h": "Venue and access",
+          "p": "The fair takes place at IFEMA MADRID. Requests for reduced-mobility access must be submitted 48 hours in advance, and manual wheelchairs are free."
+        },
+        {
+          "h": "Exhibiting at INTERGIFT",
+          "p": "Exhibitors apply through the Participation Application on the I want to exhibit page, and the Exhibitor's Guide explains spaces, rates and available plans. After submission the fair contacts applicants with personal advice. Passes, invitations and visa support letters are managed through Expo Zone. Gift and decoration products should be shown the way they will sell, so open shelving, lit display and a table where a buyer can handle the product form the basis of the stand plan."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die INTERGIFT ist die Messe für Dekoration und Geschenke im IFEMA MADRID in Madrid. Die Ausgabe 2027 findet vom 3. bis 6. Februar 2027 in den Pavillons 9 und 10 statt. Es ist eine Fachveranstaltung, nur Branchenprofis können sich registrieren.",
+      "sections": [
+        {
+          "h": "Welche Bereiche hat die INTERGIFT?",
+          "p": "Die Messe gliedert sich in Editores Textiles, Home & Design, Deco, Gifts und EmocionArte und umfasst Heimtextilien, Wohn- und Designprodukte, Dekoration und Geschenkartikel."
+        },
+        {
+          "h": "Besucherregistrierung",
+          "p": "Besucher registrieren sich als Fachbesucher, pro E-Mail-Adresse wird ein Ausweis ausgestellt. Besucher über 16 Jahren müssen die Fachregistrierung ausfüllen und bezahlen. Aussteller erzeugen im Expo Zone Einladungscodes, die Besucher bei der Registrierung für einen Rabatt eingeben."
+        },
+        {
+          "h": "Messegelände und Zugang",
+          "p": "Die Messe findet im IFEMA MADRID statt. Anfragen für mobilitätseingeschränkte Besucher müssen 48 Stunden vorher gestellt werden, manuelle Rollstühle sind kostenlos."
+        },
+        {
+          "h": "Ausstellen auf der INTERGIFT",
+          "p": "Aussteller bewerben sich über die Teilnahmeanfrage auf der Seite I want to exhibit, der Ausstellerleitfaden erklärt Flächen, Preise und Pakete. Nach dem Absenden meldet sich das Messeteam zur persönlichen Beratung. Ausweise, Einladungen und Visa-Unterstützungsschreiben werden im Expo Zone verwaltet. Geschenk- und Dekoartikel sollten so präsentiert werden, wie sie verkauft werden: offene Regale, beleuchtete Vitrinen und ein Tisch, an dem Einkäufer die Ware in die Hand nehmen können, bilden die Basis des Standplans."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Karavanist",
+    "slugs": [
+      "karavanist"
+    ],
+    "updated": "2026-11-29",
+    "sources": [
+      "https://www.tuyap.com.tr/fuarlar/karavanist-fuari"
+    ],
+    "tr": {
+      "intro": "KARAVANİST İstanbul, 7. Karavan ve Ekipmanları, Tiny House, Outdoor ve Kamp Malzemeleri Fuarı adıyla Tüyap Fuar ve Kongre Merkezi'nde düzenleniyor. Organizatörü Tüyap Tüm Fuarcılık Yapım A.Ş.'dir. 2027 edisyonu 3–7 Şubat 2027 tarihleri arasında yapılıyor.",
+      "sections": [
+        {
+          "h": "Karavanist'te hangi ürünler sergileniyor?",
+          "p": "Fuar dört ürün grubunu kapsıyor: karavan ve ekipmanları, tiny house, outdoor ürünleri ve kamp malzemeleri."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 3 Şubat 2027 saat 10:00'da açılıyor ve 7 Şubat 2027 saat 18:00'de sona eriyor; yer İstanbul'daki Tüyap Fuar ve Kongre Merkezi. Aynı alanda 24–27 Mart'ta Automechanika İstanbul düzenleniyor ve organizatör bunu ilgili fuarlar arasında gösteriyor."
+        },
+        {
+          "h": "Ziyaretçi kaydı",
+          "p": "Fuar sitesinde ziyaretçi olmak isteyenler için e-bilet formu bulunuyor."
+        },
+        {
+          "h": "Karavanist'te stand açmak",
+          "p": "Katılımcı olmak isteyenler fuar sitesindeki katılım formunu dolduruyor. Karavan ve tiny house gibi büyük ürünler sergilenen fuarda stand planı ürünün boyutuna göre başlıyor: araç giriş yolu, ürünün etrafında dolaşılabilecek açık alan ve ziyaretçinin içine girip bakabileceği bir düzen gerekir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "KARAVANİST İstanbul is the 7th Caravan and Equipment, Tiny House, Outdoor and Camping Supplies Fair, held at the Tüyap Fair and Congress Center. It is organised by Tüyap Tüm Fuarcılık Yapım A.Ş. The 2027 edition runs on 3–7 February 2027.",
+      "sections": [
+        {
+          "h": "What is on show at Karavanist?",
+          "p": "The fair covers four product groups: caravans and their equipment, tiny houses, outdoor products and camping supplies."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair opens at 10:00 on 3 February 2027 and closes at 18:00 on 7 February 2027 at the Tüyap Fair and Congress Center in Istanbul. Automechanika İstanbul takes place at the same venue on 24–27 March, and the organiser lists it among related fairs."
+        },
+        {
+          "h": "Visitor registration",
+          "p": "The fair website offers an e-ticket form for people who want to visit."
+        },
+        {
+          "h": "Exhibiting at Karavanist",
+          "p": "Companies that want to exhibit fill in the participation form on the fair website. At a show where the exhibits are as large as caravans and tiny houses, the stand plan starts from the size of the product: vehicle access, open space to walk around it and a layout that lets visitors step inside and look."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die KARAVANİST İstanbul ist die 7. Messe für Wohnwagen und Zubehör, Tiny Houses, Outdoor- und Campingbedarf im Tüyap Fair and Congress Center. Veranstalter ist Tüyap Tüm Fuarcılık Yapım A.Ş. Die Ausgabe 2027 findet vom 3. bis 7. Februar 2027 statt.",
+      "sections": [
+        {
+          "h": "Was wird auf der Karavanist gezeigt?",
+          "p": "Die Messe umfasst vier Produktgruppen: Wohnwagen und Zubehör, Tiny Houses, Outdoor-Produkte und Campingbedarf."
+        },
+        {
+          "h": "Termin und Ort",
+          "p": "Die Messe öffnet am 3. Februar 2027 um 10:00 Uhr und endet am 7. Februar 2027 um 18:00 Uhr im Tüyap Fair and Congress Center in Istanbul. Am selben Ort findet vom 24. bis 27. März die Automechanika İstanbul statt, die der Veranstalter unter verwandten Messen nennt."
+        },
+        {
+          "h": "Besucherregistrierung",
+          "p": "Auf der Messeseite gibt es ein E-Ticket-Formular für Besucher."
+        },
+        {
+          "h": "Ausstellen auf der Karavanist",
+          "p": "Interessierte Aussteller füllen das Teilnahmeformular auf der Messeseite aus. Wo die Exponate so groß sind wie Wohnwagen und Tiny Houses, beginnt der Standplan bei der Produktgröße: Zufahrt für Fahrzeuge, freie Fläche rund um das Objekt und eine Anordnung, bei der Besucher hineingehen und sich umsehen können."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Paris Packaging Week",
+    "slugs": [
+      "paris-packaging-week"
+    ],
+    "updated": "2026-11-29",
+    "sources": [
+      "https://www.parispackagingweek.com/en/"
+    ],
+    "tr": {
+      "intro": "Paris Packaging Week, Easyfairs Group'un Paris Expo Porte de Versailles'daki 1 numaralı salonda düzenlediği ambalaj fuarıdır. Beş fuarı bir arada barındırıyor ve 2027 edisyonu 3–4 Şubat 2027 tarihlerinde yapılıyor.",
+      "sections": [
+        {
+          "h": "Paris Packaging Week'te hangi fuarlar var?",
+          "p": "Beş fuar birlikte düzenleniyor: ADF (kişisel bakım, ev, endüstriyel, ilaç ve hızlı tüketim ambalajı), PCD (parfüm, makyaj, cilt bakımı ve özel seri ambalajı), PLD (alkollü içecekler ve premium meşrubat), Packaging Première (lüks perakende, moda, mücevher, saat, gurme gıda ve şekerleme) ve Pentawards Festival (güzellik, içecek, lüks ve hızlı tüketim ambalaj tasarımı). Ayrıca yeni ortaya çıkan tedarikçiler için Discovery Zone, 2027'de yeni olan In-Store Experience Zone ve Innovation Awards bulunuyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 3 Şubat 2027'de 9:00–19:30, 4 Şubat 2027'de 9:00–17:00 saatleri arasında Paris Expo Porte de Versailles, Hall 1'de açık."
+        },
+        {
+          "h": "Ziyaretçiler",
+          "p": "Hedef kitle büyük markaların ambalaj ve inovasyon yöneticileri, tasarımcılar, mühendisler, ambalaj geliştiriciler, satın alma ekipleri ve tedarikçiler. Ziyaretçi girişi ücretsiz ve çevrimiçi kayıtla yapılıyor. Organizatörün sayfasında 14.500'den fazla ziyaretçi, 100'den fazla konuşmacı ve 80'den fazla oturum belirtiliyor; katılımcı sayısı sayfanın farklı bölümlerinde farklı veriliyor, kesin rakam için resmî siteden teyit edin."
+        },
+        {
+          "h": "Paris Packaging Week'te stand açmak",
+          "p": "Stand rezervasyonu sitedeki Book your stand sayfasından yapılıyor; sponsorluk ve dijital olanaklar da aynı sitede. Ambalaj fuarında ürünün kendisi küçük ve ayrıntılıdır, bu yüzden stand tasarımında yakından bakılan vitrinler, iyi ışık ve numunenin ele alınabileceği bir görüşme masası öne çıkar."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Paris Packaging Week is the packaging show organised by Easyfairs Group in Hall 1 of Paris Expo Porte de Versailles. It brings five shows together under one roof, and the 2027 edition runs on 3–4 February 2027.",
+      "sections": [
+        {
+          "h": "Which shows make up Paris Packaging Week?",
+          "p": "Five shows run together: ADF (personal care, household, industrial, pharmaceutical and FMCG packaging), PCD (fragrances, make-up, skincare and limited-edition packs), PLD (spirits, wine, beer, cider and premium soft drinks), Packaging Première (luxury retail, fashion, jewellery, watches, fine food and confectionery) and the Pentawards Festival (packaging design for beauty, drinks, luxury and FMCG). There is also a Discovery Zone for emerging suppliers, a new In-Store Experience Zone for 2027 and the Innovation Awards."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show is open on 3 February 2027 from 9:00 to 19:30 and on 4 February 2027 from 9:00 to 17:00 at Paris Expo Porte de Versailles, Hall 1."
+        },
+        {
+          "h": "Visitors",
+          "p": "The audience includes packaging and innovation directors from major brands, designers, engineers, packaging developers, procurement teams and suppliers. Visitor entry is free with online registration. The organiser's page cites more than 14,500 visitors, over 100 expert speakers and over 80 sessions; exhibitor numbers differ between sections of the page, so confirm the figure on the official site."
+        },
+        {
+          "h": "Exhibiting at Paris Packaging Week",
+          "p": "Stands are booked through the Book your stand page, and the site also lists sponsorship and digital opportunities. Packaging is small and detailed, so stand design relies on close-up display cases, good lighting and a meeting table where a sample can be handled."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Paris Packaging Week ist die Verpackungsmesse der Easyfairs Group in Halle 1 des Paris Expo Porte de Versailles. Sie vereint fünf Messen unter einem Dach, die Ausgabe 2027 findet am 3. und 4. Februar 2027 statt.",
+      "sections": [
+        {
+          "h": "Welche Messen gehören zur Paris Packaging Week?",
+          "p": "Fünf Messen laufen gemeinsam: ADF (Verpackungen für Körperpflege, Haushalt, Industrie, Pharma und Konsumgüter), PCD (Parfüm, Make-up, Hautpflege und Sonderauflagen), PLD (Spirituosen, Wein, Bier, Cidre und Premium-Softdrinks), Packaging Première (Luxus, Mode, Schmuck, Uhren, Feinkost und Süßwaren) und das Pentawards Festival (Verpackungsdesign für Beauty, Getränke, Luxus und Konsumgüter). Dazu kommen eine Discovery Zone für junge Anbieter, die 2027 neue In-Store Experience Zone und die Innovation Awards."
+        },
+        {
+          "h": "Termin und Ort",
+          "p": "Die Messe ist am 3. Februar 2027 von 9:00 bis 19:30 Uhr und am 4. Februar 2027 von 9:00 bis 17:00 Uhr im Paris Expo Porte de Versailles, Halle 1, geöffnet."
+        },
+        {
+          "h": "Besucher",
+          "p": "Zielgruppe sind Verpackungs- und Innovationsverantwortliche großer Marken, Designer, Ingenieure, Verpackungsentwickler, Einkaufsteams und Zulieferer. Der Eintritt ist nach Online-Registrierung kostenlos. Die Messeseite nennt über 14.500 Besucher, mehr als 100 Referenten und über 80 Sessions; die Ausstellerzahl wird an verschiedenen Stellen unterschiedlich angegeben, bitte auf der offiziellen Seite prüfen."
+        },
+        {
+          "h": "Ausstellen auf der Paris Packaging Week",
+          "p": "Stände werden über die Seite Book your stand gebucht, die Messeseite nennt außerdem Sponsoring und digitale Angebote. Verpackungen sind klein und detailreich, deshalb setzt der Standbau auf Vitrinen für die Nahsicht, gutes Licht und einen Besprechungstisch, an dem Muster in die Hand genommen werden können."
+        }
+      ]
+    }
+  },
+  {
+    "name": "AFA Expo",
+    "slugs": [
+      "afa-expo"
+    ],
+    "updated": "2026-11-29",
+    "sources": [
+      "https://www.afacanada.com/"
+    ],
+    "tr": {
+      "intro": "AFA Expo, AFA Canada tarafından düzenlenen ve Kanada'nın ayakkabı, giyim ve aksesuara ayrılmış tek ulusal ticaret fuarı olarak tanıtılan United in Style fuarıdır. AFA Canada 1967'den beri Kanada ayakkabı ve moda sektörünü destekliyor. Fuar Sonbahar/Kış 2027 sezonuna yönelik.",
+      "sections": [
+        {
+          "h": "AFA Expo'da hangi ürünler var?",
+          "p": "Fuar üç kategoriye odaklanıyor: ayakkabı, giyim ve aksesuar. Fuar sitesinde katılımcı markalar ve perakendeciler için ayrı bilgi sayfaları bulunuyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 7–9 Şubat 2027 tarihlerinde Toronto'daki Toronto Congress Centre'da yapılıyor."
+        },
+        {
+          "h": "Kimler için?",
+          "p": "AFA Canada perakendecileri ve toptancıları destekliyor; ayakkabı, giyim ve aksesuar sektöründe çalışanlar da birliğin topluluğuna katılmaya davet ediliyor."
+        },
+        {
+          "h": "AFA Expo'da stand açmak",
+          "p": "Katılımcı bilgileri ve katılımcı markalar sitedeki Exhibitor Information ve Exhibiting Brands sayfalarında toplanıyor. Moda fuarında alıcı koleksiyonu görerek sipariş verir: askı ve raf düzeni, ürünü gün ışığına yakın aydınlatan ışık ve sipariş yazılacak sakin bir masa stand planının temelini oluşturur."
+        }
+      ]
+    },
+    "en": {
+      "intro": "AFA Expo is United in Style, the show run by AFA Canada and presented as Canada's only national trade show dedicated to footwear, apparel and accessories. AFA Canada has supported the Canadian footwear and fashion industry since 1967. This edition is for the Autumn/Winter 2027 season.",
+      "sections": [
+        {
+          "h": "What is on show at AFA Expo?",
+          "p": "The show focuses on three categories: footwear, apparel and accessories. The show site has separate information pages for exhibiting brands and for retailers."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show takes place on 7–9 February 2027 at the Toronto Congress Centre in Toronto."
+        },
+        {
+          "h": "Who is it for?",
+          "p": "AFA Canada supports retailers and wholesalers, and people who work in the footwear, apparel or accessory industries are invited to join its community."
+        },
+        {
+          "h": "Exhibiting at AFA Expo",
+          "p": "Exhibitor details and the list of exhibiting brands are on the Exhibitor Information and Exhibiting Brands pages of the site. Buyers at a fashion show order after seeing the collection, so the stand plan rests on rail and shelf layout, lighting that stays close to daylight and a quiet table where orders are written."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die AFA Expo ist die Messe United in Style von AFA Canada und wird als Kanadas einzige nationale Fachmesse für Schuhe, Bekleidung und Accessoires vorgestellt. AFA Canada unterstützt die kanadische Schuh- und Modebranche seit 1967. Die Ausgabe richtet sich an die Saison Herbst/Winter 2027.",
+      "sections": [
+        {
+          "h": "Was zeigt die AFA Expo?",
+          "p": "Die Messe konzentriert sich auf drei Kategorien: Schuhe, Bekleidung und Accessoires. Die Messeseite hat eigene Informationsseiten für ausstellende Marken und für Einzelhändler."
+        },
+        {
+          "h": "Termin und Ort",
+          "p": "Die Messe findet vom 7. bis 9. Februar 2027 im Toronto Congress Centre in Toronto statt."
+        },
+        {
+          "h": "Für wen ist die Messe?",
+          "p": "AFA Canada unterstützt Einzel- und Großhändler; Beschäftigte der Schuh-, Bekleidungs- und Accessoirebranche sind eingeladen, der Gemeinschaft beizutreten."
+        },
+        {
+          "h": "Ausstellen auf der AFA Expo",
+          "p": "Ausstellerinformationen und die Liste der ausstellenden Marken stehen auf den Seiten Exhibitor Information und Exhibiting Brands. Einkäufer auf einer Modemesse bestellen, nachdem sie die Kollektion gesehen haben, deshalb basiert der Standplan auf Kleiderstangen- und Regalanordnung, tageslichtnahem Licht und einem ruhigen Tisch für die Bestellung."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Spring Fair",
+    "slugs": [
+      "spring-fair"
+    ],
+    "updated": "2026-11-29",
+    "sources": [
+      "https://www.springfair.com/"
+    ],
+    "tr": {
+      "intro": "Spring Fair, Birmingham'daki NEC'de her Şubat ayında düzenlenen ve kendisini Birleşik Krallık'ın önde gelen perakende ticaret fuarı olarak tanıtan bir fuardır. Organizatör Hyve'dır. Fuar perakende alıcılarına yöneliktir, tüketici fuarı değildir. 2027 edisyonu dört gün sürüyor.",
+      "sections": [
+        {
+          "h": "Spring Fair'de hangi ürünler sergileniyor?",
+          "p": "Fuar Home & Design (ev tekstili, dekoratif iç mekân ürünleri, ara mobilyalar), Gift, Fashion ve Everyday (fiyat, ürün ve promosyon arayan hacimli perakende ve bağımsız mağazalar) bölümlerinden oluşuyor; bahçe ve lisanslı ürünler de anılıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 7, 8 ve 9 Şubat 2027'de 9:00–18:00, 10 Şubat 2027'de 9:00–16:00 saatleri arasında NEC Birmingham'da açık. NEC, Birmingham International istasyonunun yanında; organizatöre göre Londra'dan trenle yaklaşık 70 dakika."
+        },
+        {
+          "h": "Ziyaretçiler",
+          "p": "Bağımsız mağazalar, mağazalar zinciri, bahçe merkezleri, hediyelik eşya mağazaları, çevrimiçi perakendeciler ve yaşam tarzı mağazalarından alıcılar hedefleniyor. Perakende alıcıları ve sektör profesyonelleri için bilet ücretsiz. Organizatör 1.500'den fazla toptan satış markasından söz ediyor ve fuar boyunca beş canlı içerik sahnesi çalışıyor."
+        },
+        {
+          "h": "Spring Fair'de stand açmak",
+          "p": "Stand için sitedeki başvuru sayfasından talep gönderiliyor; ekip stand seçeneklerini, konumları ve paketleri görüşüyor. Pitch Live ise seçilen katılımcıların alıcı ve sektör uzmanlarından oluşan bir jüriye sunum yaptığı ek bir yol. Ev, hediye ve moda ürünlerinin yan yana sergilendiği bu fuarda alıcı koridordan geçerken ürün grubunu birkaç saniyede okur; stand ön cephesinin net olması ve sipariş masasının içeride ayrılması gerekir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Spring Fair is held every February at the NEC Birmingham and is presented as the UK's leading retail trade show. It is organised by Hyve and aimed at retail buyers rather than consumers. The 2027 edition runs for four days.",
+      "sections": [
+        {
+          "h": "What is on show at Spring Fair?",
+          "p": "The show is organised into Home & Design (home furnishings, decorative interiors, occasional furniture), Gift, Fashion and Everyday (volume retail and independents looking for price, product and promotion). Garden and licensing are also mentioned."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show is open on 7, 8 and 9 February 2027 from 9:00 to 18:00 and on 10 February 2027 from 9:00 to 16:00 at the NEC Birmingham. The NEC sits beside Birmingham International station, about 70 minutes from London by train according to the organiser."
+        },
+        {
+          "h": "Visitors",
+          "p": "The show targets buyers from independents, department stores, garden centres, gift shops, online retailers and lifestyle stores. Tickets are free for retail buyers and industry professionals. The organiser cites more than 1,500 wholesale brands, and five live content stages run across all four days."
+        },
+        {
+          "h": "Exhibiting at Spring Fair",
+          "p": "Exhibitors send a request through the apply for a stand page, and the team discusses stand options, locations and packages. Pitch Live is an additional route in which shortlisted exhibitors pitch to a panel of buyers and industry experts. At a show where home, gift and fashion sit side by side, a buyer reads a stand in seconds from the aisle, so the front needs to be clear and the order table kept inside."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Spring Fair findet jeden Februar im NEC Birmingham statt und versteht sich als Großbritanniens führende Handelsmesse für den Einzelhandel. Veranstalter ist Hyve, die Messe richtet sich an Einkäufer des Handels und nicht an Endverbraucher. Die Ausgabe 2027 dauert vier Tage.",
+      "sections": [
+        {
+          "h": "Was wird auf der Spring Fair gezeigt?",
+          "p": "Die Messe gliedert sich in Home & Design (Wohntextilien, dekorative Einrichtung, Beistellmöbel), Gift, Fashion und Everyday (Volumenhandel und unabhängige Händler, die Preis, Produkt und Promotion suchen). Auch Garten und Lizenzen werden genannt."
+        },
+        {
+          "h": "Termin und Ort",
+          "p": "Die Messe ist am 7., 8. und 9. Februar 2027 von 9:00 bis 18:00 Uhr und am 10. Februar 2027 von 9:00 bis 16:00 Uhr im NEC Birmingham geöffnet. Das NEC liegt neben dem Bahnhof Birmingham International, laut Veranstalter rund 70 Minuten Zugfahrt von London."
+        },
+        {
+          "h": "Besucher",
+          "p": "Angesprochen werden Einkäufer unabhängiger Läden, Kaufhäuser, Gartencenter, Geschenkläden, Online-Händler und Lifestyle-Geschäfte. Für Einzelhandelseinkäufer und Branchenprofis sind die Tickets kostenlos. Der Veranstalter nennt über 1.500 Großhandelsmarken, an allen vier Tagen laufen fünf Live-Content-Bühnen."
+        },
+        {
+          "h": "Ausstellen auf der Spring Fair",
+          "p": "Aussteller senden eine Anfrage über die Seite apply for a stand, das Team bespricht Standoptionen, Lagen und Pakete. Pitch Live ist ein zusätzlicher Weg, bei dem ausgewählte Aussteller vor einer Jury aus Einkäufern und Branchenexperten pitchen. Wo Wohnen, Geschenke und Mode nebeneinander stehen, liest ein Einkäufer den Stand vom Gang aus in Sekunden, deshalb braucht die Front Klarheit und der Bestelltisch gehört ins Innere."
+        }
+      ]
+    }
   }
 ]

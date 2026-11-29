@@ -238,5 +238,15 @@
     "slug": "international-leather-show-subat",
     "reason": "Resmî takvim sayfasında yalnız tarih, yer ve ürün alanı var; organizatör ve katılım bilgisi yok",
     "date": "2026-11-29"
+  },
+  {
+    "slug": "magic-new-york",
+    "reason": "Resmî site WebFetch'e 403 Forbidden döndü; bilgi okunamadı",
+    "date": "2026-11-29"
+  },
+  {
+    "slug": "mido",
+    "reason": "Resmî sayfada yalnız tarih, yer ve ödül başlıkları var; ürün kapsamı ve katılımcı süreci yok",
+    "date": "2026-11-29"
   }
 ]
