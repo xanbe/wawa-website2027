@@ -10523,5 +10523,589 @@
         }
       ]
     }
+  },
+  {
+    "name": "Enforce Tac",
+    "slugs": [
+      "enforce-tac"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.enforcetac.com/en"
+    ],
+    "tr": {
+      "intro": "Enforce Tac, güvenlik ve savunma alanında Almanya'nın önde gelen ticari fuarı olarak tanıtılıyor. Organizatör NürnbergMesse; fuar Nürnberg'de düzenleniyor.",
+      "sections": [
+        {
+          "h": "Ürünler ve kapsam",
+          "p": "2027 için üç konu kümesi var: atış gücü ve hedef tespiti (silah, mühimmat, optik, sensör, eğitim ve simülasyon); kişisel donanım, C4ISR ve kritik altyapı (iletişim, siber, elektronik harp, altyapı koruma); kara, deniz ve havacılık-uzay (araçlar, insansız sistemler, deniz sistemleri). Program; konferans, sahneler, Enforce Tac Village ve uzman sempozyumlarından oluşuyor."
+        },
+        {
+          "h": "Tarih ve alan",
+          "p": "Fuar 1–3 Mart 2027'de Nürnberg'de yapılıyor. Fuar alanı 08.00'de açılıyor; salonlar 1 ve 2 Mart'ta 09.00–18.00, 3 Mart'ta 09.00–16.00 arası açık. Fotoğraf ve film çekimi genel olarak yasak."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Fuar yalnızca ticari ziyaretçiye açık. Giriş, doğrulama sürecinden sonra güvenlikle ilgili kurumlarla sınırlı: polis ve askerî güvenlik kurumları, silahlı kuvvetler, bakanlıklar, diplomatik temsilcilikler, dernekler, araştırma kuruluşları ve sanayi temsilcileri. Organizatöre göre 2026 baskısında 45 ülkeden 1.400'den fazla katılımcı ve yaklaşık 26.500 profesyonel ziyaretçi vardı."
+        },
+        {
+          "h": "Enforce Tac'ta stand açmak",
+          "p": "Stand başvurusu organizatörün \"Book your stand\" sayfasından yapılıyor; Exhibit bölümünde stand planlama, servis siparişleri ve start-up katılımı da yer alıyor. Giriş kontrollü bir fuarda stand, kimlik doğrulaması yapılmış alıcılarla sakin ve kapalı görüşmeye uygun bir düzen, ürün gruplarını net ayıran bir sergileme ve fotoğraf yasağına uygun bir iç tasarım gerektirir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Enforce Tac is presented as Germany's leading trade fair for security and defence. The organiser is NürnbergMesse, and the event takes place in Nuremberg.",
+      "sections": [
+        {
+          "h": "Products and scope",
+          "p": "The 2027 programme has three topic clusters: firepower and target acquisition (weapons, ammunition, optics, sensors, training and simulation); personal equipment, C4ISR and critical infrastructure (ICT, cyber, electronic warfare, infrastructure protection); and land, naval and aerospace (vehicles, unmanned systems, naval systems). The programme includes a conference, stages, Enforce Tac Village and expert symposia."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair runs from 1 to 3 March 2027 in Nuremberg. The grounds open at 08:00; the halls are open 09:00–18:00 on 1 and 2 March and 09:00–16:00 on 3 March. A general ban on photography and filming applies."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "The fair is trade only. After a verification process, access is limited to security-relevant stakeholders: police and military security authorities, armed forces, ministries, diplomatic missions, associations, research institutions and industry representatives. According to the organiser, the 2026 edition had more than 1,400 exhibitors from 45 countries and around 26,500 professional visitors."
+        },
+        {
+          "h": "Exhibiting at Enforce Tac",
+          "p": "Stand bookings go through the organiser's Book your stand page; the Exhibit section also covers stand planning, service orders and a start-up option. At a fair with controlled access, a stand needs a calm, enclosed layout for meetings with verified buyers, clearly separated product groups and an interior that respects the photography ban."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Enforce Tac wird als Deutschlands führende Fachmesse für Sicherheit und Verteidigung vorgestellt. Veranstalter ist die NürnbergMesse; die Messe findet in Nürnberg statt.",
+      "sections": [
+        {
+          "h": "Produkte und Umfang",
+          "p": "Für 2027 gibt es drei Themencluster: Wirkung und Zielaufklärung (Waffen, Munition, Optik, Sensorik, Training und Simulation), persönliche Ausrüstung, C4ISR und kritische Infrastruktur (IKT, Cyber, elektronische Kampfführung, Infrastrukturschutz) sowie Land, See und Luft-/Raumfahrt (Fahrzeuge, unbemannte Systeme, Marinesysteme). Das Programm umfasst Konferenz, Bühnen, das Enforce Tac Village und Fachsymposien."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet vom 1. bis 3. März 2027 in Nürnberg statt. Das Gelände öffnet um 08:00 Uhr; die Hallen sind am 1. und 2. März von 09:00 bis 18:00 Uhr und am 3. März von 09:00 bis 16:00 Uhr geöffnet. Foto- und Filmaufnahmen sind grundsätzlich untersagt."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Die Messe ist reine Fachmesse. Nach einem Verifizierungsprozess ist der Zutritt auf sicherheitsrelevante Akteure beschränkt: Polizei und militärische Sicherheitsbehörden, Streitkräfte, Ministerien, diplomatische Vertretungen, Verbände, Forschung und Industrie. Laut Veranstalter kamen 2026 mehr als 1.400 Aussteller aus 45 Ländern und rund 26.500 Fachbesucher."
+        },
+        {
+          "h": "Ausstellen auf der Enforce Tac",
+          "p": "Standbuchungen laufen über die Seite Book your stand des Veranstalters; der Bereich Exhibit behandelt auch Standplanung, Serviceaufträge und eine Start-up-Beteiligung. Auf einer Messe mit kontrolliertem Zugang braucht ein Stand ein ruhiges, geschlossenes Gesprächsumfeld für verifizierte Einkäufer, klar getrennte Produktgruppen und eine Gestaltung, die das Fotoverbot berücksichtigt."
+        }
+      ]
+    }
+  },
+  {
+    "name": "FESPA Brasil",
+    "slugs": [
+      "fespa-brasil"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.fespabrasil.com.br/"
+    ],
+    "tr": {
+      "intro": "FESPA Brasil Digital Printing, Latin Amerika'nın önde gelen dijital baskı fuarı olarak tanıtılıyor; dijital baskı, tabela, tekstil ve görsel iletişimi kapsıyor. Fuar APS Eventos Corporativos'un FESPA ile ortaklığında düzenleniyor.",
+      "sections": [
+        {
+          "h": "Ürünler ve kapsam",
+          "p": "On bölüm var: basılı işlerde grafik bitirme ve süsleme, görsel iletişim ve geniş format, dijital tekstil baskısı, 3B baskı, oluklu mukavva ve karton üzerine dijital baskı, esnek ambalaj ve etiket, süblimasyon ve transfer baskı, talep üzerine kısa tirajlı baskı, dijital tabela ile grafik yazılım ve iş akışı. Yan girişimler arasında Ilha da Sublimação, canlı tekstil baskısı yapılan Fábrica de Camisetas, araç kaplama gösterileri Wrap Masters Brasil ve FESPA Expert konuşmaları var."
+        },
+        {
+          "h": "Tarih ve alan",
+          "p": "Fuar 1–4 Mart 2027, pazartesiden perşembeye 13.00–20.00 arasında São Paulo'daki Expo Center Norte'nin Azul ve Branco pavyonlarında yapılıyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Kayıt ücretsiz; fuar baskı sektöründeki nitelikli profesyonelleri hedefliyor. Organizatörün sayfasındaki rakamlar 30.000'den fazla nitelikli profesyonel, 600'den fazla katılımcı marka ve 60'tan fazla konferans."
+        },
+        {
+          "h": "FESPA Brasil'de stand açmak",
+          "p": "İlgilenen firmalar \"Seja Expositor\" ve \"Quero Expor\" bağlantılarından bilgi talep edebiliyor; alan rezervasyonu ve satış-pazarlama iletişim bilgileri de sitede yer alıyor. Baskı fuarında stand, ürünün çıktısını göstermek zorundadır: iyi aydınlatılmış baskı örnekleri, canlı üretim alanı ve malzeme duvarı ziyaretçiyi makinenin yanında tutar."
+        }
+      ]
+    },
+    "en": {
+      "intro": "FESPA Brasil Digital Printing is presented as Latin America's leading digital printing fair, covering digital printing, signage, textile and visual communication. It is organised by APS Eventos Corporativos in partnership with FESPA.",
+      "sections": [
+        {
+          "h": "Products and scope",
+          "p": "The fair has ten segments: graphic finishing and embellishment, visual communication and large format, digital textile printing, 3D printing, digital printing on corrugated board and cardboard, flexible packaging and labels, sublimation and transfer printing, on-demand short runs and variable data, digital signage, and graphic software and workflow. Side initiatives include Ilha da Sublimação, Fábrica de Camisetas with live textile printing, the Wrap Masters Brasil vehicle wrapping demonstrations and FESPA Expert talks."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair runs from 1 to 4 March 2027, Monday to Thursday, 1 pm to 8 pm, in the Azul and Branco pavilions of Expo Center Norte in São Paulo."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "Registration is free and the fair targets qualified professionals in the printing industry. The organiser's page lists more than 30,000 qualified professionals, more than 600 exhibiting brands and more than 60 lectures."
+        },
+        {
+          "h": "Exhibiting at FESPA Brasil",
+          "p": "Interested companies can request information through the Seja Expositor and Quero Expor links; area booking and sales contacts are listed on the site. At a printing fair the stand has to show the output itself: well-lit printed samples, a live production area and a material wall keep visitors next to the machine."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die FESPA Brasil Digital Printing wird als Lateinamerikas führende Messe für Digitaldruck vorgestellt; sie deckt Digitaldruck, Beschilderung, Textil und visuelle Kommunikation ab. Veranstalter ist APS Eventos Corporativos in Partnerschaft mit FESPA.",
+      "sections": [
+        {
+          "h": "Produkte und Umfang",
+          "p": "Die Messe hat zehn Segmente: grafische Veredelung, visuelle Kommunikation und Großformat, digitaler Textildruck, 3D-Druck, Digitaldruck auf Wellpappe und Karton, flexible Verpackungen und Etiketten, Sublimations- und Transferdruck, Druck auf Abruf mit kleinen Auflagen und variablen Daten, digitale Beschilderung sowie Grafiksoftware und Workflow. Zu den Begleitformaten gehören Ilha da Sublimação, Fábrica de Camisetas mit Live-Textildruck, die Fahrzeugfolierungs-Shows Wrap Masters Brasil und FESPA-Expert-Vorträge."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet vom 1. bis 4. März 2027, Montag bis Donnerstag jeweils von 13 bis 20 Uhr, in den Pavillons Azul und Branco des Expo Center Norte in São Paulo statt."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Die Registrierung ist kostenlos; die Messe richtet sich an qualifizierte Fachleute der Druckbranche. Auf der Seite des Veranstalters stehen mehr als 30.000 qualifizierte Fachleute, über 600 ausstellende Marken und mehr als 60 Vorträge."
+        },
+        {
+          "h": "Ausstellen auf der FESPA Brasil",
+          "p": "Interessierte Firmen können über die Links Seja Expositor und Quero Expor Informationen anfordern; Flächenbuchung und Vertriebskontakte sind auf der Website aufgeführt. Auf einer Druckmesse muss der Stand das Druckergebnis zeigen: gut beleuchtete Druckmuster, ein Live-Produktionsbereich und eine Materialwand halten Besucher an der Maschine."
+        }
+      ]
+    }
+  },
+  {
+    "name": "MWC Barcelona",
+    "slugs": [
+      "mwc-barcelona"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.mwcbarcelona.com/about/"
+    ],
+    "tr": {
+      "intro": "MWC Barcelona, dünyanın en büyük bağlantı (connectivity) etkinliği olarak tanıtılıyor. Organizatör GSMA; 2027 baskısı MWC27 Barcelona adını taşıyor.",
+      "sections": [
+        {
+          "h": "Konu ve program",
+          "p": "Etkinlik bağlantı, yapay zekâ ve ağlar gibi temalar etrafında kurulu; fuar alanında yeni teknolojiler ve girişimler yer alıyor. Programda bakanlar düzeyi oturumlar, zirveler, networking ve konuşmacılar var."
+        },
+        {
+          "h": "Tarih ve alan",
+          "p": "MWC27 Barcelona 1–4 Mart 2027'de Fira Gran Via'da yapılıyor. Giriş saatleri pazartesiden çarşambaya 08.30–19.00, perşembe günü 08.30–16.00."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör etkinliği farklı sektörlerin üst düzey karar vericileri ve politika yapıcıları için konumluyor. GSMA'ya göre MWC26'da yaklaşık 105.000 katılımcı, 207 ülke ve bölgeden temsilci, 188 hükümet heyeti, 2.900 katılımcı, sponsor ve ortak ile 2.600 gazeteci ve analist vardı; katılımcıların %45'i direktör ve üzeri düzeydeydi."
+        },
+        {
+          "h": "MWC Barcelona'da stand açmak",
+          "p": "Katılım için organizatörün \"Get Involved\" sayfası başlangıç noktası. Bu ölçekte bir teknoloji fuarında stand, çok sayıda eşzamanlı görüşmeyi taşıyacak toplantı odaları, demo ekranları ve yoğun yürüyüş akışında markayı uzaktan okutan net bir cephe ister."
+        }
+      ]
+    },
+    "en": {
+      "intro": "MWC Barcelona is presented as the world's largest connectivity event. The organiser is the GSMA, and the 2027 edition is called MWC27 Barcelona.",
+      "sections": [
+        {
+          "h": "Topics and programme",
+          "p": "The event is built around themes such as connectivity, AI and networks, with showfloor areas for new technology and start-ups. The programme includes a ministerial programme, summits, networking and speakers."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "MWC27 Barcelona runs from 1 to 4 March 2027 at Fira Gran Via. Entry times are 08:30–19:00 Monday to Wednesday and 08:30–16:00 on Thursday."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "The organiser positions the event for senior decision-makers across sectors and for policy leaders. According to the GSMA, MWC26 drew about 105,000 attendees from 207 countries and territories, 188 government delegations, 2,900 exhibitors, sponsors and partners, and 2,600 journalists and analysts; 45% of attendees were director level or above."
+        },
+        {
+          "h": "Exhibiting at MWC Barcelona",
+          "p": "The organiser's Get Involved page is the starting point for participation. At a technology show of this size, a stand needs meeting rooms that can carry many simultaneous conversations, demo screens and a clear facade that reads from a distance in heavy foot traffic."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Der MWC Barcelona wird als weltweit größte Veranstaltung rund um Konnektivität vorgestellt. Veranstalter ist die GSMA; die Ausgabe 2027 heißt MWC27 Barcelona.",
+      "sections": [
+        {
+          "h": "Themen und Programm",
+          "p": "Die Veranstaltung dreht sich um Konnektivität, KI und Netze; auf der Ausstellungsfläche zeigen sich neue Technologien und Start-ups. Das Programm umfasst ein Ministerprogramm, Gipfel, Networking und Redner."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Der MWC27 Barcelona findet vom 1. bis 4. März 2027 im Fira Gran Via statt. Die Öffnungszeiten sind Montag bis Mittwoch 08:30–19:00 Uhr und Donnerstag 08:30–16:00 Uhr."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Der Veranstalter richtet die Messe an Entscheider auf höchster Ebene verschiedener Branchen und an politische Akteure. Laut GSMA kamen 2026 zum MWC26 etwa 105.000 Teilnehmer aus 207 Ländern und Gebieten, 188 Regierungsdelegationen, 2.900 Aussteller, Sponsoren und Partner sowie 2.600 Journalisten und Analysten; 45 % der Teilnehmer waren auf Direktorenebene oder höher."
+        },
+        {
+          "h": "Ausstellen auf dem MWC Barcelona",
+          "p": "Die Seite Get Involved des Veranstalters ist der Einstieg zur Teilnahme. Auf einer Technologiemesse dieser Größe braucht ein Stand Besprechungsräume für viele parallele Gespräche, Demobildschirme und eine klare Fassade, die im dichten Besucherstrom von Weitem lesbar ist."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Intec",
+    "slugs": [
+      "intec-z"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.messe-intec.de/"
+    ],
+    "tr": {
+      "intro": "Intec, Avrupa'nın metal işleme alanındaki önemli buluşmalarından biri olan uluslararası bir takım tezgâhı, imalat ve otomasyon fuarıdır. Organizatör Leipziger Messe; Z tedarikçi fuarı eş zamanlı yapılır.",
+      "sections": [
+        {
+          "h": "Ürünler ve kapsam",
+          "p": "Kapsam: talaşlı, aşındırıcı ve şekillendirici takım tezgâhları, eklemeli imalat, lazer ve kaynak sistemleri, özel makineler, makine bileşenleri ve aksesuarlar, takımlar ve bağlama sistemleri, otomasyon ve robotik, ölçüm ve kalite güvencesi, taşıma ve depolama teknolojisi, araştırma enstitüleri ve hizmetler. Paralel yapılan Zuliefermesse Z ise parça, bileşen, modül, teknoloji ve endüstriyel hizmetlere odaklanır; tek bilet iki fuar için geçerlidir."
+        },
+        {
+          "h": "Tarih ve alan",
+          "p": "2027 baskısı 2–5 Mart 2027'de Leipzig'deki Leipziger Messe'de yapılıyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör ziyaretçileri şöyle sıralıyor: genel müdürler, işletme sahipleri, tesis ve üretim müdürleri, satın almacılar, teknisyenler, tasarımcılar, planlamacılar ve öğrenciler. Ziyaretçi sektörleri makine ve tesis mühendisliği, metal işleme, otomotiv, elektrik-elektronik, havacılık, tıbbi teknoloji, plastik ve enerji üretimini kapsıyor. Organizatöre göre 2025 baskısında (Intec ve Z birlikte) 26 ülkeden 700'den fazla katılımcı, 17.800 ziyaretçi ve 80'den fazla uzmanlık programı etkinliği vardı."
+        },
+        {
+          "h": "Intec'te stand açmak",
+          "p": "Katılımcılar Leipziger Messe'nin çevrimiçi sipariş portalından kayıt yapıyor; sitede fiyatlar, son tarihler, belgeler, katılımcı SSS'si ve Intec/Z Start-Up seçeneği bulunuyor. Takım tezgâhı fuarında stand, makinenin zemin yüküne ve ölçüsüne göre planlanır; makine çevresinde teknik görüşme alanı ve numune parça sergisi ziyaretçiyi tutar."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Intec is an international trade fair for machine tools, manufacturing and automation technology, described as an important European meeting place for metalworking. The organiser is Leipziger Messe, and the Z subcontracting fair runs in parallel.",
+      "sections": [
+        {
+          "h": "Products and scope",
+          "p": "The scope covers cutting, abrasive and forming machine tools, additive, laser and welding systems, special machinery, machine components and accessories, tools and clamping devices, automation and robotics, measurement and quality assurance, conveying and storage technology, research institutes and services. The parallel Zuliefermesse Z focuses on parts, components, modules, technologies and industrial services; one ticket covers both fairs."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The 2027 edition takes place from 2 to 5 March 2027 at Leipziger Messe in Leipzig."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "The organiser lists managing directors, owners, plant and production managers, buyers, technicians, designers, planners and students. Visitor industries include mechanical and plant engineering, metalworking, automotive, electrical and electronics, aerospace, medical technology, plastics and energy generation. According to the organiser, the 2025 edition (Intec and Z together) had more than 700 exhibitors from 26 countries, 17,800 visitors and more than 80 events in the specialist programme."
+        },
+        {
+          "h": "Exhibiting at Intec",
+          "p": "Exhibitors register through the Leipziger Messe online order portal; the site lists prices, deadlines, documents, an exhibitor FAQ and an Intec/Z Start-Up option. At a machine tool fair the stand is planned around machine size and floor load; a technical discussion area and a display of sample parts next to the machine keep visitors engaged."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Intec ist eine internationale Fachmesse für Werkzeugmaschinen, Fertigungs- und Automatisierungstechnik und wird als wichtiger europäischer Branchentreff der Metallbearbeitung beschrieben. Veranstalter ist die Leipziger Messe; parallel findet die Zuliefermesse Z statt.",
+      "sections": [
+        {
+          "h": "Produkte und Umfang",
+          "p": "Das Spektrum umfasst spanende, abtragende und umformende Werkzeugmaschinen, additive, Laser- und Schweißsysteme, Sondermaschinen, Maschinenkomponenten und Zubehör, Werkzeuge und Spannmittel, Automatisierung und Robotik, Mess- und Qualitätssicherung, Förder- und Lagertechnik, Forschungseinrichtungen und Dienstleistungen. Die parallele Zuliefermesse Z konzentriert sich auf Teile, Komponenten, Module, Technologien und industrielle Dienstleistungen; ein Ticket gilt für beide Messen."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Ausgabe 2027 findet vom 2. bis 5. März 2027 auf dem Gelände der Leipziger Messe in Leipzig statt."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Der Veranstalter nennt Geschäftsführer, Inhaber, Werks- und Produktionsleiter, Einkäufer, Techniker, Konstrukteure, Planer und Studierende. Die Besucherbranchen reichen von Maschinen- und Anlagenbau, Metallbearbeitung und Fahrzeugbau über Elektrotechnik, Luftfahrt und Medizintechnik bis zu Kunststoff und Energieerzeugung. Laut Veranstalter kamen 2025 (Intec und Z gemeinsam) mehr als 700 Aussteller aus 26 Ländern, 17.800 Besucher und über 80 Veranstaltungen im Fachprogramm zusammen."
+        },
+        {
+          "h": "Ausstellen auf der Intec",
+          "p": "Aussteller melden sich über das Online-Bestellportal der Leipziger Messe an; die Website nennt Preise, Fristen, Unterlagen, ein Aussteller-FAQ und die Option Intec/Z Start-Up. Auf einer Werkzeugmaschinenmesse richtet sich die Standplanung nach Maschinengröße und Bodenlast; ein technischer Gesprächsbereich und Musterteile neben der Maschine halten Besucher am Stand."
+        }
+      ]
+    }
+  },
+  {
+    "name": "JEC World",
+    "slugs": [
+      "jec-world"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.jec-world.events/"
+    ],
+    "tr": {
+      "intro": "JEC World, kompozit malzemeler, teknolojileri ve uygulama sektörleri için uluslararası bir ticari fuardır; organizatör JEC Composites'tir. Fuar Paris'te 60 yılı aşkın süredir her yıl düzenleniyor.",
+      "sections": [
+        {
+          "h": "Ürünler ve kapsam",
+          "p": "Uygulama sektörleri: havacılık ve uzay, otomotiv ve karayolu taşımacılığı, yenilenebilir enerji, inşaat, denizcilik ve gemi yapımı, raylı araçlar ve altyapı. Program; ürün lansmanları, Innovation Awards, Startup Booster, Live Demo Area, JEC Investor Day, SAMPE teknik oturumları, Business Meetings ve Country on Stage bölümlerinden oluşuyor."
+        },
+        {
+          "h": "Tarih ve alan",
+          "p": "JEC World 2027, 2–4 Mart 2027'de Paris Nord Villepinte Fuar Merkezi'nde yapılıyor. Ziyaretçi saatleri 2–3 Mart'ta 09.00–18.00, 4 Mart'ta 09.00–17.00; katılımcılar için 2–3 Mart'ta 08.00–19.00, 4 Mart'ta 08.00–18.00."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Ziyaretçiler son kullanıcı sektörlerinden profesyoneller: havacılık, mobilite, denizcilik, raylı sistemler, inşaat, enerji, spor, elektronik, tasarım, mimarlık ve tıbbi uygulamalar. Organizatöre göre 2026 baskısında 45.000'den fazla ziyaret, 1.400 katılımcı, 94 ülke ve 78.000 m² fuar alanı vardı; 2027 için 46.000 ziyaret, 23.000 özel görüşme ve 27 ulusal ya da bölgesel pavyon bekleniyor."
+        },
+        {
+          "h": "JEC World'de stand açmak",
+          "p": "Organizatörün sitesinde \"Become an Exhibitor\", \"Why Exhibit\", sponsorluk ve katılımcı portalı bağlantıları var. Malzeme fuarında stand, numunenin dokunulabilir olmasını ister: kompozit parça sergisi, ayrıntı aydınlatması ve önceden planlanmış görüşmeler için kapalı toplantı alanı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "JEC World is an international trade show for composite materials, their technologies and their application sectors. The organiser is JEC Composites, and the show has been held annually in Paris for more than 60 years.",
+      "sections": [
+        {
+          "h": "Products and scope",
+          "p": "Application sectors include aeronautics and space, automotive and road transportation, renewable energies, construction, marine and shipbuilding, and railway vehicles and infrastructure. The programme features product launches, the Innovation Awards, Startup Booster, the Live Demo Area, JEC Investor Day, SAMPE technical sessions, Business Meetings and Country on Stage."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "JEC World 2027 takes place from 2 to 4 March 2027 at Paris Nord Villepinte Exhibition Centre. Visitor hours are 9am–6pm on 2 and 3 March and 9am–5pm on 4 March; exhibitors have access 8am–7pm on 2 and 3 March and 8am–6pm on 4 March."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "Visitors are professionals from end-user industries including aerospace, mobility, marine, rail, construction, energy, sports, electronics, design, architecture and medical applications. According to the organiser, the 2026 edition had more than 45,000 visits, 1,400 exhibitors, 94 countries and 78,000 sqm of showfloor; for 2027 it expects 46,000 visits, 23,000 customised meetings and 27 national or regional pavilions."
+        },
+        {
+          "h": "Exhibiting at JEC World",
+          "p": "The organiser's site links to Become an Exhibitor, Why Exhibit, sponsorships and an exhibitor portal. At a materials show the stand has to let samples be handled: a display of composite parts, detail lighting and an enclosed meeting area for pre-booked appointments."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die JEC World ist eine internationale Fachmesse für Verbundwerkstoffe, ihre Technologien und Anwendungsbranchen. Veranstalter ist JEC Composites; die Messe findet seit mehr als 60 Jahren jährlich in Paris statt.",
+      "sections": [
+        {
+          "h": "Produkte und Umfang",
+          "p": "Anwendungsbranchen sind Luft- und Raumfahrt, Automobil und Straßenverkehr, erneuerbare Energien, Bau, Schiffbau und Schienenfahrzeuge samt Infrastruktur. Das Programm umfasst Produktpremieren, die Innovation Awards, Startup Booster, die Live Demo Area, den JEC Investor Day, SAMPE-Fachsitzungen, Business Meetings und Country on Stage."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die JEC World 2027 findet vom 2. bis 4. März 2027 im Pariser Messezentrum Paris Nord Villepinte statt. Besucher haben am 2. und 3. März von 9 bis 18 Uhr und am 4. März von 9 bis 17 Uhr Zutritt; Aussteller am 2. und 3. März von 8 bis 19 Uhr und am 4. März von 8 bis 18 Uhr."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Besucher sind Fachleute aus Anwenderbranchen wie Luftfahrt, Mobilität, Schifffahrt, Schiene, Bau, Energie, Sport, Elektronik, Design, Architektur und Medizin. Laut Veranstalter zählte die Ausgabe 2026 über 45.000 Besuche, 1.400 Aussteller, 94 Länder und 78.000 m² Ausstellungsfläche; für 2027 werden 46.000 Besuche, 23.000 individuelle Meetings und 27 nationale oder regionale Pavillons erwartet."
+        },
+        {
+          "h": "Ausstellen auf der JEC World",
+          "p": "Die Website des Veranstalters verlinkt Become an Exhibitor, Why Exhibit, Sponsoring und ein Ausstellerportal. Auf einer Werkstoffmesse muss der Stand Muster greifbar machen: eine Auslage von Verbundbauteilen, Detailbeleuchtung und ein geschlossener Besprechungsbereich für vorab vereinbarte Termine."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Marmomac Brazil",
+    "slugs": [
+      "marmomac-brazil-vitoria-stone-fair"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.marmomacbrazil.com.br/"
+    ],
+    "tr": {
+      "intro": "Marmomac Brazil, Amerika kıtasının en büyük doğal taş fuarı olarak tanıtılıyor; teması doğal taş, yenilik ve tasarım. 2026 baskısı, İtalya dışında yapılan ikinci baskı oldu.",
+      "sections": [
+        {
+          "h": "Ürünler ve kapsam",
+          "p": "Fuarın konusu doğal taş; sitede taşın mimarlık, tasarım ve duyusal deneyimdeki rolü öne çıkarılıyor. Üç gün boyunca bilgi oturumları ve networking programı var."
+        },
+        {
+          "h": "Tarih ve alan",
+          "p": "2027 baskısı 2–4 Mart 2027'de, 10.00–19.00 arasında São Paulo'daki Distrito Anhembi, Pavilhão 1'de (Av. Olavo Fontoura, 1209, Santana) yapılıyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Site, ulusal ve uluslararası seçkin ve nitelikli bir ziyaretçi kitlesinden söz ediyor. Organizatörün sayfasına göre 2026 baskısında 14.000'den fazla ziyaretçi, 180 katılımcı marka, Brezilya'nın tüm eyaletlerinden ve 70 ülkeden katılım vardı; 2025 baskısında yaklaşık 1 milyar R$'lık iş hacmi oluştu."
+        },
+        {
+          "h": "Marmomac Brazil'de stand açmak",
+          "p": "Sitedeki \"Quero expor\" bağlantısı katılımcılar bölümüne götürüyor. Taş fuarında stand, malzemeyi büyük plakalar ve kesit örnekleriyle göstermek zorundadır: doğru ışık yönü damar ve doku farkını belli eder; zemin ve duvar kaplamalarında mimar ve tasarımcıyı karşılayacak numune masası işe yarar."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Marmomac Brazil is presented as the largest natural stone fair in the Americas, with natural stone, innovation and design as its theme. The 2026 edition was the second one held outside Italy.",
+      "sections": [
+        {
+          "h": "Products and scope",
+          "p": "The fair is about natural stone, with the site stressing the material's role in architecture, design and sensory experience. Over three days there are knowledge sessions and networking."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The 2027 edition runs from 2 to 4 March 2027, 10am to 7pm, at Distrito Anhembi, Pavilhão 1 (Av. Olavo Fontoura, 1209, Santana) in São Paulo."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "The site describes a select, qualified audience of national and international visitors. According to the organiser's page, the 2026 edition had more than 14,000 visitors, 180 exhibiting brands and attendance from every Brazilian state and 70 countries; the 2025 edition moved about R$1 billion in business."
+        },
+        {
+          "h": "Exhibiting at Marmomac Brazil",
+          "p": "The Quero expor link on the site leads to the exhibitors section. At a stone fair the stand has to show the material in large slabs and cross-section samples: lighting direction brings out veining and texture, and a sample table suits meetings with architects and designers working on floors and wall cladding."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Marmomac Brazil wird als größte Naturstein-Messe Amerikas vorgestellt; ihr Thema sind Naturstein, Innovation und Design. Die Ausgabe 2026 war die zweite, die außerhalb Italiens stattfand.",
+      "sections": [
+        {
+          "h": "Produkte und Umfang",
+          "p": "Gegenstand der Messe ist Naturstein; die Website hebt seine Rolle in Architektur, Design und sinnlicher Erfahrung hervor. An drei Tagen gibt es Wissenssessions und Networking."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Ausgabe 2027 findet vom 2. bis 4. März 2027, jeweils von 10 bis 19 Uhr, im Distrito Anhembi, Pavilhão 1 (Av. Olavo Fontoura, 1209, Santana) in São Paulo statt."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Die Website beschreibt ein ausgewähltes, qualifiziertes Publikum aus dem In- und Ausland. Laut Seite des Veranstalters kamen 2026 mehr als 14.000 Besucher, 180 ausstellende Marken sowie Teilnehmer aus allen brasilianischen Bundesstaaten und 70 Ländern; die Ausgabe 2025 bewegte rund 1 Milliarde R$ an Geschäftsvolumen."
+        },
+        {
+          "h": "Ausstellen auf der Marmomac Brazil",
+          "p": "Der Link Quero expor führt zum Ausstellerbereich. Auf einer Natursteinmesse muss der Stand das Material in großen Platten und Schnittmustern zeigen: Die Lichtführung bringt Maserung und Struktur zur Geltung, und ein Mustertisch eignet sich für Gespräche mit Architekten und Designern zu Boden- und Wandverkleidungen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Tire Technology Expo",
+    "slugs": [
+      "tire-technology-expo"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.tiretechnology-expo.com/en/"
+    ],
+    "tr": {
+      "intro": "Tire Technology Expo, lastik üretim teknolojileri ve malzemeleri için yapılan bir ticari fuardır; organizatör UKi Media & Events. Sitede etkinliğin 27. yılı olduğu belirtiliyor.",
+      "sections": [
+        {
+          "h": "Ürünler ve kapsam",
+          "p": "Fuar lastik üretim teknolojileri ve malzemelerini kapsıyor; sitede 240'tan fazla teknoloji ve malzeme çözümünden söz ediliyor. Yanında konferans ve 1–4 gün süren uzman kısa kursları var (lastik mekaniği, lastik mevzuatı, lastik takviyesi, lastik matematiksel modelleme). Tire Technology International Awards for Innovation & Excellence 10 kategoride veriliyor."
+        },
+        {
+          "h": "Tarih ve alan",
+          "p": "2027 baskısı 2, 3 ve 4 Mart 2027'de Hannover'de Deutsche Messe'nin 19, 20 ve 21 numaralı salonlarında yapılıyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Bilim insanları, mühendisler, akademisyenler ve lastik teknolojisi profesyonelleri; sitede ayrıca OEM'ler ile 1. ve 2. kademe bileşen tedarikçileri öne çıkarılıyor. Organizatör 2027 konferansı için 170'ten fazla konuşmacı ve 100 saatten uzun içerik açıklıyor."
+        },
+        {
+          "h": "Tire Technology Expo'da stand açmak",
+          "p": "Sitede \"Book your stand\", katılımcı listesi ve bilgi talebi seçenekleri var. Teknik bir üretim fuarında stand, makine ve malzeme örneklerini sergileyen bir alanı, mühendislerle uzun teknik görüşmelere uygun sakin bir bölümü ve ürün ailelerini ayıran net bir grafik düzeni birleştirir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Tire Technology Expo is a trade event for tire manufacturing technology and materials, organised by UKi Media & Events. The site describes the 2027 show as the event's 27th year.",
+      "sections": [
+        {
+          "h": "Products and scope",
+          "p": "The expo covers tire manufacturing technology and materials, and the site mentions more than 240 technology and materials solutions. It runs alongside a conference and expert-led short courses of one to four days (tire mechanics, tire regulations, tire reinforcement and tire mathematical modelling). The Tire Technology International Awards for Innovation & Excellence have 10 categories."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The 2027 edition takes place on 2, 3 and 4 March 2027 in Halls 19, 20 and 21 at Deutsche Messe in Hannover."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "Scientists, engineers, academics and tire technology professionals; the site also highlights OEMs and Tier 1 and Tier 2 component suppliers. The organiser announces more than 170 speakers and over 100 hours of content for the 2027 conference."
+        },
+        {
+          "h": "Exhibiting at Tire Technology Expo",
+          "p": "The site offers Book your stand, an exhibitor list and an enquiry option. At a technical manufacturing show, a stand combines a display area for machinery and material samples, a quiet section for long technical conversations with engineers and a clear graphic layout that separates product families."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Tire Technology Expo ist eine Fachmesse für Reifenfertigungstechnik und Materialien; Veranstalter ist UKi Media & Events. Die Website bezeichnet die Ausgabe 2027 als das 27. Jahr der Veranstaltung.",
+      "sections": [
+        {
+          "h": "Produkte und Umfang",
+          "p": "Die Messe deckt Reifenfertigungstechnik und Materialien ab; die Website nennt mehr als 240 Technologie- und Materiallösungen. Begleitend gibt es eine Konferenz und Fachkurse von ein bis vier Tagen (Reifenmechanik, Reifenvorschriften, Reifenverstärkung und mathematische Reifenmodellierung). Die Tire Technology International Awards for Innovation & Excellence werden in 10 Kategorien vergeben."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Ausgabe 2027 findet am 2., 3. und 4. März 2027 in den Hallen 19, 20 und 21 der Deutschen Messe in Hannover statt."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Wissenschaftler, Ingenieure, Akademiker und Fachleute der Reifentechnik; die Website hebt zudem OEMs sowie Tier-1- und Tier-2-Zulieferer hervor. Der Veranstalter kündigt für die Konferenz 2027 mehr als 170 Redner und über 100 Stunden Inhalt an."
+        },
+        {
+          "h": "Ausstellen auf der Tire Technology Expo",
+          "p": "Die Website bietet Book your stand, eine Ausstellerliste und eine Anfragemöglichkeit. Auf einer technischen Fertigungsmesse verbindet ein Stand einen Ausstellungsbereich für Maschinen und Materialmuster, einen ruhigen Bereich für lange Fachgespräche mit Ingenieuren und eine klare grafische Gliederung der Produktfamilien."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Expo Café & Gourmet",
+    "slugs": [
+      "expo-cafe-and-gourmet"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://cafeygourmet.com/"
+    ],
+    "tr": {
+      "intro": "Expo Café & Gourmet, Expo Café ve Gourmet Show fuarlarını birleştiren bir sergi; organizatör Tradex. Fuar Meksika'nın Guadalajara, Jalisco kentinde yapılıyor.",
+      "sections": [
+        {
+          "h": "Ürünler ve kapsam",
+          "p": "Kapsam kahve ile gurme yiyecek ve içecek. Perakende temsilcileri, distribütörler ve bölgesel üreticiler katılımcılar arasında anılıyor. Program: atölyeler, konferanslar, tadım ve sunum forumu, Negocios 24/7 iş platformu, Premio Sabor Expo Café ödülleri, Meksika kahve yarışmaları, Comprador Diamante alıcı programı ve dijital rehber."
+        },
+        {
+          "h": "Tarih ve alan",
+          "p": "2027 baskısı 3–5 Mart 2027 (çarşamba–cuma) tarihlerinde Guadalajara'da yapılıyor. Sitede ulaşım bilgisi için ayrı bir \"Cómo llegar\" sayfası var."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Kahve ve gurme alanında öğrenmek ve eğitim almak isteyenler hedefleniyor; 18 yaş altına giriş yasak. 2025 baskısı CREA® Sürdürülebilirlik Sertifikası aldı."
+        },
+        {
+          "h": "Expo Café & Gourmet'te stand açmak",
+          "p": "Sitede \"Adquiere un stand\", ön kayıt, \"¿Cómo ser expositor?\" sayfası ve katılımcı el kitabı bulunuyor. Yeme-içme fuarında stand, tadımı ve satışı taşıyacak tezgâh düzenine, ürün sıralamasını gösteren bir raf cephesine ve ziyaretçinin durup tadabileceği kısa bir bekleme alanına dayanır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Expo Café & Gourmet is an exhibition that merges Expo Café and Gourmet Show, organised by Tradex. It takes place in Guadalajara, Jalisco, Mexico.",
+      "sections": [
+        {
+          "h": "Products and scope",
+          "p": "The scope is coffee and gourmet food and beverages; retail representatives, distributors and regional producers are named among the participants. The programme includes workshops, conferences, a tasting and presentation forum, the Negocios 24/7 business platform, the Premio Sabor Expo Café awards, Mexican coffee competitions, the Comprador Diamante buyer programme and a digital directory."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The 2027 edition runs from Wednesday 3 to Friday 5 March 2027 in Guadalajara. The site has a separate Cómo llegar page with travel information."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "The fair targets people who want to learn and train in coffee and gourmet; admission is not permitted for anyone under 18. The 2025 edition received the CREA® Sustainability Certification."
+        },
+        {
+          "h": "Exhibiting at Expo Café & Gourmet",
+          "p": "The site offers Adquiere un stand, pre-registration, a How to exhibit page and an exhibitor manual. At a food and beverage show the stand relies on a counter layout that supports tasting and sales, a shelf facade that shows the product range and a short waiting area where visitors can stop and taste."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Expo Café & Gourmet ist eine Ausstellung, die Expo Café und Gourmet Show zusammenführt; Veranstalter ist Tradex. Sie findet in Guadalajara, Jalisco, Mexiko statt.",
+      "sections": [
+        {
+          "h": "Produkte und Umfang",
+          "p": "Gegenstand sind Kaffee sowie Feinkost und Getränke; als Teilnehmer werden Einzelhandelsvertreter, Distributoren und regionale Erzeuger genannt. Das Programm umfasst Workshops, Konferenzen, ein Verkostungs- und Präsentationsforum, die Geschäftsplattform Negocios 24/7, die Auszeichnung Premio Sabor Expo Café, mexikanische Kaffeewettbewerbe, das Käuferprogramm Comprador Diamante und ein digitales Verzeichnis."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Ausgabe 2027 findet von Mittwoch, 3., bis Freitag, 5. März 2027 in Guadalajara statt. Die Website enthält eine eigene Seite Cómo llegar mit Anreiseinformationen."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Die Messe richtet sich an Menschen, die sich rund um Kaffee und Feinkost informieren und weiterbilden möchten; Personen unter 18 Jahren haben keinen Zutritt. Die Ausgabe 2025 erhielt die CREA®-Nachhaltigkeitszertifizierung."
+        },
+        {
+          "h": "Ausstellen auf der Expo Café & Gourmet",
+          "p": "Die Website bietet Adquiere un stand, Voranmeldung, eine Seite zum Ausstellen und ein Ausstellerhandbuch. Auf einer Food-and-Beverage-Messe lebt der Stand von einer Theke für Verkostung und Verkauf, einer Regalfassade, die das Sortiment zeigt, und einem kurzen Wartebereich, in dem Besucher stehen bleiben und probieren können."
+        }
+      ]
+    }
   }
 ]

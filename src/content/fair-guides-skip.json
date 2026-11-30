@@ -313,5 +313,15 @@
     "slug": "pumps-and-valves-bilbao-industry",
     "reason": "Verilen adres pumpsvalves.nl Rotterdam 2027 sayfası; Bilbao için yalnız tarih geçiyor, salon ve katılımcı bilgisi yok.",
     "date": "2026-11-30"
+  },
+  {
+    "slug": "hip-hospitality-innovation-planet",
+    "reason": "Resmî site (expohip.com) 403 döndürüyor; içerik okunamadı.",
+    "date": "2026-11-30"
+  },
+  {
+    "slug": "eltefa",
+    "reason": "Resmî sayfada tarih, organizatör, ziyaretçi ve katılımcı süreci bilgisi yok; yalnız ürün başlıkları var.",
+    "date": "2026-11-30"
   }
 ]
