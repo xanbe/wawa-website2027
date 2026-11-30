@@ -293,5 +293,15 @@
     "slug": "micam-milano",
     "reason": "micam.it sayfa içeriği alınamadı (boş yanıt).",
     "date": "2026-11-30"
+  },
+  {
+    "slug": "ccw",
+    "reason": "Resmî sayfada salon adı ve katılımcı başvuru adımları yok; kongre ağırlıklı etkinlik, bilgi yetersiz.",
+    "date": "2026-11-30"
+  },
+  {
+    "slug": "didacta",
+    "reason": "Verilen adres Deutsche Messe basın bülteni, fuarın kendi sitesi değil; katılımcı bilgisi yok.",
+    "date": "2026-11-30"
   }
 ]

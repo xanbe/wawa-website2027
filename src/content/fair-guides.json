@@ -9435,5 +9435,508 @@
         }
       ]
     }
+  },
+  {
+    "name": "MIPEL",
+    "slugs": [
+      "mipel"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://mipel.com/en/",
+      "https://mipel.com/en/mipel-131/"
+    ],
+    "tr": {
+      "intro": "MIPEL, moda aksesuarları alıcılarına yönelik bir B2B fuarıdır ve Milano'da yılda iki kez düzenlenir. 131. baskı 21–23 Şubat 2027 tarihlerinde, 2027/28 sonbahar-kış koleksiyonlarıyla yapılacak. Organizatör AIMPES Servizi S.r.l.; fuar İtalyan Ticaret Ajansı (ITA) ile iş birliği içinde yürütülüyor.",
+      "sections": [
+        {
+          "h": "MIPEL'de hangi ürünler sergileniyor?",
+          "p": "Fuarın ürün grupları arasında çantalar, sırt çantaları, iş çantaları, seyahat ürünleri, kemerler, eldivenler ve şapkalar, eşarplar, şemsiyeler, küçük deri ürünler, deri giyim, moda aksesuarları ve bijuteri sayılıyor."
+        },
+        {
+          "h": "Tarih ve fuar alanı",
+          "p": "Fuar 21–23 Şubat 2027 tarihlerinde Milano yakınındaki Fieramilano-Rho Fuar Merkezi'nde (Strada Statale del Sempione 28, Rho) yapılacak. Alıcılar için ziyaretçi kaydı, organizatörün sitesindeki kayıt sayfasından alınıyor."
+        },
+        {
+          "h": "MIPEL'de stand açmak",
+          "p": "Katılım başvurusu organizatörün 'Become an Exhibitor' sayfasından başlıyor; stand seçenekleri kısmen dekore edilmiş stantlardan boş alana kadar değişiyor. Moda aksesuarında stand, ürünün dokusunu ve rengini gösteren ışık ile alıcının koleksiyonu rahat inceleyebileceği açık bir sergileme düzenine dayanır; çanta ve küçük deri ürünlerde raf ve vitrin yüksekliği buna göre planlanır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "MIPEL is a B2B trade show for fashion accessories buyers, held in Milan twice a year. The 131st edition runs 21–23 February 2027 with the FW 2027/28 collections. The organiser is AIMPES Servizi S.r.l., and the show works in partnership with the Italian Trade Agency (ITA).",
+      "sections": [
+        {
+          "h": "What is on show at MIPEL?",
+          "p": "Product groups include bags, backpacks, work bags, travel goods, belts, gloves and hats, scarves, umbrellas, small leather goods, leatherwear, fashion accessories and bijoux."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show takes place on 21–23 February 2027 at the Fieramilano-Rho Exhibition Centre (Strada Statale del Sempione 28, Rho), near Milan. Buyers register through the visitor registration page on the organiser's site."
+        },
+        {
+          "h": "Exhibiting at MIPEL",
+          "p": "Applications start from the organiser's 'Become an Exhibitor' page, and booth options range from partly decorated booths to bare space. For fashion accessories a stand relies on light that shows texture and colour and on an open layout where buyers can look through a collection; shelf and display heights for bags and small leather goods are planned around that."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die MIPEL ist eine B2B-Messe für Käufer von Modeaccessoires und findet zweimal jährlich in Mailand statt. Die 131. Ausgabe läuft vom 21. bis 23. Februar 2027 mit den Kollektionen Herbst/Winter 2027/28. Veranstalter ist AIMPES Servizi S.r.l.; die Messe arbeitet mit der Italienischen Handelsagentur (ITA) zusammen.",
+      "sections": [
+        {
+          "h": "Was wird auf der MIPEL gezeigt?",
+          "p": "Zu den Produktgruppen zählen Taschen, Rucksäcke, Businesstaschen, Reiseartikel, Gürtel, Handschuhe und Hüte, Schals, Schirme, Kleinlederwaren, Lederbekleidung, Modeaccessoires und Bijouterie."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet vom 21. bis 23. Februar 2027 im Ausstellungszentrum Fieramilano-Rho (Strada Statale del Sempione 28, Rho) bei Mailand statt. Einkäufer registrieren sich über die Besucherseite des Veranstalters."
+        },
+        {
+          "h": "Als Aussteller auf der MIPEL",
+          "p": "Die Anmeldung beginnt auf der Seite 'Become an Exhibitor' des Veranstalters; die Standoptionen reichen von teilweise ausgestatteten Ständen bis zur freien Fläche. Bei Modeaccessoires lebt der Stand von Licht, das Material und Farbe zeigt, und von einer offenen Anordnung, in der Einkäufer die Kollektion in Ruhe prüfen; Regal- und Vitrinenhöhen für Taschen und Kleinlederwaren werden darauf abgestimmt."
+        }
+      ]
+    }
+  },
+  {
+    "name": "TrendSet",
+    "slugs": [
+      "trendset-winter",
+      "trendset-summer"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://trendset.de/en/"
+    ],
+    "tr": {
+      "intro": "TrendSet, Münih'te yılda iki kez, Ocak ve Temmuz aylarında düzenlenen uluslararası bir iç mekân ve yaşam tarzı fuarıdır. Fuar tüketiciye açık değildir: bilet yalnızca kayıtlı ticari ziyaretçilere satılır. Organizatör TrendSet GmbH; yaklaşık 60.000 metrekarelik alan 6 tema dünyasına ve 2 konu alanına ayrılıyor.",
+      "sections": [
+        {
+          "h": "TrendSet'te hangi ürünler sergileniyor?",
+          "p": "Tema dünyaları Home & Giving, Decoration & Handicrafts, Garden & Outdoor, Dining & Gourmet, Kids & Family ile Fashion & Jewelry'den oluşuyor ve yaklaşık 40 ürün kategorisini kapsıyor. İki konu alanından TrendSet Newcomer yeni kurulan firmalara ve yerel markalara, TrendSet Bijoutex moda takısı, moda, aksesuar ve güzellik ürünlerine ayrılmış."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Kış 2027 fuarı 21–23 Şubat 2027 (pazar–salı), yaz fuarı 10–12 Temmuz 2027 (cumartesi–pazartesi) tarihlerinde Messe München'de (Am Messesee 2, Münih) yapılacak. Kış fuarında pazar ve pazartesi 9.00–18.00, salı 9.00–17.00 arası açık."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatöre göre yaklaşık 2.000 marka ve koleksiyon 40 ülkeden katılıyor, yaklaşık 42.000 ticari ziyaretçi geliyor ve ziyaretçilerin yüzde 78'i iç mekân ve yaşam tarzı perakendesinden. Rakamlar için organizatör yıl belirtmiyor."
+        },
+        {
+          "h": "TrendSet'te stand açmak",
+          "p": "Stand kaydı organizatörün katılımcı sayfasındaki kayıt bölümünden yapılıyor; Kış 2027 için ayrı bir stand kayıt formu var. Perakendeciye yönelik hediye ve dekorasyon fuarında stand, ürünlerin tema dünyasına göre kolay bulunduğu, ürünün elle tutulup incelenebildiği ve sipariş görüşmesi için ayrılmış sakin bir köşesi olan bir düzenle çalışır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "TrendSet is the international trade fair for interiors and lifestyle in Munich, held twice a year, in January and July. It is not a consumer show: tickets are sold to registered trade visitors. The organiser is TrendSet GmbH, and about 60,000 square metres are divided into 6 Theme Worlds and 2 Topic Areas.",
+      "sections": [
+        {
+          "h": "What is on show at TrendSet?",
+          "p": "The Theme Worlds are Home & Giving, Decoration & Handicrafts, Garden & Outdoor, Dining & Gourmet, Kids & Family, and Fashion & Jewelry, together covering almost 40 product categories. Of the two Topic Areas, TrendSet Newcomer is for start-ups and local brands and TrendSet Bijoutex for fashion jewelry, fashion, accessories and beauty."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The Winter 2027 show runs 21–23 February 2027 (Sunday to Tuesday) and the Summer show 10–12 July 2027 (Saturday to Monday), both at Messe München (Am Messesee 2, Munich). In February the show opens 9:00–18:00 on Sunday and Monday and 9:00–17:00 on Tuesday."
+        },
+        {
+          "h": "Who attends",
+          "p": "According to the organiser, around 2,000 brands and collections from 40 countries exhibit, about 42,000 trade visitors attend, and 78% of them come from interiors and lifestyle retail. The organiser does not give a year for these figures."
+        },
+        {
+          "h": "Exhibiting at TrendSet",
+          "p": "Stand registration is made through the registration section of the exhibitor page, with a separate stand registration form for Winter 2027. At a gift and decoration show for retailers, a stand works when products are easy to find within their Theme World, can be handled and looked over, and a quiet corner is set aside for order talks."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die TrendSet ist die internationale Fachmesse für Interior und Lifestyle in München und findet zweimal jährlich im Januar und Juli statt. Sie ist keine Publikumsmesse: Tickets werden an registrierte Fachbesucher verkauft. Veranstalter ist die TrendSet GmbH; rund 60.000 Quadratmeter sind in 6 Themenwelten und 2 Themenbereiche gegliedert.",
+      "sections": [
+        {
+          "h": "Was wird auf der TrendSet gezeigt?",
+          "p": "Die Themenwelten heißen Home & Giving, Decoration & Handicrafts, Garden & Outdoor, Dining & Gourmet, Kids & Family sowie Fashion & Jewelry und umfassen fast 40 Produktkategorien. Von den zwei Themenbereichen richtet sich TrendSet Newcomer an Start-ups und lokale Marken, TrendSet Bijoutex an Modeschmuck, Mode, Accessoires und Beauty."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Winter-Messe 2027 findet vom 21. bis 23. Februar 2027 (Sonntag bis Dienstag), die Sommer-Messe vom 10. bis 12. Juli 2027 (Samstag bis Montag) auf der Messe München (Am Messesee 2) statt. Im Februar ist sonntags und montags von 9 bis 18 Uhr, dienstags von 9 bis 17 Uhr geöffnet."
+        },
+        {
+          "h": "Besucher",
+          "p": "Laut Veranstalter stellen rund 2.000 Marken und Kollektionen aus 40 Ländern aus, etwa 42.000 Fachbesucher kommen, 78 % davon aus dem Interior- und Lifestyle-Handel. Ein Jahr nennt der Veranstalter für diese Zahlen nicht."
+        },
+        {
+          "h": "Als Aussteller auf der TrendSet",
+          "p": "Die Standanmeldung läuft über den Anmeldebereich der Ausstellerseite; für den Winter 2027 gibt es ein eigenes Anmeldeformular. Auf einer Geschenk- und Dekorationsmesse für den Handel funktioniert ein Stand, wenn Produkte in ihrer Themenwelt leicht zu finden und anzufassen sind und eine ruhige Ecke für Bestellgespräche bereitsteht."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Expo Revestir",
+    "slugs": [
+      "expo-revestir"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://en.exporevestir.com.br/"
+    ],
+    "tr": {
+      "intro": "Expo Revestir, mimarlık, iç mimarlık, inşaat ve yapı malzemesi perakendesi profesyonellerine yönelik bir ticaret fuarıdır. 2027 baskısı 22–26 Şubat 2027 tarihlerinde São Paulo'da yapılacak; fuar 25 baskıyı geride bırakıyor. Fuarı Anfacer destekliyor, organizasyonu Nürnberg Messe (NM Brasil) yürütüyor.",
+      "sections": [
+        {
+          "h": "Expo Revestir'de neler öne çıkıyor?",
+          "p": "Sitede seramik ve karo (17. Tile Brasil Award), mobilya sektörünün 2027 baskısında ilk kez yer alması, davlumbaz ürünleri ile mimarlık ve tasarım programları (Central da Arquitetura, Centro Brasil Design ve iF Design ile hazırlanan Best in Show) anılıyor. Aynı dönemde Uluslararası Mimarlık ve Tasarım Forumu (Haus Décor) düzenleniyor."
+        },
+        {
+          "h": "Tarih ve fuar alanı",
+          "p": "Fuar 22–26 Şubat 2027 tarihlerinde São Paulo Expo'da (Rodovia dos Imigrantes, km 1,5, Vila Água Funda) yapılacak. Ziyaret kaydı, seyahat ve konaklama, fuar haritası ve sık sorulan sorular sitedeki ziyaretçi bölümünde yer alıyor."
+        },
+        {
+          "h": "Expo Revestir'de stand açmak",
+          "p": "2027 baskısı için katılımcı kaydı 3 Kasım 2026 haberiyle açıldı; başvuru ve belgeler katılımcı alanı ile yönetmelik sayfasından yürütülüyor. Yapı malzemesi ve kaplama fuarında stand, malzemenin dokusunu ve renk farkını gerçek ışıkta gösteren numune duvarları ve mimarın seçim yapabileceği sakin bir görüşme alanıyla çalışır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Expo Revestir is a trade show for professionals in architecture, interior design, construction and building materials retail. The 2027 edition takes place on 22–26 February 2027 in São Paulo and marks the show's 25th edition. It is promoted by Anfacer and organised by Nürnberg Messe (NM Brasil).",
+      "sections": [
+        {
+          "h": "What stands out at Expo Revestir?",
+          "p": "The site mentions ceramics and tile (the 17th Tile Brasil Award), the furniture industry making its debut at the 2027 edition, kitchen hoods, and architecture and design programmes such as Central da Arquitetura and Best in Show, curated with Centro Brasil Design and iF Design. The International Forum of Architecture and Design (Haus Décor) runs alongside."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show runs 22–26 February 2027 at São Paulo Expo (Rodovia dos Imigrantes, km 1.5, Vila Água Funda). Visitor registration, travel and accommodation, the trade fair map and FAQs are in the visitor section of the site."
+        },
+        {
+          "h": "Exhibiting at Expo Revestir",
+          "p": "Registration for the 2027 edition opened with a news item dated 3 November 2026; applications and documents run through the exhibitor area and the regulations page. At a surfaces and building materials show, a stand works with sample walls that show texture and colour variation in real light and a quiet meeting area where an architect can make a selection."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Expo Revestir ist eine Fachmesse für Fachleute aus Architektur, Innenarchitektur, Bauwesen und Baustoffhandel. Die Ausgabe 2027 findet vom 22. bis 26. Februar 2027 in São Paulo statt und ist die 25. Ausgabe. Gefördert wird die Messe von Anfacer, organisiert von der Nürnberg Messe (NM Brasil).",
+      "sections": [
+        {
+          "h": "Was steht auf der Expo Revestir im Mittelpunkt?",
+          "p": "Die Website nennt Keramik und Fliesen (17. Tile Brasil Award), die Möbelindustrie, die 2027 erstmals dabei ist, Dunstabzugshauben sowie Architektur- und Designprogramme wie Central da Arquitetura und Best in Show, kuratiert mit Centro Brasil Design und iF Design. Parallel läuft das Internationale Forum für Architektur und Design (Haus Décor)."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet vom 22. bis 26. Februar 2027 im São Paulo Expo (Rodovia dos Imigrantes, km 1,5, Vila Água Funda) statt. Besucherregistrierung, Reise und Unterkunft, Geländeplan und FAQ stehen im Besucherbereich der Website."
+        },
+        {
+          "h": "Als Aussteller auf der Expo Revestir",
+          "p": "Die Anmeldung für 2027 wurde mit einer Meldung vom 3. November 2026 eröffnet; Anträge und Unterlagen laufen über den Ausstellerbereich und die Regelwerk-Seite. Auf einer Messe für Oberflächen und Baustoffe arbeitet ein Stand mit Musterwänden, die Struktur und Farbabweichung im echten Licht zeigen, und mit einem ruhigen Gesprächsbereich, in dem ein Architekt in Ruhe auswählen kann."
+        }
+      ]
+    }
+  },
+  {
+    "name": "WWETT Show",
+    "slugs": [
+      "wwett-show"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.wwettshow.com/en/home.html"
+    ],
+    "tr": {
+      "intro": "WWETT Show (Water & Wastewater Equipment, Treatment & Transport Show), organizatörüne göre atık su ve çevre hizmetleri profesyonelleri için dünyanın en büyük yıllık ticaret fuarıdır. Organizatör Informa Markets. Konferans 22–25 Şubat 2027, fuar salonu 23–25 Şubat 2027 tarihlerinde Indianapolis'te, Indiana Convention Center'da yapılacak.",
+      "sections": [
+        {
+          "h": "WWETT Show'da neler var?",
+          "p": "Fuar ekipman, canlı gösteriler, arıtma ve taşıma çözümlerini kapsıyor. Katılımcı sayfaları tesisat, septik, kanalizasyon ve mobil sanitasyon profesyonellerine; filo yöneticilerine ve belediye operatörlerine yönelik. Konferans programında 100'den fazla konuşmacı yer alıyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatöre göre fuarda 14.000'den fazla profesyonel, 550'den fazla tedarikçi, 20'den fazla sektör ve 44'ten fazla ülke temsil ediliyor; fuar salonu 315.000 fit kareyi aşıyor. Organizatör bu rakamlar için yıl belirtmiyor."
+        },
+        {
+          "h": "WWETT Show'da stand açmak",
+          "p": "Katılım, organizatörün katılımcı bölümündeki 'Exhibitor Prospectus' ile başlıyor; salon planı, sponsorluk seçenekleri ve katılımcı kaynakları aynı bölümde. Ağır ekipman fuarında stand tasarımı zemin yükü, araç ve makine girişi ile canlı gösteri alanının dolaşım düzenine göre planlanır; görüşme alanı gösteri alanından ayrı ve sakin tutulur."
+        }
+      ]
+    },
+    "en": {
+      "intro": "The WWETT Show (Water & Wastewater Equipment, Treatment & Transport Show) is described by its organiser as the world's largest annual trade show for wastewater and environmental service professionals. It is organised by Informa Markets. The conference runs 22–25 February 2027 and the expo hall 23–25 February 2027 at the Indiana Convention Center in Indianapolis.",
+      "sections": [
+        {
+          "h": "What is at the WWETT Show?",
+          "p": "The show covers equipment, live demonstrations, and treatment and transport solutions. Attendee pages address plumbing, septic, sewer and portable sanitation professionals, as well as fleet managers and municipal operators. The conference programme lists more than 100 speakers."
+        },
+        {
+          "h": "Who attends",
+          "p": "According to the organiser, the show brings 14,000+ professionals, 550+ suppliers, 20+ industries and 44+ countries, with over 315,000 sq ft of expo hall space. The organiser gives no year for these figures."
+        },
+        {
+          "h": "Exhibiting at the WWETT Show",
+          "p": "Participation starts with the Exhibitor Prospectus in the exhibitor section; the floor plan, sponsorship options and exhibitor resources are in the same section. At a heavy equipment show, stand design is planned around floor loading, vehicle and machine access, and traffic flow around the live demonstration area, with the meeting space kept separate and quiet."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die WWETT Show (Water & Wastewater Equipment, Treatment & Transport Show) ist laut Veranstalter die weltweit größte jährliche Fachmesse für Fachleute der Abwasser- und Umweltdienstleistungen. Veranstalter ist Informa Markets. Die Konferenz läuft vom 22. bis 25. Februar 2027, die Messehalle vom 23. bis 25. Februar 2027 im Indiana Convention Center in Indianapolis.",
+      "sections": [
+        {
+          "h": "Was gibt es auf der WWETT Show?",
+          "p": "Die Messe umfasst Ausrüstung, Live-Vorführungen sowie Lösungen für Aufbereitung und Transport. Die Besucherseiten richten sich an Fachleute für Sanitär, Klärgruben, Kanalisation und mobile Sanitäranlagen sowie an Flottenmanager und kommunale Betreiber. Das Konferenzprogramm nennt mehr als 100 Referenten."
+        },
+        {
+          "h": "Besucher",
+          "p": "Laut Veranstalter kommen mehr als 14.000 Fachleute, über 550 Lieferanten, mehr als 20 Branchen und über 44 Länder zusammen; die Messehalle umfasst mehr als 315.000 Quadratfuß. Ein Jahr nennt der Veranstalter für diese Zahlen nicht."
+        },
+        {
+          "h": "Als Aussteller auf der WWETT Show",
+          "p": "Die Teilnahme beginnt mit dem Exhibitor Prospectus im Ausstellerbereich; Hallenplan, Sponsoring-Optionen und Ausstellerressourcen stehen im selben Bereich. Bei einer Messe für schwere Ausrüstung richtet sich die Standplanung nach Bodenbelastung, Zufahrt für Fahrzeuge und Maschinen und dem Besucherfluss um den Vorführbereich; der Gesprächsbereich bleibt getrennt und ruhig."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Agra",
+    "slugs": [
+      "agra"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.fair.bg/en/event/2027/agra-2027"
+    ],
+    "tr": {
+      "intro": "Agra, Plovdiv'de düzenlenen Uluslararası Tarım Fuarı'dır ve organizatör tarafından Güneydoğu Avrupa tarım işletmeciliği için ticaret alanı olarak tanımlanıyor. 33. baskı 23–27 Şubat 2027 tarihlerinde, International Fair Plovdiv'de (Tsar Boris III Obedinitel Blvd 37) yapılacak. Organizatör International Fair Plovdiv AD; Bulgaristan Tarım, Gıda ve Ormancılık Bakanlığı himayesinde, eş organizatör AGROTECH ile birlikte düzenleniyor.",
+      "sections": [
+        {
+          "h": "Agra'da hangi ürünler sergileniyor?",
+          "p": "Bitki yetiştirme makine ve ekipmanları, tohum, fide ve bitki koruma ürünleri, hayvancılık makine ve tesisleri, veterinerlik, araştırma ve geliştirme, paketleme ekipmanları, hizmetler ve uzman medya fuarın kategorileri. Vurgu hassas tarım, otomasyon ve dijitalleşmede."
+        },
+        {
+          "h": "Ziyaretçi profili ve saatler",
+          "p": "Organizatöre göre Agra 2026'da 15 ülkeden 530 katılımcı, 5 pavyon ve açık alanda 35.000 metrekareden fazla alan ve 52.000'den fazla ziyaretçi yer aldı. Ziyaretçilerin yüzde 83'ü tarım profesyoneli, yüzde 59'u girişimci ve yöneticiler. Ziyaret saatleri 9.00–18.00; profesyoneller çevrimiçi kayıtla ücretsiz girebiliyor."
+        },
+        {
+          "h": "Agra'da stand açmak",
+          "p": "2027 için başvuru son tarihi 15 Aralık 2026. Stand ve bungalov kiralama (kapalı ve açık alan, standart veya özel yapım) Form 3 ile yapılıyor. Kurulum açılıştan 15 takvim günü önce, söküm kapanıştan 7 gün sonra. Giriş kartı sayısı alana göre değişiyor (20 metrekareye kadar 5 kart, 50 metrekareye kadar 10 kart). Su bağlantısı kiraya dahil değil. Tarım makinesi gibi büyük ürünlerde stand açık alanda planlanır; zemin, araç girişi ve gösteri hareketi tasarımın ilk girdisidir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Agra is the International Agricultural Exhibition in Plovdiv, which the organiser describes as a trade arena for agribusiness in Southeastern Europe. The 33rd edition runs 23–27 February 2027 at International Fair Plovdiv (Tsar Boris III Obedinitel Blvd 37). It is organised by International Fair Plovdiv AD under the auspices of Bulgaria's Ministry of Agriculture, Food and Forestry, with AGROTECH as co-organiser.",
+      "sections": [
+        {
+          "h": "What is on show at Agra?",
+          "p": "Categories include plant growing machines and equipment, seeds, seedlings and plant protection, livestock machinery and installations, veterinary medicine, research and development, packing equipment, services and specialised media. The focus is on precision agriculture, automation and digitalisation."
+        },
+        {
+          "h": "Who attends and when it is open",
+          "p": "According to the organiser, Agra 2026 had 530 exhibitors from 15 countries, over 35,000 m² across 5 pavilions and outdoor areas, and more than 52,000 visitors. Of visitors, 83% are agriculture professionals and 59% entrepreneurs and managers. Opening hours are 9:00–18:00, and professionals can enter free with online registration."
+        },
+        {
+          "h": "Exhibiting at Agra",
+          "p": "The application deadline for 2027 is 15 December 2026. Stand and bungalow rental (covered or open, standard or custom-built) uses Form 3. Installation starts 15 calendar days before opening and dismantling runs 7 days after closing. Admission cards depend on area (5 cards up to 20 m², 10 up to 50 m²), and a water connection is not included in the rent. For large agricultural machinery the stand is planned in the open area, where ground, vehicle access and demonstration movement come first in the design."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Agra ist die Internationale Landwirtschaftsausstellung in Plowdiw, die der Veranstalter als Handelsplattform für die Agrarwirtschaft Südosteuropas beschreibt. Die 33. Ausgabe findet vom 23. bis 27. Februar 2027 auf der International Fair Plovdiv (Tsar Boris III Obedinitel Blvd 37) statt. Veranstalter ist die International Fair Plovdiv AD unter der Schirmherrschaft des bulgarischen Ministeriums für Landwirtschaft, Ernährung und Forsten, Mitveranstalter ist AGROTECH.",
+      "sections": [
+        {
+          "h": "Was wird auf der Agra gezeigt?",
+          "p": "Die Kategorien umfassen Maschinen und Ausrüstung für den Pflanzenbau, Saatgut, Setzlinge und Pflanzenschutz, Maschinen und Anlagen für die Tierhaltung, Veterinärmedizin, Forschung und Entwicklung, Verpackungstechnik, Dienstleistungen und Fachmedien. Schwerpunkte sind Präzisionslandwirtschaft, Automatisierung und Digitalisierung."
+        },
+        {
+          "h": "Besucher und Öffnungszeiten",
+          "p": "Laut Veranstalter hatte die Agra 2026 530 Aussteller aus 15 Ländern, über 35.000 m² in 5 Pavillons und Freiflächen sowie mehr als 52.000 Besucher. 83 % der Besucher sind Landwirtschaftsfachleute, 59 % Unternehmer und Manager. Geöffnet ist von 9 bis 18 Uhr; Fachleute kommen mit Online-Registrierung kostenlos hinein."
+        },
+        {
+          "h": "Als Aussteller auf der Agra",
+          "p": "Anmeldeschluss für 2027 ist der 15. Dezember 2026. Die Miete von Ständen und Bungalows (überdacht oder offen, Standard oder Sonderbau) läuft über Formular 3. Der Aufbau beginnt 15 Kalendertage vor Eröffnung, der Abbau dauert 7 Tage nach Schluss. Die Zahl der Eintrittskarten richtet sich nach der Fläche (5 Karten bis 20 m², 10 bis 50 m²); der Wasseranschluss ist nicht in der Miete enthalten. Bei großen Landmaschinen wird der Stand im Freigelände geplant, wo Untergrund, Fahrzeugzufahrt und Vorführbewegung die ersten Vorgaben sind."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Anuga FoodTec",
+    "slugs": [
+      "anuga-foodtec"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.koelnmesse.com/current-dates/all-trade-fairs/",
+      "https://www.anugafoodtec.com/"
+    ],
+    "tr": {
+      "intro": "Anuga FoodTec, gıda ve içecek teknolojisi için uluslararası bir tedarikçi fuarıdır ve üç yılda bir yapılır. Fuar 23–26 Şubat 2027 tarihlerinde Köln'de düzenlenecek; sitede Koelnmesse ve DLG logoları yer alıyor.",
+      "sections": [
+        {
+          "h": "Anuga FoodTec'te hangi ürünler sergileniyor?",
+          "p": "Fuar proses teknolojisi, dolum ve ambalaj teknolojisi, gıda güvenliği, dijitalleşme, iç lojistik ve sürdürülebilir ambalajı kapsıyor. Segmentler: Automation, Digitalisation, Environment & Energy, Filling & Packaging, Intralogistics, Processing, Safety & Analytics, Science & Pioneering, Pet Food Zone ve Cultivated Zone."
+        },
+        {
+          "h": "Katılımcı ve ziyaretçi sayıları",
+          "p": "Organizatöre göre son düzenli baskıda, 2024'te, dünyanın dört bir yanından yaklaşık 1.307 katılımcı, 133 ülkeden 38.427 ziyaretçi ve 118.000 metrekare fuar ve etkinlik alanı vardı. Organizatör ziyaretçilerin 10'da 9'unun gıda ve içecek sektörünün önde gelen oyuncuları olduğunu belirtiyor."
+        },
+        {
+          "h": "Anuga FoodTec'te stand açmak",
+          "p": "2027 için katılımcı kaydı açık ve çevrimiçi başvuru formuyla yapılıyor. Normal fiyat 11 Şubat 2026 ile 14 Ocak 2027 arasındaki rezervasyonlar için geçerli; stand maliyet hesaplayıcısı ve yeni kurulan firmalar için bir başlangıç paketi sunuluyor. Makine ve proses ekipmanı fuarında stand, makinenin çalışırken görülebildiği bir alan, zemin ve enerji bağlantısı ihtiyacı ile teknik görüşme için ayrılmış sakin bir bölümle planlanır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Anuga FoodTec is the international supplier fair for food and beverage technology, held every three years. The 2027 edition runs 23–26 February 2027 in Cologne; the site carries the Koelnmesse and DLG logos.",
+      "sections": [
+        {
+          "h": "What is on show at Anuga FoodTec?",
+          "p": "The fair covers process technology, filling and packaging technology, food safety, digitalisation, intralogistics and sustainable packaging. Segments are Automation, Digitalisation, Environment & Energy, Filling & Packaging, Intralogistics, Processing, Safety & Analytics, Science & Pioneering, Pet Food Zone and Cultivated Zone."
+        },
+        {
+          "h": "Exhibitor and visitor numbers",
+          "p": "According to the organiser, the last regular edition, in 2024, had about 1,307 exhibitors worldwide, 38,427 visitors from 133 countries and 118,000 m² of exhibition and event space. The organiser states that 9 out of 10 visitors are top players in the food and beverage industry."
+        },
+        {
+          "h": "Exhibiting at Anuga FoodTec",
+          "p": "Exhibitor registration for 2027 is open through an online application form. The Regular Price applies to bookings made between 11 February 2026 and 14 January 2027, and a stand cost calculator and a start-up package are offered. At a machinery and process equipment show, a stand is planned around a space where the machine can be seen running, floor and power requirements, and a quiet section set aside for technical talks."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Anuga FoodTec ist die internationale Zuliefermesse für Lebensmittel- und Getränketechnologie und findet alle drei Jahre statt. Die Ausgabe 2027 läuft vom 23. bis 26. Februar 2027 in Köln; auf der Website stehen die Logos von Koelnmesse und DLG.",
+      "sections": [
+        {
+          "h": "Was wird auf der Anuga FoodTec gezeigt?",
+          "p": "Die Messe umfasst Prozesstechnik, Abfüll- und Verpackungstechnik, Lebensmittelsicherheit, Digitalisierung, Intralogistik und nachhaltige Verpackung. Die Segmente heißen Automation, Digitalisation, Environment & Energy, Filling & Packaging, Intralogistics, Processing, Safety & Analytics, Science & Pioneering, Pet Food Zone und Cultivated Zone."
+        },
+        {
+          "h": "Aussteller- und Besucherzahlen",
+          "p": "Laut Veranstalter hatte die letzte reguläre Ausgabe 2024 rund 1.307 Aussteller weltweit, 38.427 Besucher aus 133 Ländern und 118.000 m² Ausstellungs- und Veranstaltungsfläche. Der Veranstalter gibt an, dass 9 von 10 Besuchern führende Akteure der Lebensmittel- und Getränkeindustrie sind."
+        },
+        {
+          "h": "Als Aussteller auf der Anuga FoodTec",
+          "p": "Die Ausstelleranmeldung für 2027 ist über ein Online-Formular geöffnet. Der Regular Price gilt für Buchungen zwischen dem 11. Februar 2026 und dem 14. Januar 2027; ein Standkostenrechner und ein Start-up-Paket stehen zur Verfügung. Auf einer Messe für Maschinen und Prozesstechnik wird der Stand um eine Fläche geplant, auf der die Maschine laufend zu sehen ist, mit Blick auf Boden- und Stromanforderungen und einen ruhigen Bereich für technische Gespräche."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Expo Manufactura",
+    "slugs": [
+      "expo-manufactura"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.expomanufactura.com.mx/"
+    ],
+    "tr": {
+      "intro": "Expo Manufactura, kendini Meksika ve Latin Amerika'nın önde gelen imalat etkinliği olarak tanıtıyor. Organizatör Informa Markets. Sıradaki fuar 23–25 Şubat 2027 tarihlerinde Monterrey'de, Cintermex'te (A1, A2, B, C, D, E, F, G ve H salonları) yapılacak; fuar her gün 12.00–19.00 arası açık ve giriş ücretsiz.",
+      "sections": [
+        {
+          "h": "Kimler katılıyor?",
+          "p": "Fuar, sanayi karar vericilerine yönelik; ziyaretçiler 21 yaş ve üzeri sektör profesyonelleri. Organizatörün verdiği 2026 baskısı rakamları: 460 katılımcı, 26.000 metrekare fuar alanı ve 14.200 profesyonel ziyaretçi."
+        },
+        {
+          "h": "Eş zamanlı etkinlik ve program",
+          "p": "Aynı sitede kablo, tel ve boru firmalarına yönelik Wire & Tube México etkinliği anılıyor; bu etkinlik otomotiv, inşaat ve enerji sektörlerine hizmet eden firmaları hedefliyor. Sitede ayrıca sektör raporu ve konferans bölümü bulunuyor."
+        },
+        {
+          "h": "Expo Manufactura'da stand açmak",
+          "p": "Katılımcı bölümünde 'Reserva tu stand 2027' (stand rezervasyonu), katılım seçenekleri, sponsorluklar ve LeadInsights sayfaları yer alıyor; başvuru ve ön kayıt Informa'nın katılımcı portalı üzerinden yürütülüyor. Sanayi fuarında stand, makine veya ürünün çalışır halde görülebildiği açık bir yüzey, teknik bilgi için ayrılmış bir tezgâh ve kısa görüşmelere uygun bir oturma alanıyla planlanır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Expo Manufactura presents itself as the leading manufacturing event in Mexico and Latin America. It is organised by Informa Markets. The next show runs 23–25 February 2027 in Monterrey at Cintermex (halls A1, A2, B, C, D, E, F, G and H), open daily 12:00–19:00 with free admission.",
+      "sections": [
+        {
+          "h": "Who attends",
+          "p": "The show is aimed at industrial decision-makers; visitors are industry professionals aged 21 and over. According to the organiser, the 2026 edition had 460 exhibitors, 26,000 m² of exhibition floor and 14,200 professional visitors."
+        },
+        {
+          "h": "Co-located event and programme",
+          "p": "The site also mentions Wire & Tube México, an event for wire, cable and tube companies serving the automotive, construction and energy sectors. It also has an industry report and a conference section."
+        },
+        {
+          "h": "Exhibiting at Expo Manufactura",
+          "p": "The exhibitor section has pages for booking a 2027 stand ('Reserva tu stand 2027'), participation options, sponsorships and LeadInsights; booking and pre-registration run through Informa's exhibitor portal. At an industrial show a stand is planned around an open surface where the machine or product can be seen working, a counter for technical information and a seating area for short meetings."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Expo Manufactura bezeichnet sich als führende Fertigungsveranstaltung in Mexiko und Lateinamerika. Veranstalter ist Informa Markets. Die nächste Messe findet vom 23. bis 25. Februar 2027 in Monterrey im Cintermex (Hallen A1, A2, B, C, D, E, F, G und H) statt, täglich von 12 bis 19 Uhr bei freiem Eintritt.",
+      "sections": [
+        {
+          "h": "Besucher",
+          "p": "Die Messe richtet sich an Entscheider aus der Industrie; Besucher sind Fachleute ab 21 Jahren. Laut Veranstalter hatte die Ausgabe 2026 460 Aussteller, 26.000 m² Ausstellungsfläche und 14.200 Fachbesucher."
+        },
+        {
+          "h": "Parallelveranstaltung und Programm",
+          "p": "Die Website nennt außerdem die Wire & Tube México, eine Veranstaltung für Draht-, Kabel- und Rohrunternehmen, die die Automobil-, Bau- und Energiebranche beliefern. Es gibt zudem einen Branchenbericht und einen Konferenzbereich."
+        },
+        {
+          "h": "Als Aussteller auf der Expo Manufactura",
+          "p": "Der Ausstellerbereich bietet Seiten zur Standbuchung für 2027 ('Reserva tu stand 2027'), zu Teilnahmeoptionen, Sponsoring und LeadInsights; Buchung und Voranmeldung laufen über das Ausstellerportal von Informa. Auf einer Industriemesse wird der Stand um eine offene Fläche geplant, auf der Maschine oder Produkt im Betrieb zu sehen sind, dazu ein Tresen für technische Auskünfte und eine Sitzecke für kurze Gespräche."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Lineapelle",
+    "slugs": [
+      "lineapelle"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.lineapelle-fair.it/en"
+    ],
+    "tr": {
+      "intro": "Lineapelle, deri, aksesuar, komponent, kumaş, sentetik malzeme ve modeller için uluslararası bir fuardır; sitede kendini dünya deri ve aksesuar fuarı olarak tanıtıyor. Organizatör LINEAPELLE S.r.l. Sıradaki baskı (Summer 28) 23–25 Şubat 2027 tarihlerinde Fieramilano Rho'da yapılacak; salı ve çarşamba 9.00–18.00, perşembe 9.00–16.00 açık.",
+      "sections": [
+        {
+          "h": "Lineapelle'de hangi ürünler sergileniyor?",
+          "p": "Fuar deri, aksesuar, komponent, kumaş, sentetik malzeme ve modelleri kapsıyor; sitedeki tanıma göre ürünler ayakkabı, çanta, kemer, koltuk, ceket ve giyim ile araç koltuklarında kullanılıyor."
+        },
+        {
+          "h": "Ziyaret ve diğer etkinlikler",
+          "p": "Sitede ziyaretçi çevrimiçi kaydı, uygulama, katılımcı kataloğu ve etkileşimli kat planı bulunuyor. 2027'de Lineapelle London 19 Ocak, Lineapelle New York 27–28 Ocak tarihlerinde yapılacak."
+        },
+        {
+          "h": "Lineapelle'de stand açmak",
+          "p": "Sitenin katılımcı bölümünde 'Becoming Exhibitor', belgeler ve formlar, fuar hizmetleri ve katılımcılara özel bir giriş alanı yer alıyor. Deri ve malzeme fuarında stand, numunenin elle tutulup ışıkta incelenebildiği, renk ve doku koleksiyonunun düzenli sıralandığı ve alıcının numune alıp görüşebildiği bir masayla planlanır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Lineapelle is the international exhibition of leather, accessories, components, fabrics, synthetics and models, which the site calls the world leather and accessories exhibition. It is organised by LINEAPELLE S.r.l. The next edition (Summer 28) runs 23–25 February 2027 at Fieramilano Rho, open 9:00–18:00 on Tuesday and Wednesday and 9:00–16:00 on Thursday.",
+      "sections": [
+        {
+          "h": "What is on show at Lineapelle?",
+          "p": "The fair covers leather, accessories, components, fabrics, synthetics and models; the site describes their use in shoes, bags, belts, armchairs, jackets and clothing, and car seats."
+        },
+        {
+          "h": "Visiting and other events",
+          "p": "The site offers online visitor registration, an app, an exhibitor catalogue and an interactive floor plan. In 2027 Lineapelle London takes place on 19 January and Lineapelle New York on 27–28 January."
+        },
+        {
+          "h": "Exhibiting at Lineapelle",
+          "p": "The exhibitor section lists Becoming Exhibitor, documents and forms, exhibition services and a reserved area for exhibitors. At a leather and materials show, a stand is planned so samples can be handled and checked in light, colour and texture collections are laid out in order, and buyers have a table to take samples and talk."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Lineapelle ist die internationale Messe für Leder, Accessoires, Komponenten, Stoffe, Synthetik und Modelle; die Website nennt sie die Weltmesse für Leder und Accessoires. Veranstalter ist die LINEAPELLE S.r.l. Die nächste Ausgabe (Summer 28) findet vom 23. bis 25. Februar 2027 auf der Fieramilano Rho statt, dienstags und mittwochs von 9 bis 18 Uhr, donnerstags von 9 bis 16 Uhr.",
+      "sections": [
+        {
+          "h": "Was wird auf der Lineapelle gezeigt?",
+          "p": "Die Messe umfasst Leder, Accessoires, Komponenten, Stoffe, Synthetik und Modelle; die Website beschreibt den Einsatz in Schuhen, Taschen, Gürteln, Sesseln, Jacken und Bekleidung sowie Autositzen."
+        },
+        {
+          "h": "Besuch und weitere Veranstaltungen",
+          "p": "Die Website bietet Online-Besucherregistrierung, eine App, einen Ausstellerkatalog und einen interaktiven Hallenplan. 2027 findet die Lineapelle London am 19. Januar und die Lineapelle New York am 27. und 28. Januar statt."
+        },
+        {
+          "h": "Als Aussteller auf der Lineapelle",
+          "p": "Der Ausstellerbereich nennt Becoming Exhibitor, Unterlagen und Formulare, Messeservices und einen geschützten Bereich für Aussteller. Auf einer Leder- und Materialmesse wird der Stand so geplant, dass Muster angefasst und im Licht geprüft werden können, Farb- und Strukturkollektionen geordnet hängen und Einkäufer an einem Tisch Muster mitnehmen und sprechen können."
+        }
+      ]
+    }
   }
 ]
