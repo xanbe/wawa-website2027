@@ -273,5 +273,25 @@
     "slug": "magic-las-vegas-sourcing-at-magic",
     "reason": "magicfashionevents.com HTTP 403 veriyor, sayfa okunamadı",
     "date": "2026-11-29"
+  },
+  {
+    "slug": "meat-attraction",
+    "reason": "Resmî sayfa (ifema.es .../dates-2027, /meat-attraction) Anuga Select Ibérica'yı anlatıyor; Meat Attraction'ın kendi bilgisi doğrulanamadı.",
+    "date": "2026-11-30"
+  },
+  {
+    "slug": "vivaness",
+    "reason": "vivaness.de/en http<->https yönlendirme döngüsü, sayfa okunamadı; Nürnberg Messe sayfası 404.",
+    "date": "2026-11-30"
+  },
+  {
+    "slug": "fiberdays",
+    "reason": "Verilen adres Messe Frankfurt takvimi, fuarın kendi sitesi değil; bilgi yetersiz.",
+    "date": "2026-11-30"
+  },
+  {
+    "slug": "micam-milano",
+    "reason": "micam.it sayfa içeriği alınamadı (boş yanıt).",
+    "date": "2026-11-30"
   }
 ]
