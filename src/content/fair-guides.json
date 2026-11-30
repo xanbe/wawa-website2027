@@ -9938,5 +9938,590 @@
         }
       ]
     }
+  },
+  {
+    "name": "FOODTECH Plovdiv",
+    "slugs": [
+      "foodtech-plovdiv"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.fair.bg/en/event/2027/foodtech-2027"
+    ],
+    "tr": {
+      "intro": "FOODTECH, Bulgaristan'ın Plovdiv kentinde düzenlenen uluslararası gıda ve içecek, ambalaj, makine ve teknoloji fuarıdır. Organizatör International Fair Plovdiv; fuar 34. baskısını yaşıyor. Ziyaretçiler bilet alarak girer; fuar gıda üretimi, toptan ve catering profesyonellerine yöneliktir.",
+      "sections": [
+        {
+          "h": "FOODTECH'te hangi ürünler sergileniyor?",
+          "p": "Gıda; gıda sanayisi için malzeme, hammadde ve yardımcı ürünler; gıda sanayisi makine ve ekipmanları; ambalaj ekipmanları ve sağlıklı gıda ürünleri fuarın ana gruplarıdır. Fuar, AGRA (tarım), VINARIA (bağcılık ve şarapçılık) ve TASTES FROM ITALY ile aynı forum içinde yapılıyor; Şarap ve Lezzetler Şehri alanı, gösteriler ve yarışmalar programda yer alıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "FOODTECH 23–27 Şubat 2027 tarihlerinde, Plovdiv'deki International Fair Plovdiv fuar alanında (Tsar Boris III Obedinitel Blv. 37) yapılacak. Katılımcı saatleri 08.00–19.00, ziyaretçi saatleri 09.00–18.00."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatöre göre ziyaretçilerin yüzde 86'sı iş amaçlı gelen profesyoneller, yüzde 44'ü satın alma kararında yetkili kişiler. Fuar, forumda her yıl yaklaşık 700 firmanın 30'dan fazla ülkeden katıldığını belirtiyor."
+        },
+        {
+          "h": "FOODTECH'te stand açmak",
+          "p": "Başvuru, organizatörün Form 1 katılım formu ve katılımcı portalı (fairinfo.fair.bg) üzerinden yapılıyor; son başvuru tarihi 29 Ocak 2027. Stand kurulumu fuar açılışından 15 takvim günü önce başlıyor, söküm kapanıştan 7 gün sonra. Stand kirasına güvenlik, ortak elektrik ve su, temizlik, atık toplama, giriş kartı ve katalog kaydı dahil; su bağlantısı ayrıca sipariş edilir. Giriş kartı sayısı alana göre 5 ile 30 arasında değişiyor. Gıda fuarında stand tasarımı ürün tadımı, sıcak ve soğuk ürün düzeni ile ziyaretçi akışını birlikte düşünmeyi gerektirir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "FOODTECH is an international exhibition for food and drinks, packaging, machinery and technology in Plovdiv, Bulgaria. Organised by International Fair Plovdiv, it is now in its 34th edition. Visitors enter on a ticket; the fair is aimed at professionals in food production, wholesale and catering.",
+      "sections": [
+        {
+          "h": "What is on show at FOODTECH?",
+          "p": "The main groups are food; materials, raw materials and supplies for the food industry; machinery and equipment for the food industry; packaging equipment; and healthy food. The fair runs within one forum alongside AGRA (agriculture), VINARIA (vine-growing and winemaking) and TASTES FROM ITALY, with a City of Wine and Delicacies area, demonstrations and competitions."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "FOODTECH takes place from 23 to 27 February 2027 at the International Fair Plovdiv fairgrounds (Tsar Boris III Obedinitel Blvd 37). Exhibitor hours are 08.00–19.00 and visitor hours 09.00–18.00."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "According to the organiser, 86% of visitors are professionals attending for business and 44% are sales decision makers. The forum is said to bring around 700 companies from more than 30 countries each year."
+        },
+        {
+          "h": "Exhibiting at FOODTECH",
+          "p": "Applications go through the Form 1 participation form and the exhibitor portal (fairinfo.fair.bg), with a deadline of 29 January 2027. Installation starts 15 calendar days before opening and dismantling begins 7 days after closing. Stand rent covers security, common electricity and water, cleaning, waste disposal, admission cards and a catalogue listing; the water connection is ordered separately. Admission cards range from 5 to 30 depending on stand area. At a food show, stand design has to account for tasting, product display and visitor flow together."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die FOODTECH ist eine internationale Fachausstellung für Lebensmittel und Getränke, Verpackung, Maschinen und Technologie im bulgarischen Plovdiv. Veranstalter ist International Fair Plovdiv; die Messe findet zum 34. Mal statt. Besucher benötigen ein Ticket; angesprochen werden Fachleute aus Lebensmittelproduktion, Handel und Gastronomie.",
+      "sections": [
+        {
+          "h": "Was wird auf der FOODTECH gezeigt?",
+          "p": "Hauptgruppen sind Lebensmittel; Zutaten, Rohstoffe und Hilfsstoffe für die Lebensmittelindustrie; Maschinen und Ausrüstung für die Lebensmittelindustrie; Verpackungstechnik sowie gesunde Ernährung. Die Messe läuft im Forum mit AGRA (Landwirtschaft), VINARIA (Weinbau und Weinherstellung) und TASTES FROM ITALY; dazu kommen der Bereich City of Wine and Delicacies, Vorführungen und Wettbewerbe."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die FOODTECH findet vom 23. bis 27. Februar 2027 auf dem Messegelände International Fair Plovdiv (Tsar Boris III Obedinitel Blvd 37) statt. Ausstellerzeiten sind 08.00–19.00 Uhr, Besucherzeiten 09.00–18.00 Uhr."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Laut Veranstalter sind 86 Prozent der Besucher Fachleute mit geschäftlichem Interesse, 44 Prozent treffen Einkaufsentscheidungen. Im Forum nehmen demnach jährlich rund 700 Unternehmen aus mehr als 30 Ländern teil."
+        },
+        {
+          "h": "Ausstellen auf der FOODTECH",
+          "p": "Die Anmeldung läuft über das Teilnahmeformular Form 1 und das Ausstellerportal (fairinfo.fair.bg); Anmeldeschluss ist der 29. Januar 2027. Der Aufbau beginnt 15 Kalendertage vor Eröffnung, der Abbau 7 Tage nach Messeende. In der Standmiete sind Sicherheit, allgemeiner Strom und Wasser, Reinigung, Abfallentsorgung, Eintrittskarten und Katalogeintrag enthalten; der Wasseranschluss wird gesondert bestellt. Die Zahl der Eintrittskarten liegt je nach Standfläche zwischen 5 und 30. Auf einer Lebensmittelmesse muss das Standdesign Verkostung, Produktpräsentation und Besucherfluss zusammen berücksichtigen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Meble Polska",
+    "slugs": [
+      "meble-polska"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://meblepolska.pl/en/for-visitors/important-information/tickets-and-additional-information/"
+    ],
+    "tr": {
+      "intro": "MEBLE POLSKA, Polonya mobilya sektörünün en büyük uluslararası tanıtım fuarı olarak anılıyor ve Poznań'da düzenleniyor. Organizatör Grupa MTP (Poznań International Fair). Fuar hem sektör profesyonellerine hem halka açık: profesyonel bilet kayıt gerektiriyor, genel giriş bileti kayıtsız ve tek gün geçerli.",
+      "sections": [
+        {
+          "h": "Meble Polska'da hangi ürünler sergileniyor?",
+          "p": "Fuar salonlara göre ayrılıyor: 3, 3A ve 4 numaralı salonlarda kasa mobilya, 5, 5A ve 6'da döşemeli mobilya, 8'de döşemeli sandalye ve diğer mobilyalar, 8A'da döşemelik kumaşlar, 7'de Çinli firmalar. Etkinlik programında hukuki düzenlemeler, satış geliştirme, pazarlama, e-ticaret ve ihracat stratejileri üzerine konuşma, panel ve eğitimler var."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 23–26 Şubat 2027 tarihlerinde, Poznań'daki MTP fuar alanında (Głogowska Sokağı 10) yapılacak; alanda 11 sergi salonu var. Giriş saatleri 23–25 Şubat'ta 10.00–18.00, 26 Şubat'ta 10.00–16.00."
+        },
+        {
+          "h": "Bilet ve ziyaretçi",
+          "p": "Organizatöre göre profesyonel bilet 1 Şubat 2027'ye kadar ücretsiz kayıtla alınıyor, 2 Şubat 2027'den itibaren 175 PLN. Genel giriş bileti 275 PLN."
+        },
+        {
+          "h": "Meble Polska'da stand açmak",
+          "p": "Katılım teklifi, çevrimiçi katılımcı bölgesi ve şartlar belgesi organizatörün sitesinde yer alıyor; stand yapımı ve yangın güvenliği için ayrı teknik yönetmelikler yayımlanıyor. Mobilya fuarında stand, ürünün ölçeğini gösteren örnek oda düzenleri ve oturma, dokunma, kumaşa bakma imkânı veren görüşme alanıyla çalışır; salon grubuna göre ziyaretçi akışı değiştiği için stand yeri seçimi önem taşır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "MEBLE POLSKA is described as the largest international presentation of the Polish furniture industry's offer and takes place in Poznań. The organiser is Grupa MTP (Poznań International Fair). The fair is open to both trade and public: the trade ticket requires registration, while the general public ticket needs none and is valid for one day.",
+      "sections": [
+        {
+          "h": "What is on show at Meble Polska?",
+          "p": "Products are grouped by hall: cabinet furniture in halls 3, 3A and 4; upholstered furniture in 5, 5A and 6; upholstered chairs and other furniture in hall 8; upholstery fabrics in 8A; and companies from China in hall 7. The event programme covers lectures, panel discussions and training on legal regulations, sales development, marketing, e-commerce and export strategies."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair runs from 23 to 26 February 2027 at the MTP fairgrounds in Poznań (10 Głogowska Street), which has 11 exhibition halls. Opening hours are 10:00–18:00 on 23–25 February and 10:00–16:00 on 26 February."
+        },
+        {
+          "h": "Tickets and visitors",
+          "p": "According to the organiser, the trade ticket is free with registration until 1 February 2027 and costs 175 PLN from 2 February 2027. The general public ticket costs 275 PLN."
+        },
+        {
+          "h": "Exhibiting at Meble Polska",
+          "p": "The participation offer, an online exhibitor's zone and a conditions document are published on the organiser's site, along with separate technical and fire safety regulations for stand construction. At a furniture show, a stand works through sample room layouts that show scale and a meeting area where visitors can sit, touch and look at fabrics; because visitor flow differs by hall group, stand location matters."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die MEBLE POLSKA gilt als größte internationale Präsentation des Angebots der polnischen Möbelindustrie und findet in Posen statt. Veranstalter ist die Grupa MTP (Posener Messe). Die Messe ist für Fachbesucher und Publikum offen: Das Fachbesucherticket erfordert eine Registrierung, das Ticket für die Öffentlichkeit nicht und gilt einen Tag.",
+      "sections": [
+        {
+          "h": "Was wird auf der Meble Polska gezeigt?",
+          "p": "Die Produkte sind nach Hallen gegliedert: Korpusmöbel in den Hallen 3, 3A und 4, Polstermöbel in 5, 5A und 6, Polsterstühle und weitere Möbel in Halle 8, Polsterstoffe in 8A und Unternehmen aus China in Halle 7. Das Rahmenprogramm umfasst Vorträge, Podiumsdiskussionen und Schulungen zu Vorschriften, Vertriebsentwicklung, Marketing, E-Commerce und Exportstrategien."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet vom 23. bis 26. Februar 2027 auf dem MTP-Gelände in Posen (Głogowska-Straße 10) statt, das 11 Messehallen hat. Geöffnet ist am 23.–25. Februar von 10:00 bis 18:00 Uhr und am 26. Februar von 10:00 bis 16:00 Uhr."
+        },
+        {
+          "h": "Tickets und Besucher",
+          "p": "Laut Veranstalter ist das Fachbesucherticket bei Registrierung bis zum 1. Februar 2027 kostenlos und kostet ab dem 2. Februar 2027 175 PLN. Das Ticket für die Öffentlichkeit kostet 275 PLN."
+        },
+        {
+          "h": "Ausstellen auf der Meble Polska",
+          "p": "Das Teilnahmeangebot, eine Online-Ausstellerzone und die Teilnahmebedingungen stehen auf der Seite des Veranstalters, dazu getrennte technische und brandschutztechnische Vorschriften für den Standbau. Auf einer Möbelmesse arbeitet ein Stand mit Beispielräumen, die den Maßstab zeigen, und einem Gesprächsbereich, in dem Besucher sitzen, anfassen und Stoffe ansehen können; da der Besucherfluss je nach Hallengruppe unterschiedlich ist, spielt die Standlage eine Rolle."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Warsaw HVAC Expo",
+    "slugs": [
+      "warsaw-hvac-expo"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://warsawhvacexpo.com/en/"
+    ],
+    "tr": {
+      "intro": "Warsaw HVAC Expo, Polonya'da ısıtma, havalandırma ve iklimlendirme sektörünün en önemli etkinliği olarak tanıtılan uluslararası fuardır. Organizatör Ptak Warsaw Expo; fuar, eşlik eden kongrelerle birlikte düzenleniyor. Ziyaretçi profili HVAC kurulumcuları ve mühendisleri, tasarımcılar ve mimarlar, tesis yöneticileri, toptancılar ve teknik fakülte öğrencilerinden oluşuyor.",
+      "sections": [
+        {
+          "h": "Warsaw HVAC Expo'da hangi ürünler sergileniyor?",
+          "p": "Fuar 12 sergi sektörüne ayrılıyor: havalandırma ve hava dağıtım sistemleri, klima ve soğutma, ısı pompaları ve yenilenebilir enerji teknolojileri, ısıtma ve kazanlar, bina otomasyonu ve HVAC kontrolleri, hava filtrasyonu ve iç hava kalitesi, HVAC bileşenleri ve tesisat sistemleri, enerji verimliliği ve izleme, HVAC tasarım yazılımı ve danışmanlığı, dağıtım ve teknik hizmetler, sektör dernekleri ve araştırma, endüstriyel HVAC."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 23–25 Şubat 2027 tarihlerinde, Varşova yakınlarındaki Nadarzyn'de Ptak Warsaw Expo'nun E ve F salonlarında (Al. Katowicka 62) yapılacak; saatler 10.00–17.00, otopark ücretsiz."
+        },
+        {
+          "h": "Eş zamanlı etkinlikler",
+          "p": "Fuarla birlikte, Polonya Isı Pompası Teknolojisi Geliştirme Organizasyonu ile yürütülen uluslararası HVAC konferansı (23–25 Şubat), iç mekân ve konut bina otomasyonu fuarı Smart Home Expo ve endüstriyel yalıtım teknolojileri fuarı Isoltex Expo düzenleniyor; dört kategorili madalya töreni de var."
+        },
+        {
+          "h": "Warsaw HVAC Expo'da stand açmak",
+          "p": "Başvuru organizatörün \"Become an Exhibitor\" sayfasından yapılıyor; 2027 fiyat teklifi PDF olarak yayımlanıyor. Katılımcı profili üreticiler, distribütörler, kurulumcular ve araştırma enstitülerinden oluşuyor. Teknik ürün fuarında stand, cihazın çalışır hâlini, kesit ve etiket bilgilerini ve teknik görüşme için ayrı bir masayı öne çıkarmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Warsaw HVAC Expo is an international trade fair presented as the most important event of the HVAC industry in Poland. The organiser is Ptak Warsaw Expo, and the fair runs with accompanying congresses. Visitors include HVAC installers and engineers, designers and architects, property managers, wholesalers and students of technical faculties.",
+      "sections": [
+        {
+          "h": "What is on show at Warsaw HVAC Expo?",
+          "p": "The fair is split into 12 sectors: ventilation and air distribution; air conditioning and refrigeration; heat pumps and renewable energy technologies; heating and boilers; building automation and HVAC controls; air filtration and indoor air quality; HVAC components, valves and installation systems; energy efficiency and monitoring; HVAC design, software and consulting; distribution, wholesale and technical services; industry associations, education and research; and industrial HVAC and large-scale installations."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair takes place from 23 to 25 February 2027 in Halls E and F of Ptak Warsaw Expo in Nadarzyn near Warsaw (Al. Katowicka 62). It is open 10:00–17:00 and parking is free."
+        },
+        {
+          "h": "Concurrent events",
+          "p": "Alongside the fair run an international HVAC conference with the Polish Organization for Heat Pump Technology Development (23–25 February), the Smart Home Expo for interior and residential building automation, the Isoltex Expo for industrial insulation technology, and a medal ceremony with four award categories."
+        },
+        {
+          "h": "Exhibiting at Warsaw HVAC Expo",
+          "p": "Exhibitors apply through the organiser's Become an Exhibitor page, and the 2027 trade fair offer is published as a PDF. Exhibitors are manufacturers, distributors, installers and research institutes. At a technical products show, a stand should put working equipment, cut-away sections and spec labels up front and keep a separate table for technical conversations."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Warsaw HVAC Expo ist eine internationale Fachmesse, die als wichtigste Veranstaltung der HVAC-Branche in Polen auftritt. Veranstalter ist Ptak Warsaw Expo; begleitet wird die Messe von Kongressen. Zu den Besuchern zählen HVAC-Installateure und -Ingenieure, Planer und Architekten, Gebäudeverwalter, Großhändler und Studierende technischer Fakultäten.",
+      "sections": [
+        {
+          "h": "Was wird auf der Warsaw HVAC Expo gezeigt?",
+          "p": "Die Messe gliedert sich in 12 Bereiche: Lüftung und Luftverteilung, Klima- und Kältetechnik, Wärmepumpen und erneuerbare Energien, Heizung und Kessel, Gebäudeautomation und HVAC-Regelung, Luftfiltration und Raumluftqualität, HVAC-Komponenten, Armaturen und Installationssysteme, Energieeffizienz und Monitoring, HVAC-Planung, Software und Beratung, Vertrieb, Großhandel und technische Dienste, Verbände, Bildung und Forschung sowie industrielle HVAC- und Großanlagen."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet vom 23. bis 25. Februar 2027 in den Hallen E und F von Ptak Warsaw Expo in Nadarzyn bei Warschau (Al. Katowicka 62) statt. Geöffnet ist von 10:00 bis 17:00 Uhr, das Parken ist kostenlos."
+        },
+        {
+          "h": "Parallele Veranstaltungen",
+          "p": "Parallel finden eine internationale HVAC-Konferenz mit der Polish Organization for Heat Pump Technology Development (23.–25. Februar), die Smart Home Expo für Gebäudeautomation im Wohn- und Innenbereich, die Isoltex Expo für industrielle Dämmtechnik und eine Medaillenverleihung mit vier Preiskategorien statt."
+        },
+        {
+          "h": "Ausstellen auf der Warsaw HVAC Expo",
+          "p": "Die Anmeldung läuft über die Seite Become an Exhibitor des Veranstalters, das Messeangebot 2027 liegt als PDF vor. Ausstellerprofile sind Hersteller, Distributoren, Installateure und Forschungsinstitute. Auf einer Messe für technische Produkte stellt ein Stand Geräte im Betrieb, Schnittmodelle und Datenschilder in den Vordergrund und hält einen eigenen Tisch für Fachgespräche bereit."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Packaging Innovations & Empack",
+    "slugs": [
+      "packaging-innovations-and-empack"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.packagingbirmingham.com/"
+    ],
+    "tr": {
+      "intro": "Packaging Innovations & Empack, İngiltere'nin ambalaj ve proses etkinliği olarak tanıtılan fuardır ve Birmingham'daki NEC'de düzenlenir. Organizatör Easyfairs. Ziyaret ücretsiz kayıtla yapılıyor ve giriş yaşı 16 ve üzeri.",
+      "sections": [
+        {
+          "h": "Fuarda hangi ürünler sergileniyor?",
+          "p": "Packaging Innovations birincil ve ikincil ambalaj, ileri malzemeler, sürdürülebilir çözümler ve akıllı teknolojiyi kapsıyor. Empack ambalaj makineleri, otomasyon, robotik, dolum sistemleri, etiketleme, lojistik ve akıllı fabrika çözümlerine ayrılmış. Contract Pack & Fulfilment bölümü sözleşmeli paketleme, sipariş karşılama ve üçüncü taraf lojistiği içeriyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 24–25 Şubat 2027 tarihlerinde, Birmingham NEC'de yapılacak. 24 Şubat Çarşamba 10.00–17.00, 25 Şubat Perşembe 10.00–16.00 arasında açık."
+        },
+        {
+          "h": "Etkinlikler",
+          "p": "Program içinde Empack Tour, Expert Trail, Discovery Theatre, Northern Design Festival, Otomasyon ve Robotik Alanı, Pitch the Co-Packers, Future Trailblazer Awards, CPD onaylı oturumlar, girişimci alanı ve Women in Packaging yer alıyor."
+        },
+        {
+          "h": "Fuarda stand açmak",
+          "p": "Stand rezervasyonu organizatörün \"Why exhibit\" sayfasındaki \"Book a stand\" bağlantısıyla yapılıyor; tedarikçiler, girişimler ve tüm tedarik zincirinden çözüm sağlayıcılar katılabiliyor. Ambalaj fuarında stand, ürünün elde tutulabildiği numune alanı ve makine veya malzeme için gösterim imkânı arasında dengelenmeli; ambalajın dokusu ve baskısı ancak yakından görülür, bu yüzden aydınlatma ve numune rafı tasarımı öne çıkar."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Packaging Innovations & Empack is presented as the UK's home of packaging and processing and is held at the NEC in Birmingham. The organiser is Easyfairs. Registration is free and entry is strictly 16 and over.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "Packaging Innovations covers primary and secondary packaging, advanced materials, sustainable solutions and smart technology. Empack covers packaging machinery, automation, robotics, filling systems, labelling, logistics and smart factory solutions. Contract Pack & Fulfilment covers contract packing, fulfilment and third-party logistics."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show runs on 24 and 25 February 2027 at the NEC Birmingham: Wednesday 24 February from 10:00 to 17:00 and Thursday 25 February from 10:00 to 16:00."
+        },
+        {
+          "h": "Features and events",
+          "p": "The programme includes the Empack Tour, Expert Trail, Discovery Theatre, Northern Design Festival, an Automation & Robotics Zone, Pitch the Co-Packers, the Future Trailblazer Awards, CPD accredited sessions, a Start-up Zone and Women in Packaging."
+        },
+        {
+          "h": "Exhibiting",
+          "p": "Stands are booked through the Book a stand link on the organiser's Why exhibit page; suppliers, start-ups and solution providers from the whole supply chain can take part. At a packaging show, a stand balances a hands-on sample area with space to demonstrate machinery or materials. Packaging texture and print are only judged up close, so lighting and sample shelving carry much of the design."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Packaging Innovations & Empack versteht sich als das Zuhause für Verpackung und Verarbeitung in Großbritannien und findet im NEC Birmingham statt. Veranstalter ist Easyfairs. Die Registrierung ist kostenlos, der Zutritt ist ab 16 Jahren möglich.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Packaging Innovations umfasst Primär- und Sekundärverpackungen, fortschrittliche Materialien, nachhaltige Lösungen und Smart Technology. Empack deckt Verpackungsmaschinen, Automatisierung, Robotik, Abfüllsysteme, Etikettierung, Logistik und Smart-Factory-Lösungen ab. Contract Pack & Fulfilment umfasst Lohnverpackung, Fulfilment und Dritt-Logistik."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet am 24. und 25. Februar 2027 im NEC Birmingham statt: am Mittwoch, 24. Februar von 10:00 bis 17:00 Uhr und am Donnerstag, 25. Februar von 10:00 bis 16:00 Uhr."
+        },
+        {
+          "h": "Rahmenprogramm",
+          "p": "Zum Programm gehören die Empack Tour, der Expert Trail, das Discovery Theatre, das Northern Design Festival, eine Automation & Robotics Zone, Pitch the Co-Packers, die Future Trailblazer Awards, CPD-akkreditierte Sessions, eine Start-up Zone und Women in Packaging."
+        },
+        {
+          "h": "Ausstellen",
+          "p": "Stände werden über den Link Book a stand auf der Seite Why exhibit des Veranstalters gebucht; Lieferanten, Start-ups und Lösungsanbieter der gesamten Lieferkette können teilnehmen. Auf einer Verpackungsmesse verbindet ein Stand einen Musterbereich zum Anfassen mit Platz für Maschinen- oder Materialvorführungen. Haptik und Druck von Verpackungen beurteilt man erst aus der Nähe, daher tragen Beleuchtung und Musterregale einen großen Teil des Standdesigns."
+        }
+      ]
+    }
+  },
+  {
+    "name": "PUMPS & VALVES Dortmund",
+    "slugs": [
+      "pumps-and-valves-dortmund"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.pumpsvalves-dortmund.de/"
+    ],
+    "tr": {
+      "intro": "PUMPS & VALVES Dortmund, endüstriyel pompa, vana ve prosesler için düzenlenen bir ihtisas fuarıdır. Organizatör Easyfairs Deutschland GmbH; fuar Messe Dortmund'da yapılır ve ücretsiz bilet teklifiyle sektör ziyaretçilerine yönelir.",
+      "sections": [
+        {
+          "h": "Fuarda hangi ürünler sergileniyor?",
+          "p": "Pompalar ve pompa sistemleri, endüstriyel vanalar, sızdırmazlık teknolojisi, ölçüm ve kontrol teknolojisi ile birlikte filtreler, boru sistemleri ve sanayi ile kurumlara yönelik hizmetler fuarın kapsamında. Fuar 2027'de maintenance, LOGISTICS & AUTOMATION ve EMPACK Special ile paralel yapılıyor."
+        },
+        {
+          "h": "Tarih ve fuar alanı",
+          "p": "Fuar 24–25 Şubat 2027 tarihlerinde Messe Dortmund'da yapılacak. Organizatör 2027 baskısında 7 numaralı salonun tamamen dolduğunu ve fuarın her zamankinden büyük olduğunu belirtiyor."
+        },
+        {
+          "h": "2026 rakamları",
+          "p": "Organizatöre göre 2026 baskısında PUMPS & VALVES ve maintenance birlikte 7.066 ziyaretçi çekti, bu iki fuarda yüzde 12 artış var. Ziyaretçilerin yüzde 80'i satın alma kararlarında rol alıyor, katılımcıların yüzde 94'ü etkinliği çok iyi veya iyi değerlendirdi."
+        },
+        {
+          "h": "Fuarda stand açmak",
+          "p": "Stand talebi fuarın \"Stand anfragen\" sayfasından yapılıyor; mevcut katılımcılar için bir katılımcı portalı var. Pompa ve vana fuarında stand, ürün çalışırken gösterilebilen hat veya kesit modelleri, teknik katalog ve görüşme alanı etrafında kurulur; ağır ve uzun ürünler için zemin yükü ve ulaşım ölçüleri tasarımdan önce katılımcı kılavuzundan teyit edilmelidir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "PUMPS & VALVES Dortmund is a trade fair for industrial pumps, valves and processes. It is organised by Easyfairs Deutschland GmbH, takes place at Messe Dortmund and offers trade visitors a free ticket.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "The fair covers pumps and pump systems, industrial valves, sealing technology and measurement and control technology, along with filters, piping and services for industry and institutions. In 2027 it runs in parallel with maintenance, LOGISTICS & AUTOMATION and EMPACK Special."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair takes place on 24 and 25 February 2027 at Messe Dortmund. The organiser says Hall 7 is already fully booked for 2027 and that the fair is larger than ever."
+        },
+        {
+          "h": "2026 figures",
+          "p": "According to the organiser, the 2026 edition drew 7,066 visitors across PUMPS & VALVES and maintenance, a 12% increase over both fairs. 80% of trade visitors are involved in purchasing decisions and 94% of participants rated the event very good or good."
+        },
+        {
+          "h": "Exhibiting",
+          "p": "Stand requests go through the fair's Stand anfragen page, and existing exhibitors have an exhibitor portal. At a pumps and valves show, a stand is built around working lines or cut-away models, technical catalogues and a meeting area. For heavy and long products, floor load and access dimensions should be confirmed in the exhibitor manual before design starts."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die PUMPS & VALVES Dortmund ist eine Fachmesse für industrielle Pumpen, Armaturen und Prozesse. Veranstalter ist die Easyfairs Deutschland GmbH; die Messe findet in der Messe Dortmund statt und bietet Fachbesuchern ein kostenloses Messeticket.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Die Messe umfasst Pumpen und Pumpensysteme, industrielle Armaturen, Dichtungstechnik sowie Mess- und Regeltechnik, dazu Filter, Rohrleitungen und Dienstleistungen für Industrie und Einrichtungen. 2027 läuft sie parallel zu maintenance, LOGISTICS & AUTOMATION und EMPACK Special."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet am 24. und 25. Februar 2027 in der Messe Dortmund statt. Laut Veranstalter ist Halle 7 für 2027 bereits ausgebucht und die Messe größer als je zuvor."
+        },
+        {
+          "h": "Zahlen 2026",
+          "p": "Laut Veranstalter kamen 2026 zu PUMPS & VALVES und maintenance zusammen 7.066 Besucher, ein Plus von 12 Prozent über beide Messen. 80 Prozent der Fachbesucher sind in Einkaufsentscheidungen eingebunden, 94 Prozent der Teilnehmer bewerteten die Veranstaltung als sehr gut oder gut."
+        },
+        {
+          "h": "Ausstellen",
+          "p": "Standanfragen laufen über die Seite Stand anfragen der Messe, für bestehende Aussteller gibt es ein Ausstellerportal. Auf einer Pumpen- und Armaturenmesse entsteht der Stand um laufende Anlagen oder Schnittmodelle, technische Kataloge und einen Gesprächsbereich. Bei schweren und langen Produkten sollten Bodenlast und Zufahrtsmaße vor der Planung im Ausstellerhandbuch geprüft werden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Athens International Jewellery Show",
+    "slugs": [
+      "athens-international-jewellery-show"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://helexpo.gr/en/exhibitions-list/",
+      "https://athens-jewellery-expo.gr/en/"
+    ],
+    "tr": {
+      "intro": "Athens International Jewellery Show, mücevher, saat, değerli taşlar, makine ve ekipman için uluslararası bir fuardır; 39. baskısıyla düzenleniyor. Organizatör HELEXPO. Fuara yalnızca profesyoneller girebiliyor; giriş 10 euroluk biletle yapılıyor ve kayıt Eventora bağlantısı üzerinden alınıyor.",
+      "sections": [
+        {
+          "h": "Fuarda hangi ürünler sergileniyor?",
+          "p": "Ana konu mücevher; organizatörün 2023 özetinde gümüş işçiliği ve saatçilik de geçiyor. Yunan ve uluslararası mücevher tasarımcılarına ayrılmış ayrı bir alan, DESIGN Section, fuar içinde yer alıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 26 Şubat – 1 Mart 2027 tarihlerinde, Metropolitan Expo'nun 1 numaralı salonunda yapılacak. Cuma–Pazar 10.00–20.00, Pazartesi 10.00–19.00 açık."
+        },
+        {
+          "h": "Rakamlar",
+          "p": "Organizatörün 2024 başlığı altında verdiği rakamlar 230'dan fazla katılımcı, 5.000 profesyonel ziyaretçi ve 12.000 m² alan. 2023 özeti 370 katılımcı ve 12 ülkeden alıcıdan söz ediyor."
+        },
+        {
+          "h": "Fuarda stand açmak",
+          "p": "Katılım belgeleri, ilgi bildirim formu, çevrimiçi kayıt ve katılımcı kiti organizatörün fuar sitesinde yer alıyor; iletişim HELEXPO'nun Selanik ofisi. Mücevher standında güvenlik ve aydınlatma tasarımın ana konusudur: kilitli vitrin, taşın ışığı doğru vermesi için yönlendirilmiş spot ve alıcıyla ürünü baş başa inceleyebileceği küçük bir masa. Güvenlik ve sigorta koşulları için katılımcı kitine bakılmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "The Athens International Jewellery Show is an international exhibition for jewellery, watches, precious stones, machinery and equipment, now in its 39th edition. It is organised by HELEXPO. Entry is for professionals only, with a ticket priced at 10 euros, and visitors register through an Eventora link.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "The core subject is jewellery; the organiser's 2023 recap also names silversmithing and watchmaking. A separate area for Greek and international jewellery designers, the DESIGN Section, is part of the show."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show runs from 26 February to 1 March 2027 in Hall 1 of the Metropolitan Expo. It is open Friday to Sunday from 10:00 to 20:00 and Monday from 10:00 to 19:00."
+        },
+        {
+          "h": "Figures",
+          "p": "Under its 2024 heading the organiser gives more than 230 exhibitors, 5,000 trade visitors and 12,000 sq.m. The 2023 recap cites 370 exhibitors and buyers from 12 countries."
+        },
+        {
+          "h": "Exhibiting",
+          "p": "Participation documents, an expression of interest form, online registration and an exhibitors' kit are published on the show's website, and enquiries go to HELEXPO's office in Thessaloniki. At a jewellery stand, security and lighting drive the design: lockable cases, spotlights aimed so stones show their light, and a small table where buyer and piece can be examined alone. Security and insurance terms should be checked in the exhibitors' kit."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Athens International Jewellery Show ist eine internationale Ausstellung für Schmuck, Uhren, Edelsteine, Maschinen und Ausrüstung und findet zum 39. Mal statt. Veranstalter ist HELEXPO. Zutritt haben nur Fachleute mit einem Ticket zu 10 Euro; die Registrierung läuft über einen Eventora-Link.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Kernthema ist Schmuck; im Rückblick des Veranstalters auf 2023 werden auch Silberschmiedekunst und Uhrmacherei genannt. Ein eigener Bereich für griechische und internationale Schmuckdesigner, die DESIGN Section, gehört zur Messe."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet vom 26. Februar bis 1. März 2027 in Halle 1 der Metropolitan Expo statt. Geöffnet ist Freitag bis Sonntag von 10:00 bis 20:00 Uhr und Montag von 10:00 bis 19:00 Uhr."
+        },
+        {
+          "h": "Zahlen",
+          "p": "Unter der Überschrift 2024 nennt der Veranstalter mehr als 230 Aussteller, 5.000 Fachbesucher und 12.000 m². Der Rückblick auf 2023 nennt 370 Aussteller und Einkäufer aus 12 Ländern."
+        },
+        {
+          "h": "Ausstellen",
+          "p": "Teilnahmeunterlagen, ein Interessenformular, die Online-Anmeldung und ein Ausstellerkit stehen auf der Website der Messe; Anfragen gehen an das HELEXPO-Büro in Thessaloniki. An einem Schmuckstand bestimmen Sicherheit und Licht das Design: abschließbare Vitrinen, Spots, die Steine zum Leuchten bringen, und ein kleiner Tisch, an dem Käufer und Stück in Ruhe betrachtet werden. Sicherheits- und Versicherungsbedingungen sind im Ausstellerkit nachzulesen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "CADEAUX Leipzig",
+    "slugs": [
+      "cadeaux-leipzig"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.cadeaux-leipzig.de"
+    ],
+    "tr": {
+      "intro": "CADEAUX Leipzig, hediye ve yaşam trendleri için düzenlenen bir ihtisas fuarıdır ve kendini Orta Almanya'nın en önemli sektör buluşması olarak tanıtıyor. Organizatör Leipziger Messe GmbH; fuar sektör ziyaretçilerine yönelik.",
+      "sections": [
+        {
+          "h": "Fuarda hangi ürünler sergileniyor?",
+          "p": "Fuar hediye ve yaşam ürünlerini, ev yaşamı trendlerini ve Genuss Village alanındaki mutfak ilhamını kapsıyor. Program özel gösteriler, atölyeler, canlı yemek gösterileri ve konuşmalardan oluşuyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "İlkbahar baskısı 27 Şubat – 1 Mart 2027 tarihlerinde, Leipziger Messegelände'de (Messe-Allee 1, Leipzig) yapılacak. Bir sonraki tarih 4–6 Eylül 2027."
+        },
+        {
+          "h": "Rakamlar",
+          "p": "Organizatöre göre 2026 ilkbahar baskısında 350'den fazla katılımcı ve marka ile 8.000'den fazla sektör ziyaretçisi vardı. 5–7 Eylül 2026 sonbahar baskısında 12 ülkeden 250'den fazla katılımcı ve marka ile 5.700 ziyaretçi sayıldı."
+        },
+        {
+          "h": "CADEAUX Leipzig'de stand açmak",
+          "p": "Başvuru fuar sitesindeki \"Ausstellen\" bölümünden, kayıt bağlantısı üzerinden yapılıyor; tarihler ve fiyatlar ayrı sayfada yayımlanıyor. Hediye ve ev ürünü fuarında stand, ürünün küçük ölçekte yan yana görülebildiği raflar ve sipariş verilecek koleksiyonu net gösteren bir düzen gerektirir; alıcı kısa sürede çok stand gezdiği için ürün gruplarının tek bakışta okunması önemlidir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "CADEAUX Leipzig is a trade fair for gift and lifestyle trends and presents itself as the most important industry meeting in Central Germany. The organiser is Leipziger Messe GmbH; the fair is aimed at trade visitors.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "The fair covers gift and lifestyle products, home living trends and culinary inspiration in the Genuss Village area. The programme includes special shows, workshops, live cooking shows and talks."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The spring edition runs from 27 February to 1 March 2027 at the Leipzig exhibition grounds (Messe-Allee 1, Leipzig). The next date is 4 to 6 September 2027."
+        },
+        {
+          "h": "Figures",
+          "p": "According to the organiser, the spring 2026 edition had more than 350 exhibitors and brands and over 8,000 trade visitors. The autumn edition on 5 to 7 September 2026 counted more than 250 exhibitors and brands from 12 countries and 5,700 visitors."
+        },
+        {
+          "h": "Exhibiting at CADEAUX Leipzig",
+          "p": "Registration is through the Ausstellen section of the fair's website, and dates and prices are published separately. At a gift and home products show, a stand needs shelving where small items can be seen side by side and a layout that shows the collection buyers will order from. Buyers cover many stands in little time, so product groups need to read at a glance."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die CADEAUX Leipzig ist die Fachmesse für Geschenk- und Wohntrends und versteht sich als bedeutendster Branchentreff Mitteldeutschlands. Veranstalter ist die Leipziger Messe GmbH; die Messe richtet sich an Fachbesucher.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Die Messe zeigt Geschenk- und Lifestyle-Produkte, Wohntrends und kulinarische Inspiration im Genuss Village. Zum Programm gehören Sonderschauen, Workshops, Live-Kochshows und Vorträge."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Frühjahrsausgabe findet vom 27. Februar bis 1. März 2027 auf dem Leipziger Messegelände (Messe-Allee 1, Leipzig) statt. Der nächste Termin ist der 4. bis 6. September 2027."
+        },
+        {
+          "h": "Zahlen",
+          "p": "Laut Veranstalter kamen im Frühjahr 2026 mehr als 350 Aussteller und Marken sowie über 8.000 Fachbesucher. Die Herbstausgabe vom 5. bis 7. September 2026 zählte mehr als 250 Aussteller und Marken aus 12 Ländern und 5.700 Besucher."
+        },
+        {
+          "h": "Ausstellen auf der CADEAUX Leipzig",
+          "p": "Die Anmeldung läuft über den Bereich Ausstellen der Messe-Website, Termine und Preise sind separat abrufbar. Auf einer Messe für Geschenk- und Wohnartikel braucht ein Stand Regale, in denen kleine Artikel nebeneinander sichtbar sind, und eine Aufteilung, die die bestellbare Kollektion klar zeigt. Einkäufer besuchen in kurzer Zeit viele Stände, daher müssen Produktgruppen auf einen Blick lesbar sein."
+        }
+      ]
+    }
+  },
+  {
+    "name": "DISTRIBUTECH",
+    "slugs": [
+      "distributech"
+    ],
+    "updated": "2026-11-30",
+    "sources": [
+      "https://www.distributech.com/"
+    ],
+    "tr": {
+      "intro": "DISTRIBUTECH, DTECH adıyla da anılan, elektriğin santralden sayaca ve evin içine taşınmasında kullanılan iletim ve dağıtım teknolojilerine odaklanan yıllık bir fuardır. Organizatör Clarion Events; fuar Atlanta'da düzenlenir.",
+      "sections": [
+        {
+          "h": "Fuarın konusu",
+          "p": "Fuar 2027 için şu başlıkları öne çıkarıyor: yük artışı, yapay zekâ ve makine zekâsı, güvenilirlik ve dayanıklılık, uygun maliyet. İki yeni zirve, Veri Merkezi Liderlik Zirvesi ve Yangın ve Dayanıklılık Strateji Zirvesi, 4 Mart Perşembe günü 09.15–17.00 arasında yapılıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "DTECH 2027, 1–4 Mart 2027 tarihlerinde Atlanta'daki Georgia World Congress Center'da yapılacak. Ayrı bir etkinlik olarak DTECH Northeast de listeleniyor."
+        },
+        {
+          "h": "Rakamlar",
+          "p": "Organizatörün 2027 sayfasında 18.000'den fazla profesyonel, 3.800'den fazla enerji şirketi katılımcısı, 700'den fazla katılımcı firma ve 800'den fazla konuşmacı yer alıyor; rakamların ait olduğu yıl sayfada belirtilmiyor."
+        },
+        {
+          "h": "DTECH'te stand açmak",
+          "p": "Stand rezervasyonu organizatörün \"Book your Booth\" ve \"Become an Exhibitor\" bağlantıları üzerinden yapılıyor. Enerji altyapısı fuarında alıcı çoğunlukla teknik karar vericidir; stand, ürün ailesini ve çözümü şematik olarak anlatan büyük bir grafik yüzey, canlı demo ekranı ve mühendislerle uzun süren görüşmelere uygun kapalı bir alan etrafında kurulur."
+        }
+      ]
+    },
+    "en": {
+      "intro": "DISTRIBUTECH, also called DTECH, is an annual event focused on the transmission and distribution technologies that move electricity from power plants to the meter and inside the home. The organiser is Clarion Events, and the event takes place in Atlanta.",
+      "sections": [
+        {
+          "h": "Focus of the event",
+          "p": "For 2027 the event highlights load growth, AI and machine intelligence, reliability and resilience, and affordability. Two new summits, the Data Center Leadership Summit and the Wildfire & Resiliency Strategy Summit, run on Thursday 4 March from 9:15 AM to 5 PM."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "DTECH 2027 takes place from 1 to 4 March 2027 at the Georgia World Congress Center in Atlanta. DTECH Northeast is listed as a separate event."
+        },
+        {
+          "h": "Figures",
+          "p": "The organiser's 2027 page lists more than 18,000 professionals, over 3,800 utility attendees, more than 700 exhibitors and over 800 speakers; the page does not say which year these figures belong to."
+        },
+        {
+          "h": "Exhibiting at DTECH",
+          "p": "Booths are booked through the Book your Booth and Become an Exhibitor links on the organiser's site. At an energy infrastructure show the buyer is often a technical decision maker, so a stand is built around a large graphic surface that explains the product family and solution schematically, a live demo screen and an enclosed area suited to long conversations with engineers."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die DISTRIBUTECH, auch DTECH genannt, ist eine jährliche Veranstaltung zu Übertragungs- und Verteiltechnologien, die Strom vom Kraftwerk bis zum Zähler und im Haus transportieren. Veranstalter ist Clarion Events; die Veranstaltung findet in Atlanta statt.",
+      "sections": [
+        {
+          "h": "Schwerpunkte",
+          "p": "Für 2027 stehen Lastwachstum, KI und maschinelle Intelligenz, Zuverlässigkeit und Resilienz sowie Bezahlbarkeit im Mittelpunkt. Zwei neue Gipfel, der Data Center Leadership Summit und der Wildfire & Resiliency Strategy Summit, finden am Donnerstag, 4. März, von 9:15 bis 17:00 Uhr statt."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die DTECH 2027 findet vom 1. bis 4. März 2027 im Georgia World Congress Center in Atlanta statt. Die DTECH Northeast wird als eigene Veranstaltung geführt."
+        },
+        {
+          "h": "Zahlen",
+          "p": "Auf der Seite zur Ausgabe 2027 nennt der Veranstalter mehr als 18.000 Fachleute, über 3.800 Teilnehmer aus Versorgungsunternehmen, mehr als 700 Aussteller und über 800 Redner; auf welches Jahr sich die Zahlen beziehen, steht nicht dabei."
+        },
+        {
+          "h": "Ausstellen auf der DTECH",
+          "p": "Stände werden über die Links Book your Booth und Become an Exhibitor auf der Seite des Veranstalters gebucht. Auf einer Messe für Energieinfrastruktur ist der Käufer häufig ein technischer Entscheider; der Stand entsteht daher um eine große Grafikfläche, die Produktfamilie und Lösung schematisch erklärt, einen Live-Demo-Bildschirm und einen geschlossenen Bereich für lange Gespräche mit Ingenieuren."
+        }
+      ]
+    }
   }
 ]

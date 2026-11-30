@@ -303,5 +303,15 @@
     "slug": "didacta",
     "reason": "Verilen adres Deutsche Messe basın bülteni, fuarın kendi sitesi değil; katılımcı bilgisi yok.",
     "date": "2026-11-30"
+  },
+  {
+    "slug": "the-green-expo",
+    "reason": "thegreenexpo.com.mx kalıcı olarak expomanufactura.com.mx/eece adresine (EECE Expo, Monterrey) yönleniyor; aynı fuar değil.",
+    "date": "2026-11-30"
+  },
+  {
+    "slug": "pumps-and-valves-bilbao-industry",
+    "reason": "Verilen adres pumpsvalves.nl Rotterdam 2027 sayfası; Bilbao için yalnız tarih geçiyor, salon ve katılımcı bilgisi yok.",
+    "date": "2026-11-30"
   }
 ]
