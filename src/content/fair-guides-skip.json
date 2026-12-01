@@ -343,5 +343,15 @@
     "slug": "expoagro",
     "reason": "Resmî sitede organizatör, ürün grupları ve katılımcı süreci yazmıyor; yalnız tarih ve iş görüşmeleri bilgisi var, bilgi yetersiz",
     "date": "2026-12-01"
+  },
+  {
+    "slug": "futurmoda-mart",
+    "reason": "futurmoda.es HTTP 503 verdi (iki deneme), bilgi okunamadı",
+    "date": "2026-12-01"
+  },
+  {
+    "slug": "key-the-energy-transition-expo",
+    "reason": "key-expo.com HTTP 403 verdi (iki sayfa), bilgi okunamadı",
+    "date": "2026-12-01"
   }
 ]

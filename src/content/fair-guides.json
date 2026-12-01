@@ -12268,5 +12268,590 @@
         }
       ]
     }
+  },
+  {
+    "name": "Hardlines Supplier Event",
+    "slugs": [
+      "hardlines-supplier-event-national-hardware-show"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.hardlinessupplierevent.com/en-us/important-update.html"
+    ],
+    "tr": {
+      "intro": "Hardlines Supplier Event (HSE), hardlines sektörü için yüz yüze tedarikçi keşfi ve tedarik etkinliğidir. 9–10 Mart 2027'de Las Vegas Convention Center'da yapılacak; sitede RX tarafından kurulduğu belirtiliyor. Perakendeciler, markalar, distribütörler, toptancılar ve özel marka yöneticileri tedarikçilerle burada bir araya geliyor.",
+      "sections": [
+        {
+          "h": "Hangi ürün grupları yer alıyor?",
+          "p": "Etkinlik hardware, el aletleri, yapı malzemeleri, bahçe, dış mekân yaşamı, tesisat, elektrik, ev eşyaları, spor malzemeleri ve otomotiv gibi hardlines kategorilerini kapsıyor. Organizatör 35'ten fazla ürün kategorisinden söz ediyor."
+        },
+        {
+          "h": "Tarih, saat ve mekân",
+          "p": "Etkinlik 9–10 Mart 2027, Salı ve Çarşamba günleri her gün 10:00–17:00 arasında, 300 Convention Center Dr adresindeki Las Vegas Convention Center'da düzenlenecek."
+        },
+        {
+          "h": "Alıcılar ve ölçek",
+          "p": "Organizatöre göre fuarda 400'den fazla katılımcı, 1.300'den fazla ürün ve 40'tan fazla ülke yer alıyor. Alıcılar kayıt olup ihtiyaçlarını paylaşıyor ve kişiselleştirilmiş tedarikçi önerileri alıyor; konferans oturumları rozete dahil. Market-ready ürünü olan mucitler için Inventor Summit, üst düzey alıcılar için davetli HSE Executive Circle programı var."
+        },
+        {
+          "h": "Hardlines Supplier Event'te stand açmak",
+          "p": "Tedarikçiler sitedeki Apply to Exhibit formuyla başvuruyor, ayrıntılı bir şirket profili hazırlıyor ve profilini katılan alıcı kuruluşlardan en fazla 10'una gönderebiliyor. Etkinlik tedarikçi keşfi üzerine kurulu olduğu için stand, ürün gruplarını ilk bakışta okutmalı ve alıcıyla oturup konuşulabilecek bir görüşme alanı içermeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Hardlines Supplier Event (HSE) is an in-person supplier discovery and sourcing event for the hardlines industry. It runs on 9–10 March 2027 at the Las Vegas Convention Center and is built by RX, according to its website. Retailers, brands, distributors, wholesalers and private-label leaders meet suppliers there.",
+      "sections": [
+        {
+          "h": "Which product groups are covered?",
+          "p": "The event spans hardlines categories such as hardware, tools, building materials, garden, outdoor living, plumbing, electrical, housewares, sporting goods and automotive. The organiser cites more than 35 product categories."
+        },
+        {
+          "h": "Dates, hours and venue",
+          "p": "The event takes place on 9–10 March 2027, Tuesday and Wednesday, 10:00–17:00 each day, at the Las Vegas Convention Center, 300 Convention Center Dr."
+        },
+        {
+          "h": "Buyers and scale",
+          "p": "According to the organiser the event has more than 400 exhibitors, over 1,300 products and more than 40 countries. Buyers register, share their needs and receive tailored supplier recommendations; conference sessions are included with the badge. An Inventor Summit serves inventors with market-ready products, and the invitation-only HSE Executive Circle is aimed at senior buyers."
+        },
+        {
+          "h": "Exhibiting at Hardlines Supplier Event",
+          "p": "Suppliers apply through the Apply to Exhibit form, build a detailed company profile and can send it to up to 10 participating buyer organisations. Because the event is built around supplier discovery, the stand should make product groups readable at a glance and include a space where a buyer can sit down and talk."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Das Hardlines Supplier Event (HSE) ist ein Präsenzformat zur Lieferantensuche und Beschaffung für die Hardlines-Branche. Es findet am 9. und 10. März 2027 im Las Vegas Convention Center statt und wird laut Website von RX veranstaltet. Händler, Marken, Distributoren, Großhändler und Verantwortliche für Eigenmarken treffen dort auf Lieferanten.",
+      "sections": [
+        {
+          "h": "Welche Produktgruppen gibt es?",
+          "p": "Die Veranstaltung umfasst Hardlines-Kategorien wie Hardware, Werkzeuge, Baumaterial, Garten, Outdoor Living, Sanitär, Elektro, Haushaltswaren, Sportartikel und Automotive. Der Veranstalter nennt mehr als 35 Produktkategorien."
+        },
+        {
+          "h": "Termin, Zeiten und Ort",
+          "p": "Die Veranstaltung findet am 9. und 10. März 2027 (Dienstag und Mittwoch) jeweils von 10:00 bis 17:00 Uhr im Las Vegas Convention Center, 300 Convention Center Dr, statt."
+        },
+        {
+          "h": "Einkäufer und Größe",
+          "p": "Laut Veranstalter sind mehr als 400 Aussteller, über 1.300 Produkte und mehr als 40 Länder vertreten. Einkäufer registrieren sich, nennen ihren Bedarf und erhalten passende Lieferantenempfehlungen; Konferenzsessions sind im Ausweis enthalten. Der Inventor Summit richtet sich an Erfinder mit marktreifen Produkten, der HSE Executive Circle ist ein Programm für führende Einkäufer auf Einladung."
+        },
+        {
+          "h": "Als Aussteller beim Hardlines Supplier Event",
+          "p": "Lieferanten bewerben sich über das Formular Apply to Exhibit, erstellen ein ausführliches Firmenprofil und können es an bis zu 10 teilnehmende Einkaufsorganisationen senden. Da die Veranstaltung auf Lieferantensuche ausgerichtet ist, sollte der Stand Produktgruppen auf einen Blick lesbar machen und Platz für ein Gespräch am Tisch bieten."
+        }
+      ]
+    }
+  },
+  {
+    "name": "ICE Europe",
+    "slugs": [
+      "ice-europe"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.ice-x.com/"
+    ],
+    "tr": {
+      "intro": "ICE Europe, bobin halindeki esnek malzemelerin (kâğıt, film, folyo, dokusuz yüzey) dönüştürülmesi alanında dünyanın önde gelen fuarı olarak tanıtılıyor. 15. baskı 9–11 Mart 2027'de Münih Fuar Merkezi'nde yapılacak; sitenin telif bilgisinde Reed Exhibitions (RX) görünüyor.",
+      "sections": [
+        {
+          "h": "Neler sergileniyor?",
+          "p": "Fuar dönüştürme sektörünün makine ve sistemlerini, malzemelerini ve aksesuarlarını bir araya getiriyor. Tedarikçiler, özel ürün ve süreç çözümü arayan sektör profesyonelleriyle buluşuyor."
+        },
+        {
+          "h": "Tarihler ve saatler",
+          "p": "15. Uluslararası Dönüştürme Fuarı 9–11 Mart 2027'de Münih Fuar Merkezi'nde. Kapılar 9 ve 10 Mart'ta 09:00–17:00, 11 Mart'ta 09:00–16:00 (CEST) arasında açık. Bir önceki baskı 11–13 Mart 2025'te yapıldı."
+        },
+        {
+          "h": "Ziyaretçi kaydı",
+          "p": "Sitede ziyaretçi kaydı ayrı bir bölüm olarak yer alıyor. Katılım için güncel koşulları ve bilet bilgisini resmî siteden teyit etmek gerekiyor."
+        },
+        {
+          "h": "ICE Europe'ta stand açmak",
+          "p": "Katılımcı olmak isteyen firmalar sitedeki Katılımcı talebi formunu dolduruyor; katılıma hazırlık ve katılımcı girişi için ayrı sayfalar bulunuyor. Makine ve sistem sergileyen standlar için zemin yükü, elektrik ve hava bağlantısı gibi teknik ihtiyaçlar kurulumdan önce organizatörle netleştirilmeli; makine çalışırken konuşulabilecek ayrı bir görüşme alanı da planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "ICE Europe is presented as the world's leading trade fair for the converting of flexible web-based materials such as paper, film, foil and nonwovens. The 15th edition takes place on 9–11 March 2027 at Messe München; the site's copyright line names Reed Exhibitions (RX).",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "The fair brings together machinery and systems, materials and accessories for the converting industry. Suppliers meet professionals looking for special product and process solutions."
+        },
+        {
+          "h": "Dates and hours",
+          "p": "The 15th International Converting Exhibition runs 9–11 March 2027 at Messe München. Doors are open 09:00–17:00 on 9 and 10 March and 09:00–16:00 on 11 March (CEST). The previous edition took place on 11–13 March 2025."
+        },
+        {
+          "h": "Visitor registration",
+          "p": "Visitor registration has its own section on the website. Check the official site for current admission terms and ticket details."
+        },
+        {
+          "h": "Exhibiting at ICE Europe",
+          "p": "Companies that want to exhibit fill in the exhibitor enquiry form on the site; separate pages cover exhibitor preparation and the exhibitor login. For stands that show machinery, technical needs such as floor load, power and compressed air should be agreed with the organiser before build-up, and a separate meeting area should be planned so conversations are possible while machines run."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die ICE Europe wird als weltweit führende Fachmesse für die Weiterverarbeitung flexibler bahnförmiger Materialien wie Papier, Folie, Metallfolie und Vliesstoffe vorgestellt. Die 15. Ausgabe findet vom 9. bis 11. März 2027 auf dem Messegelände München statt; im Copyright der Website steht Reed Exhibitions (RX).",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Die Messe vereint Maschinen und Systeme, Materialien und Zubehör für die Converting-Branche. Lieferanten treffen auf Fachleute, die spezielle Produkt- und Prozesslösungen suchen."
+        },
+        {
+          "h": "Termin und Öffnungszeiten",
+          "p": "Die 15. Internationale Converting-Messe läuft vom 9. bis 11. März 2027 auf dem Messegelände München. Geöffnet ist am 9. und 10. März von 09:00 bis 17:00 Uhr, am 11. März von 09:00 bis 16:00 Uhr (MESZ). Die vorige Ausgabe fand vom 11. bis 13. März 2025 statt."
+        },
+        {
+          "h": "Besucherregistrierung",
+          "p": "Die Besucherregistrierung hat auf der Website einen eigenen Bereich. Aktuelle Zutrittsbedingungen und Ticketdetails bitte auf der offiziellen Seite prüfen."
+        },
+        {
+          "h": "Als Aussteller auf der ICE Europe",
+          "p": "Interessierte Unternehmen füllen das Ausstelleranfrage-Formular auf der Website aus; weitere Seiten gibt es zur Ausstellervorbereitung und zum Ausstellerlogin. Bei Ständen mit Maschinen sollten technische Anforderungen wie Bodenlast, Strom und Druckluft vor dem Aufbau mit dem Veranstalter geklärt werden; zusätzlich braucht der Stand einen Besprechungsbereich, in dem man auch bei laufenden Maschinen sprechen kann."
+        }
+      ]
+    }
+  },
+  {
+    "name": "StocExpo",
+    "slugs": [
+      "stocexpo"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.stocexpo.com/en/",
+      "https://www.stocexpo.com/en/exhibit/"
+    ],
+    "tr": {
+      "intro": "StocExpo, tank depolama ve dökme sıvı sektörü için uluslararası bir fuar ve konferans; sitede Avrupa'nın önde gelen tank depolama fuarı olarak tanımlanıyor ve 22. yılında. Organizatörü Easyfairs. 2027 baskısı 9–10 Mart'ta Rotterdam Ahoy'da yapılacak.",
+      "sections": [
+        {
+          "h": "Kimler katılıyor, neler sergileniyor?",
+          "p": "Ziyaretçi tarafında tank terminali sahipleri ve operatörleri, petrol, gaz ve kimya şirketleri, enerji üreticileri, liman ve lojistik operatörleri ile mühendislik, bakım, denetim, HSE ve satın alma ekipleri yer alıyor. Ürün grupları tank tasarımı ve inşaatı, muayene ve bakım, varlık bütünlüğü, emniyet sistemleri, emisyon yönetimi, otomasyon, dijitalleşme, yükleme-boşaltma ekipmanları ve yeni nesil yakıt altyapısı. Ziyaretçi girişi ücretsiz, kayıt gerekiyor."
+        },
+        {
+          "h": "Tarih ve mekân",
+          "p": "9 Mart 2027'de 09:30–18:30, 10 Mart 2027'de 09:30–16:00; Rotterdam Ahoy, Ahoyweg 10, Rotterdam. Programda FETSA Tank Storage Conference, Energy Transition Stage, Future Fuels konferansı, Sprint Robotics drone ve robotik alanı, EEMUA atölyeleri ve Global Tank Storage Awards yer alıyor."
+        },
+        {
+          "h": "Rakamlar",
+          "p": "Organizatöre göre katılımcıların yaklaşık yüzde 60'ı satın alma yetkisi olan görevlerde. 2026 baskısında 200'den fazla çözüm sağlayıcı sergilemiş; sayfada başka bir bölümde 180'den fazla sağlayıcı yazıyor, bu yüzden güncel sayıyı resmî siteden teyit edin."
+        },
+        {
+          "h": "StocExpo'da stand açmak",
+          "p": "Süreç Book your stand veya katılımcı sorgu formuyla başlıyor; ekip hedeflere ve bütçeye göre paket kuruyor. Seçenekler arasında stand paketleri, girişimler için Spotlight Pods, ABD firmaları için American Pavilion, Sprint Robotics Demo Zone ve sponsorluk var. Kurulum kuralları katılımcı el kitabında yer alıyor. Teknik ürün anlatılan bir fuarda stand, ürünü ve bir canlı gösterimi tek bakışta okutmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "StocExpo is the international exhibition and conference for the tank storage and bulk liquid sector. Its website calls it Europe's leading tank storage exhibition, now in its 22nd year, and Easyfairs organises it. The 2027 edition takes place on 9–10 March at Rotterdam Ahoy.",
+      "sections": [
+        {
+          "h": "Who attends and what is shown?",
+          "p": "Visitors include tank terminal owners and operators, oil, gas and chemical companies, energy producers, port and logistics operators, and engineering, maintenance, inspection, HSE and procurement teams. Product groups cover tank design and construction, inspection and maintenance, asset integrity, safety systems, emissions management, automation, digitalisation, loading and unloading equipment and future fuels infrastructure. Visitor entry is free with registration."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "9 March 2027, 09:30–18:30, and 10 March 2027, 09:30–16:00, at Rotterdam Ahoy, Ahoyweg 10, Rotterdam. The programme includes the FETSA Tank Storage Conference, the Energy Transition Stage, a Future Fuels conference, the Sprint Robotics drone and robotics zone, EEMUA workshops and the Global Tank Storage Awards."
+        },
+        {
+          "h": "Figures",
+          "p": "According to the organiser, around 60% of attendees hold purchasing authority. In 2026 more than 200 solution providers exhibited; another section of the site says more than 180, so confirm the current figure on the official site."
+        },
+        {
+          "h": "Exhibiting at StocExpo",
+          "p": "The process starts with Book your stand or the exhibitor enquiry form, and the team builds a package around goals and budget. Options include stand packages, Spotlight Pods for start-ups, the American Pavilion for US companies, the Sprint Robotics Demo Zone and sponsorship. Set-up rules are in the exhibitor manual. At a technical show the stand should make the product and one live demonstration readable at a glance."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die StocExpo ist die internationale Messe mit Konferenz für Tanklagerung und flüssige Massengüter. Die Website nennt sie Europas führende Tanklager-Messe, nun im 22. Jahr; Veranstalter ist Easyfairs. Die Ausgabe 2027 findet am 9. und 10. März im Rotterdam Ahoy statt.",
+      "sections": [
+        {
+          "h": "Wer kommt, was wird gezeigt?",
+          "p": "Zu den Besuchern zählen Eigentümer und Betreiber von Tanklagern, Öl-, Gas- und Chemieunternehmen, Energieerzeuger, Hafen- und Logistikbetreiber sowie Teams aus Engineering, Wartung, Inspektion, HSE und Einkauf. Die Produktgruppen reichen von Tankplanung und -bau über Inspektion und Wartung, Anlagenintegrität, Sicherheitssysteme, Emissionsmanagement, Automatisierung und Digitalisierung bis zu Be- und Entladetechnik und Infrastruktur für künftige Kraftstoffe. Der Besuch ist mit Registrierung kostenlos."
+        },
+        {
+          "h": "Termin und Ort",
+          "p": "9. März 2027 von 09:30 bis 18:30 Uhr und 10. März 2027 von 09:30 bis 16:00 Uhr im Rotterdam Ahoy, Ahoyweg 10, Rotterdam. Das Programm umfasst die FETSA Tank Storage Conference, die Energy Transition Stage, eine Future-Fuels-Konferenz, die Drohnen- und Robotikzone von Sprint Robotics, EEMUA-Workshops und die Global Tank Storage Awards."
+        },
+        {
+          "h": "Zahlen",
+          "p": "Laut Veranstalter hat rund 60 % der Teilnehmer Einkaufsbefugnis. 2026 stellten mehr als 200 Lösungsanbieter aus; an anderer Stelle der Website steht mehr als 180, daher die aktuelle Zahl auf der offiziellen Seite prüfen."
+        },
+        {
+          "h": "Als Aussteller auf der StocExpo",
+          "p": "Der Weg beginnt mit Book your stand oder dem Ausstelleranfrage-Formular; das Team stellt ein Paket nach Zielen und Budget zusammen. Zur Wahl stehen Standpakete, Spotlight Pods für Start-ups, der American Pavilion für US-Firmen, die Sprint Robotics Demo Zone und Sponsoring. Die Aufbauregeln stehen im Ausstellerhandbuch. Auf einer technischen Messe sollte der Stand das Produkt und eine Live-Demonstration auf einen Blick lesbar machen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "The Inspired Home Show",
+    "slugs": [
+      "the-inspired-home-show"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.theinspiredhomeshow.com/"
+    ],
+    "tr": {
+      "intro": "The Inspired Home Show, sitede dünyanın önde gelen ev ve mutfak eşyası fuarı olarak tanıtılıyor. Organizatörü International Housewares Association (IHA). 2027 baskısı 9–11 Mart'ta Chicago McCormick Place'te yapılacak ve Chicago'daki son fuar olacak.",
+      "sections": [
+        {
+          "h": "Fuarın yapısı ve ürün grupları",
+          "p": "Fuar dört ayrı Expo olarak düzenleniyor: Clean + Contain, Dine + Decor, International Sourcing ve Wired + Well. Ayrıca Pet Products Pavilion, Candle Pavilion, Industry Service Provider Pavilion, New Product Showcase ve Hall of Global Innovation gibi özel bölümler bulunuyor."
+        },
+        {
+          "h": "Tarih, saat ve mekân",
+          "p": "9 ve 10 Mart 2027'de 08:30–17:30, 11 Mart 2027'de 08:30–15:00 (CT); McCormick Place, Chicago. Organizatör, Ocak 2028'den itibaren fuarın Atlanta AmericasMart'ta Winter Atlanta Market ile birlikte düzenleneceğini duyuruyor."
+        },
+        {
+          "h": "Ziyaretçiler ve program",
+          "p": "Ziyaretçi tarafında öne çıkan kitle dünyanın dört yanından perakende alıcıları. Program Inspiration Theater, açılış konuşmaları ve IHA State of the Industry oturumunu, ayrıca Charity Reception, Chicago Retail Tour ve gia Awards Dinner gibi etkinlikleri içeriyor."
+        },
+        {
+          "h": "The Inspired Home Show'da stand açmak",
+          "p": "Alan başvurusu sitedeki Reserve Booth ve Apply Now düğmeleriyle yapılıyor. Site katılımcılar için Exhibitor Prospectus, kat planları, SSS, Services Kit ve Marketing Kit sunuyor. Ev eşyası standında ürün aile aile gruplanmalı ve alıcının ürüne dokunabileceği, yan yana kıyaslayabileceği bir düzen kurulmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "The Inspired Home Show presents itself as the world's leading home and housewares show. The International Housewares Association (IHA) organises it. The 2027 edition runs on 9–11 March at McCormick Place in Chicago and will be the last show held in Chicago.",
+      "sections": [
+        {
+          "h": "Show structure and product groups",
+          "p": "The show is organised as four Expos: Clean + Contain, Dine + Decor, International Sourcing and Wired + Well. Special sections include the Pet Products Pavilion, Candle Pavilion, Industry Service Provider Pavilion, New Product Showcase and Hall of Global Innovation."
+        },
+        {
+          "h": "Dates, hours and venue",
+          "p": "9 and 10 March 2027, 08:30–17:30, and 11 March 2027, 08:30–15:00 (CT), at McCormick Place, Chicago. The organiser announces that from January 2028 the show will be held at AmericasMart in Atlanta alongside the Winter Atlanta Market."
+        },
+        {
+          "h": "Visitors and programme",
+          "p": "The audience highlighted on the site is retail buyers from around the world. The programme includes the Inspiration Theater, keynotes and the IHA State of the Industry session, plus events such as the Charity Reception, Chicago Retail Tour and gia Awards Dinner."
+        },
+        {
+          "h": "Exhibiting at The Inspired Home Show",
+          "p": "Space applications go through the Reserve Booth and Apply Now buttons on the site. For exhibitors the site offers an Exhibitor Prospectus, floor plans, FAQs, a Services Kit and a Marketing Kit. A housewares stand works best with products grouped by family and laid out so a buyer can handle items and compare them side by side."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Inspired Home Show bezeichnet sich als weltweit führende Messe für Haus- und Haushaltswaren. Veranstalter ist die International Housewares Association (IHA). Die Ausgabe 2027 findet vom 9. bis 11. März im McCormick Place in Chicago statt und ist die letzte Messe in Chicago.",
+      "sections": [
+        {
+          "h": "Aufbau der Messe und Produktgruppen",
+          "p": "Die Messe ist in vier Expos gegliedert: Clean + Contain, Dine + Decor, International Sourcing und Wired + Well. Dazu kommen Sonderbereiche wie der Pet Products Pavilion, der Candle Pavilion, der Industry Service Provider Pavilion, die New Product Showcase und die Hall of Global Innovation."
+        },
+        {
+          "h": "Termin, Zeiten und Ort",
+          "p": "Am 9. und 10. März 2027 von 08:30 bis 17:30 Uhr und am 11. März 2027 von 08:30 bis 15:00 Uhr (CT) im McCormick Place, Chicago. Der Veranstalter kündigt an, dass die Messe ab Januar 2028 im AmericasMart in Atlanta gemeinsam mit dem Winter Atlanta Market stattfindet."
+        },
+        {
+          "h": "Besucher und Programm",
+          "p": "Auf der Website steht das Publikum aus Einkäufern des Einzelhandels aus aller Welt im Vordergrund. Das Programm umfasst das Inspiration Theater, Keynotes und die IHA-Session State of the Industry sowie Veranstaltungen wie Charity Reception, Chicago Retail Tour und gia Awards Dinner."
+        },
+        {
+          "h": "Als Aussteller auf der Inspired Home Show",
+          "p": "Die Flächenbewerbung läuft über die Schaltflächen Reserve Booth und Apply Now. Für Aussteller bietet die Website einen Exhibitor Prospectus, Hallenpläne, FAQs, ein Services Kit und ein Marketing Kit. Ein Haushaltswaren-Stand funktioniert am besten, wenn Produkte nach Familien gruppiert sind und Einkäufer Artikel anfassen und nebeneinander vergleichen können."
+        }
+      ]
+    }
+  },
+  {
+    "name": "The Work Truck Show",
+    "slugs": [
+      "the-work-truck-show"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.worktruckweek.com/"
+    ],
+    "tr": {
+      "intro": "Work Truck Week, sitede Kuzey Amerika'nın en büyük iş kamyonu etkinliği olarak tanıtılıyor ve 25 yılı aşkın süredir yapılıyor. Sitenin telif bilgisinde NTEA yer alıyor. 2027 baskısı (WTW27) 9–12 Mart'ta Indiana Convention Center, Indianapolis'te yapılacak.",
+      "sections": [
+        {
+          "h": "Kimlere hitap ediyor?",
+          "p": "Etkinlik, iş araçlarını ve ekipmanlarını tasarlayan, üreten, kullanan ve bakımını yapan kişilere yönelik. Sitede ziyaretçiler, katılımcı firmalar ve medya için ayrı bölümler var; katılımcı ürünleri Exhibitors and Products bölümünde listeleniyor."
+        },
+        {
+          "h": "Tarih ve mekân",
+          "p": "9–12 Mart 2027, Indiana Convention Center, Indianapolis, Indiana."
+        },
+        {
+          "h": "Program",
+          "p": "WTW27'de ilk kez düzenlenecek Future Truck Summit, eğitim programı, özel etkinlikler ve networking, Ride & Drive ve Ed Viesturs'ün açılış konuşması yer alıyor."
+        },
+        {
+          "h": "Work Truck Week'te stand açmak",
+          "p": "Site katılımcılar için Exhibitor Registration bilgisi, kurallar ve yönetmelikler, katılımcı hizmetleri ve SSS sayfaları sunuyor. Araç ve ekipman sergileyen standlarda araçların salona giriş ölçüleri ve yerleşimi kurallar sayfasındaki şartlara göre planlanmalı; ürünün yanında ayrı ve sakin bir görüşme alanı bırakılmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Work Truck Week is described on its site as North America's largest work truck event and has run for more than 25 years. The site's copyright line names NTEA. The 2027 edition (WTW27) takes place on 9–12 March at the Indiana Convention Center in Indianapolis.",
+      "sections": [
+        {
+          "h": "Who is it for?",
+          "p": "The event is aimed at people who design, build, use and maintain commercial vehicles and equipment. The site has separate sections for attendees, exhibitors and media, and exhibitor products are listed under Exhibitors and Products."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "9–12 March 2027, Indiana Convention Center, Indianapolis, Indiana."
+        },
+        {
+          "h": "Programme",
+          "p": "WTW27 includes the inaugural Future Truck Summit, an education programme, special events and networking, Ride & Drive, and a keynote by Ed Viesturs."
+        },
+        {
+          "h": "Exhibiting at Work Truck Week",
+          "p": "For exhibitors the site offers exhibitor registration information, rules and regulations, exhibitor services and FAQ pages. For stands that show vehicles and equipment, plan access and placement according to the conditions on the rules page, and leave a quiet meeting area next to the product."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Work Truck Week bezeichnet sich auf ihrer Website als Nordamerikas größtes Nutzfahrzeug-Event und findet seit mehr als 25 Jahren statt. Im Copyright der Seite steht NTEA. Die Ausgabe 2027 (WTW27) findet vom 9. bis 12. März im Indiana Convention Center in Indianapolis statt.",
+      "sections": [
+        {
+          "h": "Für wen ist die Veranstaltung?",
+          "p": "Sie richtet sich an Menschen, die Nutzfahrzeuge und Ausrüstung entwickeln, herstellen, einsetzen und warten. Die Website hat getrennte Bereiche für Besucher, Aussteller und Medien; Ausstellerprodukte stehen unter Exhibitors and Products."
+        },
+        {
+          "h": "Termin und Ort",
+          "p": "9. bis 12. März 2027, Indiana Convention Center, Indianapolis, Indiana."
+        },
+        {
+          "h": "Programm",
+          "p": "Die WTW27 bietet den erstmals stattfindenden Future Truck Summit, ein Bildungsprogramm, Sonderveranstaltungen und Networking, Ride & Drive sowie eine Keynote von Ed Viesturs."
+        },
+        {
+          "h": "Als Aussteller auf der Work Truck Week",
+          "p": "Für Aussteller bietet die Website Informationen zur Ausstellerregistrierung, Regeln und Vorschriften, Ausstellerservices und FAQ. Bei Ständen mit Fahrzeugen und Ausrüstung sollten Zufahrt und Aufstellung nach den Bedingungen der Regelseite geplant werden, und neben dem Produkt braucht es einen ruhigen Besprechungsbereich."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Vision Expo",
+    "slugs": [
+      "vision-expo"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.visionexpo.com/"
+    ],
+    "tr": {
+      "intro": "Vision Expo, sitede Kuzey Amerika'nın göz bakımı ve gözlük sektörü için önde gelen etkinliği olarak tanıtılıyor; sitede RX adı geçiyor. 2027 baskısı 10–13 Mart'ta Las Vegas'ta yapılacak; etkinlik ABD'nin büyük şehirleri arasında dönüşümlü olarak düzenleniyor.",
+      "sections": [
+        {
+          "h": "Konular ve ürün grupları",
+          "p": "Başlıklar arasında gözlük ve moda, klinik bakım ve hasta sonuçları, kontakt lensler ve ön segment, miyopi ve görme yönetimi, tıbbi ve tanısal teknoloji, iş ve muayenehane büyümesi, teknoloji ve inovasyon, optik beceriler ve mesleki gelişim yer alıyor."
+        },
+        {
+          "h": "Tarih ve ziyaretçi",
+          "p": "10–13 Mart 2027, Las Vegas, Nevada. Hedef kitle sektör profesyonelleri ve gözlükçüler; menüde öğrenciler için de ayrı bir bölüm var. Katılım koşullarını resmî siteden teyit edin."
+        },
+        {
+          "h": "2026 rakamları",
+          "p": "Organizatöre göre 2026 baskısında 8.000'den fazla sektör profesyoneli, 300'den fazla katılımcı firma ve 80'den fazla ülke yer aldı; ziyaretçilerin yüzde 66'sı karar verme yetkisine sahip."
+        },
+        {
+          "h": "Vision Expo'da stand açmak",
+          "p": "Site Exhibit başlığı altında Neden Katılmalı, Katılımcı Kaydı, Katılımcı Olun, Katılımcı Kılavuzu ve Katılımcı Kaynakları bölümlerini sunuyor. Gözlük ve optik ürünler küçük ve ışığa duyarlıdır; vitrin aydınlatması ve ürünün el altında incelenebileceği bir deneme alanı stand planının merkezinde olmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Vision Expo presents itself as North America's leading event for eyecare and eyewear; the site names RX. The 2027 edition takes place on 10–13 March in Las Vegas, and the event rotates between major US cities.",
+      "sections": [
+        {
+          "h": "Topics and product groups",
+          "p": "Topics include eyewear and fashion, clinical care and patient outcomes, contact lenses and the anterior segment, myopia and vision management, medical and diagnostic technology, business and practice growth, technology and innovation, and optical skills and professional development."
+        },
+        {
+          "h": "Dates and audience",
+          "p": "10–13 March 2027, Las Vegas, Nevada. The audience is industry professionals and opticians, and the menu also has a section for students. Check the official site for admission terms."
+        },
+        {
+          "h": "2026 figures",
+          "p": "According to the organiser, the 2026 edition had more than 8,000 industry professionals, over 300 exhibiting companies and more than 80 countries, and 66% of attendees hold decision-making power."
+        },
+        {
+          "h": "Exhibiting at Vision Expo",
+          "p": "Under Exhibit, the site lists Why Exhibit, Exhibitor Registration, Become an Exhibitor, the Exhibitor Guide and Exhibitor Resources. Eyewear and optical products are small and light-sensitive, so display lighting and a try-on area where a product can be examined by hand belong at the centre of the stand plan."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Vision Expo bezeichnet sich als Nordamerikas führende Veranstaltung für Augenpflege und Brillen; auf der Website wird RX genannt. Die Ausgabe 2027 findet vom 10. bis 13. März in Las Vegas statt; die Veranstaltung wechselt zwischen großen US-Städten.",
+      "sections": [
+        {
+          "h": "Themen und Produktgruppen",
+          "p": "Zu den Themen zählen Brillen und Mode, klinische Versorgung und Behandlungsergebnisse, Kontaktlinsen und vorderer Augenabschnitt, Myopie und Sehmanagement, medizinische und diagnostische Technologie, Praxiswachstum, Technologie und Innovation sowie optische Fertigkeiten und Weiterbildung."
+        },
+        {
+          "h": "Termin und Publikum",
+          "p": "10. bis 13. März 2027, Las Vegas, Nevada. Das Publikum besteht aus Fachleuten der Branche und Augenoptikern; im Menü gibt es zudem einen Bereich für Studierende. Zutrittsbedingungen bitte auf der offiziellen Website prüfen."
+        },
+        {
+          "h": "Zahlen 2026",
+          "p": "Laut Veranstalter kamen 2026 mehr als 8.000 Branchenfachleute, über 300 ausstellende Unternehmen und mehr als 80 Länder zusammen; 66 % der Besucher haben Entscheidungsbefugnis."
+        },
+        {
+          "h": "Als Aussteller auf der Vision Expo",
+          "p": "Unter Exhibit nennt die Website die Punkte Why Exhibit, Exhibitor Registration, Become an Exhibitor, Exhibitor Guide und Exhibitor Resources. Brillen und optische Produkte sind klein und lichtempfindlich; Vitrinenbeleuchtung und eine Anprobefläche, auf der man das Produkt in die Hand nehmen kann, gehören in die Mitte der Standplanung."
+        }
+      ]
+    }
+  },
+  {
+    "name": "AMBERIF",
+    "slugs": [
+      "amberif"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://amberif.pl/en"
+    ],
+    "tr": {
+      "intro": "AMBERIF, Gdańsk'ta her ilkbahar düzenlenen uluslararası amber ve mücevher fuarı; sayfaya göre Orta ve Doğu Avrupa'nın en büyük mücevher etkinliği. Organizatörü AMBEREXPO (Gdańsk International Fair). Sonraki baskı 11–13 Mart 2027'de yapılacak.",
+      "sections": [
+        {
+          "h": "Neler sergileniyor?",
+          "p": "Program mücevher ve değerli taşları, ekipman ve aksesuarları, prömiyer koleksiyonları, sanat sergilerini, konferans ve seminerleri, yarışmaları, networking ve startup sunumlarını içeriyor. Fuarın odağında amber ürünleri var."
+        },
+        {
+          "h": "Tarihler ve mekân",
+          "p": "Önceki baskı 26–28 Mart 2026'da yapıldı; sonraki baskı 11–13 Mart 2027'de. Fuar AMBEREXPO'nun adresi olan Żaglowa 11, 80-560 Gdańsk'ta düzenleniyor."
+        },
+        {
+          "h": "Ziyaretçiler ve rakamlar",
+          "p": "Sayfa ziyaretçi tarafını ticari misafirler ve alıcılar olarak tanımlıyor. 32 yıllık geleneği olan fuarın 2026 baskısında 213 katılımcı ve 3.000'den fazla ticari misafir ile alıcı yer aldı."
+        },
+        {
+          "h": "AMBERIF'te stand açmak",
+          "p": "Sitede Become an exhibitor bağlantısı ve katılımcı listesi var. Mücevher standlarında vitrin ışığı ve güvenlik belirleyici: ürünler küçük ve değerli olduğu için kilitli vitrinler, doğru ışık ve masa başında alıcıyla oturulacak bir alan planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "AMBERIF is the international amber and jewellery fair held in Gdańsk every spring and, according to its site, the largest jewellery event in Central and Eastern Europe. AMBEREXPO (Gdańsk International Fair) organises it. The next edition takes place on 11–13 March 2027.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "The programme covers jewellery and precious stones, equipment and accessories, premiere collections, art exhibitions, conferences and seminars, competitions, networking and start-up presentations. Amber products are the focus of the fair."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The previous edition ran on 26–28 March 2026; the next is on 11–13 March 2027. The fair is held at AMBEREXPO, Żaglowa 11, 80-560 Gdańsk."
+        },
+        {
+          "h": "Visitors and figures",
+          "p": "The site describes the visitor side as trade guests and buyers. The fair has a 32-year tradition, and its 2026 edition had 213 exhibitors and more than 3,000 trade guests and buyers."
+        },
+        {
+          "h": "Exhibiting at AMBERIF",
+          "p": "The site has a Become an exhibitor link and an exhibitor list. On jewellery stands, display lighting and security decide the layout: products are small and valuable, so plan lockable cases, the right light and a table where a buyer can sit down."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die AMBERIF ist die internationale Bernstein- und Schmuckmesse, die jedes Frühjahr in Danzig stattfindet und laut Website die größte Schmuckveranstaltung in Mittel- und Osteuropa ist. Veranstalter ist AMBEREXPO (Gdańsk International Fair). Die nächste Ausgabe findet vom 11. bis 13. März 2027 statt.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Das Programm umfasst Schmuck und Edelsteine, Ausrüstung und Zubehör, Premieren-Kollektionen, Kunstausstellungen, Konferenzen und Seminare, Wettbewerbe, Networking und Start-up-Präsentationen. Im Mittelpunkt stehen Bernsteinprodukte."
+        },
+        {
+          "h": "Termin und Ort",
+          "p": "Die vorige Ausgabe lief vom 26. bis 28. März 2026, die nächste findet vom 11. bis 13. März 2027 statt. Veranstaltungsort ist AMBEREXPO, Żaglowa 11, 80-560 Danzig."
+        },
+        {
+          "h": "Besucher und Zahlen",
+          "p": "Die Website beschreibt die Besucherseite als Fachgäste und Einkäufer. Die Messe hat 32 Jahre Tradition; 2026 kamen 213 Aussteller und mehr als 3.000 Fachgäste und Einkäufer."
+        },
+        {
+          "h": "Als Aussteller auf der AMBERIF",
+          "p": "Die Website bietet den Link Become an exhibitor und eine Ausstellerliste. Bei Schmuckständen entscheiden Vitrinenlicht und Sicherheit über das Layout: Die Ware ist klein und wertvoll, daher braucht es abschließbare Vitrinen, passendes Licht und einen Tisch, an dem Einkäufer sitzen können."
+        }
+      ]
+    }
+  },
+  {
+    "name": "AGROTECH",
+    "slugs": [
+      "agrotech"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.targikielce.pl/en/agrotech"
+    ],
+    "tr": {
+      "intro": "AGROTECH, 32. Uluslararası Tarım Teknikleri Fuarı; sayfaya göre Polonya'nın en büyük kapalı alan tarım teknolojileri fuarı. Organizatörü Expo Kielce (Targi Kielce). 2027 baskısı 12–14 Mart'ta Kielce'de yapılacak ve yeni salonun ilk kez kullanılacağı fuar olacak.",
+      "sections": [
+        {
+          "h": "Ürün grupları",
+          "p": "Üç ana grup var: tarım makineleri ve ekipmanları (traktör, biçerdöver, toprak işleme, ekim, gübreleme ve hasat makineleri, drone, tarım yönetim sistemleri), tarımsal girdiler (tohum, gübre, bitki koruma ürünleri, biyostimülantlar, yem, tarımsal filmler ve ağlar) ile yedek parça, ekipman ve aksesuarlar (lastik, kabin ekipmanı)."
+        },
+        {
+          "h": "Tarih ve mekân",
+          "p": "12–14 Mart 2027, Expo Kielce, ul. Zakładowa 1, 25-672 Kielce. Yeni salonun zemin katı 15.500 m², mezzanin katı 3.000 m², yüksekliği 15 m ve zemin taşıma kapasitesi 100 kN/m². Mezzaninde konferans odaları ve restoran olacak. Agro B2B Forum 13 Mart 2027'de yapılacak."
+        },
+        {
+          "h": "Rakamlar",
+          "p": "Organizatöre göre fuarın 30. baskısında 80.000'den fazla kişi ziyaret etti. Mart 2026'daki Agro B2B Forum'un ilk baskısında 39 ortaklık ve ticaret anlaşması yapıldı. Katılımcı anketine göre (yıl belirtilmemiş) katılımcıların yüzde 93'ü fuarı iyi veya çok iyi buluyor."
+        },
+        {
+          "h": "AGROTECH'te stand açmak",
+          "p": "Sitede Become an exhibitor bağlantısı, katılımcı bilgileri, indirilebilir dosyalar ve katılımcı portalı bulunuyor; organizatör stand tasarımı, catering ve nakliye hizmeti sunuyor ve stand rezervasyonları başladı. Makine sergileyen standlarda zemin taşıma kapasitesi ve salon yüksekliği gibi bilgiler yeni salonun ölçülerine göre planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "AGROTECH is the 32nd International Agricultural Technology Fair and, according to its page, Poland's largest indoor agritech fair. Expo Kielce (Targi Kielce) organises it. The 2027 edition runs on 12–14 March in Kielce and will be the first to use the new hall.",
+      "sections": [
+        {
+          "h": "Product groups",
+          "p": "There are three main groups: agricultural machinery and equipment (tractors, combines, tillage, seeding, fertilising and harvesting machines, drones, farm management systems), agricultural inputs (seed, fertiliser, crop protection, biostimulants, feed, agricultural films and nets) and spare parts, equipment and accessories (tyres, cab equipment)."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "12–14 March 2027 at Expo Kielce, ul. Zakładowa 1, 25-672 Kielce. The new hall offers 15,500 m² on the ground floor and 3,000 m² on the mezzanine, with a height of 15 m and a floor load of 100 kN/m². The mezzanine will hold conference rooms and a restaurant. The Agro B2B Forum takes place on 13 March 2027."
+        },
+        {
+          "h": "Figures",
+          "p": "According to the organiser, the 30th edition drew more than 80,000 visitors. The first Agro B2B Forum in March 2026 produced 39 partnership and trade agreements. In an exhibitor survey (year not stated), 93% rated the fair good or very good."
+        },
+        {
+          "h": "Exhibiting at AGROTECH",
+          "p": "The site has a Become an exhibitor link, exhibitor information, downloads and an exhibitor portal; the organiser also offers stand design, catering and transport, and stand booking has begun. For stands showing machinery, plan around the new hall's dimensions, including floor load and hall height."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die AGROTECH ist die 32. Internationale Landtechnik-Messe und laut Seite Polens größte Hallenmesse für Agrartechnik. Veranstalter ist Expo Kielce (Targi Kielce). Die Ausgabe 2027 findet vom 12. bis 14. März in Kielce statt und nutzt erstmals die neue Halle.",
+      "sections": [
+        {
+          "h": "Produktgruppen",
+          "p": "Es gibt drei Hauptgruppen: Landmaschinen und Ausrüstung (Traktoren, Mähdrescher, Bodenbearbeitung, Sä-, Düngungs- und Erntemaschinen, Drohnen, Farm-Management-Systeme), landwirtschaftliche Betriebsmittel (Saatgut, Dünger, Pflanzenschutz, Biostimulanzien, Futter, Agrarfolien und -netze) sowie Ersatzteile, Ausrüstung und Zubehör (Reifen, Kabinenausstattung)."
+        },
+        {
+          "h": "Termin und Ort",
+          "p": "12. bis 14. März 2027 bei Expo Kielce, ul. Zakładowa 1, 25-672 Kielce. Die neue Halle bietet 15.500 m² im Erdgeschoss und 3.000 m² auf der Mezzanine bei 15 m Höhe und einer Bodentragfähigkeit von 100 kN/m². Auf der Mezzanine entstehen Konferenzräume und ein Restaurant. Das Agro B2B Forum findet am 13. März 2027 statt."
+        },
+        {
+          "h": "Zahlen",
+          "p": "Laut Veranstalter kamen zur 30. Ausgabe mehr als 80.000 Besucher. Das erste Agro B2B Forum im März 2026 brachte 39 Partnerschafts- und Handelsvereinbarungen hervor. In einer Ausstellerumfrage (Jahr nicht genannt) bewerteten 93 % die Messe als gut oder sehr gut."
+        },
+        {
+          "h": "Als Aussteller auf der AGROTECH",
+          "p": "Die Website bietet den Link Become an exhibitor, Ausstellerinformationen, Downloads und ein Ausstellerportal; der Veranstalter bietet außerdem Standbau, Catering und Transport an, und die Standbuchung läuft bereits. Bei Ständen mit Maschinen sollten Bodentragfähigkeit und Hallenhöhe der neuen Halle in die Planung einfließen."
+        }
+      ]
+    }
   }
 ]
