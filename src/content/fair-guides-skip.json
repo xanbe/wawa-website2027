@@ -353,5 +353,15 @@
     "slug": "key-the-energy-transition-expo",
     "reason": "key-expo.com HTTP 403 verdi (iki sayfa), bilgi okunamadı",
     "date": "2026-12-01"
+  },
+  {
+    "slug": "ish",
+    "reason": "messefrankfurt.com takviminde yalnız tarih var; organizatör, kapsam ve katılımcı bilgisi yok",
+    "date": "2026-12-01"
+  },
+  {
+    "slug": "global-industrie",
+    "reason": "resmî sayfada ürün grupları, rakamlar ve katılımcı süreci yok; yalnız tarih ve saatler okunabildi",
+    "date": "2026-12-01"
   }
 ]

@@ -12853,5 +12853,589 @@
         }
       ]
     }
+  },
+  {
+    "name": "INTERNORGA",
+    "slugs": [
+      "internorga"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.internorga.com/en/"
+    ],
+    "tr": {
+      "intro": "INTERNORGA, Hamburg'da düzenlenen konaklama ve yiyecek-içecek hizmetleri sektörünün fuarıdır. Organizatörü Hamburg Messe und Congress GmbH; 2027 baskısı fuarın 100. baskısı olarak anılıyor. Fuar sektör profesyonellerine yöneliktir.",
+      "sections": [
+        {
+          "h": "INTERNORGA'da hangi ürünler sergileniyor?",
+          "p": "Fuar alanları dijital çözümler, mutfak teknolojisi ve ekipmanları, yiyecek ve içecek, ambalaj ve teslimat, yaşam ve sofra (Living & Dining) ile geleceğin yiyecek-içecek konularından oluşuyor. Yapay zekâ çözümleri, yeni kurulan firmalar, Skywalk Table ve WeinWelt ayrı vurgu alanları olarak yer alıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "2027 fuarı 12–16 Mart tarihleri arasında, her gün 10.00–18.00 saatlerinde Hamburg Messe kampüsünde (Messeplatz 1, 20357 Hamburg) yapılıyor."
+        },
+        {
+          "h": "Fuar programı",
+          "p": "Programda International Foodservice Forum, toplu yemek sektörü konferansı Branchentag der Gemeinschaftsgastronomie, INTERNORGA Future Award, Next Chef Award, Deutscher Gastro-Gründerpreis, Open Stage ve Pizza-Experience yarışması bulunuyor; Food Truck Village de fuar alanında yer alıyor."
+        },
+        {
+          "h": "INTERNORGA'da stand açmak",
+          "p": "Katılımcılar organizatörün çevrimiçi başvuru sayfasından kayıt oluyor. Sitede fiyatlar, hepsi dahil paketler ve temel bilgileri içeren bir katılımcı broşürü yayımlanıyor. Yiyecek-içecek fuarlarında stand, ürünün tadılıp gösterildiği bir mutfak ve servis alanı gibi çalışır; hazırlık, servis ve ağırlama bölümlerinin akışı tasarımın ilk kararı olmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "INTERNORGA is the hospitality and foodservice trade fair held in Hamburg. It is organised by Hamburg Messe und Congress GmbH, and the 2027 edition is presented as the 100th INTERNORGA. The fair is aimed at industry professionals.",
+      "sections": [
+        {
+          "h": "What is on show at INTERNORGA?",
+          "p": "The exhibition areas are Digital Solutions, Kitchen Technology & Equipment, Food & Beverage, Packaging & Delivery, Living & Dining, and Future Food & Drinks. AI Solutions, a Newcomers Area, the Skywalk Table and WeinWelt appear as special areas."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The 2027 fair runs 12–16 March, daily from 10:00 to 18:00, on the Hamburg Messe campus at Messeplatz 1, 20357 Hamburg."
+        },
+        {
+          "h": "Programme",
+          "p": "The programme includes the International Foodservice Forum, the Branchentag der Gemeinschaftsgastronomie conference, the INTERNORGA Future Award, the Next Chef Award, the Deutscher Gastro-Gründerpreis, the Open Stage and a Pizza-Experience competition. A Food Truck Village is also on site."
+        },
+        {
+          "h": "Exhibiting at INTERNORGA",
+          "p": "Exhibitors register through the organiser's online application page. The site publishes prices, all-inclusive packages and an exhibitor brochure with key information. At a foodservice fair a stand works like a working kitchen and service area, so the flow between preparation, serving and hosting is the first design decision."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die INTERNORGA ist die Fachmesse für Gastgewerbe und Gemeinschaftsverpflegung in Hamburg. Veranstalter ist die Hamburg Messe und Congress GmbH; die Ausgabe 2027 wird als 100. INTERNORGA geführt. Die Messe richtet sich an Fachbesucher.",
+      "sections": [
+        {
+          "h": "Was wird auf der INTERNORGA gezeigt?",
+          "p": "Die Ausstellungsbereiche sind Digital Solutions, Kitchen Technology & Equipment, Food & Beverage, Packaging & Delivery, Living & Dining und Future Food & Drinks. Als besondere Bereiche gibt es AI Solutions, die Newcomers Area, den Skywalk Table und die WeinWelt."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Die Messe findet vom 12. bis 16. März 2027 täglich von 10 bis 18 Uhr auf dem Hamburger Messegelände (Messeplatz 1, 20357 Hamburg) statt."
+        },
+        {
+          "h": "Rahmenprogramm",
+          "p": "Zum Programm gehören das International Foodservice Forum, der Branchentag der Gemeinschaftsgastronomie, der INTERNORGA Future Award, der Next Chef Award, der Deutsche Gastro-Gründerpreis, die Open Stage und ein Pizza-Experience-Wettbewerb. Außerdem gibt es ein Food Truck Village."
+        },
+        {
+          "h": "Ausstellen auf der INTERNORGA",
+          "p": "Aussteller melden sich über die Online-Anmeldung des Veranstalters an. Auf der Website sind Preise, All-inclusive-Pakete und eine Ausstellerbroschüre veröffentlicht. Ein Stand auf einer Gastronomiemesse arbeitet wie eine Küche mit Serviceplatz; der Ablauf zwischen Zubereitung, Ausgabe und Gespräch ist die erste Entwurfsentscheidung."
+        }
+      ]
+    }
+  },
+  {
+    "name": "IWCE",
+    "slugs": [
+      "iwce-international-window-coverings-expo"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.iwce-vision.com/"
+    ],
+    "tr": {
+      "intro": "IWCE (International Window Coverings Expo), Kuzey Amerika'nın pencere dekorasyonu sektörüne yönelik fuarı ve konferansıdır. 2027 baskısı Tampa Convention Center'da, Tampa, Florida'da yapılıyor.",
+      "sections": [
+        {
+          "h": "Kimler katılıyor?",
+          "p": "Organizatör ziyaretçi olarak perakendeci ve bayileri, montajcıları, iç mimar ve dekoratörleri, imalatçıları, atölyeleri ve üreticileri sayıyor; mimarlar, tadilat yapanlar ve ev sahnelemecileri de hedef kitle arasında."
+        },
+        {
+          "h": "Tarihler ve alan",
+          "p": "Eğitim günü 14 Mart, sergi salonu 15–16 Mart 2027'de açık. Organizatöre göre fuar 125 bin net fit kare alana, 180'den fazla katılımcı ve markaya ve 50'den fazla seminer ve etkinliğe sahip."
+        },
+        {
+          "h": "Program",
+          "p": "Programda seminerler, atölyeler, canlı ürün gösterileri, canlı bir atölye (live workroom), Artisan Atelier ve Grace Awards bulunuyor."
+        },
+        {
+          "h": "IWCE'de stand açmak",
+          "p": "Sitede 'Book a Booth' ve 'Exhibit Inquiry' sayfaları ile kat planı yer alıyor. Pencere dekorasyonunda ürün dokunularak, açılıp kapanarak denendiği için stand tasarımında numune duvarı ve çalışan mekanizmaların ışıkta nasıl göründüğü öne çıkar."
+        }
+      ]
+    },
+    "en": {
+      "intro": "IWCE (International Window Coverings Expo) is North America's trade show and conference for the window coverings industry. The 2027 edition takes place at the Tampa Convention Center in Tampa, Florida.",
+      "sections": [
+        {
+          "h": "Who attends",
+          "p": "The organiser lists retailers and dealers, installers, interior designers and decorators, fabricators, workrooms and manufacturers, and also names architects, remodelers and home stagers among the audience."
+        },
+        {
+          "h": "Dates and size",
+          "p": "Education runs on 14 March and the exhibit hall is open 15–16 March 2027. According to the organiser, the show offers 125k net square feet, more than 180 exhibitors and brands, and more than 50 seminars and events."
+        },
+        {
+          "h": "Programme",
+          "p": "The programme includes seminars, workshops, live product demonstrations, a live workroom, Artisan Atelier and the Grace Awards."
+        },
+        {
+          "h": "Exhibiting at IWCE",
+          "p": "The site offers a Book a Booth page, an Exhibit Inquiry page and a floor plan. Window coverings are judged by touch and by how they open and close, so a stand benefits from a sample wall and working mechanisms shown under real light."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die IWCE (International Window Coverings Expo) ist Nordamerikas Fachmesse und Konferenz für Sonnen- und Fensterdekoration. Die Ausgabe 2027 findet im Tampa Convention Center in Tampa, Florida, statt.",
+      "sections": [
+        {
+          "h": "Wer kommt",
+          "p": "Der Veranstalter nennt Händler, Monteure, Innenarchitekten und Dekorateure, Verarbeiter, Nähwerkstätten und Hersteller; auch Architekten, Renovierer und Home Stager gehören zur Zielgruppe."
+        },
+        {
+          "h": "Termin und Größe",
+          "p": "Am 14. März 2027 läuft das Weiterbildungsprogramm, die Ausstellungshalle ist am 15. und 16. März geöffnet. Laut Veranstalter bietet die Messe 125.000 Quadratfuß Nettofläche, mehr als 180 Aussteller und Marken sowie über 50 Seminare und Veranstaltungen."
+        },
+        {
+          "h": "Programm",
+          "p": "Das Programm umfasst Seminare, Workshops, Live-Produktvorführungen, eine Live-Werkstatt, Artisan Atelier und die Grace Awards."
+        },
+        {
+          "h": "Ausstellen auf der IWCE",
+          "p": "Die Website bietet die Seiten Book a Booth und Exhibit Inquiry sowie einen Hallenplan. Fensterdekoration wird durch Anfassen und Bewegen beurteilt; ein Stand profitiert daher von einer Musterwand und funktionsfähigen Mechaniken im echten Licht."
+        }
+      ]
+    }
+  },
+  {
+    "name": "JA New York",
+    "slugs": [
+      "ja-new-york-spring"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.ja-newyork.com/"
+    ],
+    "tr": {
+      "intro": "JA New York, New York'ta Javits Center'da düzenlenen mücevher ticaret fuarıdır. Organizatörü INSTORE'dur. Bahar baskısı 14–16 Mart 2027'de yapılıyor; fuara yalnızca önceden kayıt olan onaylı katılımcılar giriyor.",
+      "sections": [
+        {
+          "h": "Kimler katılıyor?",
+          "p": "Ürün tedarik etmeye gelen perakendeci ve alıcılar. Giriş onaylı ziyaretçilere ayrılmış, önceden kayıt gerekiyor; sitede alıcı koşulları ve basın kaydı sayfaları var."
+        },
+        {
+          "h": "Neler sergileniyor?",
+          "p": "Tasarımcıların, üreticilerin ve markaların mücevherleri ile mücevher işletmeleri için alet, ekipman ve hizmetler. Bahar 2027'de MJSA üyelerinin alet, malzeme ve hizmet pavyonu MJSA Showcase geri dönüyor. Sonbahar baskısı için organizatör 300'den fazla tasarımcı, üretici ve marka bildiriyor."
+        },
+        {
+          "h": "Eğitim programı",
+          "p": "Fuarda uzmanların yönettiği oturumlardan oluşan bir eğitim programı var; takvimi sitede yayımlanıyor."
+        },
+        {
+          "h": "JA New York'ta stand açmak",
+          "p": "Başvuru 'Apply to Exhibit' formuyla yapılıyor; sitede sponsorluk, reklam ve katılımcı kaynakları sayfaları da bulunuyor. Mücevher standında ürün küçük ve değerlidir: vitrin aydınlatması, kilitli saklama ve alıcıyla oturarak görüşülen sakin bir masa tasarımın temelidir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "JA New York is a jewelry trade show held at the Javits Center in New York, produced by INSTORE. The Spring edition runs 14–16 March 2027; access is limited to approved attendees who register in advance.",
+      "sections": [
+        {
+          "h": "Who attends",
+          "p": "Retailers and buyers who come to source products. Entry is reserved for approved attendees and requires advance registration; the site has buyer qualification and press registration pages."
+        },
+        {
+          "h": "What is on show",
+          "p": "Jewelry from designers, manufacturers and brands, plus tools, equipment and services for jewelry businesses. The MJSA Showcase pavilion of tools, supplies and services from MJSA members returns in Spring 2027. For the Fall show the organiser cites more than 300 designers, manufacturers and brands."
+        },
+        {
+          "h": "Education programme",
+          "p": "The show runs an education programme of expert-led sessions, with the schedule published on the site."
+        },
+        {
+          "h": "Exhibiting at JA New York",
+          "p": "Companies apply through the Apply to Exhibit form, and the site also has sponsorship, advertising and exhibitor resources pages. Jewelry is small and valuable, so display lighting, secure storage and a quiet table for seated buyer meetings are the basis of the stand design."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die JA New York ist eine Schmuckfachmesse im Javits Center in New York, produziert von INSTORE. Die Frühjahrsausgabe findet vom 14. bis 16. März 2027 statt; Zutritt haben nur zugelassene, vorab registrierte Besucher.",
+      "sections": [
+        {
+          "h": "Wer kommt",
+          "p": "Händler und Einkäufer, die Ware beschaffen. Der Zutritt ist zugelassenen Besuchern vorbehalten und setzt eine Voranmeldung voraus; die Website führt Seiten zu Käuferqualifikation und Presseregistrierung."
+        },
+        {
+          "h": "Was wird gezeigt",
+          "p": "Schmuck von Designern, Herstellern und Marken sowie Werkzeuge, Ausrüstung und Dienstleistungen für Schmuckunternehmen. Der MJSA Showcase mit Werkzeugen, Material und Services von MJSA-Mitgliedern kehrt im Frühjahr 2027 zurück. Für die Herbstmesse nennt der Veranstalter über 300 Designer, Hersteller und Marken."
+        },
+        {
+          "h": "Weiterbildung",
+          "p": "Die Messe bietet ein Weiterbildungsprogramm mit Vorträgen von Experten; der Zeitplan ist auf der Website veröffentlicht."
+        },
+        {
+          "h": "Ausstellen auf der JA New York",
+          "p": "Die Bewerbung läuft über das Formular Apply to Exhibit; die Website führt außerdem Seiten zu Sponsoring, Werbung und Ausstellerressourcen. Schmuck ist klein und wertvoll: Vitrinenbeleuchtung, sichere Aufbewahrung und ein ruhiger Tisch für Gespräche im Sitzen bestimmen den Standentwurf."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Gulfood",
+    "slugs": [
+      "gulfood"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://gulfood.com/"
+    ],
+    "tr": {
+      "intro": "Gulfood, Dubai'de düzenlenen gıda ve içecek tedarik fuarıdır; organizatörü DWTC (Dubai World Trade Centre). 2027 baskısı 32. baskıdır ve 15–19 Mart tarihleri arasında yapılıyor.",
+      "sections": [
+        {
+          "h": "Gulfood'da hangi ürünler sergileniyor?",
+          "p": "Fuar 12 sektöre ayrılıyor: yağlar, taze ürünler, et ve kümes hayvanları, deniz ürünleri, süt ürünleri, içecekler, Power Brands, lojistik, World Food, Startup Zone, bakkal ürünleri ve bakliyat-tahıl."
+        },
+        {
+          "h": "Tarihler ve mekân",
+          "p": "15–18 Mart günlerinde 10.00–18.00, 19 Mart'ta 10.00–17.00 saatleri arasında Dubai World Trade Centre ve Dubai Exhibition Centre'da yapılıyor."
+        },
+        {
+          "h": "Ziyaretçi ve katılımcı profili",
+          "p": "Alıcılar perakendeci, distribütör, ithalatçı ve yiyecek-içecek hizmetleri alıcılarından oluşuyor; katılımcılar üretici, ihracatçı ve yeni markalar. Organizatöre göre 2026 baskısında 195 ülkeden 8.500'den fazla katılımcı ve 280.000 metrekarelik alan vardı; 2025 baskısında 5.500 katılımcı ve 144.003 ziyaretçi sayılmıştı."
+        },
+        {
+          "h": "Gulfood'da stand açmak",
+          "p": "Başvuru sitedeki 'Book your stand' bağlantısıyla katılımcı talep formu üzerinden yapılıyor. Fuarda Big Deal Hub, Gulfood Startups ve Food 500 Summit gibi etkinlikler de var. Gıda standında tadım ve görüşme aynı yerde olur; ürün sırası, soğuk zincir ve tadım alanının akışı plana göre çizilmelidir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Gulfood is the food and beverage sourcing show held in Dubai, organised by DWTC (Dubai World Trade Centre). The 2027 edition is the 32nd and runs 15–19 March.",
+      "sections": [
+        {
+          "h": "What is on show at Gulfood?",
+          "p": "The fair is divided into 12 sectors: Oil & Fats, Fresh Produce, Meat & Poultry, Seafood, Dairy, Beverages, Power Brands, Logistics, World Food, Startup Zone, Grocery Trade, and Pulses & Grains."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "Hours are 10:00 to 18:00 on 15–18 March and 10:00 to 17:00 on 19 March, at Dubai World Trade Centre and Dubai Exhibition Centre."
+        },
+        {
+          "h": "Visitor and exhibitor profile",
+          "p": "Buyers are retailers, distributors, importers and foodservice buyers; exhibitors are producers, manufacturers, exporters and emerging brands. According to the organiser, the 2026 edition had more than 8,500 exhibitors from 195 countries across 280,000 sqm, and the 2025 edition counted 5,500 exhibitors and 144,003 visitors."
+        },
+        {
+          "h": "Exhibiting at Gulfood",
+          "p": "Companies apply through the Book your stand link and the exhibitor enquiry form. The fair also hosts Big Deal Hub, Gulfood Startups and the Food 500 Summit. On a food stand tasting and meetings happen in the same place, so the product sequence, cold storage and tasting flow need to be planned first."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Gulfood ist die Beschaffungsmesse für Lebensmittel und Getränke in Dubai, veranstaltet vom DWTC (Dubai World Trade Centre). Die Ausgabe 2027 ist die 32. und findet vom 15. bis 19. März statt.",
+      "sections": [
+        {
+          "h": "Was wird auf der Gulfood gezeigt?",
+          "p": "Die Messe gliedert sich in 12 Sektoren: Öle und Fette, Frischeprodukte, Fleisch und Geflügel, Meeresfrüchte, Molkereiprodukte, Getränke, Power Brands, Logistik, World Food, Startup Zone, Lebensmittelhandel sowie Hülsenfrüchte und Getreide."
+        },
+        {
+          "h": "Termin und Veranstaltungsort",
+          "p": "Geöffnet ist am 15. bis 18. März von 10 bis 18 Uhr und am 19. März von 10 bis 17 Uhr, im Dubai World Trade Centre und im Dubai Exhibition Centre."
+        },
+        {
+          "h": "Besucher- und Ausstellerprofil",
+          "p": "Einkäufer sind Händler, Distributoren, Importeure und Gastronomie-Einkäufer; ausgestellt wird von Erzeugern, Herstellern, Exporteuren und jungen Marken. Laut Veranstalter hatte die Ausgabe 2026 über 8.500 Aussteller aus 195 Ländern auf 280.000 Quadratmetern; 2025 wurden 5.500 Aussteller und 144.003 Besucher gezählt."
+        },
+        {
+          "h": "Ausstellen auf der Gulfood",
+          "p": "Die Anmeldung läuft über den Link Book your stand und das Ausstellerformular. Zur Messe gehören auch Big Deal Hub, Gulfood Startups und der Food 500 Summit. Auf einem Lebensmittelstand finden Verkostung und Gespräch am selben Ort statt; Produktfolge, Kühlung und Verkostungsablauf müssen zuerst geplant werden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Plástico Brasil",
+    "slugs": [
+      "plastico-brasil-eski-feiplastic"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.plasticobrasil.com.br/en.html"
+    ],
+    "tr": {
+      "intro": "Plástico Brasil, São Paulo'da düzenlenen plastik işleme sektörü fuarıdır (eski adı Feiplastic). Organizatör Informa Markets; fuar ABIMAQ ve ABIPLAST girişimiyle yapılıyor. 2027 baskısı 15–19 Mart tarihlerinde São Paulo Expo'da.",
+      "sections": [
+        {
+          "h": "Plástico Brasil'de hangi ürünler sergileniyor?",
+          "p": "Organizatör 24 sektör sayıyor: plastik işleme makineleri, kalıplar, hammadde ve reçineler, katkı maddeleri, geri dönüşüm ve granülasyon, robotik ve otomasyon, ısıl kontrol, pnömatik ve hidrolik, vanalar, pompalar ve kompresörler, 3D baskı, baskı ve etiketleme, uzmanlaşmış hizmetler ve yazılım."
+        },
+        {
+          "h": "Tarihler ve alan",
+          "p": "Fuar pazartesiden perşembeye 11.00–20.00, cuma günü 11.00–19.00 saatleri arasında São Paulo Expo'da (Rod. dos Imigrantes, KM 1,5, Vila Água Funda) açık. Biletler çevrimiçi satılıyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Fuar plastik işleyicilerin ana sahnesi olarak tanıtılıyor. Organizatör 55.000'den fazla nitelikli ziyaretçi, bunların yüzde 69'unun karar yetkisi taşıdığını ve 1.000'den fazla katılımcı marka bildiriyor."
+        },
+        {
+          "h": "Plástico Brasil'de stand açmak",
+          "p": "Sitede 'Quero Expor' (katılmak istiyorum) bölümü, katılımcı alanı ve concierge hizmeti bulunuyor. Makine fuarlarında stand ağır ekipman taşır: zemin yükü, ekipmanın giriş ölçüsü ve çalışan makine çevresinde güvenli geçiş alanı baştan hesaplanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Plástico Brasil is the plastics processing trade fair in São Paulo, formerly known as Feiplastic. Informa Markets organises it with ABIMAQ and ABIPLAST as initiatives. The 2027 edition runs 15–19 March at São Paulo Expo.",
+      "sections": [
+        {
+          "h": "What is on show at Plástico Brasil?",
+          "p": "The organiser lists 24 sectors, including plastics processing machinery, molds, raw materials and resins, additives, recycling and granulation, robotics and automation, thermal control, pneumatics and hydraulics, valves, pumps and compressors, 3D printing, printing and labeling, and specialised services and software."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair is open 11:00–20:00 Monday to Thursday and 11:00–19:00 on Friday at São Paulo Expo (Rod. dos Imigrantes, KM 1.5, Vila Água Funda). Tickets are sold online."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "The fair presents itself as the main stage for plastics processors. The organiser cites more than 55,000 qualified visitors, 69% of them with decision-making power, and more than 1,000 exhibiting brands."
+        },
+        {
+          "h": "Exhibiting at Plástico Brasil",
+          "p": "The site has a Quero Expor (I want to exhibit) section, an exhibitor area and a concierge service. Machinery stands carry heavy equipment, so floor load, the entry size of each machine and safe walkways around running equipment need to be worked out first."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Plástico Brasil ist die Fachmesse der Kunststoffverarbeitung in São Paulo, früher unter dem Namen Feiplastic bekannt. Veranstalter ist Informa Markets, Initiatoren sind ABIMAQ und ABIPLAST. Die Ausgabe 2027 findet vom 15. bis 19. März im São Paulo Expo statt.",
+      "sections": [
+        {
+          "h": "Was wird auf der Plástico Brasil gezeigt?",
+          "p": "Der Veranstalter nennt 24 Sektoren, darunter Kunststoffverarbeitungsmaschinen, Formen, Rohstoffe und Harze, Additive, Recycling und Granulierung, Robotik und Automation, Temperierung, Pneumatik und Hydraulik, Ventile, Pumpen und Kompressoren, 3D-Druck, Druck und Etikettierung sowie Spezialdienste und Software."
+        },
+        {
+          "h": "Termin und Veranstaltungsort",
+          "p": "Die Messe ist montags bis donnerstags von 11 bis 20 Uhr und freitags von 11 bis 19 Uhr im São Paulo Expo (Rod. dos Imigrantes, KM 1,5, Vila Água Funda) geöffnet. Tickets werden online verkauft."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Die Messe versteht sich als wichtigste Bühne der Kunststoffverarbeiter. Der Veranstalter nennt über 55.000 qualifizierte Besucher, davon 69 Prozent mit Entscheidungsbefugnis, und mehr als 1.000 ausstellende Marken."
+        },
+        {
+          "h": "Ausstellen auf der Plástico Brasil",
+          "p": "Die Website führt den Bereich Quero Expor (ich möchte ausstellen), einen Ausstellerbereich und einen Concierge-Service. Maschinenstände tragen schwere Geräte: Bodenlast, Einbringmaß jeder Maschine und sichere Wege um laufende Anlagen müssen zuerst berechnet werden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "AMPER",
+    "slugs": [
+      "amper"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.bvv.cz/en/amper"
+    ],
+    "tr": {
+      "intro": "AMPER, Brno'da düzenlenen uluslararası elektrik mühendisliği, elektronik ve enerji fuarıdır. Organizatörü BVV Trade Fairs Brno; 2027 baskısı 16–18 Mart tarihlerinde Brno Exhibition Centre'da yapılıyor.",
+      "sections": [
+        {
+          "h": "Neler öne çıkıyor?",
+          "p": "Konferans programı enerjinin dijital dönüşümü, fotovoltaik, yenilenebilir kaynaklar, elektromobilite, akıllı elektrikli ulaşım, elektrik mühendisliğinde yapay zekâ, siber güvenlik ve akıllı binaları kapsıyor. 2027'de e-mobilite için ayrı bir salon açılıyor."
+        },
+        {
+          "h": "Rakamlar",
+          "p": "Organizatör fuar profilinde 27.000'den fazla ziyaretçi, 460'tan fazla katılımcı ve 20'den fazla ülke bildiriyor. 2026 baskısında 33 ülkeden 468 katılımcı firma ve 27.000'den fazla ziyaretçi vardı; ziyaretçilerin çoğu ilgili sektörlerin teknik uzmanlarıydı."
+        },
+        {
+          "h": "Eşlik eden formatlar",
+          "p": "AMPER JOBS, AMPER E-MOBILITY, yeni teknoloji firmalarına açık AMPER STARTUP ve GOLDEN AMPER 2027 ödülleri programda yer alıyor."
+        },
+        {
+          "h": "AMPER'de stand açmak",
+          "p": "Kayıt sitedeki 'Register now' bağlantısıyla çevrimiçi yapılıyor; katılım başvurusu, fiyat koşulları, stand yapımı, talimatlar, hizmetler ve katalog girişi için ayrı sayfalar var. Elektrik ve enerji ürünlerinde stand, çalışan ürünün gösterildiği bir teknik demo alanıdır: priz, yük ve kablo güzergâhı baştan planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "AMPER is the international trade fair for electrical engineering, electronics and energy in Brno. It is organised by BVV Trade Fairs Brno, and the 2027 edition takes place 16–18 March at the Brno Exhibition Centre.",
+      "sections": [
+        {
+          "h": "Key topics",
+          "p": "The conference programme covers digital transformation of energy, photovoltaics, renewable sources, electromobility, smart electric transport, AI in electrical engineering, cybersecurity and smart buildings. In 2027 e-mobility has a dedicated hall."
+        },
+        {
+          "h": "Figures",
+          "p": "The organiser's event profile gives more than 27,000 visitors, more than 460 exhibitors and more than 20 countries. The 2026 edition had 468 exhibiting companies from 33 countries and more than 27,000 visitors, mainly technicians from the industries presented."
+        },
+        {
+          "h": "Accompanying formats",
+          "p": "AMPER JOBS, AMPER E-MOBILITY, AMPER STARTUP for emerging technology companies and the GOLDEN AMPER 2027 awards are part of the programme."
+        },
+        {
+          "h": "Exhibiting at AMPER",
+          "p": "Registration is online through the Register now link, with separate pages for the application, price terms, stand construction, instructions, services and catalogue entry. On an electrical and energy stand the product is shown running, so sockets, load and cable routes must be planned first."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die AMPER ist die internationale Fachmesse für Elektrotechnik, Elektronik und Energie in Brünn. Veranstalter ist BVV Trade Fairs Brno; die Ausgabe 2027 findet vom 16. bis 18. März im Messezentrum Brünn statt.",
+      "sections": [
+        {
+          "h": "Themen",
+          "p": "Das Konferenzprogramm behandelt die digitale Transformation der Energie, Photovoltaik, erneuerbare Quellen, Elektromobilität, intelligenten Elektroverkehr, KI in der Elektrotechnik, Cybersicherheit und Smart Buildings. 2027 hat die E-Mobilität eine eigene Halle."
+        },
+        {
+          "h": "Kennzahlen",
+          "p": "Das Messeprofil des Veranstalters nennt über 27.000 Besucher, mehr als 460 Aussteller und über 20 Länder. 2026 kamen 468 Ausstellerfirmen aus 33 Ländern und mehr als 27.000 Besucher, überwiegend Techniker der gezeigten Branchen."
+        },
+        {
+          "h": "Begleitformate",
+          "p": "AMPER JOBS, AMPER E-MOBILITY, AMPER STARTUP für junge Technologieunternehmen und die Auszeichnung GOLDEN AMPER 2027 gehören zum Programm."
+        },
+        {
+          "h": "Ausstellen auf der AMPER",
+          "p": "Die Anmeldung erfolgt online über den Link Register now; es gibt eigene Seiten zu Teilnahmeantrag, Preisbedingungen, Standbau, Anweisungen, Services und Katalogeintrag. Auf einem Stand für Elektro und Energie wird das Produkt im Betrieb gezeigt; Steckdosen, Last und Kabelwege müssen zuerst geplant werden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "embedded world",
+    "slugs": [
+      "embedded-world"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.embedded-world.de/en"
+    ],
+    "tr": {
+      "intro": "embedded world, Nürnberg'de düzenlenen gömülü sistemler fuarı ve konferansıdır. Sitesini NürnbergMesse GmbH işletiyor. 2027 baskısı 16–18 Mart tarihlerinde, Messezentrum 1, 90471 Nürnberg adresinde.",
+      "sections": [
+        {
+          "h": "Hangi konular kapsanıyor?",
+          "p": "Bileşenler ve modüller, işletim sistemleri, donanım ve yazılım tasarımı, M2M iletişimi, hizmetler ve karmaşık sistem tasarımı. Fuar geliştiriciler, sistem mimarları, ürün yöneticileri ve teknik yönetim için tanıtılıyor."
+        },
+        {
+          "h": "Tarihler",
+          "p": "Salı ve çarşamba 09.00–18.00, perşembe 09.00–17.00. Biletler sitede bağlantısı verilen harici bilet mağazasından alınıyor."
+        },
+        {
+          "h": "Program",
+          "p": "embedded world Conference, electronic displays Conference, katılımcı forumları, uzman panelleri, rehberli turlar, stajyer ve öğrenci turları ile #women4ew buluşması programda."
+        },
+        {
+          "h": "embedded world'de stand açmak",
+          "p": "Sitede stand rezervasyonu, stand planlama (hizmet siparişleri, teknik kat planı, stand yapımı, kurallar, lojistik), tanıtım hizmetleri ve start-up katılım seçeneği yer alıyor. Teknik fuarlarda stand çoğunlukla demo masalarından oluşur: ekran görünürlüğü, güç ve ağ bağlantısı ile kısa teknik görüşme için ayrılmış köşe tasarımın temelidir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "embedded world is the embedded systems exhibition and conference held in Nuremberg. The site is run by NürnbergMesse GmbH, and the 2027 edition takes place 16–18 March at Messezentrum 1, 90471 Nürnberg.",
+      "sections": [
+        {
+          "h": "Topics covered",
+          "p": "Components and modules, operating systems, hardware and software design, M2M communication, services and complex system design. The fair presents itself as the must-attend event for developers, system architects, product managers and technical management."
+        },
+        {
+          "h": "Dates",
+          "p": "Tuesday and Wednesday 09:00–18:00, Thursday 09:00–17:00. Tickets are sold through the external ticket shop linked from the site."
+        },
+        {
+          "h": "Programme",
+          "p": "The programme includes the embedded world Conference, the electronic displays Conference, exhibitor forums, expert panels, guided tours, tours for trainees and students, and the #women4ew networking event."
+        },
+        {
+          "h": "Exhibiting at embedded world",
+          "p": "The site covers booking a stand, planning the stand (service orders, technical floor plan, stand construction, regulations, logistics), promotion services and a start-up participation option. Technical fair stands are mostly demo tables, so screen visibility, power and network connections and a corner for short technical talks come first."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die embedded world ist die Messe und Konferenz für Embedded-Systeme in Nürnberg. Die Website wird von der NürnbergMesse GmbH betrieben; die Ausgabe 2027 findet vom 16. bis 18. März im Messezentrum 1, 90471 Nürnberg, statt.",
+      "sections": [
+        {
+          "h": "Themen",
+          "p": "Komponenten und Module, Betriebssysteme, Hard- und Softwaredesign, M2M-Kommunikation, Services und komplexes Systemdesign. Die Messe wendet sich an Entwickler, Systemarchitekten, Produktmanager und technische Leiter."
+        },
+        {
+          "h": "Öffnungszeiten",
+          "p": "Dienstag und Mittwoch 9 bis 18 Uhr, Donnerstag 9 bis 17 Uhr. Tickets gibt es über den auf der Website verlinkten externen Ticketshop."
+        },
+        {
+          "h": "Programm",
+          "p": "Zum Programm gehören die embedded world Conference, die electronic displays Conference, Ausstellerforen, Expertenpanels, Führungen, Touren für Azubis und Studierende sowie das Netzwerktreffen #women4ew."
+        },
+        {
+          "h": "Ausstellen auf der embedded world",
+          "p": "Die Website behandelt Standbuchung, Standplanung (Serviceaufträge, technischer Hallenplan, Standbau, Vorschriften, Logistik), Marketingleistungen und eine Start-up-Beteiligung. Stände auf Technikmessen bestehen meist aus Demotischen; Sichtbarkeit der Bildschirme, Strom- und Netzanschlüsse sowie eine Ecke für kurze Fachgespräche kommen zuerst."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Europropre",
+    "slugs": [
+      "europropre"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.europropre.com/en"
+    ],
+    "tr": {
+      "intro": "Europropre, Paris'te düzenlenen hijyen ve temizlik fuarıdır. 1981'de kurulan fuarın organizatörü Weyou Group. 2027 baskısı 16–18 Mart tarihlerinde Paris Expo Porte de Versailles, Hall 1'de yapılıyor.",
+      "sections": [
+        {
+          "h": "Neler sergileniyor?",
+          "p": "Temizlik, dezenfeksiyon ve bakım çözümleri ile bunların arkasındaki teknoloji, ekipman ve yöntemler; tesis hizmetleri de kapsamda."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Hizmet sağlayıcılar, üreticiler, distribütörler ve işletme, sanayi ve kamu kurumlarından karar vericiler. Organizatör kitlenin yüzde 100 profesyonel olduğunu belirtiyor. 2025 baskısında 207 stand, 15.900 ziyaretçi ve yüzde 37 yabancı ziyaretçi vardı."
+        },
+        {
+          "h": "Tarihler ve program",
+          "p": "Salı ve çarşamba 09.00–18.00, perşembe 09.00–17.00. FEP himayesinde konferanslar, Innovation Awards ve pencere temizliği hız şampiyonasının Fransa finalleri programda."
+        },
+        {
+          "h": "Europropre'de stand açmak",
+          "p": "Katılım, sitedeki katılımcı alanı ve 'Become an exhibitor' formu üzerinden başlıyor. Temizlik ekipmanı standında ürün çalışırken gösterilir: ıslak ve kuru uygulama alanları, su ve drenaj ihtiyacı ve makineler için geçiş genişliği plana baştan girmeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Europropre is the hygiene and cleaning exhibition in Paris. Created in 1981 and organised by Weyou Group, the 2027 edition takes place 16–18 March at Paris Expo Porte de Versailles, Hall 1.",
+      "sections": [
+        {
+          "h": "What is on show",
+          "p": "Cleaning, disinfection and maintenance solutions, along with the technologies, equipment and methods behind them. Facility services are also covered."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "Service providers, manufacturers, distributors and decision-makers from businesses, industries and public organisations. The organiser says the audience is 100% professional. The 2025 edition had 207 exhibitor stands, 15,900 visitors and 37% international visitors."
+        },
+        {
+          "h": "Dates and programme",
+          "p": "Tuesday and Wednesday 09:00–18:00, Thursday 09:00–17:00. The programme includes conferences under the auspices of the FEP, the Innovation Awards and the national finals of the French window cleaning speed championship."
+        },
+        {
+          "h": "Exhibiting at Europropre",
+          "p": "Participation starts through the exhibitor area and the Become an exhibitor form on the site. Cleaning equipment is shown running, so wet and dry demonstration areas, water and drainage needs and aisle width for machines belong in the plan from the start."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Europropre ist die Fachmesse für Hygiene und Reinigung in Paris. Die 1981 gegründete Messe wird von der Weyou Group veranstaltet; die Ausgabe 2027 findet vom 16. bis 18. März im Paris Expo Porte de Versailles, Halle 1, statt.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt",
+          "p": "Reinigungs-, Desinfektions- und Wartungslösungen sowie die dahinterstehenden Technologien, Geräte und Methoden. Auch Facility Services gehören dazu."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Dienstleister, Hersteller, Händler und Entscheider aus Unternehmen, Industrie und öffentlichen Einrichtungen. Der Veranstalter nennt das Publikum zu 100 Prozent professionell. 2025 gab es 207 Aussteller-Stände, 15.900 Besucher und 37 Prozent internationale Besucher."
+        },
+        {
+          "h": "Termin und Programm",
+          "p": "Dienstag und Mittwoch 9 bis 18 Uhr, Donnerstag 9 bis 17 Uhr. Das Programm umfasst Konferenzen unter der Schirmherrschaft des FEP, die Innovation Awards und das französische Finale der Schnellmeisterschaft im Fensterputzen."
+        },
+        {
+          "h": "Ausstellen auf der Europropre",
+          "p": "Die Teilnahme beginnt über den Ausstellerbereich und das Formular Become an exhibitor auf der Website. Reinigungstechnik wird im Betrieb gezeigt; Nass- und Trockenbereiche, Wasser- und Abflussbedarf sowie Gangbreiten für Maschinen gehören von Anfang an in die Planung."
+        }
+      ]
+    }
   }
 ]
