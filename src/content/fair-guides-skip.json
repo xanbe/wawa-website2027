@@ -323,5 +323,15 @@
     "slug": "eltefa",
     "reason": "Resmî sayfada tarih, organizatör, ziyaretçi ve katılımcı süreci bilgisi yok; yalnız ürün başlıkları var.",
     "date": "2026-11-30"
+  },
+  {
+    "slug": "hy-fcell",
+    "reason": "Resmî sayfalarda tarih, salon, ziyaretçi ve katılımcı süreci yok; yalnız 2027 konu başlıkları var.",
+    "date": "2026-12-01"
+  },
+  {
+    "slug": "jis-spring-miami",
+    "reason": "Resmî sayfada ziyaretçi, ürün grubu ve katılımcı süreci bilgisi yok; yalnız tarih ve salon var.",
+    "date": "2026-12-01"
   }
 ]

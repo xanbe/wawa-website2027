@@ -11107,5 +11107,592 @@
         }
       ]
     }
+  },
+  {
+    "name": "LOPEC",
+    "slugs": [
+      "lopec"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://messe-muenchen.de/en/events/lopec-2027.html",
+      "https://www.lopec.com/"
+    ],
+    "tr": {
+      "intro": "LOPEC, esnek ve basılı elektronik alanının Münih'te düzenlenen ticaret fuarı ve konferansıdır. Fuarın organizatörü Messe München GmbH, kavramsal destekçisi basılı elektronik birliği OE-A'dır. Sıradaki fuar 2–4 Mart 2027 tarihlerinde yapılıyor; fuar günleri 3–4 Mart, konferans 2–4 Mart.",
+      "sections": [
+        {
+          "h": "LOPEC'te hangi ürünler ve konular var?",
+          "p": "Fuar esnek ve basılı elektroniği malzemeden sürece, sistemden bileşene, uygulamadan hizmete tüm değer zinciriyle ele alıyor. Öne çıkan uygulama alanları otomotiv, sağlık ve ambalaj. Konferans iş, teknoloji, uygulama ve bilim başlıklarında yedi modülden oluşuyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "LOPEC 2027, 2–4 Mart tarihlerinde Münih'te yapılıyor. Fuar bölümü 3–4 Mart günlerinde, LOPEC Konferansı ise 2–4 Mart günlerinde sürüyor. Salon planı ve fuar alanı haritası organizatörün sitesinde yer alıyor."
+        },
+        {
+          "h": "Katılım ve ziyaretçi profili",
+          "p": "Organizatöre göre 2026 fuarına 29 ülkeden 158 katılımcı ve 40'tan fazla ülkeden yaklaşık 2.500 ziyaretçi geldi; konferans programına 774 ziyaretçi ayrıca katıldı. Ziyaretçiler bilet alıyor, konferans için ayrı bilet bölümü var, gazeteciler akreditasyon başvurusu yapabiliyor."
+        },
+        {
+          "h": "LOPEC'te stand açmak",
+          "p": "Organizatörün katılımcı bölümünde başvuru ve fiyatlar, ipuçları, tarihler ve son başvuru günleri ayrı sayfalarda yer alıyor; 2027 için ön katılımcı listesi de yayımlanıyor. Teknik ürünlerin sergilendiği bir fuarda stand, numune ve prototiplerin yakından incelenebileceği sakin bir görüşme alanı ile ürün başına net bir anlatım gerektirir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "LOPEC is the trade fair and conference for flexible and printed electronics, held in Munich. It is organised by Messe München GmbH, with the printed electronics association OE-A as conceptual sponsor. The next edition runs 2–4 March 2027: the trade fair on 3–4 March and the conference on 2–4 March.",
+      "sections": [
+        {
+          "h": "What is covered at LOPEC?",
+          "p": "The fair follows flexible and printed electronics along the whole value chain, from materials and processes to systems, components, applications and services. Named application areas are automotive, healthcare and packaging. The conference is built from seven modules across business, technology, application and science."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "LOPEC 2027 takes place in Munich on 2–4 March. The trade fair days are 3–4 March and the LOPEC Conference runs 2–4 March. A hall plan and fairgrounds map are published on the organiser's site."
+        },
+        {
+          "h": "Who attends",
+          "p": "According to the organiser, the 2026 edition drew 158 exhibitors from 29 countries and about 2,500 visitors from more than 40 countries; 774 visitors also took part in the conference programme. Visitors buy tickets, conference delegates have a separate ticket section and journalists can apply for accreditation."
+        },
+        {
+          "h": "Exhibiting at LOPEC",
+          "p": "The organiser's exhibitor section covers application and prices, tips, and dates and deadlines on separate pages, and a preliminary 2027 exhibitor list is published. At a show built around technical products, a stand needs a quiet meeting area where samples and prototypes can be examined up close, and one clear message per product."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die LOPEC ist die Fachmesse mit Konferenz für flexible und gedruckte Elektronik in München. Veranstalter ist die Messe München GmbH, ideeller Träger der Verband OE-A. Die nächste Ausgabe findet vom 2. bis 4. März 2027 statt: die Messe am 3. und 4. März, die Konferenz vom 2. bis 4. März.",
+      "sections": [
+        {
+          "h": "Was zeigt die LOPEC?",
+          "p": "Die Messe behandelt flexible und gedruckte Elektronik entlang der gesamten Wertschöpfungskette, von Materialien und Prozessen über Systeme und Komponenten bis zu Anwendungen und Services. Genannte Anwendungsfelder sind Automotive, Healthcare und Verpackung. Die Konferenz besteht aus sieben Modulen zu Business, Technologie, Anwendung und Wissenschaft."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die LOPEC 2027 findet vom 2. bis 4. März in München statt. Die Messetage sind der 3. und 4. März, die LOPEC Conference läuft vom 2. bis 4. März. Hallenplan und Geländeplan stehen auf der Website des Veranstalters."
+        },
+        {
+          "h": "Besucher",
+          "p": "Laut Veranstalter kamen 2026 158 Aussteller aus 29 Ländern und rund 2.500 Besucher aus mehr als 40 Ländern; 774 Besucher nahmen zusätzlich am Konferenzprogramm teil. Besucher kaufen Tickets, für die Konferenz gibt es einen eigenen Ticketbereich, Journalisten können sich akkreditieren."
+        },
+        {
+          "h": "Als Aussteller auf der LOPEC",
+          "p": "Der Ausstellerbereich des Veranstalters führt Anmeldung und Preise, Tipps sowie Termine und Fristen auf eigenen Seiten; eine vorläufige Ausstellerliste für 2027 ist veröffentlicht. Bei einer Messe mit technischen Produkten braucht der Stand eine ruhige Gesprächszone, in der Muster und Prototypen aus der Nähe geprüft werden können, und je Produkt eine klare Aussage."
+        }
+      ]
+    }
+  },
+  {
+    "name": "MECSPE",
+    "slugs": [
+      "mecspe"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.mecspe.com/en/"
+    ],
+    "tr": {
+      "intro": "MECSPE, İtalya'nın Bologna kentinde yapılan imalat sanayisi fuarıdır. Organizatör olarak sitede Senaf srl (Gruppo Tecniche Nuove, Milano) görünüyor. Sıradaki fuar 3–5 Mart 2027 tarihlerinde BolognaFiere'de yapılıyor; organizatör fuarı imalat inovasyonuna ayrılmış en büyük etkinlik olarak tanıtıyor.",
+      "sections": [
+        {
+          "h": "MECSPE'de hangi ürünler sergileniyor?",
+          "p": "Fuar dört alana ayrılıyor: fason imalat (mekanik fason, demir dışı malzemeler, alaşımlar ve kompozitler), mekanik (takım tezgâhları, sac işleme makineleri, yüzey işlemleri ve kaplama), plastik, kauçuk ve kompozitler (Eurostampi) ve Endüstri 5.0 (eklemeli imalat, otomasyon ve robotik, kontrol ve kalite, dijital fabrika, lojistik, güç aktarımı). Program eğitim, dijitalleşme ve sürdürülebilirlik üzerine kurulu."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "MECSPE 2027, 3–5 Mart tarihlerinde Bologna'daki BolognaFiere alanında yapılıyor. Organizatör, 2027'de katılacak firmaların ön listesini yayımlıyor."
+        },
+        {
+          "h": "Katılım rakamları",
+          "p": "Organizatöre göre 2026 fuarında 60.581 ziyaretçi, 2.000'den fazla katılımcı firma, 13 tematik fuar, 18 özel girişim ve 157 konferans yer aldı. Programda ayrıca uluslararası alıcı faaliyetleri ve ortaklıklar bulunuyor."
+        },
+        {
+          "h": "MECSPE'de stand açmak",
+          "p": "Katılmak isteyen firmalar organizatör ekibiyle iletişime geçiyor; ekip etkinlik öncesinde, sırasında ve sonrasında fırsatlar sunduğunu belirtiyor. Makine ve komponent fuarında stand, ürünün çalışır halde veya yakından görülebildiği bir düzen ile teknik görüşme için ayrı bir masa gerektirir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "MECSPE is the manufacturing industry trade fair held in Bologna, Italy. The site lists Senaf srl (Gruppo Tecniche Nuove, Milan) as project and management. The next edition runs 3–5 March 2027 at BolognaFiere, and the organiser presents it as the largest event dedicated to manufacturing innovation.",
+      "sections": [
+        {
+          "h": "What is on show at MECSPE?",
+          "p": "The fair is organised in four areas: subcontracting (mechanical subcontracting, non-ferrous materials, alloys and composites), mechanics (machine tools, sheet metal machinery, treatments and finishing), plastics, rubber and composites (Eurostampi), and Industry 5.0 (additive manufacturing, automation and robotics, control and quality, digital factory, logistics, power drive). The programme is built on training, digitisation and sustainability."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "MECSPE 2027 takes place on 3–5 March at BolognaFiere in Bologna. The organiser publishes a preview list of companies exhibiting in 2027."
+        },
+        {
+          "h": "Figures",
+          "p": "According to the organiser, the 2026 edition had 60,581 visitors, more than 2,000 exhibiting companies, 13 thematic shows, 18 special initiatives and 157 conventions. The programme also includes international buyer activities and partnerships."
+        },
+        {
+          "h": "Exhibiting at MECSPE",
+          "p": "Interested companies contact the organiser's team, which describes opportunities before, during and after the event. At a machinery and components show, the stand should let products be seen working or at close range, with a separate table for technical conversations."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die MECSPE ist die Fachmesse für die verarbeitende Industrie in Bologna, Italien. Als Projekt und Management nennt die Website Senaf srl (Gruppo Tecniche Nuove, Mailand). Die nächste Ausgabe findet vom 3. bis 5. März 2027 auf dem BolognaFiere-Gelände statt; der Veranstalter beschreibt sie als größte Veranstaltung für Innovation in der Fertigung.",
+      "sections": [
+        {
+          "h": "Was zeigt die MECSPE?",
+          "p": "Die Messe gliedert sich in vier Bereiche: Zulieferung (mechanische Lohnfertigung, Nichteisenmaterialien, Legierungen und Verbundstoffe), Mechanik (Werkzeugmaschinen, Blechbearbeitung, Behandlung und Veredelung), Kunststoff, Gummi und Verbundstoffe (Eurostampi) sowie Industrie 5.0 (additive Fertigung, Automatisierung und Robotik, Steuerung und Qualität, digitale Fabrik, Logistik, Antriebstechnik). Das Programm setzt auf Weiterbildung, Digitalisierung und Nachhaltigkeit."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die MECSPE 2027 findet vom 3. bis 5. März auf dem BolognaFiere-Gelände in Bologna statt. Der Veranstalter veröffentlicht eine Vorabliste der Unternehmen, die 2027 ausstellen."
+        },
+        {
+          "h": "Zahlen",
+          "p": "Laut Veranstalter zählte die Ausgabe 2026 60.581 Besucher, mehr als 2.000 ausstellende Unternehmen, 13 Themenmessen, 18 Sonderinitiativen und 157 Konferenzen. Zum Programm gehören auch internationale Einkäuferaktivitäten und Partnerschaften."
+        },
+        {
+          "h": "Als Aussteller auf der MECSPE",
+          "p": "Interessierte Unternehmen wenden sich an das Team des Veranstalters, das Möglichkeiten vor, während und nach der Messe beschreibt. Auf einer Messe für Maschinen und Komponenten sollte der Stand Produkte im Betrieb oder aus der Nähe zeigen und einen eigenen Tisch für technische Gespräche bieten."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Natural Products Expo West",
+    "slugs": [
+      "natural-products-expo-west"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.expowest.com/",
+      "https://www.expowest.com/about/general-information/"
+    ],
+    "tr": {
+      "intro": "Natural Products Expo West, ABD'nin Kaliforniya eyaletindeki Anaheim'da yapılan doğal ürünler ticaret fuarıdır. Sitede Informa Markets alt bilgide organizatör olarak geçiyor. Eğitim programı 2–5 Mart 2027, ticaret fuarı 3–5 Mart 2027 tarihlerinde, Anaheim Convention Center'da yapılıyor.",
+      "sections": [
+        {
+          "h": "Hangi ürünler ve konular öne çıkıyor?",
+          "p": "Organizatörün sitesi işlevsel içecekler, katkısız (clean label) atıştırmalıklar ve bitki bazlı ürünleri öne çıkarıyor; fuarda özel alanlar ve eğitim oturumları bulunuyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar, 800 W Katella Ave adresindeki Anaheim Convention Center'da yapılıyor. Alıcılara ayrılmış saatler 3 Mart'ta 9.00–10.00 (ACC Level 3 ve North Halls) ve 4 Mart'ta 9.00–10.00 (ACC Hall A–E). Fresh Ideas Organic Marketplace 2 Mart'ta, Hilton Exhibits ise 2 Mart ve 3–4 Mart'ta açık."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör fuara perakendecilerin, uygulayıcıların, dağıtımcıların ve yiyecek-içecek hizmeti profesyonellerinin katıldığını belirtiyor. Katılımcılar yaka kartını kayıt sayfasından alıyor; Hosted Buyer Program için ayrı bir bağlantı var. Sitede 66.000'den fazla ziyaretçi, 3.200'den fazla katılımcı ve 110'dan fazla ülke yazıyor; yalnız ülke sayısı 2026 olarak etiketli."
+        },
+        {
+          "h": "Expo West'te stand açmak",
+          "p": "Katılımcı bilgileri, ilk kez katılanlar için kaynaklar ve kat planı organizatörün sitesinde; sözleşme, Exhibitor Service Kit, son tarihler, yaka kartları ile kurulum ve söküm konuları için bir Expo Account Manager yönlendiriyor. Gıda ve içecek standında ürün ikramı ve sıra akışı planlanmalı; görüşme ve tadım alanı birbirinden ayrılmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Natural Products Expo West is the natural products trade event held in Anaheim, California. The site footer names Informa Markets as the organiser. Education runs 2–5 March 2027 and the trade show runs 3–5 March 2027 at the Anaheim Convention Center.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "The organiser's site highlights functional beverages, clean-label snacking and plant-based products, with dedicated zones and education sessions."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show is held at the Anaheim Convention Center, 800 W Katella Ave. Buyer-only hours are 9–10am on 3 March (ACC Level 3 and North Halls) and 9–10am on 4 March (ACC Halls A–E). The Fresh Ideas Organic Marketplace is open on 2 March, and Hilton Exhibits on 2 March and 3–4 March."
+        },
+        {
+          "h": "Who attends",
+          "p": "The organiser says retailers, practitioners, distributors and foodservice professionals attend. Attendees register for badges on the registration page, and a Hosted Buyer Program has its own link. The site lists 66,000+ attendees, 3,200+ exhibitors and 110+ countries; only the country figure is labelled 2026."
+        },
+        {
+          "h": "Exhibiting at Expo West",
+          "p": "Exhibit information, first-time exhibitor resources and a floor plan are on the organiser's site; an Expo Account Manager handles contracting, the Exhibitor Service Kit, deadlines, badges, and move-in and move-out. For a food and beverage stand, plan sampling and queue flow, and keep the meeting and tasting areas apart."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Natural Products Expo West ist die Fachmesse für Naturprodukte in Anaheim, Kalifornien. Die Website nennt im Fußbereich Informa Markets als Veranstalter. Das Bildungsprogramm läuft vom 2. bis 5. März 2027, die Messe vom 3. bis 5. März 2027 im Anaheim Convention Center.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Die Website des Veranstalters hebt funktionale Getränke, Clean-Label-Snacks und pflanzliche Produkte hervor; es gibt eigene Bereiche und Bildungssitzungen."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Messe findet im Anaheim Convention Center, 800 W Katella Ave, statt. Reine Einkäuferstunden sind am 3. März von 9 bis 10 Uhr (ACC Level 3 und North Halls) und am 4. März von 9 bis 10 Uhr (ACC Hallen A–E). Der Fresh Ideas Organic Marketplace ist am 2. März geöffnet, die Hilton Exhibits am 2. März sowie am 3. und 4. März."
+        },
+        {
+          "h": "Besucher",
+          "p": "Laut Veranstalter kommen Einzelhändler, Praktiker, Händler und Fachleute der Gastronomie. Teilnehmer erhalten ihren Ausweis über die Registrierungsseite; für das Hosted Buyer Program gibt es einen eigenen Link. Die Website nennt über 66.000 Teilnehmer, über 3.200 Aussteller und über 110 Länder; nur die Länderzahl ist mit 2026 gekennzeichnet."
+        },
+        {
+          "h": "Als Aussteller auf der Expo West",
+          "p": "Ausstellerinformationen, Ressourcen für Erstaussteller und ein Hallenplan stehen auf der Website; ein Expo Account Manager betreut Vertrag, Exhibitor Service Kit, Fristen, Ausweise sowie Auf- und Abbau. Bei einem Food-and-Beverage-Stand sollten Verkostung und Besucherfluss geplant und Gesprächs- und Verkostungsbereich getrennt werden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Texhibition İstanbul",
+    "slugs": [
+      "texhibition-istanbul-mart"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.texhibitionist.com"
+    ],
+    "tr": {
+      "intro": "Texhibition İstanbul, kumaş ve tekstil aksesuarları fuarıdır. Sıradaki fuar 3–5 Mart 2027 tarihlerinde İstanbul Fuar Merkezi'nde yapılıyor.",
+      "sections": [
+        {
+          "h": "Texhibition İstanbul'da hangi ürünler var?",
+          "p": "Katılımcı listelerinde dokuma, örme, pamuklu, polyester, polivisko, yün-keten ve gömleklik gibi kumaş kategorileri görünüyor. Fuarın Blue Black Texhibition bölümü denim odaklı: 7. salonda denim marka ve üreticileriyle doğrudan görüşme, yüksek performanslı ve sürdürülebilir teknik denim kumaşlar, yıkama, kaplama ve apre yenilikleri ile denim trend sunumları yer alıyor. ReValue STOCK HUB ve Innovation HUB özel alanlar olarak listeleniyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 3–5 Mart 2027 tarihlerinde İstanbul Fuar Merkezi'nde yapılıyor. Ziyaretçiler siteden kayıt olarak giriş kartı alabiliyor ve fuarın mobil uygulamasını kullanabiliyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör ziyaretçi olarak büyük hazır giyim üreticilerini, uluslararası zincir mağaza ve mağaza gruplarının satın alma yöneticilerini, kendi markaları için koleksiyon yaptıran global marka temsilcilerini, belirli ürün gruplarında uzmanlaşmış butik zincir yöneticilerini, e-ticaret ve online satış platformlarının karar vericilerini, ithalatçı, toptancı ve distribütörleri, markasını büyütmek isteyen tasarımcı ve girişimcileri sayıyor. Organizatör her fuar için 500'den fazla katılımcı firma, 25.000'den fazla yerli ve yabancı sektör profesyoneli ve 100'den fazla ülkeden nitelikli alıcı belirtiyor."
+        },
+        {
+          "h": "Texhibition İstanbul'da stand açmak",
+          "p": "Katılım talebi sitedeki katılımcı başvuru formuyla iletiliyor; başvuru takip sayfası var ve ön başvurular başladı. Kumaş fuarında stand, numune kartelalarının ve kumaş toplarının ışık altında doğru renkle görüldüğü, alıcının dokuyu elle yoklayabildiği bir düzen ister; görüşme masası kartela alanından ayrı olmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Texhibition Istanbul is the fabric and textile accessories fair. The next edition runs 3–5 March 2027 at the Istanbul Fair Center.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "Exhibitor listings show fabric categories such as woven, knitted, cotton, polyester, polyviscose, wool and linen, and shirting. The Blue Black Texhibition area focuses on denim: Hall 7 offers direct contact with denim brands and manufacturers, high-performance and sustainable technical denim fabrics, washing, coating and finishing innovations, and denim trend presentations. ReValue STOCK HUB and Innovation HUB are listed as special areas."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair takes place on 3–5 March 2027 at the Istanbul Fair Center. Visitors register on the site to receive an entry card and can use the fair's mobile app."
+        },
+        {
+          "h": "Who attends",
+          "p": "The organiser lists large ready-to-wear manufacturers, purchasing managers of international chain stores and store groups, representatives of global brands that have collections made for their own labels, managers of boutique chains, decision-makers at e-commerce platforms, importers, wholesalers and distributors, and designers and entrepreneurs growing their brands. It states per edition more than 500 exhibiting companies, more than 25,000 domestic and international professionals and qualified buyers from more than 100 countries."
+        },
+        {
+          "h": "Exhibiting at Texhibition Istanbul",
+          "p": "Participation requests go through the exhibitor application form on the site, which also has an application tracking page; pre-applications have started. At a fabric fair, the stand should show swatch cards and rolls in true colour light and let buyers handle the cloth, with the meeting table apart from the swatch wall."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Texhibition Istanbul ist die Messe für Stoffe und Textilzubehör. Die nächste Ausgabe findet vom 3. bis 5. März 2027 im Istanbul Fair Center statt.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Die Ausstellerlisten zeigen Stoffkategorien wie Webware, Strick, Baumwolle, Polyester, Polyviskose, Wolle und Leinen sowie Hemdenstoffe. Der Bereich Blue Black Texhibition ist auf Denim ausgerichtet: In Halle 7 gibt es direkten Kontakt zu Denim-Marken und Herstellern, leistungsstarke und nachhaltige technische Denimstoffe, Neuheiten bei Waschung, Beschichtung und Veredelung sowie Denim-Trendpräsentationen. ReValue STOCK HUB und Innovation HUB sind als Sonderbereiche aufgeführt."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Messe findet vom 3. bis 5. März 2027 im Istanbul Fair Center statt. Besucher registrieren sich auf der Website für einen Eintrittsausweis und können die mobile App der Messe nutzen."
+        },
+        {
+          "h": "Besucher",
+          "p": "Der Veranstalter nennt große Konfektionshersteller, Einkaufsleiter internationaler Filialketten und Handelsgruppen, Vertreter globaler Marken mit Eigenmarken-Kollektionen, Leiter von Boutique-Ketten, Entscheider von E-Commerce-Plattformen, Importeure, Großhändler und Distributoren sowie Designer und Gründer. Pro Ausgabe gibt er mehr als 500 ausstellende Unternehmen, über 25.000 in- und ausländische Fachleute und qualifizierte Einkäufer aus mehr als 100 Ländern an."
+        },
+        {
+          "h": "Als Aussteller auf der Texhibition Istanbul",
+          "p": "Teilnahmeanfragen laufen über das Ausstelleranmeldeformular auf der Website, die auch eine Seite zur Verfolgung der Anmeldung bietet; Voranmeldungen haben begonnen. Auf einer Stoffmesse sollte der Stand Musterkarten und Stoffballen in farbechtem Licht zeigen und den Einkäufern erlauben, den Stoff anzufassen; der Besprechungstisch steht getrennt von der Musterwand."
+        }
+      ]
+    }
+  },
+  {
+    "name": "IWA OutdoorClassics",
+    "slugs": [
+      "iwa-outdoorclassics"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.iwa.info/en"
+    ],
+    "tr": {
+      "intro": "IWA OutdoorClassics, av ve sportif atış sektörünün Nürnberg'de yapılan ticaret fuarıdır. Organizatör NürnbergMesse GmbH, fuarı bu alanın dünya çapındaki önde gelen fuarı olarak tanıtıyor ve \"Made for Trade\" diyor: fuar uzman ticarete ayrılmış bir alan.",
+      "sections": [
+        {
+          "h": "IWA'da hangi ürünler sergileniyor?",
+          "p": "Silahlar ve aksesuarlardan giyim ve outdoor ekipmanına kadar geniş bir yelpaze var. Konu alanları av, sportif atış, airsoft ve paintball ile hayatta kalma ve bushcraft. Programda Main Stage, RANGE Sessions, BLADE Demo Area, Young Innovators ortak pavyonlu Newcomer Area, Retail Academy ve rehberli turlar yer alıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 4–7 Mart 2027 tarihlerinde, NürnbergMesse'de yapılıyor. Perşembeden cumartesiye 9.00–18.00, pazar günü 9.00–16.00 açık."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör fuarı üreticiler, uzman perakendeciler, distribütörler ve basın için bir buluşma alanı olarak tanıtıyor. Ziyaret koşulları sitede ayrı bir sayfada yer alıyor."
+        },
+        {
+          "h": "IWA'da stand açmak",
+          "p": "Organizatörün sitesinde katılımcı olma, Newcomer Area, stand planlama ve hizmet sipariş sayfaları ile bir katılımcı sohbet botu var; ücretler ve son tarihler ayrı sayfalarda. Ticari ziyaretçinin geldiği bu fuarda stand, ürün gruplarını okunur biçimde sergilemeli ve bayi görüşmeleri için sakin bir masa içermeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "IWA OutdoorClassics is the trade fair for the hunting and target sports industry, held in Nuremberg. The organiser, NürnbergMesse GmbH, calls it the world's leading exhibition in the field and says it is \"Made for Trade\": a protected space for the specialist trade.",
+      "sections": [
+        {
+          "h": "What is on show at IWA?",
+          "p": "Products range from guns and accessories to clothing and outdoor equipment. Topic areas are hunting, shooting sports, airsoft and paintball, and survival and bushcraft. The programme includes the Main Stage, RANGE Sessions, the BLADE Demo Area, a Newcomer Area with the Young Innovators joint pavilion, the Retail Academy and guided tours."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair runs 4–7 March 2027 at NürnbergMesse. Opening hours are 09:00–18:00 Thursday to Saturday and 09:00–16:00 on Sunday."
+        },
+        {
+          "h": "Who attends",
+          "p": "The organiser describes the show as a meeting place for manufacturers, specialist retailers, distributors and media. Admission conditions are on a separate visitor page of the site."
+        },
+        {
+          "h": "Exhibiting at IWA",
+          "p": "The organiser's site links to pages for becoming an exhibitor, the Newcomer Area, stand planning and service orders, and an exhibitor chatbot; fees and deadlines are on separate pages. At a show visited by the trade, the stand should present product groups legibly and include a calm table for dealer meetings."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die IWA OutdoorClassics ist die Fachmesse für die Jagd- und Sportschießbranche in Nürnberg. Der Veranstalter, die NürnbergMesse GmbH, nennt sie die weltweit führende Messe ihres Bereichs und stellt sie unter das Motto \"Made for Trade\": ein geschützter Raum für den Fachhandel.",
+      "sections": [
+        {
+          "h": "Was zeigt die IWA?",
+          "p": "Das Spektrum reicht von Waffen und Zubehör bis zu Bekleidung und Outdoor-Ausrüstung. Themenbereiche sind Jagd, Sportschießen, Airsoft und Paintball sowie Survival und Bushcraft. Zum Programm gehören Main Stage, RANGE Sessions, BLADE Demo Area, ein Newcomer-Bereich mit dem Gemeinschaftsstand Young Innovators, die Retail Academy und geführte Touren."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Messe findet vom 4. bis 7. März 2027 in der NürnbergMesse statt. Geöffnet ist von Donnerstag bis Samstag 9 bis 18 Uhr und am Sonntag 9 bis 16 Uhr."
+        },
+        {
+          "h": "Besucher",
+          "p": "Der Veranstalter beschreibt die Messe als Treffpunkt für Hersteller, Fachhändler, Distributoren und Medien. Die Zutrittsbedingungen stehen auf einer eigenen Besucherseite."
+        },
+        {
+          "h": "Als Aussteller auf der IWA",
+          "p": "Die Website des Veranstalters verlinkt Seiten zur Ausstellerbewerbung, zum Newcomer-Bereich, zur Standplanung und Servicebestellung sowie einen Aussteller-Chatbot; Kosten und Fristen stehen auf eigenen Seiten. Auf einer Messe für den Fachhandel sollte der Stand Produktgruppen übersichtlich zeigen und einen ruhigen Tisch für Händlergespräche bieten."
+        }
+      ]
+    }
+  },
+  {
+    "name": "New York Restaurant Show",
+    "slugs": [
+      "new-york-restaurant-show-irfsny"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.newyorkrestaurantshow.com/",
+      "https://www.internationalrestaurantny.com/"
+    ],
+    "tr": {
+      "intro": "New York Restaurant Show (eski adıyla IRFSNY), New York'ta Javits Center'da yapılan restoran ve yiyecek-içecek hizmetleri fuarıdır. Organizatör Restaurant Events; New York State Restaurant Association ve NYC Hospitality Alliance dernek ortakları. 2027 fuarı 34. baskı olup 7–9 Mart tarihlerinde yapılıyor.",
+      "sections": [
+        {
+          "h": "Fuarda hangi ürünler ve etkinlikler var?",
+          "p": "Ürün alanları ekipman, teknoloji, yiyecek-içecek trendleri ve hizmetler. Programda Culinary Innovation Theater (açılış konuşmacısı olarak Danny Meyer duyuruldu), 2027'de ilk kez yer alan Pizza Tomorrow Summit Pavilion, eğitim oturumları, yarışmalar ve yeni olarak listelenen iki atölye çalışması bulunuyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 7–9 Mart 2027 tarihlerinde New York'taki Javits Center'da yapılıyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör restoran sahiplerini, işletmecileri, aşçıları ve yiyecek-içecek hizmeti profesyonellerini hedefliyor. Kayıt kategorileri alıcı/alıcı olmayan, NYC Hospitality Alliance üyeleri, NYSRA üyeleri ve katılımcılar; sitede 25 dolarlık kayıt ücreti ve 2 Aralık'a kadar indirim yazıyor."
+        },
+        {
+          "h": "New York Restaurant Show'da stand açmak",
+          "p": "Alan 2027 katılımcı sayfasından ayrılıyor; sayfada neden katılmalı, stand fiyatları ve sponsorluklar, 2027 kat planı ve katılımcı kaynakları var. Katılımcılar Exhibitor Resource Center üzerinden kayıt yapıyor. Ekipman ve yiyecek-içecek standında ürünün çalışır halde görülmesi, tadım veya demo alanı ile işletmeci görüşmesi için ayrı bir masa planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "The New York Restaurant Show (formerly IRFSNY) is the restaurant and foodservice trade show held at the Javits Center in New York. It is produced and managed by Restaurant Events, with the New York State Restaurant Association and the NYC Hospitality Alliance as association partners. The 2027 show is the 34th edition and runs 7–9 March.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "Product areas are equipment, technology, food and beverage trends, and services. The programme includes the Culinary Innovation Theater (Danny Meyer announced as headliner), the Pizza Tomorrow Summit Pavilion debuting in 2027, education sessions, competitions and two workshops listed as new."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show runs 7–9 March 2027 at the Javits Center in New York."
+        },
+        {
+          "h": "Who attends",
+          "p": "The organiser addresses restaurant owners, operators, chefs and foodservice professionals. Registration categories are buyer/non-buyer, NYC Hospitality Alliance members, NYSRA members and exhibitors; the site advertises a $25 registration with discounts through 2 December."
+        },
+        {
+          "h": "Exhibiting at the New York Restaurant Show",
+          "p": "Space is booked through the 2027 exhibit page, which covers why to exhibit, booth rates and sponsorships, the 2027 floor plan and exhibitor resources. Exhibitors register through the Exhibitor Resource Center. For an equipment or food and beverage stand, plan to show product in use, a tasting or demo area, and a separate table for operator conversations."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die New York Restaurant Show (früher IRFSNY) ist die Fachmesse für Gastronomie und Foodservice im Javits Center in New York. Sie wird von Restaurant Events produziert; Verbandspartner sind die New York State Restaurant Association und die NYC Hospitality Alliance. Die Messe 2027 ist die 34. Ausgabe und findet vom 7. bis 9. März statt.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Produktbereiche sind Ausrüstung, Technologie, Food-and-Beverage-Trends und Dienstleistungen. Das Programm umfasst das Culinary Innovation Theater (Danny Meyer als Headliner angekündigt), den 2027 erstmals stattfindenden Pizza Tomorrow Summit Pavilion, Bildungssitzungen, Wettbewerbe und zwei als neu aufgeführte Workshops."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Messe findet vom 7. bis 9. März 2027 im Javits Center in New York statt."
+        },
+        {
+          "h": "Besucher",
+          "p": "Der Veranstalter richtet sich an Restaurantbesitzer, Betreiber, Köche und Foodservice-Fachleute. Registrierungskategorien sind Einkäufer/Nicht-Einkäufer, Mitglieder der NYC Hospitality Alliance, NYSRA-Mitglieder und Aussteller; die Website nennt 25 Dollar Anmeldegebühr mit Rabatten bis zum 2. Dezember."
+        },
+        {
+          "h": "Als Aussteller auf der New York Restaurant Show",
+          "p": "Die Fläche wird über die Ausstellerseite 2027 gebucht, die Gründe für die Teilnahme, Standpreise und Sponsoring, den Hallenplan 2027 und Ausstellerressourcen enthält. Aussteller registrieren sich über das Exhibitor Resource Center. Bei einem Stand für Ausrüstung oder Food and Beverage sollten Produkte im Einsatz, ein Verkostungs- oder Demobereich und ein getrennter Tisch für Betreibergespräche eingeplant werden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "ProWein",
+    "slugs": [
+      "prowein"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.prowein.com/"
+    ],
+    "tr": {
+      "intro": "ProWein, Düsseldorf'ta yapılan şarap ve alkollü içki ticaret fuarıdır. Organizatör Messe Düsseldorf GmbH; fuar 1994'teki ilk baskısından beri her Mart'ta Düsseldorf'ta düzenleniyor. 2027 fuarı 7–9 Mart tarihlerinde yapılıyor ve yalnızca sektöre açık.",
+      "sections": [
+        {
+          "h": "ProWein'da hangi ürünler sergileniyor?",
+          "p": "Ürün grupları şaraplar, köpüklü şaraplar, ProSpirits, alkolsüz ve düşük alkollü şaraplar, aksesuarlar, donanım ve yazılım, sektör yayınları, hizmetler, maden suyu, dökme şarap ve white label. ProWein Hubs altında Sparkling Visions, ProWein Zero+, Agora, Discovery Zone, Organic Visions, Champagne Lounge, tadım alanları, Packaging & Design ve Business & Masterclass Forum yer alıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 7–9 Mart 2027 tarihlerinde Düsseldorf'ta yapılıyor; salon planı ve alan planları organizatörün sitesinde. Ticaret ziyaretçileri için bilet mağazası 30 Ekim 2026'da açıldı."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör ziyaretçileri üreticiler, perakendeciler, ithalatçılar, sommelier'ler ve 140'tan fazla ülkeden karar vericiler olarak tanımlıyor."
+        },
+        {
+          "h": "ProWein'da stand açmak",
+          "p": "Katılımcılar organizatörün \"Become an Exhibitor\" sayfaları üzerinden çevrimiçi kayıt yapıyor; sitede stand maliyet hesaplayıcısı, stand yapımcı portalı ve çevrimiçi sipariş sistemi var. Şarap fuarında stand, şişelerin okunur dizildiği, tadımın akışı bozmadan yapılabildiği ve alıcıyla oturup konuşulabilen sakin bir bölüm içermeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "ProWein is the wine and spirits trade fair held in Düsseldorf. It is organised by Messe Düsseldorf GmbH and has taken place every March in Düsseldorf since its premiere in 1994. The 2027 edition runs 7–9 March and is trade only.",
+      "sections": [
+        {
+          "h": "What is on show at ProWein?",
+          "p": "Product groups are wines, sparkling wines, ProSpirits, no- and low-alcohol wine, accessories, hardware and software, trade literature, services, mineral water, bulk wine and white label. ProWein Hubs include Sparkling Visions, ProWein Zero+, Agora, Discovery Zone, Organic Visions, the Champagne Lounge, tasting areas, Packaging & Design and the Business & Masterclass Forum."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair runs 7–9 March 2027 in Düsseldorf; a hall plan and site plans are on the organiser's site. The ticket shop for trade visitors opened on 30 October 2026."
+        },
+        {
+          "h": "Who attends",
+          "p": "The organiser describes visitors as producers, retailers, importers, sommeliers and decision-makers from more than 140 countries."
+        },
+        {
+          "h": "Exhibiting at ProWein",
+          "p": "Exhibitors register online through the organiser's Become an Exhibitor pages; the site also offers a stand cost calculator, a stand builder portal and an online order system. At a wine fair, the stand should display bottles legibly, let tastings run without blocking the aisle and include a calm area where buyers can sit and talk."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die ProWein ist die Fachmesse für Wein und Spirituosen in Düsseldorf. Veranstalter ist die Messe Düsseldorf GmbH; seit der Premiere 1994 findet sie jedes Jahr im März in Düsseldorf statt. Die Ausgabe 2027 läuft vom 7. bis 9. März und ist reine Fachmesse.",
+      "sections": [
+        {
+          "h": "Was zeigt die ProWein?",
+          "p": "Produktgruppen sind Weine, Schaumweine, ProSpirits, alkoholfreie und alkoholreduzierte Weine, Zubehör, Hard- und Software, Fachliteratur, Dienstleistungen, Mineralwasser, Fasswein und White Label. Zu den ProWein Hubs zählen Sparkling Visions, ProWein Zero+, Agora, Discovery Zone, Organic Visions, Champagne Lounge, Verkostungsbereiche, Packaging & Design sowie das Business & Masterclass Forum."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Messe findet vom 7. bis 9. März 2027 in Düsseldorf statt; Hallenplan und Geländepläne stehen auf der Website des Veranstalters. Der Ticketshop für Fachbesucher wurde am 30. Oktober 2026 eröffnet."
+        },
+        {
+          "h": "Besucher",
+          "p": "Der Veranstalter beschreibt die Besucher als Produzenten, Händler, Importeure, Sommeliers und Entscheider aus mehr als 140 Ländern."
+        },
+        {
+          "h": "Als Aussteller auf der ProWein",
+          "p": "Aussteller melden sich online über die Seiten \"Become an Exhibitor\" an; die Website bietet zudem einen Standkostenrechner, ein Standbauer-Portal und ein Online-Bestellsystem. Auf einer Weinmesse sollte der Stand Flaschen gut lesbar zeigen, Verkostungen ohne Stau im Gang ermöglichen und einen ruhigen Bereich zum Sitzen und Sprechen mit Einkäufern bieten."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Première Classe",
+    "slugs": [
+      "premiere-classe"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://wsn-events.com/events/premiere-classe"
+    ],
+    "tr": {
+      "intro": "Première Classe, moda aksesuarı tasarımcılarına ayrılmış uluslararası bir fuardır; 1989'dan beri düzenleniyor ve Groupe WSN etkinlikleri arasında yer alıyor. Mart 2027 baskısı 5–8 Mart tarihlerinde Paris'te, Jardin des Tuileries'de yapılıyor ve MATTER ile SHAPE ile aynı dönemde.",
+      "sections": [
+        {
+          "h": "Première Classe'de ne sergileniyor?",
+          "p": "Fuar moda aksesuarlarına odaklanıyor; organizatör kendini bu alandaki tasarımcılara ayrılmış uluslararası referans etkinlik olarak tanımlıyor ve 250 tasarımcı belirtiyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Mart baskısı 5–8 Mart 2027 tarihlerinde Jardin des Tuileries'de yapılıyor. Organizatörün sayfasında bir sonraki baskı 1–4 Ekim 2027 olarak da görünüyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör ziyaretçileri etkili alıcılar, konsept mağazalar, stilistler, mağaza zincirleri ve zanaatkârlar ile trend uzmanları, ajanlar, uzman gazeteciler ve stil ofisleri olarak sayıyor. Her baskıda yaklaşık 13.000 ziyaretçi ve bunların yüzde 69'unun yabancı olduğu belirtiliyor."
+        },
+        {
+          "h": "Première Classe'de stand açmak",
+          "p": "Sitedeki \"Exposer\" düğmesi katılımcı sayfasına gidiyor; katılım talepleri organizatörün ticari servisine iletiliyor. Aksesuar fuarında stand, ürünü tek tek öne çıkaran aydınlatmalı vitrin düzeni ve alıcıyla koleksiyonu masada inceleme alanı gerektirir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Première Classe is an international show dedicated to fashion accessories designers. It has existed since 1989 and is listed among the Groupe WSN events. The March 2027 edition runs 5–8 March in Paris at the Jardin des Tuileries, alongside MATTER and SHAPE.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "The show focuses on fashion accessories; the organiser describes it as the international reference event for accessories designers and cites 250 designers."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The March edition runs 5–8 March 2027 at the Jardin des Tuileries. The organiser's page also lists the next edition on 1–4 October 2027."
+        },
+        {
+          "h": "Who attends",
+          "p": "The organiser lists influential buyers, concept stores, stylists, department stores and artisans, plus trend forecasters, agents, specialised journalists and style offices. It cites nearly 13,000 visitors per edition, 69% of them international."
+        },
+        {
+          "h": "Exhibiting at Première Classe",
+          "p": "The Exposer button on the site leads to the exhibitor page, and requests to take part are handled by the organiser's commercial service. At an accessories show, the stand benefits from lit display that sets off each piece and a table where buyers can go through the collection."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Première Classe ist eine internationale Messe für Designer von Modeaccessoires. Sie besteht seit 1989 und gehört zu den Veranstaltungen der Groupe WSN. Die Ausgabe März 2027 findet vom 5. bis 8. März in Paris im Jardin des Tuileries statt, zeitgleich mit MATTER und SHAPE.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Im Mittelpunkt stehen Modeaccessoires; der Veranstalter beschreibt die Messe als internationale Referenzveranstaltung für Accessoire-Designer und nennt 250 Designer."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Märzausgabe findet vom 5. bis 8. März 2027 im Jardin des Tuileries statt. Auf der Seite des Veranstalters ist als nächster Termin auch der 1. bis 4. Oktober 2027 genannt."
+        },
+        {
+          "h": "Besucher",
+          "p": "Der Veranstalter nennt einflussreiche Einkäufer, Concept Stores, Stylisten, Kaufhäuser und Kunsthandwerker sowie Trendforscher, Agenten, Fachjournalisten und Stilbüros. Pro Ausgabe nennt er knapp 13.000 Besucher, davon 69 % international."
+        },
+        {
+          "h": "Als Aussteller auf der Première Classe",
+          "p": "Die Schaltfläche \"Exposer\" führt zur Ausstellerseite; Teilnahmeanfragen bearbeitet der Vertrieb des Veranstalters. Bei einer Accessoire-Messe lohnt sich eine ausgeleuchtete Präsentation, die jedes Stück hervorhebt, und ein Tisch, an dem Einkäufer die Kollektion durchgehen können."
+        }
+      ]
+    }
   }
 ]
