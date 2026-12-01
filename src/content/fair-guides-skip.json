@@ -333,5 +333,15 @@
     "slug": "jis-spring-miami",
     "reason": "Resmî sayfada ziyaretçi, ürün grubu ve katılımcı süreci bilgisi yok; yalnız tarih ve salon var.",
     "date": "2026-12-01"
+  },
+  {
+    "slug": "tecstyle-visions",
+    "reason": "Resmî sayfada tarih, alan, organizatör, ürün grubu ve katılımcı süreci yok (sayfa hata mesajı veriyor, alt sayfalar 404); bilgi yetersiz",
+    "date": "2026-12-01"
+  },
+  {
+    "slug": "expoagro",
+    "reason": "Resmî sitede organizatör, ürün grupları ve katılımcı süreci yazmıyor; yalnız tarih ve iş görüşmeleri bilgisi var, bilgi yetersiz",
+    "date": "2026-12-01"
   }
 ]

@@ -11694,5 +11694,579 @@
         }
       ]
     }
+  },
+  {
+    "name": "Seafood Expo North America",
+    "slugs": [
+      "seafood-expo-north-america"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.seafoodexpo.com/north-america",
+      "https://www.seafoodexpo.com/north-america/exhibit/"
+    ],
+    "tr": {
+      "intro": "Seafood Expo North America, Boston'da düzenlenen deniz ürünleri fuarıdır. Dünyanın dört bir yanındaki tedarikçilerle buluşmak, deniz ürünleri, yeni ürünler, ekipman ve hizmet bulmak isteyen alıcılara yönelik. Organizatörü Diversified Communications.",
+      "sections": [
+        {
+          "h": "Seafood Expo North America'da neler var?",
+          "p": "Organizatör fuarı perakende, restoran, catering, yiyecek hizmetleri ve işleme sektörlerindeki deniz ürünleri alıcılarına yönelik bir pazar yeri olarak tanıtıyor. Deniz ürünlerinin yanında yeni ürünler, ekipman ve hizmetler de sergileniyor; yeni ürünler için New Product Showcase ve Featured Product Showcase alanları var. Aynı dönemde Seafood Processing North America da düzenleniyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 7–9 Mart 2027 tarihlerinde Boston'daki Thomas M. Menino Convention & Exhibition Center'da (415 Summer Street) yapılıyor. Pazar ve pazartesi günleri saat 10.00–17.00, salı günü 10.00–15.00 arasında açık."
+        },
+        {
+          "h": "Seafood Expo North America'da stand açmak",
+          "p": "Katılım için organizatörün sitesindeki Exhibitor Inquiry formu dolduruluyor; Exhibitor FAQs, kat planı ve resmî tedarikçi listesi aynı sitede bulunuyor. Alan başvurusu sözleşmesine göre ücretler belirlenen tarihlerde ödeniyor, iade yapılmıyor ve iptaller yazılı olmalı; iptalde paket bedelinin yüzde 100'üne varan bir ücret doğabiliyor. Deniz ürünleri standında alıcı ürünü görmek ve numune konuşmak ister: soğuk zincirle ilgili kuralları kılavuzdan kontrol edin, görüşme alanını ürün tezgâhından ayırın."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Seafood Expo North America is the seafood marketplace held in Boston. It is aimed at buyers who want to meet suppliers from around the world and source seafood, new products, equipment and services. The organiser is Diversified Communications.",
+      "sections": [
+        {
+          "h": "What is on show at Seafood Expo North America?",
+          "p": "The organiser presents the show as a marketplace for seafood buyers across retail, restaurant, catering, foodservice and processing. Alongside seafood, exhibitors show new products, equipment and services, with New Product Showcase and Featured Product Showcase areas for launches. Seafood Processing North America runs alongside the show."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show takes place 7–9 March 2027 at the Thomas M. Menino Convention & Exhibition Center, 415 Summer Street, Boston. It opens 10:00–17:00 on Sunday and Monday and 10:00–15:00 on Tuesday."
+        },
+        {
+          "h": "Exhibiting at Seafood Expo North America",
+          "p": "Companies start with the Exhibitor Inquiry form on the organiser's site, which also hosts the exhibitor FAQs, the floor plan and the list of official vendors. Under the exhibit space application terms, fees fall due on set dates and are non-refundable, and cancellations must be in writing and can carry a fee of up to 100% of the package cost. Buyers want to see product and discuss samples, so check the cold chain rules in the exhibitor materials and keep the meeting area apart from the product counter."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Seafood Expo North America findet in Boston statt und ist der Marktplatz für Meeresfrüchte. Er richtet sich an Einkäufer, die Lieferanten aus aller Welt treffen und Meeresfrüchte, neue Produkte, Ausrüstung und Dienstleistungen beschaffen möchten. Veranstalter ist Diversified Communications.",
+      "sections": [
+        {
+          "h": "Was gibt es auf der Seafood Expo North America zu sehen?",
+          "p": "Der Veranstalter beschreibt die Messe als Marktplatz für Einkäufer von Meeresfrüchten aus Einzelhandel, Restaurant, Catering, Foodservice und Verarbeitung. Neben Meeresfrüchten zeigen die Aussteller neue Produkte, Ausrüstung und Dienstleistungen; für Neuheiten gibt es den New Product Showcase und den Featured Product Showcase. Parallel findet die Seafood Processing North America statt."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Die Messe läuft vom 7. bis 9. März 2027 im Thomas M. Menino Convention & Exhibition Center, 415 Summer Street, Boston. Geöffnet ist sonntags und montags von 10 bis 17 Uhr, dienstags von 10 bis 15 Uhr."
+        },
+        {
+          "h": "Ausstellen auf der Seafood Expo North America",
+          "p": "Der Einstieg erfolgt über das Exhibitor-Inquiry-Formular auf der Seite des Veranstalters; dort finden sich auch die Aussteller-FAQ, der Hallenplan und die Liste der offiziellen Dienstleister. Nach den Bedingungen der Standanmeldung sind Gebühren zu festgelegten Terminen fällig und nicht erstattbar; Stornierungen müssen schriftlich erfolgen und können bis zu 100 Prozent der Paketkosten betragen. Einkäufer wollen Ware sehen und Muster besprechen: Die Vorgaben zur Kühlkette in den Ausstellerunterlagen prüfen und den Besprechungsbereich vom Produkttresen trennen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Aquatech Amsterdam",
+    "slugs": [
+      "aquatech-amsterdam"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.aquatechtrade.com/amsterdam"
+    ],
+    "tr": {
+      "intro": "Aquatech Amsterdam, proses suyu, içme suyu ve atık su alanında dünyanın önde gelen ticaret fuarı olarak tanıtılıyor. Fuar 1968'den beri yapılıyor, iki yılda bir düzenleniyor ve organizatörü RAI Amsterdam.",
+      "sections": [
+        {
+          "h": "Aquatech Amsterdam'da neler sergileniyor?",
+          "p": "Fuar suyun her yönünü kapsıyor: proses suyu, içme suyu ve atık su çözümleri, teknolojileri ve ürünleri. Fuar alanında InnovationLAB, BlueTech Research Innovation Pavilion ve AquaStages gibi alanlar var. Programda Innovation Forum, Integrated Leaders Forum ve Water Research Forum konferansları ile Innovation Award yer alıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "2027 baskısı 9–12 Mart tarihlerinde Amsterdam'daki RAI Amsterdam'da (Europaplein) yapılıyor. Fuar 9–11 Mart'ta 10.00–18.00, 12 Mart'ta 10.00–16.00 arasında açık."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatöre göre 2025 baskısına 22.000'den fazla su profesyoneli ve 900 katılımcı firma geldi. 2027 için 25.000'den fazla su profesyoneli bekleniyor. Ziyaretçi kaydı ücretsiz."
+        },
+        {
+          "h": "Aquatech Amsterdam'da stand açmak",
+          "p": "Katılımcılar katılım ücretlerine bakabiliyor, Exhibitor Portal üzerinden yer ayırabiliyor ve satış ekibiyle görüşebiliyor; sponsorluk ve pavyon paketleri de var. Katılımcılar özel ve standart katılım koşullarına bağlı. Teknik ürün fuarında stand, ürünü çalışırken ya da model üzerinde anlatmaya ve ziyaretçiyle ayakta teknik görüşme yapmaya yer bırakmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Aquatech Amsterdam is presented as the world's leading trade exhibition for process, drinking and wastewater. It has run since 1968, takes place every other year and is organised by RAI Amsterdam.",
+      "sections": [
+        {
+          "h": "What is on show at Aquatech Amsterdam?",
+          "p": "The show covers water in every aspect: solutions, technologies and products for process, drinking and wastewater. Areas on the floor include the InnovationLAB, the BlueTech Research Innovation Pavilion and the AquaStages. The programme features the Innovation Forum, the Integrated Leaders Forum and the Water Research Forum, plus the Innovation Award."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The 2027 edition runs 9–12 March at RAI Amsterdam, Europaplein, Amsterdam. Opening hours are 10:00–18:00 on 9–11 March and 10:00–16:00 on 12 March."
+        },
+        {
+          "h": "Who attends",
+          "p": "According to the organiser, the 2025 edition drew more than 22,000 water professionals and 900 exhibiting companies. For 2027 the organiser expects more than 25,000 water professionals. Visitor registration is free."
+        },
+        {
+          "h": "Exhibiting at Aquatech Amsterdam",
+          "p": "Exhibitors can check participation rates, reserve space through the Exhibitor Portal and speak to the sales team; sponsorship and pavilion packages are available. Exhibitors are bound by specific and standard terms and conditions. At a technical show the stand should leave room to explain products in operation or on a model, and for standing technical conversations with visitors."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Aquatech Amsterdam wird als weltweit führende Fachmesse für Prozess-, Trink- und Abwasser vorgestellt. Sie findet seit 1968 statt, alle zwei Jahre, und wird von der RAI Amsterdam veranstaltet.",
+      "sections": [
+        {
+          "h": "Was zeigt die Aquatech Amsterdam?",
+          "p": "Die Messe deckt Wasser in all seinen Aspekten ab: Lösungen, Technologien und Produkte für Prozess-, Trink- und Abwasser. Auf dem Gelände gibt es unter anderem das InnovationLAB, den BlueTech Research Innovation Pavilion und die AquaStages. Im Programm stehen das Innovation Forum, das Integrated Leaders Forum und das Water Research Forum sowie der Innovation Award."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Die Ausgabe 2027 findet vom 9. bis 12. März in der RAI Amsterdam am Europaplein statt. Geöffnet ist vom 9. bis 11. März von 10 bis 18 Uhr und am 12. März von 10 bis 16 Uhr."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Laut Veranstalter kamen 2025 mehr als 22.000 Wasserfachleute und 900 ausstellende Unternehmen. Für 2027 rechnet der Veranstalter mit mehr als 25.000 Fachleuten. Die Besucherregistrierung ist kostenlos."
+        },
+        {
+          "h": "Ausstellen auf der Aquatech Amsterdam",
+          "p": "Aussteller können die Teilnahmepreise prüfen, über das Exhibitor Portal Fläche reservieren und das Vertriebsteam kontaktieren; Sponsoring- und Pavillonpakete sind verfügbar. Es gelten besondere und allgemeine Teilnahmebedingungen. Auf einer technischen Messe sollte der Stand Platz bieten, Produkte im Betrieb oder am Modell zu erklären, und für fachliche Gespräche im Stehen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Asia-Pacific Sourcing",
+    "slugs": [
+      "asia-pacific-sourcing"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.asia-pacificsourcing.com/"
+    ],
+    "tr": {
+      "intro": "Asia-Pacific Sourcing, Asya'dan ithalat yapmak isteyenler için Köln'de düzenlenen B2B fuarıdır. Site fuarı ev, bahçe ve boş zaman ürünlerinde Avrupa'nın bir numaralı tedarik platformu olarak tanıtıyor.",
+      "sections": [
+        {
+          "h": "Asia-Pacific Sourcing'de neler sergileniyor?",
+          "p": "Ürün grupları el ve elektrikli el aletleri, yapı ve tadilat ürünleri, bağlantı ve tespit tekniği, bahçe ekipmanı ve bahçe yaşam ürünleri ile dekoratif ürünler. 2025 baskısında yedinci salonda, dördüncü kez düzenlenen Best of China bölümünde 54 firma yer aldı."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Sıradaki fuar 9–11 Mart 2027 tarihlerinde Köln'de yapılıyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatöre göre 2025 baskısında 16 ülkeden 800'den fazla katılımcı, 75 ülkeden 5.500 ticari ziyaretçi ve 32.000 m² fuar alanı vardı. Alıcılar için ücretsiz bilet sunuluyor."
+        },
+        {
+          "h": "Asia-Pacific Sourcing'de stand açmak",
+          "p": "Sitedeki katılımcı akışı sırayla stand maliyet hesabı, çevrimiçi başvuru, pazarlama paketi, stand yapımı, sipariş son tarihleri, katılımcı ve yapı kartları ile eSlot lojistik yönetimini içeriyor. Tedarik fuarında alıcı ürünü eline alıp karşılaştırır: stand, numunelerin kategoriye göre dizildiği açık bir sergi düzeni ve fiyat, sipariş miktarı gibi konuların konuşulacağı bir görüşme alanı gerektirir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Asia-Pacific Sourcing is a B2B trade fair in Cologne for companies that import from Asia. The site presents it as Europe's no. 1 sourcing platform for home, garden and leisure products.",
+      "sections": [
+        {
+          "h": "What is on show at Asia-Pacific Sourcing?",
+          "p": "The product groups are hand and electric power tools, home improvement, fastening and connection technology, garden equipment and garden lifestyle products, and decorative articles. In 2025 the Best of China zone in hall 7, held for the fourth time, featured 54 companies."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The next show runs 9–11 March 2027 in Cologne."
+        },
+        {
+          "h": "Who attends",
+          "p": "According to the organiser, the 2025 edition had more than 800 exhibitors from 16 countries, 5,500 trade visitors from 75 countries and 32,000 m² of exhibition space. Free tickets are offered to buyers."
+        },
+        {
+          "h": "Exhibiting at Asia-Pacific Sourcing",
+          "p": "The exhibitor steps on the site run through stand cost calculation, online application, a marketing package, stand construction, order deadlines, exhibitor and construction passes and eSlot logistics management. At a sourcing show buyers pick up products and compare them: the stand needs an open display with samples grouped by category and a meeting area for talking about prices and order quantities."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Asia-Pacific Sourcing ist eine B2B-Messe in Köln für Unternehmen, die aus Asien importieren. Die Website beschreibt sie als Europas Sourcing-Plattform Nr. 1 für Haus-, Garten- und Freizeitprodukte.",
+      "sections": [
+        {
+          "h": "Was zeigt die Asia-Pacific Sourcing?",
+          "p": "Die Produktgruppen sind Hand- und Elektrowerkzeuge, Heimwerken, Befestigungs- und Verbindungstechnik, Gartengeräte und Garten-Lifestyle sowie Dekoartikel. 2025 waren in der Best-of-China-Zone in Halle 7, die zum vierten Mal stattfand, 54 Unternehmen vertreten."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Die nächste Messe findet vom 9. bis 11. März 2027 in Köln statt."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Laut Veranstalter zählte die Ausgabe 2025 mehr als 800 Aussteller aus 16 Ländern, 5.500 Fachbesucher aus 75 Ländern und 32.000 m² Ausstellungsfläche. Einkäufer erhalten kostenlose Tickets."
+        },
+        {
+          "h": "Ausstellen auf der Asia-Pacific Sourcing",
+          "p": "Der Ablauf für Aussteller auf der Website reicht von der Standkostenberechnung über die Online-Anmeldung, das Marketingpaket und den Standbau bis zu Bestellfristen, Aussteller- und Aufbauausweisen und dem eSlot-Logistikmanagement. Auf einer Sourcing-Messe nehmen Einkäufer Produkte in die Hand und vergleichen sie: Der Stand braucht eine offene Präsentation mit nach Kategorien geordneten Mustern und einen Besprechungsbereich für Preise und Bestellmengen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "CFIA Rennes",
+    "slugs": [
+      "cfia-rennes"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.rennes.cfiaexpo.com/"
+    ],
+    "tr": {
+      "intro": "CFIA Rennes, gıda sanayisine yönelik bir ticaret fuarıdır ve sektörün tüm değer zincirini bir araya getiriyor. Fuar 1997'den beri düzenleniyor; 2027 baskısı 30. yıl dönümü. Sitenin telif satırında GLEX Industrie adı geçiyor.",
+      "sections": [
+        {
+          "h": "CFIA Rennes'de neler sergileniyor?",
+          "p": "Fuar dört sektörde toplanıyor: İçerikler ve PAI, Ekipman ve Prosesler, Ambalaj ve Paketleme, Gıda Güvenliği. Fuarda Smart Factory, Pack & Talks, Energy Village ve Trophées de l'innovation gibi etkinlikler yer alıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "2027 baskısı 9, 10 ve 11 Mart tarihlerinde Rennes'de yapılıyor. Organizatör 2027 için 2.000'den fazla katılımcı ve 52.000 m² alan belirtiyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Fuar sanayicilere, tedarikçilere ve uzmanlara yönelik. Organizatöre göre 2026 baskısını 23.959 kişi ziyaret etti; ziyaretçi sayısı yüzde 10,5 arttı. Ziyaretçi rozeti ücretsiz."
+        },
+        {
+          "h": "CFIA Rennes'de stand açmak",
+          "p": "Katılım için sitedeki Devenir exposant bağlantısı kullanılıyor ve katılımcı kaydı gl-events alan adındaki sayfada yapılıyor. Gıda sanayisi fuarında ziyaretçi ekipman ve içerik tedarikçisini karşılaştırarak gezer; stand ürün grubunu uzaktan okunur kılmalı, görüşme alanı da fuar akışından ayrı, sakin bir köşede olmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "CFIA Rennes is a trade fair for the food industry that brings together the full value chain of the sector. It has run since 1997 and the 2027 edition marks its 30th anniversary. The site's copyright line names GLEX Industrie.",
+      "sections": [
+        {
+          "h": "What is on show at CFIA Rennes?",
+          "p": "The show is organised around four sectors: Ingredients & PAI, Equipment & Processes, Packaging & Conditioning and Food Safety. Features include Smart Factory, Pack & Talks, Energy Village and the Trophées de l'innovation."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The 2027 edition takes place on 9, 10 and 11 March in Rennes. For 2027 the organiser cites more than 2,000 exhibitors and 52,000 m²."
+        },
+        {
+          "h": "Who attends",
+          "p": "The show is aimed at industrialists, suppliers and experts. According to the organiser, the 2026 edition drew 23,959 visitors, up 10.5%. The visitor badge is free."
+        },
+        {
+          "h": "Exhibiting at CFIA Rennes",
+          "p": "Companies apply through the Devenir exposant link on the site, and exhibitor registration is hosted on a gl-events domain. Visitors to a food industry show walk the floor comparing equipment and ingredient suppliers: the stand should make its product group readable from a distance, with the meeting area in a calmer corner away from the walkway."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die CFIA Rennes ist eine Fachmesse für die Lebensmittelindustrie und führt die gesamte Wertschöpfungskette der Branche zusammen. Sie findet seit 1997 statt; 2027 feiert die Messe ihr 30-jähriges Bestehen. In der Copyright-Zeile der Website steht GLEX Industrie.",
+      "sections": [
+        {
+          "h": "Was zeigt die CFIA Rennes?",
+          "p": "Die Messe gliedert sich in vier Bereiche: Zutaten und PAI, Ausrüstung und Prozesse, Verpackung und Konditionierung sowie Lebensmittelsicherheit. Zum Programm gehören Smart Factory, Pack & Talks, Energy Village und die Trophées de l'innovation."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Die Ausgabe 2027 findet am 9., 10. und 11. März in Rennes statt. Für 2027 nennt der Veranstalter mehr als 2.000 Aussteller und 52.000 m²."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Die Messe richtet sich an Industrievertreter, Lieferanten und Experten. Laut Veranstalter besuchten 2026 insgesamt 23.959 Personen die Messe, 10,5 Prozent mehr als zuvor. Das Besucherbadge ist kostenlos."
+        },
+        {
+          "h": "Ausstellen auf der CFIA Rennes",
+          "p": "Unternehmen bewerben sich über den Link Devenir exposant auf der Website; die Ausstelleranmeldung läuft über eine gl-events-Domain. Besucher einer Lebensmittelmesse gehen die Gänge ab und vergleichen Ausrüstungs- und Zutatenlieferanten: Der Stand sollte seine Produktgruppe schon von Weitem lesbar machen, der Besprechungsbereich liegt in einer ruhigeren Ecke abseits des Gangs."
+        }
+      ]
+    }
+  },
+  {
+    "name": "DSEI Germany",
+    "slugs": [
+      "dsei-germany"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.messe.de/en/newsroom/press-releases/deutsche-messe-ag/press-release_6720",
+      "https://www.dsei-germany.com/"
+    ],
+    "tr": {
+      "intro": "DSEI Germany, Almanya için yeni bir savunma ve güvenlik fuarıdır; ilk baskısı Hannover'de yapılıyor. Deutsche Messe AG, DSEI UK ve DSEI Japan'ın organizatörleriyle ortaklık içinde düzenliyor. Sitenin telif satırında DSEI Germany GmbH yazıyor.",
+      "sections": [
+        {
+          "h": "DSEI Germany'de neler var?",
+          "p": "Fuar askerî ekipman, teknoloji ve malzemeleri sergilemeyi, sanayi firmalarını ve tedarikçilerini desteklemeyi amaçlıyor. Site alanları Air & Space, Land, Naval, Cyber & Information, Joint Support, Regional Pavilions, International Pavilions ve Industrial Solutions olarak sıralıyor; askerî ve sanayi isimlerinin yer aldığı bir konferans programı da var. Organizatör fuarı NATO'nun Avrupa ayağının güçlendirilmesi ve sanayi kapasitesi gibi başlıklarla tanıtıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar ilk kez 9–12 Mart 2027 tarihlerinde Hannover Fuar Alanı'nda (Messegelände Hannover) yapılıyor. Organizatör 130.000 m² alan ve sekiz uzmanlık alanı belirtiyor. DSEI UK (Londra) ve DSEI Japan (Tokyo) iki yılda bir düzenleniyor."
+        },
+        {
+          "h": "Kimler katılıyor?",
+          "p": "Site fuarı hükûmetleri, silahlı kuvvetleri, sanayi ve araştırmayı bir araya getiren bir etkinlik olarak tanıtıyor. Ziyaret için ziyaretçi kartı gerekiyor; resmî heyetler ve VIP konuklar için ayrı bir VIP Delegation Programme var."
+        },
+        {
+          "h": "DSEI Germany'de stand açmak",
+          "p": "Süreç Stand Enquiry formuyla başlıyor, ardından katılıma uygunluk şartlarının (Compliance & Eligibility to Exhibit) gözden geçirilmesi geliyor; katılımcı hizmetleri EZONE üzerinden yürütülüyor, sponsorluk için ayrı bir başvuru var. Savunma fuarında stand, ürün ve sistemlerin teknik olarak anlatılacağı, resmî heyetlerle kapalı görüşme yapılabilen bir plan gerektirir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "DSEI Germany is a new defence and security show for Germany, with its first edition held at the Hannover exhibition grounds. Deutsche Messe AG organises it in partnership with the organisers of DSEI UK and DSEI Japan. The site's copyright line names DSEI Germany GmbH.",
+      "sections": [
+        {
+          "h": "What is on show at DSEI Germany?",
+          "p": "The show aims to present military equipment, technologies and materials and to support industrial companies and their suppliers. The site lists the zones Air & Space, Land, Naval, Cyber & Information, Joint Support, Regional Pavilions, International Pavilions and Industrial Solutions, and a conference programme features military and industry figures. The organiser frames the event around themes such as strengthening NATO's European pillar and industrial capacity."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The first edition runs 9–12 March 2027 at the Hannover Exhibition Grounds (Messegelände Hannover). The organiser cites 130,000 square metres and eight specialised domains. DSEI UK (London) and DSEI Japan (Tokyo) each take place every two years."
+        },
+        {
+          "h": "Who attends",
+          "p": "The site presents the show as bringing together governments, armed forces, industry and research. Visitors need a visitor pass, and official delegations and VIPs are covered by a separate VIP Delegation Programme."
+        },
+        {
+          "h": "Exhibiting at DSEI Germany",
+          "p": "The process starts with a Stand Enquiry, followed by a review of the Compliance & Eligibility to Exhibit requirements; exhibitor services run through EZONE, and sponsorship has its own enquiry. At a defence show the stand needs a plan that allows technical explanation of products and systems and closed meetings with official delegations."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die DSEI Germany ist eine neue Verteidigungs- und Sicherheitsmesse für Deutschland; die erste Ausgabe findet auf dem Messegelände Hannover statt. Die Deutsche Messe AG veranstaltet sie in Partnerschaft mit den Organisatoren der DSEI UK und der DSEI Japan. In der Copyright-Zeile der Website steht DSEI Germany GmbH.",
+      "sections": [
+        {
+          "h": "Was zeigt die DSEI Germany?",
+          "p": "Die Messe will militärische Ausrüstung, Technologien und Materialien präsentieren und Industrieunternehmen sowie ihre Zulieferer unterstützen. Die Website nennt die Bereiche Air & Space, Land, Naval, Cyber & Information, Joint Support, Regional Pavilions, International Pavilions und Industrial Solutions; dazu gibt es ein Konferenzprogramm mit Vertretern von Militär und Industrie. Der Veranstalter stellt die Messe unter Themen wie die Stärkung des europäischen NATO-Pfeilers und der industriellen Kapazitäten."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Die erste Ausgabe findet vom 9. bis 12. März 2027 auf dem Messegelände Hannover statt. Der Veranstalter nennt 130.000 Quadratmeter und acht Fachbereiche. DSEI UK (London) und DSEI Japan (Tokio) finden jeweils alle zwei Jahre statt."
+        },
+        {
+          "h": "Wer nimmt teil?",
+          "p": "Die Website beschreibt die Messe als Treffpunkt von Regierungen, Streitkräften, Industrie und Forschung. Besucher benötigen einen Besucherpass; für offizielle Delegationen und VIPs gibt es ein eigenes VIP Delegation Programme."
+        },
+        {
+          "h": "Ausstellen auf der DSEI Germany",
+          "p": "Der Ablauf beginnt mit einer Stand Enquiry, danach werden die Anforderungen Compliance & Eligibility to Exhibit geprüft; Ausstellerservices laufen über EZONE, für Sponsoring gibt es eine eigene Anfrage. Auf einer Verteidigungsmesse braucht der Stand einen Grundriss, der technische Erklärungen zu Produkten und Systemen sowie geschlossene Gespräche mit offiziellen Delegationen erlaubt."
+        }
+      ]
+    }
+  },
+  {
+    "name": "EuroGastro",
+    "slugs": [
+      "eurogastro"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://eurogastro.com.pl/en/"
+    ],
+    "tr": {
+      "intro": "EuroGastro, HoReCa sektörü çözümlerine yönelik uluslararası ticaret fuarıdır ve 30. baskısını yapıyor. Organizatörü Ptak Warsaw Expo. Fuar Polonya'da Varşova yakınlarındaki Nadarzyn'de düzenleniyor.",
+      "sections": [
+        {
+          "h": "EuroGastro'da neler sergileniyor?",
+          "p": "Fuar 12 ürün grubuna ayrılıyor: profesyonel mutfak ekipmanı ve ısıl işlem, kahve, çay ve premium içecekler, tatlı, dondurma ve şekerleme, restoran mobilyası ve yemek alanları, gıda ambalajı ve paket servis çözümleri, restoran yazılımı ve POS, soğutma, iklimlendirme ve su arıtma, premium gıda ve şarküteri, hijyen ve iş güvenliği, catering ve mobil çözümler, danışmanlık ve eğitim ile özel teknolojiler ve otomasyon."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 9–11 Mart 2027'de, saat 10.00–17.00 arasında, Nadarzyn'deki E ve F salonlarında (Al. Katowicka 62) yapılıyor. Otopark ücretsiz."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Sitede ziyaretçi profili olarak restoran, kafe ve otel sahipleri, catering firması sahipleri, aşçılar ve mutfak ekipmanı toptancıları sayılıyor. Ziyaretçiler ücretsiz bilet için kayıt yaptırabiliyor."
+        },
+        {
+          "h": "EuroGastro'da stand açmak",
+          "p": "Sitede katılımcı olma sayfası, Trade Fair Offer 2027 belgesi, stand tasarım seçenekleri ve indirilebilir belgeler bulunuyor. Fuarda dört ödül veriliyor: Trade Fair Activity, Co-Creator of Trade Fair Success, Trade Fair Product ve Industry Expert. HoReCa fuarında ziyaretçi ürünü denemek ve tatmak ister; stand ürün grubunu belli eden bir sergi alanı ile ikram ve görüşme bölümünü birlikte planlamalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "EuroGastro is the international trade fair for HoReCa industry solutions, and it is holding its 30th edition. It is organised by Ptak Warsaw Expo and takes place in Nadarzyn near Warsaw, Poland.",
+      "sections": [
+        {
+          "h": "What is on show at EuroGastro?",
+          "p": "The show is divided into 12 product groups: professional kitchen equipment and thermal processing; coffee, tea and premium beverages; confectionery, ice cream and desserts; restaurant furniture, dining areas and HoReCa equipment; food packaging and to-go solutions; restaurant software, POS and digitalisation; refrigeration, air conditioning and water treatment; premium food products and delicatessen; hygiene, occupational safety and cleaning; food service, catering and mobile solutions; consulting, training and associations; and specialised technologies and foodservice automation."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair runs 9–11 March 2027, 10:00–17:00, in Halls E and F at Al. Katowicka 62, Nadarzyn. Parking is free."
+        },
+        {
+          "h": "Who attends",
+          "p": "The site lists restaurateurs, café and hotel owners, catering company owners, chefs and kitchen equipment wholesalers among the visitor profiles. Visitors can register for a free ticket."
+        },
+        {
+          "h": "Exhibiting at EuroGastro",
+          "p": "The site offers a become-an-exhibitor page, the Trade Fair Offer 2027 document, stand design options and downloadable documents. Four awards are given: Trade Fair Activity, Co-Creator of Trade Fair Success, Trade Fair Product and Industry Expert. At a HoReCa show visitors want to try and taste, so plan a display that makes the product group clear together with a tasting and meeting area."
+        }
+      ]
+    },
+    "de": {
+      "intro": "EuroGastro ist die internationale Fachmesse für Lösungen der HoReCa-Branche und findet zum 30. Mal statt. Veranstalter ist Ptak Warsaw Expo; die Messe wird in Nadarzyn bei Warschau in Polen abgehalten.",
+      "sections": [
+        {
+          "h": "Was zeigt die EuroGastro?",
+          "p": "Die Messe gliedert sich in 12 Produktgruppen: professionelle Küchenausstattung und thermische Verarbeitung; Kaffee, Tee und Premium-Getränke; Konditorei, Eis und Desserts; Restaurantmöbel, Gastronomieflächen und HoReCa-Ausstattung; Lebensmittelverpackung und To-go-Lösungen; Restaurantsoftware, POS und Digitalisierung; Kälte, Klima und Wasseraufbereitung; Premium-Lebensmittel und Feinkost; Hygiene, Arbeitssicherheit und Reinigung; Foodservice, Catering und mobile Lösungen; Beratung, Schulung und Verbände; Spezialtechnik und Automatisierung im Foodservice."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Die Messe findet vom 9. bis 11. März 2027 täglich von 10 bis 17 Uhr in den Hallen E und F an der Al. Katowicka 62 in Nadarzyn statt. Die Parkplätze sind kostenlos."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Die Website nennt unter den Besucherprofilen Restaurantbetreiber, Café- und Hotelinhaber, Cateringunternehmer, Köche und Großhändler für Küchenausstattung. Besucher können sich für ein kostenloses Ticket registrieren."
+        },
+        {
+          "h": "Ausstellen auf der EuroGastro",
+          "p": "Die Website bietet eine Ausstellerseite, das Dokument Trade Fair Offer 2027, Standdesign-Optionen und Dokumente zum Herunterladen. Vergeben werden vier Auszeichnungen: Trade Fair Activity, Co-Creator of Trade Fair Success, Trade Fair Product und Industry Expert. Auf einer HoReCa-Messe wollen Besucher probieren und verkosten: Eine Präsentationsfläche, die die Produktgruppe klar zeigt, wird gemeinsam mit einem Verkostungs- und Besprechungsbereich geplant."
+        }
+      ]
+    }
+  },
+  {
+    "name": "FIMEC",
+    "slugs": [
+      "fimec"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.fimec.com.br/"
+    ],
+    "tr": {
+      "intro": "FIMEC, deri, kimyasal ürünler, bileşenler ile ayakkabı ve tabakhane makineleri ve ekipmanları için uluslararası bir fuardır. Site onu Latin Amerika'nın en büyük deri ve ayakkabı fuarı olarak tanıtıyor. Organizatörü Fenac; 2027'de 50. baskı yapılıyor.",
+      "sections": [
+        {
+          "h": "FIMEC'te neler sergileniyor?",
+          "p": "Fuarın tam adı deri, kimyasal ürünler, bileşenler, ayakkabı ve tabakhane makineleri ile ekipmanlarını kapsıyor. Fuarın 2027 sloganı \"Ative um Novo Futuro\"."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 9 ve 10 Mart 2027'de saat 13.00–20.00, 11 Mart 2027'de 13.00–19.00 arasında açık. Yer Brezilya'da Novo Hamburgo'daki Fenac (Av. Nações Unidas, 3825, Bairro Ideal); giriş Salão Nobre'den yapılıyor ve alan otogara yakın. Otopark 30 R$."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Fuar sektör profesyonellerine yönelik ve girişleri ücretsiz. 14 yaşından küçükler ile bebeklerin girişine izin verilmiyor."
+        },
+        {
+          "h": "FIMEC'te stand açmak",
+          "p": "Katılmak isteyen firmalar Rufatto'nun ticari ekibiyle, e-posta, telefon ya da WhatsApp üzerinden iletişime geçiyor. Organizatör haberlerinde 50. baskı için alanların yüzde 90'ından fazlasının satıldığı belirtiliyor. Ayakkabı ve deri fuarında alıcı malzemeyi eliyle yoklar: stand, deri ve bileşen numunelerinin ışığın altında dokunulabilir şekilde dizildiği bir sergi ve oturarak görüşme yapılabilecek bir alan gerektirir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "FIMEC is the international fair for leather, chemical products, components, and machinery and equipment for footwear and tanneries. The site presents it as the largest leather and footwear fair in Latin America. It is organised by Fenac, and 2027 is its 50th edition.",
+      "sections": [
+        {
+          "h": "What is on show at FIMEC?",
+          "p": "The fair's full name covers leather, chemical products, components, and machinery and equipment for footwear and tanneries. The motto for 2027 is \"Ative um Novo Futuro\"."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair is open 13:00–20:00 on 9 and 10 March 2027 and 13:00–19:00 on 11 March 2027. It takes place at Fenac, Av. Nações Unidas, 3825, Bairro Ideal, Novo Hamburgo, Brazil, with access through the Salão Nobre, next to the bus station. Parking costs R$ 30."
+        },
+        {
+          "h": "Who attends",
+          "p": "The fair is aimed at industry professionals and admission is free. Children under 14 and infants are not admitted."
+        },
+        {
+          "h": "Exhibiting at FIMEC",
+          "p": "Companies contact Rufatto's commercial team by email, phone or WhatsApp. The organiser's news reports that more than 90% of the space for the 50th edition was sold. Buyers at a footwear and leather show feel the material: the stand needs a display where leather and component samples can be touched under good light, and an area for seated meetings."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die FIMEC ist die internationale Messe für Leder, Chemieprodukte, Komponenten sowie Maschinen und Ausrüstung für Schuh- und Gerbereiindustrie. Die Website bezeichnet sie als größte Leder- und Schuhmesse Lateinamerikas. Veranstalter ist Fenac; 2027 findet die 50. Ausgabe statt.",
+      "sections": [
+        {
+          "h": "Was zeigt die FIMEC?",
+          "p": "Der vollständige Name der Messe umfasst Leder, Chemieprodukte, Komponenten sowie Maschinen und Ausrüstung für Schuhe und Gerbereien. Das Motto 2027 lautet \"Ative um Novo Futuro\"."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Die Messe ist am 9. und 10. März 2027 von 13 bis 20 Uhr und am 11. März 2027 von 13 bis 19 Uhr geöffnet. Veranstaltungsort ist Fenac, Av. Nações Unidas, 3825, Bairro Ideal, Novo Hamburgo, Brasilien; der Zugang führt über den Salão Nobre neben dem Busbahnhof. Parken kostet 30 R$."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Die Messe richtet sich an Branchenfachleute, der Eintritt ist frei. Kinder unter 14 Jahren und Säuglinge haben keinen Zutritt."
+        },
+        {
+          "h": "Ausstellen auf der FIMEC",
+          "p": "Interessierte Firmen kontaktieren das Vertriebsteam von Rufatto per E-Mail, Telefon oder WhatsApp. Laut den Meldungen des Veranstalters waren für die 50. Ausgabe mehr als 90 Prozent der Flächen verkauft. Einkäufer auf einer Schuh- und Ledermesse greifen das Material an: Der Stand braucht eine Präsentation, in der Leder- und Komponentenmuster unter gutem Licht berührt werden können, und einen Bereich für Gespräche im Sitzen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "GreenTech Americas",
+    "slugs": [
+      "greentech-americas"
+    ],
+    "updated": "2026-12-01",
+    "sources": [
+      "https://www.greentech.nl/americas"
+    ],
+    "tr": {
+      "intro": "GreenTech Americas, Latin Amerika'da yüksek değerli ürünlerin kontrollü ortamda üretimine ayrılmış tek etkinlik olarak tanıtılıyor. Yedinci baskı Querétaro'da yapılıyor; organizatörler RAI Amsterdam ve Informa Markets.",
+      "sections": [
+        {
+          "h": "GreenTech Americas'ta neler var?",
+          "p": "Fuar kontrollü ortamda bahçecilik üretimi teknolojilerine odaklanıyor; ürün, enerji, su ve insan alanındaki yeniliklerden söz ediyor. Konferans konuları arasında ürün optimizasyonu, su kullanımı ve yenilikçi teknolojiler var. Programda GreenTech Americas Innovation Award ve bir start-up ve scale-up yarışması yer alıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 9 ve 10 Mart 2027'de 11.00–18.00, 11 Mart 2027'de 11.00–16.00 arasında, Querétaro Centro de Congresos'te (Paseo de las Artes 1531, Josefa Vergara) yapılıyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Fuar bahçecilik profesyonellerine yönelik; sitede binlerce profesyonelden söz ediliyor ve bilet kayıt sayfasından alınıyor. Meksika'daki satış ve ziyaretçi bilgisini Informa Markets yürütüyor."
+        },
+        {
+          "h": "GreenTech Americas'ta stand açmak",
+          "p": "Katılımcı bölümünde neden katılmalı sayfası, katılım ücretleri, sponsorluklar, kat planı ve Exhibitor Portal bulunuyor; özel ve standart katılım koşulları geçerli. Üreticiye yönelik teknik fuarda stand, ekipmanı ya da modeli gösteren bir ana alan ve ziyaretçiyle verim ve su kullanımı gibi konuları konuşacağınız sakin bir görüşme köşesi sunmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "GreenTech Americas is presented as the only event specialised in the controlled environment production of high value crops in Latin America. The seventh edition takes place in Querétaro, organised by RAI Amsterdam and Informa Markets.",
+      "sections": [
+        {
+          "h": "What is on show at GreenTech Americas?",
+          "p": "The show focuses on technologies for controlled environment horticultural production and speaks of innovations in crops, energy, water and people. Conference topics include crop optimisation, water usage and innovative technologies. The programme includes the GreenTech Americas Innovation Award and a start-up and scale-up challenge."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show runs 9 and 10 March 2027, 11:00–18:00, and 11 March 2027, 11:00–16:00, at the Querétaro Centro de Congresos, Paseo de las Artes 1531, Josefa Vergara."
+        },
+        {
+          "h": "Who attends",
+          "p": "The show is aimed at horticulture professionals; the site speaks of thousands of them, and tickets are sold through a registration page. Informa Markets handles local sales and visitor information in Mexico."
+        },
+        {
+          "h": "Exhibiting at GreenTech Americas",
+          "p": "The exhibitor section offers a why-exhibit page, participation rates, sponsorships, the floor plan and the Exhibitor Portal, under specific and standard terms and conditions. At a technical show for growers, the stand should offer a main area showing equipment or a model and a calmer meeting corner for talks about yield and water use."
+        }
+      ]
+    },
+    "de": {
+      "intro": "GreenTech Americas wird als einzige Veranstaltung beschrieben, die sich auf die Produktion hochwertiger Kulturen unter kontrollierten Bedingungen in Lateinamerika spezialisiert hat. Die siebte Ausgabe findet in Querétaro statt; Veranstalter sind RAI Amsterdam und Informa Markets.",
+      "sections": [
+        {
+          "h": "Was gibt es auf der GreenTech Americas zu sehen?",
+          "p": "Die Messe konzentriert sich auf Technologien für den Gartenbau unter kontrollierten Bedingungen und nennt Innovationen bei Kulturen, Energie, Wasser und Menschen. Konferenzthemen sind unter anderem Kulturoptimierung, Wassernutzung und innovative Technologien. Im Programm stehen der GreenTech Americas Innovation Award und ein Start-up- und Scale-up-Wettbewerb."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Die Messe läuft am 9. und 10. März 2027 von 11 bis 18 Uhr und am 11. März 2027 von 11 bis 16 Uhr im Querétaro Centro de Congresos, Paseo de las Artes 1531, Josefa Vergara."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Die Messe richtet sich an Fachleute des Gartenbaus; die Website spricht von Tausenden, Tickets gibt es über eine Registrierungsseite. Vertrieb und Besucherinformationen in Mexiko liegen bei Informa Markets."
+        },
+        {
+          "h": "Ausstellen auf der GreenTech Americas",
+          "p": "Der Ausstellerbereich bietet eine Seite zu den Teilnahmegründen, Teilnahmepreise, Sponsoring, den Hallenplan und das Exhibitor Portal; es gelten besondere und allgemeine Teilnahmebedingungen. Auf einer technischen Messe für Produzenten sollte der Stand einen Hauptbereich mit Ausrüstung oder Modell und eine ruhigere Besprechungsecke für Gespräche über Ertrag und Wasserverbrauch bieten."
+        }
+      ]
+    }
   }
 ]
