@@ -46,20 +46,41 @@ export async function toJpeg(data: Buffer) {
   return sharp(data).rotate().jpeg({ quality: 90, mozjpeg: true }).toBuffer();
 }
 
-// Önizleme: 720 px genişlik, ortada çapraz filigran şeridi
+// "WAWA" yazısı çizgilerle çizilir: sunucuda (Vercel) yazı tipi olmadığından SVG <text> kutu (□) olarak basılıyordu
+const LETTERS = {
+  W: { w: 1.3, d: (x: number, y: number, h: number) => `M${x} ${y}L${x + 0.3 * h} ${y + h}L${x + 0.65 * h} ${y + 0.38 * h}L${x + h} ${y + h}L${x + 1.3 * h} ${y}` },
+  A: { w: 1, d: (x: number, y: number, h: number) => `M${x} ${y + h}L${x + 0.5 * h} ${y}L${x + h} ${y + h}M${x + 0.2 * h} ${y + 0.62 * h}L${x + 0.8 * h} ${y + 0.62 * h}` },
+};
+function wordPath(cx: number, cy: number, h: number) {
+  const gap = 0.32 * h;
+  const word = ["W", "A", "W", "A"] as const;
+  const total = word.reduce((t, l) => t + LETTERS[l].w * h, 0) + gap * (word.length - 1);
+  let x = cx - total / 2;
+  return word
+    .map((l) => {
+      const d = LETTERS[l].d(x, cy - h / 2, h);
+      x += LETTERS[l].w * h + gap;
+      return d;
+    })
+    .join("");
+}
+
+// Önizleme: 720 px genişlik, çapraz tekrar eden "WAWA" filigranı
 export async function makePreview(data: Buffer) {
   const { data: small, info } = await sharp(data).rotate().resize({ width: 720, withoutEnlargement: true }).toBuffer({ resolveWithObject: true });
   const { width, height } = info;
-  const fs = Math.round(width / 16);
+  const h = Math.round(width / 22);
+  const stepX = h * 8;
+  const stepY = h * 3.4;
+  const marks: string[] = [];
+  for (let row = -4; row <= 4; row++)
+    for (let col = -3; col <= 3; col++) marks.push(wordPath(width / 2 + col * stepX + (row % 2 ? stepX / 2 : 0), height / 2 + row * stepY, h));
+  const d = marks.join("");
   const svg = Buffer.from(
     `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">
-      <g transform="rotate(-24 ${width / 2} ${height / 2})" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle">
-        ${[-1, 0, 1]
-          .map(
-            (k) =>
-              `<text x="${width / 2}" y="${height / 2 + k * fs * 3.2}" font-size="${fs}" fill="#ffffff" fill-opacity="0.42" stroke="#000000" stroke-opacity="0.18" stroke-width="1" letter-spacing="${fs * 0.18}">WAWA · ÖNİZLEME</text>`,
-          )
-          .join("")}
+      <g transform="rotate(-24 ${width / 2} ${height / 2})" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="${d}" stroke="#000000" stroke-opacity="0.16" stroke-width="${(h * 0.16).toFixed(1)}" />
+        <path d="${d}" stroke="#ffffff" stroke-opacity="0.5" stroke-width="${(h * 0.1).toFixed(1)}" />
       </g>
     </svg>`,
   );
