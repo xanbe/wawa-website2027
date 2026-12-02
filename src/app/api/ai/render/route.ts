@@ -6,7 +6,7 @@ import { tooLarge } from "@/lib/request-guard";
 import { verifyHuman } from "@/lib/turnstile";
 import { AI_CONFIGURED, parseBrief, renderBrief } from "@/lib/ai-render";
 import { AI_REFERENCE_SET } from "@/lib/ai-references";
-import { dataUrl, makePreview, seal, sealContext, toJpeg, unseal } from "@/lib/ai-seal";
+import { brandMark, dataUrl, makePreview, seal, sealContext, toJpeg, unseal } from "@/lib/ai-seal";
 import { COPY, OPEN_SIDES, type StudioBrief } from "@/components/ai/studio-data";
 
 // Yapay zeka stüdyosu: ölçüler + 3D taslak → gerçekçi görsel.
@@ -152,7 +152,7 @@ export async function POST(req: Request) {
     // Geçiş belirteci yalnızca tüm kontroller geçtikten sonra verilir
     const pass = issuePass(v.phone);
     await notifyTeam({ lang, name: c.name, phone: `0${v.phone}`, email: c.email, fair: c.fair, brief, image: opened.image, sketch });
-    return NextResponse.json({ ok: true, image: dataUrl(opened.image), pass });
+    return NextResponse.json({ ok: true, image: dataUrl(await brandMark(opened.image)), pass });
   }
 
   // ------------------------------------------------ Üretim
@@ -171,7 +171,7 @@ export async function POST(req: Request) {
     const raw = await generate(brief, sketch, logo);
     const image = raw ? await toJpeg(raw) : null;
     await notifyTeam({ lang, name: c.name, phone: `0${v.phone}`, email: c.email, fair: c.fair, brief, image, sketch });
-    return NextResponse.json({ ok: true, image: image ? dataUrl(image) : null, configured: AI_CONFIGURED, test: TEST_MODE, pass });
+    return NextResponse.json({ ok: true, image: image ? dataUrl(await brandMark(image)) : null, configured: AI_CONFIGURED, test: TEST_MODE, pass });
   }
 
   // Herkese açık önizleme: bot doğrulaması, IP başına günde 2, sonra site geneli bütçe
