@@ -403,5 +403,15 @@
     "slug": "cairo-mother-and-la-pyjama-mart",
     "reason": "resmî sayfada katılımcı süreci ve ziyaretçi bilgisi yok; yalnız tarih, yer ve ürün grubu var",
     "date": "2026-12-02"
+  },
+  {
+    "slug": "bar-and-restaurant-expo",
+    "reason": "resmî site 403 döndürdü, okunamadı",
+    "date": "2026-12-02"
+  },
+  {
+    "slug": "professional-beauty-gcc",
+    "reason": "professionalbeauty.ae başka alana (professionalbeauty.me) yönleniyor",
+    "date": "2026-12-02"
   }
 ]
