@@ -13437,5 +13437,370 @@
         }
       ]
     }
+  },
+  {
+    "name": "FIGAN",
+    "slugs": [
+      "figan"
+    ],
+    "updated": "2026-12-02",
+    "sources": [
+      "https://www.feriazaragoza.es/figan"
+    ],
+    "tr": {
+      "intro": "FIGAN, İspanya'nın Zaragoza kentinde Feria de Zaragoza tarafından düzenlenen uluslararası hayvancılık fuarıdır. Resmî sitesi fuarı güney Avrupa'nın en büyük hayvancılık fuarı olarak tanıtıyor; 2027 baskısı 18. edisyon ve bu kez yenilik ile teknolojiye odaklanıyor.",
+      "sections": [
+        {
+          "h": "FIGAN'da hangi ürün ve konular var?",
+          "p": "Fuarın kapsamı yenilik, teknoloji, ekipman, genetik, entegratörler, makineler ve dijitalleşmeden oluşuyor. Programda Mejoras e Innovaciones Tecnológicas yarışması, Premio Excelencia, FIGAN Conecta Talento, Foro Lácteo ve FIGAN Jóvenes Ganaderos gibi etkinlikler ile bir etkinlik programı yer alıyor."
+        },
+        {
+          "h": "Tarih, alan ve rakamlar",
+          "p": "FIGAN 2027, 16–19 Mart tarihlerinde Feria de Zaragoza'da yapılacak; alan şehir merkezine yaklaşık 15 dakika mesafede ve havalimanının yanında. Organizatöre göre 2025 baskısında 1.200'den fazla marka ve katılımcı, 64.500 m²'nin üzerinde alan ve 60.000'den fazla ziyaretçi vardı."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Fuar dünyanın dört yanından profesyonelleri, üreticileri ve dağıtımcıları bir araya getiriyor. Ziyaretçiler ziyaretçi portalı üzerinden kayıt oluyor."
+        },
+        {
+          "h": "FIGAN'da stand açmak",
+          "p": "Şirketler katılımcı platformu üzerinden stand ayırıyor; profesyonel alan bölümünde şirket kaydı, teknik form, hizmet formu, yemek hizmeti ve risk önleme başlıkları yer alıyor. Hayvancılık fuarında stand; makine, ekipman ve genetik ürünlerin yerinde anlatılabildiği, teknik görüşmeye uygun bir düzen ister: ürün ve demo alanı net ayrılmalı, teknik bilgi ekranları ve toplantı köşesi görüşmeleri bölmeyecek yerde durmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "FIGAN is the international livestock fair held in Zaragoza, Spain, organised by Feria de Zaragoza. Its official site presents it as the largest livestock fair in southern Europe, and the 2027 edition, the 18th, focuses on innovation and technology.",
+      "sections": [
+        {
+          "h": "What is on show at FIGAN?",
+          "p": "The fair covers innovation, technology, equipment, genetics, integrators, machinery and digitalisation. The programme includes the Mejoras e Innovaciones Tecnológicas competition, the Premio Excelencia, FIGAN Conecta Talento, the Foro Lácteo and FIGAN Jóvenes Ganaderos, alongside an activities programme."
+        },
+        {
+          "h": "Dates, venue and figures",
+          "p": "FIGAN 2027 takes place on 16–19 March at Feria de Zaragoza, about 15 minutes from the city centre and next to the airport. According to the organiser, the 2025 edition had more than 1,200 brands and exhibitors, more than 64,500 m² of space and more than 60,000 visitors."
+        },
+        {
+          "h": "Who attends",
+          "p": "The fair brings together professionals, manufacturers and distributors from around the world. Visitors register through the visitor portal."
+        },
+        {
+          "h": "Exhibiting at FIGAN",
+          "p": "Companies reserve a stand through the exhibitor platform; the professional area covers company registration, a technical sheet, a services form, catering and risk prevention. A livestock fair stand works best when machinery, equipment and genetics can be explained on the spot: keep the product and demonstration area clearly separate, and place technical screens and a meeting corner where conversations will not be interrupted."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die FIGAN ist die internationale Viehwirtschaftsmesse in Saragossa, Spanien, veranstaltet von der Feria de Zaragoza. Laut ihrer offiziellen Website ist sie die größte Viehwirtschaftsmesse Südeuropas; die 18. Ausgabe 2027 stellt Innovation und Technologie in den Mittelpunkt.",
+      "sections": [
+        {
+          "h": "Was wird auf der FIGAN gezeigt?",
+          "p": "Die Messe umfasst Innovation, Technologie, Ausrüstung, Genetik, Integratoren, Maschinen und Digitalisierung. Zum Programm gehören der Wettbewerb Mejoras e Innovaciones Tecnológicas, der Premio Excelencia, FIGAN Conecta Talento, das Foro Lácteo und FIGAN Jóvenes Ganaderos sowie ein Aktivitätenprogramm."
+        },
+        {
+          "h": "Termin, Gelände und Zahlen",
+          "p": "Die FIGAN 2027 findet vom 16. bis 19. März auf dem Gelände der Feria de Zaragoza statt, etwa 15 Minuten vom Stadtzentrum entfernt und direkt neben dem Flughafen. Laut Veranstalter zählte die Ausgabe 2025 mehr als 1.200 Marken und Aussteller, mehr als 64.500 m² Fläche und mehr als 60.000 Besucher."
+        },
+        {
+          "h": "Wer die Messe besucht",
+          "p": "Die Messe führt Fachleute, Hersteller und Händler aus aller Welt zusammen. Besucher registrieren sich über das Besucherportal."
+        },
+        {
+          "h": "Ausstellen auf der FIGAN",
+          "p": "Unternehmen reservieren ihren Stand über die Ausstellerplattform; der Fachbereich behandelt Firmenregistrierung, Datenblatt, Servicebestellung, Catering und Risikoprävention. Ein Stand auf einer Viehwirtschaftsmesse funktioniert, wenn sich Maschinen, Ausrüstung und Genetik vor Ort erklären lassen: Produkt- und Vorführbereich klar trennen, technische Bildschirme und eine Besprechungsecke dort platzieren, wo Gespräche nicht gestört werden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "ITB Berlin",
+    "slugs": [
+      "itb-berlin"
+    ],
+    "updated": "2026-12-02",
+    "sources": [
+      "https://www.itb.com/en/"
+    ],
+    "tr": {
+      "intro": "ITB Berlin, 1966'dan beri düzenlenen ve kendini dünyanın önde gelen seyahat ticaret fuarı olarak tanıtan bir etkinliktir. Organizatörü Messe Berlin; küresel seyahat ve turizm sektörü için bir buluşma platformu olarak çalışıyor.",
+      "sections": [
+        {
+          "h": "ITB Berlin'de hangi bölümler var?",
+          "p": "Fuar destinasyonlara göre kurgulanıyor. Ayrıca Macera Turizmi, İş Seyahati, LGBTQ+ Seyahat, Lüks Seyahat, Sağlık Turizmi ve Seyahat Teknolojisi bölümleri yer alıyor. 2027'nin resmî konuk ülkesi Maldivler; ülkenin standı 5.2 numaralı salonda."
+        },
+        {
+          "h": "Tarih ve fuar alanı",
+          "p": "ITB Berlin 2027, 16–18 Mart tarihlerinde salıdan perşembeye her gün 10.00–18.00 arasında, Messedamm 22'deki Berlin Fuar Alanı'nda yapılacak. Ticari ziyaretçi biletleri bilet mağazasından satılıyor."
+        },
+        {
+          "h": "Eş zamanlı program",
+          "p": "ITB Berlin Convention sektörün düşünce platformu olarak tanıtılıyor. Programda ayrıca ITB Transition Lab, rehberli turlar, ITB Buyers Circle ve ITB Späti de var."
+        },
+        {
+          "h": "ITB Berlin'de stand açmak",
+          "p": "Stand kaydı resmî sitedeki stand kayıt sayfasından yapılıyor; son kayıt tarihi 1 Eylül 2026. Sitede stand alanı hesaplayıcısı, katılımcı portalı ve planlama araçları bulunuyor. Seyahat fuarında standın işi hızlı ve çok sayıda toplantıyı kaldırmak: destinasyonu ya da hizmeti anlatan açık bir görsel dil, kapalı görüşme odaları ve karşılama bankosu planlamanın başında düşünülmeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "ITB Berlin has run since 1966 and presents itself as the world's leading travel trade show. Organised by Messe Berlin, it serves as a platform for the global travel and tourism industry.",
+      "sections": [
+        {
+          "h": "What sections does ITB Berlin have?",
+          "p": "The show is laid out by destination. It also features Adventure Tourism, Business Travel, LGBTQ+ Travel, Luxury Travel, Medical Tourism and Travel Technology. The official host country for 2027 is the Maldives, whose booth is in Hall 5.2."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "ITB Berlin 2027 runs 16–18 March, Tuesday to Thursday, daily 10 am–6 pm, at the Berlin Exhibition Grounds, Messedamm 22. Trade visitor tickets are sold through the ticket shop."
+        },
+        {
+          "h": "Concurrent programme",
+          "p": "The ITB Berlin Convention is described as the travel industry's leading think tank. The programme also lists the ITB Transition Lab, guided tours, the ITB Buyers Circle and ITB Späti."
+        },
+        {
+          "h": "Exhibiting at ITB Berlin",
+          "p": "Stands are registered through the stand registration page on the official site; the registration deadline is 1 September 2026. The site offers a stand space calculator, an exhibitor portal and planning aids. A travel stand has to carry many fast meetings: a clear visual language for the destination or service, closed meeting rooms and a welcome counter belong at the start of the plan."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die ITB Berlin findet seit 1966 statt und versteht sich als weltweit führende Reisemesse. Veranstaltet von der Messe Berlin, ist sie eine Plattform für die globale Reise- und Tourismusbranche.",
+      "sections": [
+        {
+          "h": "Welche Bereiche hat die ITB Berlin?",
+          "p": "Die Messe ist nach Destinationen gegliedert. Dazu kommen Abenteuerreisen, Geschäftsreisen, LGBTQ+-Reisen, Luxusreisen, Medizintourismus und Reisetechnologie. Offizielles Partnerland 2027 sind die Malediven; ihr Stand befindet sich in Halle 5.2."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die ITB Berlin 2027 läuft vom 16. bis 18. März, Dienstag bis Donnerstag, täglich 10 bis 18 Uhr, auf dem Berliner Messegelände am Messedamm 22. Fachbesuchertickets gibt es im Ticketshop."
+        },
+        {
+          "h": "Begleitprogramm",
+          "p": "Die ITB Berlin Convention wird als führender Think Tank der Reisebranche beschrieben. Im Programm stehen außerdem das ITB Transition Lab, Führungen, der ITB Buyers Circle und ITB Späti."
+        },
+        {
+          "h": "Ausstellen auf der ITB Berlin",
+          "p": "Die Standanmeldung läuft über die Anmeldeseite der offiziellen Website; Anmeldeschluss ist der 1. September 2026. Die Seite bietet einen Standflächenrechner, ein Ausstellerportal und Planungshilfen. Ein Reisestand muss viele schnelle Gespräche tragen: eine klare Bildsprache für Destination oder Angebot, geschlossene Besprechungsräume und ein Empfangstresen gehören an den Anfang der Planung."
+        }
+      ]
+    }
+  },
+  {
+    "name": "MIPIM",
+    "slugs": [
+      "mipim"
+    ],
+    "updated": "2026-12-02",
+    "sources": [
+      "https://www.mipim.com/en-gb/practical-information.html"
+    ],
+    "tr": {
+      "intro": "MIPIM, kendini “The Global Urban Festival” olarak tanıtan, gayrimenkul ve kentsel gelişim sektörünün Cannes'daki buluşmasıdır. Sitede telif sahibi olarak Reed Exhibitions Limited (RX) görünüyor.",
+      "sections": [
+        {
+          "h": "MIPIM'de hangi alanlar öne çıkıyor?",
+          "p": "Resmî sitede iki alan adıyla geçiyor: Tech & AI Hub ile Luxury Living & Branded Residences. 2027'de resmî destinasyonlar Cannes'ın geneline yayılıyor."
+        },
+        {
+          "h": "Tarih, saat ve alan",
+          "p": "MIPIM 2027, 16–19 Mart tarihlerinde Cannes'daki Palais des Festivals'te (1 Boulevard de la Croisette) yapılacak. Çalışma saatleri salıdan perşembeye 09.00–19.00, cuma günü 09.00–15.00; katılımcılar her gün 08.30'dan itibaren girebiliyor."
+        },
+        {
+          "h": "Giriş ve katılım",
+          "p": "Girişte kayıt geçişi ve geçerli bir kimlik gerekiyor; kimlik kontrol edilebilir. Uyruğa göre vize gerekebilir. Premium Pass ve VIP rozet sahipleri için ayrı salonlar var."
+        },
+        {
+          "h": "MIPIM'de stand açmak",
+          "p": "Sitede Why Exhibit?, Exhibition areas, How to exhibit? ve Exhibitor Services sayfaları bulunuyor; başvuru adımları için bu sayfalara bakmak gerekiyor. Gayrimenkul fuarında stand, bir projeyi maket, görsel ve plan üzerinden anlatıp yatırımcıyla oturup konuşmaya imkân vermeli: açık sunum duvarı, kapalı veya yarı kapalı görüşme alanı ve ağırlama noktası ayrı kurgulanır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "MIPIM presents itself as “The Global Urban Festival”, the property and urban development gathering held in Cannes. The site names Reed Exhibitions Limited (RX) as the copyright holder.",
+      "sections": [
+        {
+          "h": "What stands out at MIPIM?",
+          "p": "The official site names two areas: the Tech & AI Hub and Luxury Living & Branded Residences. In 2027 the official destinations extend across Cannes."
+        },
+        {
+          "h": "Dates, hours and venue",
+          "p": "MIPIM 2027 takes place 16–19 March at the Palais des Festivals, 1 Boulevard de la Croisette, Cannes. Opening hours are 09:00–19:00 from Tuesday to Thursday and 09:00–15:00 on Friday; exhibitors can enter from 08:30 each day."
+        },
+        {
+          "h": "Entry and attendance",
+          "p": "Entry requires a registration pass and a valid ID, which may be checked at the entrance. Depending on nationality, a visa may be needed. Premium Pass and VIP badge holders have access to dedicated lounges."
+        },
+        {
+          "h": "Exhibiting at MIPIM",
+          "p": "The site has pages for Why Exhibit?, Exhibition areas, How to exhibit? and Exhibitor Services, which are the place to check the application steps. A property stand should present a project through models, visuals and plans and leave room to sit down with an investor: plan an open presentation wall, a closed or semi-closed meeting area and a hospitality point separately."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die MIPIM versteht sich als „The Global Urban Festival“, das Treffen der Immobilien- und Stadtentwicklungsbranche in Cannes. Als Inhaber der Urheberrechte nennt die Website Reed Exhibitions Limited (RX).",
+      "sections": [
+        {
+          "h": "Was steht auf der MIPIM im Mittelpunkt?",
+          "p": "Die offizielle Website nennt zwei Bereiche: den Tech & AI Hub und Luxury Living & Branded Residences. 2027 erstrecken sich die offiziellen Destinationen über ganz Cannes."
+        },
+        {
+          "h": "Termin, Zeiten und Veranstaltungsort",
+          "p": "Die MIPIM 2027 findet vom 16. bis 19. März im Palais des Festivals, 1 Boulevard de la Croisette, in Cannes statt. Die Öffnungszeiten sind Dienstag bis Donnerstag 9 bis 19 Uhr und Freitag 9 bis 15 Uhr; Aussteller haben täglich ab 8.30 Uhr Zutritt."
+        },
+        {
+          "h": "Einlass und Teilnahme",
+          "p": "Für den Einlass sind ein Registrierungspass und ein gültiger Ausweis nötig, der am Eingang kontrolliert werden kann. Je nach Staatsangehörigkeit kann ein Visum erforderlich sein. Inhaber von Premium Pass und VIP-Badge haben Zugang zu eigenen Lounges."
+        },
+        {
+          "h": "Ausstellen auf der MIPIM",
+          "p": "Die Website hat Seiten zu Why Exhibit?, Exhibition areas, How to exhibit? und Exhibitor Services; dort sind die Anmeldeschritte zu finden. Ein Immobilienstand sollte ein Projekt über Modelle, Visualisierungen und Pläne zeigen und Raum für das Gespräch mit Investoren lassen: offene Präsentationswand, geschlossener oder halboffener Besprechungsbereich und Bewirtungspunkt werden getrennt geplant."
+        }
+      ]
+    }
+  },
+  {
+    "name": "The London Book Fair",
+    "slugs": [
+      "the-london-book-fair"
+    ],
+    "updated": "2026-12-02",
+    "sources": [
+      "https://www.londonbookfair.co.uk/en-gb.html"
+    ],
+    "tr": {
+      "intro": "The London Book Fair, küresel yayıncılık dünyasını bir araya getiren fuardır. Sitede ticari marka sahibi olarak Reed Exhibitions Limited görünüyor; ziyaretçi kitlesi yayıncılar, telif hakkı uzmanları, yayın yönetmenleri ve lisans verenlerden oluşuyor.",
+      "sections": [
+        {
+          "h": "Fuarda neler var?",
+          "p": "Programda sergileyiciler, Author HQ, Audio Village ile konferans ve seminerler yer alıyor. Her yıl 100'den fazla oturum yapılıyor; bunlar arasında The Writers' Summit ve The Academic and Professional Publishing Conference var, üç gün boyunca fuar konferans programı sürüyor."
+        },
+        {
+          "h": "Tarih, saat ve alan",
+          "p": "Fuar 16–18 Mart 2027 tarihlerinde Londra'daki ExCeL'de (One Western Gateway, Royal Victoria Dock) yapılacak. Salı ve çarşamba 09.00–18.30, perşembe 09.00–17.00 arası açık."
+        },
+        {
+          "h": "Ödüller ve ziyaretçi",
+          "p": "Trailblazer Awards ve Lifetime Achievement Award her yıl veriliyor; 2027'de FutureBook Awards da programa katılıyor. Sitede “34.000'den fazla yayıncılık profesyoneline katılın” deniyor; sayının yılı belirtilmemiş olduğundan organizatörün güncel rakamlarına bakılmalı."
+        },
+        {
+          "h": "London Book Fair'de stand açmak",
+          "p": "Sitede Exhibitor enquiry formu ile Prepare to exhibit ve Lead manager sayfaları var. Yayıncılık standı hakları konuşulan bir iş masası gibi çalışır: ürün raflarıyla birlikte randevu masaları, sessiz bir görüşme köşesi ve yazar ya da ses programları için küçük bir sunum noktası düşünülmeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "The London Book Fair is where the global publishing community comes together. The site names Reed Exhibitions Limited as trade mark owner, and the audience includes publishers, copyright professionals, commissioners and global licensers.",
+      "sections": [
+        {
+          "h": "What is at the fair?",
+          "p": "The programme includes exhibitors, Author HQ, the Audio Village, and conferences and seminars. More than 100 sessions run each year, among them The Writers' Summit and The Academic and Professional Publishing Conference, with a conference programme across all three days."
+        },
+        {
+          "h": "Dates, hours and venue",
+          "p": "The 2027 fair runs 16–18 March at ExCeL London, One Western Gateway, Royal Victoria Dock. It is open 09:00–18:30 on Tuesday and Wednesday and 09:00–17:00 on Thursday."
+        },
+        {
+          "h": "Awards and visitors",
+          "p": "The Trailblazer Awards and the Lifetime Achievement Award are held every year, and the FutureBook Awards join the programme in 2027. The site invites visitors to “join 34,000+ publishing professionals”; the figure carries no year, so current numbers are best taken from the organiser."
+        },
+        {
+          "h": "Exhibiting at The London Book Fair",
+          "p": "The site offers an Exhibitor enquiry form and Prepare to exhibit and Lead manager pages. A publishing stand works like a rights desk: alongside shelves, plan for appointment tables, a quiet meeting corner and a small presentation point for author or audio programmes."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die London Book Fair führt die globale Verlagswelt zusammen. Die Website nennt Reed Exhibitions Limited als Markeninhaber; zum Publikum zählen Verlage, Rechtefachleute, Lektoren und Lizenzgeber.",
+      "sections": [
+        {
+          "h": "Was gibt es auf der Messe?",
+          "p": "Das Programm umfasst Aussteller, Author HQ, das Audio Village sowie Konferenzen und Seminare. Jedes Jahr finden mehr als 100 Sessions statt, darunter The Writers' Summit und The Academic and Professional Publishing Conference; das Konferenzprogramm läuft an allen drei Tagen."
+        },
+        {
+          "h": "Termin, Zeiten und Veranstaltungsort",
+          "p": "Die Messe findet 2027 vom 16. bis 18. März im ExCeL London (One Western Gateway, Royal Victoria Dock) statt. Sie ist Dienstag und Mittwoch von 9 bis 18.30 Uhr und Donnerstag von 9 bis 17 Uhr geöffnet."
+        },
+        {
+          "h": "Preise und Besucher",
+          "p": "Die Trailblazer Awards und der Lifetime Achievement Award werden jährlich vergeben; 2027 kommen die FutureBook Awards hinzu. Die Website lädt dazu ein, sich „34.000+ Verlagsprofis“ anzuschließen; die Zahl ist ohne Jahr angegeben, aktuelle Zahlen sollten beim Veranstalter erfragt werden."
+        },
+        {
+          "h": "Ausstellen auf der London Book Fair",
+          "p": "Die Website bietet ein Ausstellerformular sowie die Seiten Prepare to exhibit und Lead manager. Ein Verlagsstand arbeitet wie ein Rechtebüro: neben Regalen sollten Termintische, eine ruhige Besprechungsecke und ein kleiner Präsentationspunkt für Autoren- oder Audioprogramme eingeplant werden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "XPONENTIAL Europe",
+    "slugs": [
+      "xponential-europe"
+    ],
+    "updated": "2026-12-02",
+    "sources": [
+      "https://www.xponential-europe.com/"
+    ],
+    "tr": {
+      "intro": "XPONENTIAL Europe, otonomi ve robotik fuarıdır; hava, kara, deniz ve uzay için robotları, insansız hava araçlarını ve otonom sistemleri bir araya getirir. Organizatörü Messe Düsseldorf GmbH.",
+      "sections": [
+        {
+          "h": "XPONENTIAL Europe'ta hangi konular var?",
+          "p": "Fuar, hava, kara, deniz ve uzay alanlarında platformları, bileşenleri, sensörleri, hizmetleri ve uygulamaları kapsıyor. 2027'de Counter-UAS yeni odak alanı; bir savunma programı da listelenmiş."
+        },
+        {
+          "h": "Tarih ve rakamlar",
+          "p": "Fuar 16–18 Mart 2027 tarihlerinde Düsseldorf'ta yapılacak. Organizatöre göre 2026 baskısına 43 ülkeden 360 katılımcı katıldı; 2027'de ek bir salon açılıyor. Ziyaretçi biletleri bilet mağazasından alınıyor."
+        },
+        {
+          "h": "Program ve ortaklar",
+          "p": "XPONENTIAL Europe Conference, ana konuşmalar, Innovation Theater, canlı gösteriler ve XPO+ Launcher programda; European Drone Forum, AISS, Bundeswehr Innovation Center, Cybersecurity ve Standards Forum ortak konferanslar arasında. AUVSI, UAV DACH, Vodafone, DST, Alman Silahlı Kuvvetleri ve @-yet stratejik ve teknik ortak."
+        },
+        {
+          "h": "XPONENTIAL Europe'ta stand açmak",
+          "p": "Katılım, çevrimiçi kayıt, stand maliyet hesaplayıcısı ve çevrimiçi sipariş sistemi üzerinden yürüyor; katılımcı paneli ve profil de var. Otonom sistemler fuarında stand, ürünü çalışırken göstermeyi gerektirir: canlı demo için güvenli bir alan, ürünü yakından inceleten sergileme kürsüleri ve teknik görüşme için ayrı bir oturma bölümü planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "XPONENTIAL Europe is the trade fair for autonomy and robotics, bringing together robotics, drones and autonomous systems for air, land, water and space. It is organised by Messe Düsseldorf GmbH.",
+      "sections": [
+        {
+          "h": "What is covered at XPONENTIAL Europe?",
+          "p": "The fair covers platforms, components, sensors, services and applications in the air, ground, maritime and space domains. Counter-UAS is a new focus area for 2027, and a defence programme is also listed."
+        },
+        {
+          "h": "Dates and figures",
+          "p": "The fair takes place 16–18 March 2027 in Düsseldorf. According to the organiser, 360 exhibitors from 43 countries took part in 2026, and an additional hall is added for 2027. Visitor tickets are bought through the ticket shop."
+        },
+        {
+          "h": "Programme and partners",
+          "p": "The XPONENTIAL Europe Conference, keynotes, the Innovation Theater, live demonstrations and the XPO+ Launcher are on the programme; partner conferences include the European Drone Forum, AISS, the Bundeswehr Innovation Center, Cybersecurity and a Standards Forum. AUVSI, UAV DACH, Vodafone, DST, the German Armed Forces and @-yet support the event as strategic and technical partners."
+        },
+        {
+          "h": "Exhibiting at XPONENTIAL Europe",
+          "p": "Participation runs through online registration, a stand cost calculator and an online order system, with an exhibitor dashboard and profile. An autonomous systems stand has to show the product working: plan a safe area for live demonstration, display plinths that allow a close look, and a separate seating area for technical discussions."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die XPONENTIAL Europe ist die Fachmesse für Autonomie und Robotik; sie vereint Robotik, Drohnen und autonome Systeme für Luft, Land, Wasser und Weltraum. Veranstalter ist die Messe Düsseldorf GmbH.",
+      "sections": [
+        {
+          "h": "Was deckt die XPONENTIAL Europe ab?",
+          "p": "Die Messe umfasst Plattformen, Komponenten, Sensorik, Dienstleistungen und Anwendungen in Luft, Boden, Maritimem und Weltraum. Counter-UAS ist 2027 ein neuer Schwerpunkt; außerdem ist ein Defence-Programm aufgeführt."
+        },
+        {
+          "h": "Termin und Zahlen",
+          "p": "Die Messe findet vom 16. bis 18. März 2027 in Düsseldorf statt. Laut Veranstalter nahmen 2026 360 Aussteller aus 43 Ländern teil; für 2027 kommt eine zusätzliche Halle hinzu. Besuchertickets gibt es im Ticketshop."
+        },
+        {
+          "h": "Programm und Partner",
+          "p": "Auf dem Programm stehen die XPONENTIAL Europe Conference, Keynotes, das Innovation Theater, Live-Demonstrationen und der XPO+ Launcher; zu den Partnerkonferenzen zählen das European Drone Forum, AISS, das Bundeswehr Innovation Center, Cybersecurity und ein Standards Forum. AUVSI, UAV DACH, Vodafone, DST, die Bundeswehr und @-yet unterstützen die Messe als strategische und technische Partner."
+        },
+        {
+          "h": "Ausstellen auf der XPONENTIAL Europe",
+          "p": "Die Teilnahme läuft über Online-Anmeldung, einen Standkostenrechner und ein Online-Bestellsystem, dazu gibt es Ausstellerdashboard und Profil. Ein Stand für autonome Systeme muss das Produkt im Betrieb zeigen: ein sicherer Bereich für Live-Demonstrationen, Sockel für die Nahbetrachtung und eine eigene Sitzzone für technische Gespräche gehören in die Planung."
+        }
+      ]
+    }
   }
 ]

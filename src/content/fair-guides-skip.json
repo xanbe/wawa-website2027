@@ -363,5 +363,30 @@
     "slug": "global-industrie",
     "reason": "resmî sayfada ürün grupları, rakamlar ve katılımcı süreci yok; yalnız tarih ve saatler okunabildi",
     "date": "2026-12-01"
+  },
+  {
+    "slug": "hygiene-and-nonwoven-show-uae",
+    "reason": "resmî sayfada organizatör adı yok, görsel metni ile gövde tarihleri çelişiyor, mekân belirtilmemiş",
+    "date": "2026-12-02"
+  },
+  {
+    "slug": "ids",
+    "reason": "koelnmesse takviminde yalnız ad ve tarih var; ids-cologne.de 404 döndü",
+    "date": "2026-12-02"
+  },
+  {
+    "slug": "logimat",
+    "reason": "resmî site 503 hatası verdi, okunamadı",
+    "date": "2026-12-02"
+  },
+  {
+    "slug": "rebuild",
+    "reason": "resmî site 403 ile erişimi engelledi",
+    "date": "2026-12-02"
+  },
+  {
+    "slug": "solar-solutions-international",
+    "reason": "solarsolutions.nl sustainablesolutionseurope.com'a yönleniyor; hedef sayfada fuar bilgisi yok",
+    "date": "2026-12-02"
   }
 ]
