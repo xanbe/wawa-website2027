@@ -20,7 +20,7 @@ const HOUR = 60 * 60 * 1000;
 const DAY = 24 * HOUR;
 const MAX_SKETCH = 2_000_000; // base64 karakter (1600 px JPEG taslak bunun çok altında kalır)
 const BODY_MAX = 4_400_000;
-// Site geneli günlük ücretli üretim sınırı (Google Cloud'daki bütçe sınırına ek güvence)
+// Site geneli günlük ücretli üretim sınırı (OpenAI / Google Cloud bütçe sınırına ek güvence)
 const GLOBAL_DAILY = 120;
 // Yapay zeka anahtarı yokken (yalnızca geliştirmede) akış denenebilsin diye taslağın kendisi görsel yerine kullanılır
 const TEST_MODE = !AI_CONFIGURED && process.env.NODE_ENV !== "production";
@@ -74,7 +74,7 @@ async function notifyTeam(o: { lang: string; name: string; phone: string; email:
     `Stil: ${brief.styles.map((s) => C.styles[s]).join(", ") || "-"}`,
     brief.notes ? `Not: ${brief.notes}` : "",
     "",
-    o.image ? (TEST_MODE ? "Test modu: görsel yerine taslak eklendi." : "Üretilen görsel ekte.") : AI_CONFIGURED ? "Görsel üretilemedi (model hatası)." : "Görsel üretimi kapalı (GEMINI_API_KEY yok).",
+    o.image ? (TEST_MODE ? "Test modu: görsel yerine taslak eklendi." : "Üretilen görsel ekte.") : AI_CONFIGURED ? "Görsel üretilemedi (model hatası)." : "Görsel üretimi kapalı (OPENAI_API_KEY ya da GEMINI_API_KEY yok).",
     `Açık rıza verildi (aydınlatma metni onay kutusu) · ${new Date().toISOString()}`,
   ];
   const files: { filename: string; content: string }[] = [];

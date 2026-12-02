@@ -16,10 +16,17 @@ import {
   type StudioBrief,
 } from "@/components/ai/studio-data";
 
-// Yapay zeka görsel üretimi (Google Gemini görsel modeli). Anahtar yoksa üretim kapalıdır;
-// talep yine ekibe iletilir. Girdiler burada yeniden doğrulanır, istemciden gelen değere güvenilmez.
+// Yapay zeka görsel üretimi. OPENAI_API_KEY varsa OpenAI görsel modeli (eski Wawa Fuar / Wawa Interiors
+// araçlarının ve Fuar ERP çizimlerinin kullandığı aile) ana sağlayıcıdır; hata verirse Gemini denenir.
+// Anahtar yoksa üretim kapalıdır; talep yine ekibe iletilir. Girdiler burada yeniden doğrulanır.
 
-export const AI_CONFIGURED = Boolean(process.env.GEMINI_API_KEY);
+const OPENAI_KEY = process.env.OPENAI_API_KEY;
+const GEMINI_KEY = process.env.GEMINI_API_KEY;
+export const AI_CONFIGURED = Boolean(OPENAI_KEY || GEMINI_KEY);
+// Flare: hızlı ve kaliteli; ayrıntı için AI_OPENAI_MODEL=gpt-image-2.5-sunburst. Kalite low/medium/high (maliyet artar).
+const OPENAI_MODEL = process.env.AI_OPENAI_MODEL || "gpt-image-2.5-flare";
+const OPENAI_QUALITY = process.env.AI_OPENAI_QUALITY || "medium";
+const OPENAI_SIZE = process.env.AI_OPENAI_SIZE || "1536x1024";
 // Nano Banana Pro: çizmeden önce talimatı düşünür; ölçü, açık/kapalı cephe ve "logo yok" kurallarına en iyi uyan model.
 // Ana model hata verirse (ör. bölge ya da kota) hızlı modelle bir kez daha denenir.
 const MODEL = process.env.AI_IMAGE_MODEL || "gemini-3-pro-image";
@@ -169,29 +176,68 @@ async function refImage(src: string) {
 }
 
 export async function renderImage(prompt: string, sketch: { mimeType: string; data: string }, refSrc: string | null) {
-  const parts: Record<string, unknown>[] = [{ text: prompt }, { inlineData: sketch }];
+  const images = [sketch];
   if (refSrc) {
     const ref = await refImage(refSrc);
-    if (ref) parts.push({ inlineData: ref });
+    if (ref) images.push(ref);
   }
+  if (OPENAI_KEY) {
+    const out = await callOpenAI(prompt, images);
+    if (out !== undefined || !GEMINI_KEY) return out ?? null;
+    // OpenAI başarısızsa süre sınırı içinde kalmak için yalnız hızlı Gemini modeli denenir
+    return (await callModel(FALLBACK_MODEL, [{ text: prompt }, ...images.map((d) => ({ inlineData: d }))], false)) ?? null;
+  }
+  const parts: Record<string, unknown>[] = [{ text: prompt }, ...images.map((d) => ({ inlineData: d }))];
   const first = await callModel(MODEL, parts, true);
   if (first !== undefined) return first;
   return (await callModel(FALLBACK_MODEL, parts, false)) ?? null;
+}
+
+// OpenAI Image API "edits": ölçülü taslak (ve varsa referans proje) girdi görseli olarak verilir.
+// undefined: çağrı başarısız (yedek denenir); null: içerik denetimi reddetti ya da görsel yok
+async function callOpenAI(prompt: string, images: { mimeType: string; data: string }[]): Promise<string | null | undefined> {
+  const form = new FormData();
+  form.append("model", OPENAI_MODEL);
+  form.append("prompt", prompt);
+  form.append("size", OPENAI_SIZE);
+  form.append("quality", OPENAI_QUALITY);
+  form.append("output_format", "jpeg");
+  form.append("n", "1");
+  images.forEach((img, i) => {
+    const ext = img.mimeType === "image/png" ? "png" : img.mimeType === "image/webp" ? "webp" : "jpg";
+    form.append("image[]", new Blob([Buffer.from(img.data, "base64")], { type: img.mimeType }), `input-${i + 1}.${ext}`);
+  });
+  const res = await fetch("https://api.openai.com/v1/images/edits", {
+    method: "POST",
+    headers: { authorization: `Bearer ${OPENAI_KEY}` },
+    body: form,
+    // Rotanın 120 sn sınırı: OpenAI 80 sn, gerekirse hızlı yedek 35 sn
+    signal: AbortSignal.timeout(80_000),
+  }).catch(() => null);
+  if (!res?.ok) {
+    const body = res ? (await res.text().catch(() => "")).slice(0, 300) : "";
+    console.error(`[ai] openai ${OPENAI_MODEL} hatası ${res?.status ?? "ağ/zaman aşımı"}`, body);
+    if (res?.status === 400 && /moderation|safety/i.test(body)) return null;
+    return undefined;
+  }
+  const json = (await res.json().catch(() => null)) as { data?: { b64_json?: string }[] } | null;
+  const b64 = json?.data?.[0]?.b64_json;
+  return b64 ? `data:image/jpeg;base64,${b64}` : null;
 }
 
 // undefined: model çağrısı başarısız (yedek denenir); null: yanıt geldi ama kullanılamaz (engellendi ya da görsel yok)
 async function callModel(model: string, parts: Record<string, unknown>[], hiRes: boolean): Promise<string | null | undefined> {
   const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
     method: "POST",
-    headers: { "content-type": "application/json", "x-goog-api-key": process.env.GEMINI_API_KEY! },
+    headers: { "content-type": "application/json", "x-goog-api-key": GEMINI_KEY! },
     body: JSON.stringify({
       contents: [{ role: "user", parts }],
       generationConfig: { responseModalities: ["TEXT", "IMAGE"], ...(hiRes ? { imageConfig: { imageSize: "2K" } } : {}) },
       // Zararlı içerik en düşük eşikte engellenir
       safetySettings: ["HARM_CATEGORY_HARASSMENT", "HARM_CATEGORY_HATE_SPEECH", "HARM_CATEGORY_SEXUALLY_EXPLICIT", "HARM_CATEGORY_DANGEROUS_CONTENT"].map((category) => ({ category, threshold: "BLOCK_LOW_AND_ABOVE" })),
     }),
-    // Toplam süre rotanın 120 sn sınırında kalır: ana model 70 sn, yedek 40 sn
-    signal: AbortSignal.timeout(hiRes ? 70_000 : 40_000),
+    // Toplam süre rotanın 120 sn sınırında kalır: ana model 70 sn, yedek 35 sn
+    signal: AbortSignal.timeout(hiRes ? 70_000 : 35_000),
   }).catch(() => null);
   if (!res?.ok) {
     console.error(`[ai] ${model} hatası ${res?.status ?? "ağ"}`, res ? (await res.text().catch(() => "")).slice(0, 200) : "");
