@@ -7,9 +7,11 @@ import { ArrowUpRight, Search } from "lucide-react";
 import { REGIONS, REGION_LABELS, SECTOR_GROUPS, SECTOR_LABEL, SECTOR_LABELS, fairPathL, type FairLite, type FairRegion, type PageLang, type SectorGroupId } from "@/content/fair-meta";
 
 const UI = {
-  tr: { all: "Tümü", allSectors: "Tüm sektörler", region: "Bölge", sector: "Sektör", search: "Fuar ara", ph: "Fuar, şehir ya da sektör", count: "fuar", clear: "Filtreleri temizle", empty: "{u.empty}", days: "gün", live: "Devam ediyor", past: "Sona erdi", locale: "tr-TR" },
+  tr: { all: "Tümü", allSectors: "Tüm sektörler", region: "Bölge", sector: "Sektör", search: "Fuar ara", ph: "Fuar, şehir ya da sektör", count: "fuar", clear: "Filtreleri temizle", empty: "Aradığınız fuarı bulamadık. Listede yoksa da teklif formuna fuarın adını yazabilirsiniz.", days: "gün", live: "Devam ediyor", past: "Sona erdi", locale: "tr-TR" },
   en: { all: "All", allSectors: "All sectors", region: "Region", sector: "Sector", search: "Search fairs", ph: "Fair, city or sector", count: "fairs", clear: "Clear filters", empty: "We could not find that fair. If it is not listed, you can still type its name in the offer form.", days: "days", live: "On now", past: "Ended", locale: "en-GB" },
   de: { all: "Alle", allSectors: "Alle Branchen", region: "Region", sector: "Branche", search: "Messe suchen", ph: "Messe, Stadt oder Branche", count: "Messen", clear: "Filter zurücksetzen", empty: "Diese Messe haben wir nicht gefunden. Sie können ihren Namen trotzdem im Angebotsformular angeben.", days: "Tage", live: "Läuft", past: "Beendet", locale: "de-DE" },
+  it: { all: "Tutte", allSectors: "Tutti i settori", region: "Area", sector: "Settore", search: "Cerca fiere", ph: "Fiera, città o settore", count: "fiere", clear: "Azzera i filtri", empty: "Non abbiamo trovato questa fiera. Se non è in elenco, potete comunque scriverne il nome nel modulo di richiesta preventivo.", days: "giorni", live: "In corso", past: "Conclusa", locale: "it-IT" },
+  fr: { all: "Tous", allSectors: "Tous les secteurs", region: "Région", sector: "Secteur", search: "Rechercher un salon", ph: "Salon, ville ou secteur", count: "salons", clear: "Effacer les filtres", empty: "Nous n'avons pas trouvé ce salon. S'il ne figure pas dans la liste, vous pouvez tout de même indiquer son nom dans le formulaire de demande de devis.", days: "jours", live: "En cours", past: "Terminé", locale: "fr-FR" },
 };
 
 const DAY = 86_400_000;
@@ -125,7 +127,7 @@ export function FairCalendar({ fairs, lang = "tr" }: { fairs: FairLite[]; lang?:
       </p>
 
       {groups.length === 0 ? (
-        <p className="mt-8 bg-[#F3F2EF] p-6 text-[15px] text-wawa-charcoal">Aradığınız fuarı bulamadık. Listede yoksa da teklif formuna fuarın adını yazabilirsiniz.</p>
+        <p className="mt-8 bg-[#F3F2EF] p-6 text-[15px] text-wawa-charcoal">{u.empty}</p>
       ) : (
         groups.map(([key, items]) => (
           <section key={key} className="mt-8" aria-label={monthLabel(key, u.locale)}>

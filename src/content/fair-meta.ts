@@ -59,24 +59,28 @@ export type FairLite = Pick<Fair, "slug" | "name" | "city" | "country" | "region
 // v: "Ad · Şehir" (forma yazılan değer), c: "Şehir, Ülke", d: başlangıç, s: sektör, r: bölge
 export type FairPick = { v: string; c: string; d: string; s: string; r: FairRegion };
 
-export type PageLang = "tr" | "en" | "de";
-export const pageLang = (lang: Lang): PageLang => (lang === "tr" || lang === "de" ? lang : "en");
+// Beş dilin her biri kendi sayfalarına sahiptir (IT ve FR de)
+export type PageLang = "tr" | "en" | "de" | "it" | "fr";
+export const PAGE_LANGS: PageLang[] = ["tr", "en", "de", "it", "fr"];
+export const pageLang = (lang: Lang): PageLang => lang;
 
-export const CALENDAR_PATH: Record<PageLang, string> = { tr: "/fuar-takvimi/", en: "/en/trade-fair-calendar/", de: "/de/messekalender/" };
-export const STAND_PRICES_PATH: Record<PageLang, string> = { tr: "/fuar-standi-fiyatlari/", en: "/en/exhibition-stand-prices/", de: "/de/messestand-preise/" };
-export const INTERIOR_PRICES_PATHS: Record<PageLang, string> = { tr: "/ic-mimarlik-fiyatlari/", en: "/en/interior-design-prices/", de: "/de/innenarchitektur-preise/" };
+export const CALENDAR_PATH: Record<PageLang, string> = { tr: "/fuar-takvimi/", en: "/en/trade-fair-calendar/", de: "/de/messekalender/", it: "/it/calendario-fiere/", fr: "/fr/calendrier-des-salons/" };
+export const STAND_PRICES_PATH: Record<PageLang, string> = { tr: "/fuar-standi-fiyatlari/", en: "/en/exhibition-stand-prices/", de: "/de/messestand-preise/", it: "/it/prezzi-stand-fieristici/", fr: "/fr/prix-stands-salon/" };
+export const INTERIOR_PRICES_PATHS: Record<PageLang, string> = { tr: "/ic-mimarlik-fiyatlari/", en: "/en/interior-design-prices/", de: "/de/innenarchitektur-preise/", it: "/it/prezzi-interior-design/", fr: "/fr/prix-architecture-interieure/" };
 
 export const calendarPath = (lang: Lang) => CALENDAR_PATH[pageLang(lang)];
 export const fairPathL = (lang: Lang, slug: string) => `${calendarPath(lang)}${slug}/`;
 // hreflang için aynı sayfanın diğer dillerdeki adresleri
-export const alternatesOf = (paths: Record<PageLang, string>) => ({ tr: paths.tr, en: paths.en, de: paths.de, "x-default": paths.en });
-// Menüdeki dil seçici için: IT ve FR İngilizce sayfaya gider
-export const switchTargets = (paths: Record<PageLang, string>) => ({ tr: paths.tr, en: paths.en, de: paths.de, it: paths.en, fr: paths.en });
+export const alternatesOf = (paths: Record<PageLang, string>) => ({ tr: paths.tr, en: paths.en, de: paths.de, it: paths.it, fr: paths.fr, "x-default": paths.en });
+// Menüdeki dil seçici için: her dil kendi sayfasına gider
+export const switchTargets = (paths: Record<PageLang, string>) => ({ tr: paths.tr, en: paths.en, de: paths.de, it: paths.it, fr: paths.fr });
 
 export const REGION_LABELS: Record<PageLang, Record<FairRegion, string>> = {
   tr: { tr: "Türkiye", eu: "Avrupa", uk: "İngiltere", me: "Orta Doğu", am: "Amerika" },
   en: { tr: "Türkiye", eu: "Europe", uk: "UK", me: "Middle East", am: "Americas" },
   de: { tr: "Türkei", eu: "Europa", uk: "Großbritannien", me: "Naher Osten", am: "Amerika" },
+  it: { tr: "Turchia", eu: "Europa", uk: "Regno Unito", me: "Medio Oriente", am: "Americhe" },
+  fr: { tr: "Turquie", eu: "Europe", uk: "Royaume-Uni", me: "Moyen-Orient", am: "Amériques" },
 };
 
 export const SECTOR_LABELS: Record<Exclude<PageLang, "tr">, Record<SectorGroupId, string>> = {
@@ -127,6 +131,54 @@ export const SECTOR_LABELS: Record<Exclude<PageLang, "tr">, Record<SectorGroupId
     tuketici: "Konsumgüter und Handel",
     teknoloji: "Elektronik und Technologie",
     diger: "Sonstige",
+  },
+  it: {
+    kuyum: "Gioielleria e orologi",
+    savunma: "Sicurezza e difesa",
+    saglik: "Salute e medicale",
+    guzellik: "Bellezza e cosmetica",
+    petrol: "Petrolio e gas",
+    iklim: "Climatizzazione e impianti",
+    mobilya: "Arredo e interni",
+    otel: "Ospitalità e turismo",
+    tarim: "Agricoltura e zootecnia",
+    gida: "Alimentare e bevande",
+    plastik: "Plastica e chimica",
+    ambalaj: "Imballaggio e stampa",
+    tekstil: "Tessile, moda e pelle",
+    insaat: "Edilizia e costruzioni",
+    otomotiv: "Automotive e mobilità",
+    enerji: "Energia ed elettrotecnica",
+    lojistik: "Logistica",
+    makine: "Macchinari, metallo e industria",
+    cevre: "Ambiente e acqua",
+    tuketici: "Beni di consumo e retail",
+    teknoloji: "Elettronica e tecnologia",
+    diger: "Altro",
+  },
+  fr: {
+    kuyum: "Bijouterie et horlogerie",
+    savunma: "Sécurité et défense",
+    saglik: "Santé et médical",
+    guzellik: "Beauté et cosmétique",
+    petrol: "Pétrole et gaz",
+    iklim: "Génie climatique et équipements",
+    mobilya: "Mobilier et aménagement intérieur",
+    otel: "Hôtellerie et tourisme",
+    tarim: "Agriculture et élevage",
+    gida: "Alimentation et boissons",
+    plastik: "Plasturgie et chimie",
+    ambalaj: "Emballage et impression",
+    tekstil: "Textile, mode et cuir",
+    insaat: "Construction et bâtiment",
+    otomotiv: "Automobile et mobilité",
+    enerji: "Énergie et électricité",
+    lojistik: "Logistique",
+    makine: "Machines, métal et industrie",
+    cevre: "Environnement et eau",
+    tuketici: "Biens de consommation et commerce",
+    teknoloji: "Électronique et technologie",
+    diger: "Autre",
   },
 };
 

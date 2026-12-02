@@ -13,7 +13,7 @@ import { standPages } from "@/content/stand-pages";
 import { INTERIOR_PRICES } from "@/content/interior-prices";
 import { PROTECTED_MEDIA } from "@/lib/admin/protected-media";
 import { resolve } from "@/lib/routes";
-import { SYNC_LANGS, findAlt, needsTranslation, removeItem, syncItem, textOf, type ItemText, type SyncItem, type SyncKind, type SyncLang } from "@/lib/admin/sync";
+import { POST_LANGS, SYNC_LANGS, findAlt, langsOf, needsTranslation, removeItem, syncItem, textOf, type ItemText, type SyncItem, type SyncKind, type SyncLang } from "@/lib/admin/sync";
 import { TRANSLATE_CONFIGURED, translateList, translateProject } from "@/lib/admin/translate";
 import { OpError, TEXT_LIMIT, applyText, blobChanges, collectText, contentGet, contentPost, href, videoUrl } from "@/lib/admin/content-ops";
 
@@ -111,10 +111,12 @@ const memoTranslate = () => {
 
 // Çeviri: elle yazılan dil metinleri önce gelir; istenen diğer diller otomatik çevrilir
 async function texts(kind: SyncKind, list: SyncItem[], tr: SyncItem, prev: ItemText | null, manual: Partial<Record<SyncLang, ItemText>>, auto: boolean, translate: (src: ItemText) => Promise<Translated>) {
-  const missing = SYNC_LANGS.filter((l) => !manual[l]);
+  const langs = langsOf(kind);
+  // Otomatik çeviri (açıksa) yalnız EN/DE üretir; IT/FR Claude ile ya da dil sekmesinden yazılır
+  const missing = langs.filter((l) => !manual[l]).filter((l): l is "en" | "de" => l === "en" || l === "de");
   let tx: Partial<Record<SyncLang, ItemText>> = { ...manual };
   let note = "";
-  const want = auto && missing.length > 0 && (needsTranslation(tr, prev, list) || missing.some((l) => !findAlt(list, tr, l)));
+  const want = auto && missing.length > 0 && (needsTranslation(tr, prev, list, langs) || missing.some((l) => !findAlt(list, tr, l)));
   if (want) {
     const got = await translate(textOf(tr));
     if (got) {
@@ -155,7 +157,7 @@ export async function GET(req: Request) {
       const list = parse<SyncItem[]>(await readText(file)).value;
       const tr = list.find((p) => p.path === path && p.lang === "tr");
       if (!tr) return bad("İçerik bulunamadı.", 404);
-      const langs = Object.fromEntries(SYNC_LANGS.map((l) => [l, findAlt(list, tr, l) ? { ...safeText(textOf(findAlt(list, tr, l)!)), path: findAlt(list, tr, l)!.path } : null]));
+      const langs = Object.fromEntries(langsOf(key).map((l) => [l, findAlt(list, tr, l) ? { ...safeText(textOf(findAlt(list, tr, l)!)), path: findAlt(list, tr, l)!.path } : null]));
       return NextResponse.json({ item: safeText(tr), langs, rev: revOf(tr) });
     }
     if (q("home")) {
@@ -197,7 +199,7 @@ export async function GET(req: Request) {
       list
         .filter((p) =>
           p.lang === "tr" &&
-          SYNC_LANGS.some((l) => {
+          langsOf(kind).some((l) => {
             const a = findAlt(list, p, l);
             return a && a.title === p.title && a.html === p.html;
           }),
@@ -213,7 +215,7 @@ export async function GET(req: Request) {
       blob: Boolean(process.env.BLOB_READ_WRITE_TOKEN),
       categories: projectCats(),
       projects: trProjects.map((p) => ({ path: p.path, title: p.title, featuredImage: p.featuredImage, category: p.meta?.["Kategori"] ?? "", draft: Boolean(p.draft), video: Boolean(p.video) })),
-      posts: posts.filter((p) => p.lang === "tr").map((p) => ({ path: p.path, title: p.title, date: p.date ?? null, featuredImage: p.featuredImage, draft: Boolean(p.draft), langs: SYNC_LANGS.filter((l) => findAlt(posts, p, l)) })),
+      posts: posts.filter((p) => p.lang === "tr").map((p) => ({ path: p.path, title: p.title, date: p.date ?? null, featuredImage: p.featuredImage, draft: Boolean(p.draft), langs: POST_LANGS.filter((l) => findAlt(posts, p, l)) })),
       checks: { untranslated, noAlt, waiting },
     }));
   } catch (e) {
@@ -275,7 +277,7 @@ export async function POST(req: Request) {
       if (!TRANSLATE_CONFIGURED) return bad("Panelde otomatik çeviri kapalı; çeviriyi Claude'a yaptırın ya da dil sekmesine elle yazın.", 503);
       const got = await translateProject(src);
       if (!got) return bad("Çeviri yapılamadı, biraz sonra tekrar deneyin.", 502);
-      return NextResponse.json(Object.fromEntries(SYNC_LANGS.map((l) => [l, { title: str(got[l].title, 180), description: str(got[l].description, 300), html: cleanHtml(str(got[l].html, 200_000)) }])));
+      return NextResponse.json(Object.fromEntries((["en", "de"] as const).map((l) => [l, { title: str(got[l].title, 180), description: str(got[l].description, 300), html: cleanHtml(str(got[l].html, 200_000)) }])));
     }
 
     const translate = memoTranslate();
@@ -392,7 +394,7 @@ export async function POST(req: Request) {
           else delete result.draft;
           // Yazılarda dil sürümü yalnızca istenirse açılır; var olan sürümler her zaman eşitlenir
           const create = bool(body.createLangs);
-          const hasAlt = SYNC_LANGS.some((l) => findAlt(list, result!, l));
+          const hasAlt = POST_LANGS.some((l) => findAlt(list, result!, l));
           const manual = langTexts(body.langs);
           const r = await texts("post", list, result, prev, manual, body.translate !== false && (create || hasAlt), translate);
           const fallback = syncItem("post", list, result, r.tx, create);

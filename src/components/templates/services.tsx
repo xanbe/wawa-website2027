@@ -31,7 +31,7 @@ function trKey(s: Service) {
   return null;
 }
 
-// IT ve FR'de hizmet sayfaları İngilizcedir; listelerde adları bu dillerde gösterilir
+// EN hizmet adreslerinin IT/FR adları (IT/FR hizmet sayfaları kendi başlıklarını kullanır; bu tablo EN kayıt gösterilirse devreye girer)
 const SERVICE_TITLES: Record<string, Partial<Record<Lang, string>>> = {
   "/en/service/housing-villa-design/": { it: "Progettazione residenze e ville", fr: "Conception de logements et villas" },
   "/en/service/store-design-and-implementation/": { it: "Progettazione negozi", fr: "Conception de boutiques" },

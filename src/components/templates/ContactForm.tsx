@@ -76,16 +76,16 @@ const TEXT = {
     area: "Superficie (m²)",
     location: "Luogo del progetto",
     date: "Data di consegna / fiera",
-    message: "Raccontaci brevemente il tuo progetto",
+    message: "Descriveteci brevemente il vostro progetto",
     send: "Invia",
     sending: "Invio in corso",
-    done: "Il tuo messaggio è arrivato, ti risponderemo a breve.",
-    error: "Invio non riuscito. Controlla i dati o chiamaci.",
-    tooMany: "Troppi tentativi, riprova più tardi.",
-    kvkk: "Usiamo i tuoi dati solo per contattarti in merito alla tua richiesta.",
-    kvkkLink: "Privacy",
-    services: ["Architettura d'interni", "Stand fieristico", "Costruzione", "Produzione di arredi"],
-    pick: "Seleziona",
+    done: "Il vostro messaggio è arrivato, vi risponderemo al più presto.",
+    error: "Invio non riuscito. Controllate i dati o chiamateci.",
+    tooMany: "Troppi tentativi, riprovate più tardi.",
+    kvkk: "Utilizziamo i vostri dati solo per contattarvi in merito alla vostra richiesta.",
+    kvkkLink: "Informativa sulla privacy",
+    services: ["Architettura d'interni", "Stand fieristico", "Edilizia e appalti", "Produzione di arredi"],
+    pick: "Selezionate",
   },
   fr: {
     name: "Nom et prénom",
@@ -99,18 +99,18 @@ const TEXT = {
     message: "Décrivez brièvement votre projet",
     send: "Envoyer",
     sending: "Envoi en cours",
-    done: "Votre message est bien arrivé, nous vous répondrons rapidement.",
+    done: "Votre message nous est bien parvenu, nous vous répondrons dans les plus brefs délais.",
     error: "Envoi impossible. Vérifiez vos informations ou appelez-nous.",
     tooMany: "Trop de tentatives, veuillez réessayer plus tard.",
     kvkk: "Nous utilisons vos données uniquement pour vous contacter au sujet de votre demande.",
-    kvkkLink: "Confidentialité",
-    services: ["Architecture intérieure", "Stand d'exposition", "Construction", "Fabrication de mobilier"],
+    kvkkLink: "Politique de confidentialité",
+    services: ["Architecture intérieure", "Stand d'exposition", "Travaux de construction", "Fabrication de mobilier"],
     pick: "Choisir",
   },
 };
 
 // Aydınlatma/gizlilik metni adresleri (src/content/legal.ts ile aynı)
-const LEGAL: Record<Lang, string> = { tr: "/kvkk-aydinlatma-metni/", en: "/en/privacy-policy/", de: "/de/datenschutz/", it: "/en/privacy-policy/", fr: "/en/privacy-policy/" };
+const LEGAL: Record<Lang, string> = { tr: "/kvkk-aydinlatma-metni/", en: "/en/privacy-policy/", de: "/de/datenschutz/", it: "/it/privacy/", fr: "/fr/confidentialite/" };
 
 // Açık zeminde kutulu alanlar; koyu zeminde (hizmet sayfası teklif bölümü) alt çizgili alanlar
 const STYLES = {

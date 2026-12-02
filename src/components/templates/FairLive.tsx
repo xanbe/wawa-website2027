@@ -2,6 +2,7 @@
 
 // Fuar sayfalarının zamana bağlı kısımları (sayfa derlemede üretilir; gün sayısı ve "geçti" durumu tarayıcıda hesaplanır)
 import { useSyncExternalStore } from "react";
+import type { PageLang } from "@/content/fair-meta";
 
 const DAY = 86_400_000;
 const subscribe = (cb: () => void) => {
@@ -17,8 +18,10 @@ const CD = {
   tr: { ended: "Fuar sona erdi", live: "Fuar devam ediyor", pre: "Açılışa", post: "gün" },
   en: { ended: "The fair has ended", live: "The fair is on", pre: "", post: "days to opening" },
   de: { ended: "Messe beendet", live: "Messe läuft", pre: "Noch", post: "Tage bis zur Eröffnung" },
+  it: { ended: "La fiera è terminata", live: "La fiera è in corso", pre: "Mancano", post: "giorni all'apertura" },
+  fr: { ended: "Le salon est terminé", live: "Le salon est en cours", pre: "Ouverture dans", post: "jours" },
 };
-export function FairCountdown({ start, end, lang = "tr" }: { start: string; end: string; lang?: "tr" | "en" | "de" }) {
+export function FairCountdown({ start, end, lang = "tr" }: { start: string; end: string; lang?: PageLang }) {
   const t = CD[lang];
   const now = useNow();
   if (!now) return <span className="text-wawa-charcoal/55">·</span>;

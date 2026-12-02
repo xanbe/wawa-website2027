@@ -1,10 +1,12 @@
 // Panelde Türkçe içerik (proje ya da blog yazısı) kaydedilince İngilizce ve Almanca sürümleri eşitlenir:
 // görseller, kapak, video ve taslak durumu her dilde aynı olur; metin, verilen çeviriyle (otomatik ya da elle) değişir;
 // sürümü olmayan dilde yeni sayfa açılır. Saf işlev (dosya ya da ağ yok) ki ayrıca sınanabilsin.
-// IT ve FR sitede İngilizce içeriği gösterir.
+// Projeler dört dilde (EN, DE, IT, FR) eşitlenir; blog yazıları her dilde ayrı yazıldığı için yalnız EN/DE sürümleri eşitlenir.
 
-export type SyncLang = "en" | "de";
-export const SYNC_LANGS: SyncLang[] = ["en", "de"];
+export type SyncLang = "en" | "de" | "it" | "fr";
+export const SYNC_LANGS: SyncLang[] = ["en", "de", "it", "fr"];
+export const POST_LANGS: SyncLang[] = ["en", "de"];
+export const langsOf = (kind: "project" | "post"): SyncLang[] => (kind === "project" ? SYNC_LANGS : POST_LANGS);
 export type SyncKind = "project" | "post";
 
 export type SyncItem = {
@@ -33,17 +35,20 @@ export type SyncProject = SyncItem;
 export type ProjectText = ItemText;
 
 // Dil sürümlerinin adresleri: projeler /en/portfolio/<ad>-en/, yazılar /en/<ad>/
-export const altPath = (kind: SyncKind, lang: SyncLang, slug: string) => (kind === "project" ? `/${lang}/portfolio/${slug}-${lang}/` : `/${lang}/${slug}/`);
+// Proje adresleri: EN/DE /<dil>/portfolio/<ad>-<dil>/, IT /it/progetti/<ad>/, FR /fr/nos-projets/<ad>/; yazılar /<dil>/<ad>/
+const PROJECT_PREFIX: Partial<Record<SyncLang, string>> = { it: "/it/progetti/", fr: "/fr/nos-projets/" };
+export const altPath = (kind: SyncKind, lang: SyncLang, slug: string) =>
+  kind === "project" ? (PROJECT_PREFIX[lang] ? `${PROJECT_PREFIX[lang]}${slug}/` : `/${lang}/portfolio/${slug}-${lang}/`) : `/${lang}/${slug}/`;
 const fullTitle = (kind: SyncKind, t: string) => (kind === "project" ? `${t} | Wawa Interiors` : t);
 
 export const findAlt = (list: SyncItem[], tr: SyncItem, lang: SyncLang) => list.find((p) => p.lang === lang && (p.path === tr.alternates[lang] || p.alternates.tr === tr.path));
 export const textOf = (p: SyncItem): ItemText => ({ title: p.title, description: p.seo.description ?? "", html: p.html });
 
 // Türkçe metin değişti mi (ya da dil sürümü hiç yok mu): otomatik çeviri yalnızca o zaman istenir
-export function needsTranslation(tr: SyncItem, prev: ItemText | null, list: SyncItem[]) {
+export function needsTranslation(tr: SyncItem, prev: ItemText | null, list: SyncItem[], langs: SyncLang[] = SYNC_LANGS) {
   if (!prev) return true;
   if (prev.title !== tr.title || prev.html !== tr.html || prev.description !== (tr.seo.description ?? "")) return true;
-  return SYNC_LANGS.some((l) => !findAlt(list, tr, l));
+  return langs.some((l) => !findAlt(list, tr, l));
 }
 
 // list yerinde değişir. tx: dile göre metin (yoksa var olan metin kalır; yeni sürümde Türkçe metin kullanılır).
@@ -51,16 +56,16 @@ export function needsTranslation(tr: SyncItem, prev: ItemText | null, list: Sync
 // Dönen dizi: Türkçe metinle açılmak zorunda kalınan diller (panelde uyarı için).
 export function syncItem(kind: SyncKind, list: SyncItem[], tr: SyncItem, tx: Partial<Record<SyncLang, ItemText>> | null, create = true): SyncLang[] {
   const fallback: SyncLang[] = [];
-  for (const lang of SYNC_LANGS) {
+  for (const lang of langsOf(kind)) {
     let alt = findAlt(list, tr, lang);
     const t = tx?.[lang];
     if (!alt) {
       if (!create && !t) continue;
-      let slug = kind === "project" ? `${tr.slug}-${lang}` : tr.slug;
+      let slug = kind === "project" && !PROJECT_PREFIX[lang] ? `${tr.slug}-${lang}` : tr.slug;
       let path = altPath(kind, lang, tr.slug);
       for (let n = 2; list.some((p) => p.path === path); n++) {
         path = altPath(kind, lang, `${tr.slug}-${n}`);
-        slug = kind === "project" ? `${tr.slug}-${n}-${lang}` : `${tr.slug}-${n}`;
+        slug = kind === "project" && !PROJECT_PREFIX[lang] ? `${tr.slug}-${n}-${lang}` : `${tr.slug}-${n}`;
       }
       const text = t ?? textOf(tr);
       alt = {
@@ -98,7 +103,7 @@ export function syncItem(kind: SyncKind, list: SyncItem[], tr: SyncItem, tx: Par
   }
   // Sürümlerin karşılık adresleri birbirini göstersin
   const alternates: SyncItem["alternates"] = { tr: tr.path };
-  for (const lang of SYNC_LANGS) {
+  for (const lang of langsOf(kind)) {
     const alt = findAlt(list, tr, lang);
     if (alt) alternates[lang] = alt.path;
   }

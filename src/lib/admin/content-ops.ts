@@ -195,10 +195,11 @@ function prices(v: Obj, old: Obj) {
   return out;
 }
 
-function processSteps(v: Obj) {
-  const out: Obj = {};
-  for (const k of ["standProcess", "interiorProcess"]) out[k] = Object.fromEntries(LANGS3.map((l) => [l, tt(obj(v[k])[l])]));
-  out.interiorScope = Object.fromEntries(LANGS3.map((l) => [l, arr(obj(v.interiorScope)[l]).map((s) => ({ title: str(s.title, 120), text: str(s.text, 600), features: strs(s.features, 120, 8) })).slice(0, 6)]));
+// Panel TR/EN/DE'yi düzenler; IT ve FR metinleri dosyadaki haliyle korunur
+function processSteps(v: Obj, old: Obj) {
+  const out: Obj = JSON.parse(JSON.stringify(old));
+  for (const k of ["standProcess", "interiorProcess"]) out[k] = { ...obj(out[k]), ...Object.fromEntries(LANGS3.map((l) => [l, tt(obj(v[k])[l])])) };
+  out.interiorScope = { ...obj(out.interiorScope), ...Object.fromEntries(LANGS3.map((l) => [l, arr(obj(v.interiorScope)[l]).map((s) => ({ title: str(s.title, 120), text: str(s.text, 600), features: strs(s.features, 120, 8) })).slice(0, 6)])) };
   return out;
 }
 
@@ -255,7 +256,7 @@ export async function contentGet(q: (k: string) => string | null) {
     const landings = parse<Record<string, Obj>>(lt).value;
     const extras = parse<Extra[]>(et).value;
     const services = Object.keys(landings)
-      .filter((k) => !/^\/(en|de)\//.test(k))
+      .filter((k) => !/^\/(en|de|it|fr)\//.test(k))
       .map((tr) => {
         const alts = altsOf(tr);
         return { id: tr, kind: "landing", title: str(landings[tr].kicker, 80) || str(landings[tr].title, 80), langs: Object.fromEntries(LANGS3.map((l) => [l, alts[l] && landings[alts[l]!] ? alts[l] : null])) };
@@ -321,7 +322,7 @@ export async function contentPost(op: string, body: Obj): Promise<Obj | null> {
         { path: STAND_FILE, text: dump(next.stand, st.f) },
         { path: INTERIOR_FILE, text: dump(next.interior, it.f) },
       ];
-      if (body.process) changes.push({ path: PROCESS_FILE, text: dump(processSteps(obj(body.process)), s.f) });
+      if (body.process) changes.push({ path: PROCESS_FILE, text: dump(processSteps(obj(body.process), s.value), s.f) });
       return { changes, message: `${PANEL_PREFIX} fiyatlar ve süreç adımları güncellendi`, result: null };
     });
     return { ok: true };

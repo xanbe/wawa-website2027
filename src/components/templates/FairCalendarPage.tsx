@@ -28,6 +28,20 @@ const T = {
     metaTitle: "Messekalender 2027 | Europa, Naher Osten, Amerika, Türkei | WAWA Interiors",
     metaDesc: (n: number) => `${n} Messen in der Türkei, Europa, Großbritannien, dem Nahen Osten und Amerika: Termine, Städte und Branchen. Messe wählen, Standbudget und unsere Stände ansehen.`,
   },
+  it: {
+    title: "Calendario fiere",
+    lead: "Fiere in Turchia, Europa, Regno Unito, Medio Oriente e Americhe. Aprite una fiera per vederne le date, il budget dello stand e i nostri lavori in quella fiera.",
+    note: "Le date sono tratte dagli annunci degli organizzatori; verificatele sul sito ufficiale della fiera prima di partecipare.",
+    metaTitle: "Calendario fiere 2027 | Turchia, Europa, Medio Oriente e Americhe | WAWA Interiors",
+    metaDesc: (n: number) => `${n} fiere in Turchia, Europa, Regno Unito, Medio Oriente e Americhe: date, città e settori. Scegliete la vostra fiera per vedere il budget dello stand e gli stand che abbiamo realizzato.`,
+  },
+  fr: {
+    title: "Calendrier des salons",
+    lead: "Salons en Turquie, en Europe, au Royaume-Uni, au Moyen-Orient et dans les Amériques. Ouvrez un salon pour voir ses dates, le budget d'un stand et nos réalisations sur ce salon.",
+    note: "Les dates proviennent des annonces des organisateurs ; vérifiez-les sur le site officiel du salon avant de participer.",
+    metaTitle: "Calendrier des salons 2027 | Turquie, Europe, Moyen-Orient et Amériques | WAWA Interiors",
+    metaDesc: (n: number) => `${n} salons en Turquie, en Europe, au Royaume-Uni, au Moyen-Orient et dans les Amériques : dates, villes et secteurs. Choisissez votre salon pour voir le budget d'un stand et les stands que nous avons réalisés.`,
+  },
 };
 
 export function fairCalendarMetadata(lang: PageLang): Metadata {
@@ -35,7 +49,7 @@ export function fairCalendarMetadata(lang: PageLang): Metadata {
   return {
     title: { absolute: t.metaTitle },
     description: t.metaDesc(fairsLite(lang).length),
-    alternates: { canonical: CALENDAR_PATH[lang], languages: { tr: CALENDAR_PATH.tr, en: CALENDAR_PATH.en, de: CALENDAR_PATH.de } },
+    alternates: { canonical: CALENDAR_PATH[lang], languages: { tr: CALENDAR_PATH.tr, en: CALENDAR_PATH.en, de: CALENDAR_PATH.de, it: CALENDAR_PATH.it, fr: CALENDAR_PATH.fr } },
   };
 }
 

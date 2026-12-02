@@ -96,6 +96,62 @@ const T = {
       </>
     ),
   },
+  it: {
+    metaTitle: `Prezzi stand fieristici ${PRICE_YEAR}: costo al m² | WAWA Interiors`,
+    metaDesc: `Fasce di prezzo ${PRICE_YEAR} al metro quadro per stand fieristici in legno e Maxima, in Turchia e all'estero, con budget di esempio e le voci che incidono sul prezzo.`,
+    title: `Prezzi degli stand fieristici ${PRICE_YEAR}`,
+    lead: "Fasce indicative al metro quadro, IVA esclusa. Il prezzo esatto si definisce nel preventivo in base a design, materiali, tecnologia e logistica.",
+    ranges: "Fasce di prezzo al m²",
+    system: "Sistema",
+    trCol: "Turchia (€/m²)",
+    abroadCol: "Estero (€/m²)",
+    when: "Quando sceglierlo",
+    text: {
+      ahsap: "Progettato da zero e realizzato nel nostro laboratorio. Per le partecipazioni che richiedono forme, materiali e dettagli su misura per il marchio.",
+      maxima: "Sistema modulare riutilizzabile e rapido da montare. Si può acquistare o noleggiare; conveniente per i marchi che partecipano spesso alle fiere.",
+    },
+    examples: "Budget di esempio per stand",
+    area: "Superficie",
+    exCols: ["Legno, Turchia", "Legno, estero", "Maxima"],
+    factors: "Cosa determina il prezzo?",
+    end: (cal: string, offer: string) => (
+      <>
+        Trovate la vostra fiera nel <Link href={cal} className="underline underline-offset-4">calendario fiere</Link> oppure{" "}
+        <Link href={offer} className="underline underline-offset-4">
+          richiedete direttamente un preventivo
+        </Link>
+        .
+      </>
+    ),
+  },
+  fr: {
+    metaTitle: `Prix des stands d'exposition ${PRICE_YEAR} : coût au m² | WAWA Interiors`,
+    metaDesc: `Fourchettes de prix ${PRICE_YEAR} au mètre carré pour les stands d'exposition en bois et Maxima, en Turquie et à l'étranger, avec des exemples de budget et les postes qui influencent le prix.`,
+    title: `Prix des stands d'exposition ${PRICE_YEAR}`,
+    lead: "Fourchettes indicatives au mètre carré, hors TVA. Le prix exact est fixé dans notre devis selon la conception, les matériaux, la technologie et la logistique.",
+    ranges: "Fourchettes par m²",
+    system: "Système",
+    trCol: "Turquie (€/m²)",
+    abroadCol: "Étranger (€/m²)",
+    when: "Quand le choisir",
+    text: {
+      ahsap: "Conçu de A à Z et fabriqué dans notre atelier. Pour les participations qui demandent une forme, des matériaux et des détails propres à la marque.",
+      maxima: "Système modulaire réutilisable et rapide à monter. À l'achat ou à la location ; économique pour les marques qui exposent souvent.",
+    },
+    examples: "Exemples de budgets de stand",
+    area: "Surface",
+    exCols: ["Bois, Turquie", "Bois, étranger", "Maxima"],
+    factors: "Qu'est-ce qui détermine le prix ?",
+    end: (cal: string, offer: string) => (
+      <>
+        Trouvez votre salon dans le <Link href={cal} className="underline underline-offset-4">calendrier des salons</Link> ou{" "}
+        <Link href={offer} className="underline underline-offset-4">
+          demandez directement un devis
+        </Link>
+        .
+      </>
+    ),
+  },
 };
 
 export function standPricesMetadata(lang: PageLang): Metadata {
@@ -103,7 +159,7 @@ export function standPricesMetadata(lang: PageLang): Metadata {
   return {
     title: { absolute: t.metaTitle },
     description: t.metaDesc,
-    alternates: { canonical: STAND_PRICES_PATH[lang], languages: { tr: STAND_PRICES_PATH.tr, en: STAND_PRICES_PATH.en, de: STAND_PRICES_PATH.de } },
+    alternates: { canonical: STAND_PRICES_PATH[lang], languages: { tr: STAND_PRICES_PATH.tr, en: STAND_PRICES_PATH.en, de: STAND_PRICES_PATH.de, it: STAND_PRICES_PATH.it, fr: STAND_PRICES_PATH.fr } },
     openGraph: { title: t.metaTitle, description: t.metaDesc },
   };
 }

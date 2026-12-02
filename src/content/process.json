@@ -77,6 +77,58 @@
     "title": "Abbau und Lagerung",
     "text": "Nach der Messe wird der Stand abgebaut; wiederverwendbare Elemente werden für Ihre nächsten Messeauftritte genutzt."
    }
+  ],
+  "it": [
+   {
+    "title": "Brief e dati della fiera",
+    "text": "Si definiscono fiera, padiglione, numero dello stand, metratura e numero di lati aperti, insieme agli obiettivi del vostro marchio e ai prodotti da esporre."
+   },
+   {
+    "title": "Concept e progettazione 3D",
+    "text": "Analizzando i vostri colori aziendali e il vostro pubblico di riferimento, prepariamo un concept di stand su misura e visualizzazioni 3D."
+   },
+   {
+    "title": "Progetto tecnico e approvazione",
+    "text": "Si preparano disegni tecnici conformi al regolamento della fiera, con progetto elettrico e illuminotecnico, e si ottiene l'approvazione dell'organizzatore."
+   },
+   {
+    "title": "Produzione in laboratorio",
+    "text": "Gli elementi dello stand e le unità espositive sono realizzati nel nostro laboratorio e controllati prima del montaggio."
+   },
+   {
+    "title": "Logistica e allestimento",
+    "text": "Trasporti nazionali e internazionali, allestimento e assistenza tecnica per tutta la durata della fiera sono gestiti da un unico interlocutore."
+   },
+   {
+    "title": "Smontaggio e stoccaggio",
+    "text": "A fine fiera lo stand viene smontato; gli elementi riutilizzabili vengono conservati per le partecipazioni successive."
+   }
+  ],
+  "fr": [
+   {
+    "title": "Brief et informations sur le salon",
+    "text": "Le salon, le hall, le numéro de stand, la surface et le nombre de côtés ouverts sont définis, ainsi que les objectifs de votre marque et les produits à exposer."
+   },
+   {
+    "title": "Concept et conception 3D",
+    "text": "Nous analysons vos couleurs institutionnelles et votre public cible pour créer un concept de stand sur mesure et des visuels 3D."
+   },
+   {
+    "title": "Dossier technique et validation",
+    "text": "Les plans techniques ainsi que les plans électriques et d'éclairage sont préparés conformément au règlement du salon, puis validés par l'organisateur."
+   },
+   {
+    "title": "Fabrication en atelier",
+    "text": "Les éléments du stand et les unités de présentation sont fabriqués dans notre propre atelier et contrôlés avant le montage."
+   },
+   {
+    "title": "Logistique et montage",
+    "text": "Le transport national et international, le montage et l'assistance technique pendant toute la durée du salon sont gérés par un interlocuteur unique."
+   },
+   {
+    "title": "Démontage et stockage",
+    "text": "À la fin du salon, le stand est démonté ; les éléments réutilisables sont conservés pour vos prochaines participations."
+   }
   ]
  },
  "interiorProcess": {
@@ -144,6 +196,50 @@
    {
     "title": "Abnahme und Übergabe",
     "text": "Details werden vor Ort geprüft, die Räume werden bezugsfertig übergeben. Außer Genehmigungen übernehmen wir alle Schritte."
+   }
+  ],
+  "it": [
+   {
+    "title": "Sopralluogo e analisi delle esigenze",
+    "text": "Lo spazio viene esaminato e rilevato sul posto; insieme definiamo scenario d'uso, programma delle esigenze e tempistiche."
+   },
+   {
+    "title": "Concept e progettazione",
+    "text": "Distribuzione degli spazi, materiali e luce prendono forma in un concept; le decisioni si prendono sulla base di visualizzazioni 3D."
+   },
+   {
+    "title": "Progetto tecnico",
+    "text": "Si preparano progetti esecutivi, disegni di dettaglio, abaco dei locali e cronoprogramma dei lavori."
+   },
+   {
+    "title": "Produzione e realizzazione",
+    "text": "Arredi e allestimenti fissi sono prodotti nel nostro laboratorio; opere edili e montaggio in cantiere sono seguiti da un unico team."
+   },
+   {
+    "title": "Verifica e consegna",
+    "text": "I dettagli vengono verificati sul posto e lo spazio è consegnato pronto all'uso. Ci occupiamo di tutto, esclusi i permessi."
+   }
+  ],
+  "fr": [
+   {
+    "title": "Visite technique et analyse des besoins",
+    "text": "L'espace est examiné et relevé sur place ; ensemble, nous définissons les usages, le programme des besoins et le calendrier."
+   },
+   {
+    "title": "Concept et conception",
+    "text": "L'aménagement de l'espace, les matériaux et la lumière se traduisent en un concept ; les décisions sont prises à l'aide de visuels 3D."
+   },
+   {
+    "title": "Dossier technique",
+    "text": "Les plans d'exécution, les plans de détail, le descriptif par pièce et le planning des travaux sont préparés."
+   },
+   {
+    "title": "Fabrication et réalisation",
+    "text": "Le mobilier et les agencements fixes sont fabriqués dans notre propre atelier ; les travaux et le montage sur site sont menés par une seule équipe."
+   },
+   {
+    "title": "Contrôle et livraison",
+    "text": "Les détails sont contrôlés sur place et l'espace est livré prêt à l'emploi. Nous prenons en charge toutes les étapes, hors autorisations."
    }
   ]
  },
@@ -232,6 +328,64 @@
      "Bauleitung",
      "Möbelmontage",
      "Dekoration"
+    ]
+   }
+  ],
+  "it": [
+   {
+    "title": "Concept design",
+    "text": "Sviluppiamo concept originali in linea con le vostre esigenze e il vostro stile di vita.",
+    "features": [
+     "Mood board",
+     "Palette colori",
+     "Scelta dei materiali"
+    ]
+   },
+   {
+    "title": "Progetto tecnico",
+    "text": "Prepariamo disegni tecnici dettagliati, pronti per la realizzazione, e visualizzazioni 3D.",
+    "features": [
+     "Disegni AutoCAD",
+     "Modellazione 3D",
+     "Progetti di dettaglio"
+    ]
+   },
+   {
+    "title": "Realizzazione chiavi in mano",
+    "text": "Trasformiamo il progetto in realtà e gestiamo l'intera realizzazione con un unico team.",
+    "features": [
+     "Direzione lavori",
+     "Montaggio degli arredi",
+     "Decorazione"
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "title": "Design conceptuel",
+    "text": "Nous développons des concepts originaux adaptés à vos besoins et à votre mode de vie.",
+    "features": [
+     "Planche d'ambiance",
+     "Palette de couleurs",
+     "Choix des matériaux"
+    ]
+   },
+   {
+    "title": "Dossier technique",
+    "text": "Nous préparons des plans techniques détaillés, prêts à exécuter, et des visualisations 3D.",
+    "features": [
+     "Plans AutoCAD",
+     "Modélisation 3D",
+     "Plans de détail"
+    ]
+   },
+   {
+    "title": "Réalisation clé en main",
+    "text": "Nous donnons vie au projet et gérons toute la réalisation avec une seule équipe.",
+    "features": [
+     "Gestion de chantier",
+     "Montage du mobilier",
+     "Décoration"
     ]
    }
   ]

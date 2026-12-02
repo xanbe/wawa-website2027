@@ -75,7 +75,7 @@ export function Pagination({ base, page, pages, lang }: { base: string; page: nu
 
 function formatDate(iso: string | null, lang: Lang) {
   if (!iso) return null;
-  return new Date(iso).toLocaleDateString(lang === "tr" ? "tr-TR" : lang === "de" ? "de-DE" : "en-GB", {
+  return new Date(iso).toLocaleDateString(lang === "tr" ? "tr-TR" : lang === "de" ? "de-DE" : lang === "it" ? "it-IT" : lang === "fr" ? "fr-FR" : "en-GB", {
     day: "numeric",
     month: "long",
     year: "numeric",
@@ -163,7 +163,7 @@ export function CtaBand({ lang }: { lang: Lang }) {
     tr: "Projenizi anlatın, size en kısa sürede dönelim.",
     en: "Tell us about your project and we will get back to you shortly.",
     de: "Erzählen Sie uns von Ihrem Projekt, wir melden uns zeitnah.",
-    it: "Raccontaci il tuo progetto, ti risponderemo a breve.",
+    it: "Raccontateci il vostro progetto, vi risponderemo al più presto.",
     fr: "Parlez-nous de votre projet, nous vous répondrons rapidement.",
   }[lang];
   return (

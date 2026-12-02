@@ -34,6 +34,14 @@
   "de": {
    "ahsap": "Holz (individuelles Design)",
    "maxima": "Maxima (modular)"
+  },
+  "it": {
+   "ahsap": "Legno (design su misura)",
+   "maxima": "Maxima (modulare)"
+  },
+  "fr": {
+   "ahsap": "Bois (conception sur mesure)",
+   "maxima": "Maxima (modulaire)"
   }
  },
  "factors": {
@@ -101,6 +109,50 @@
    {
     "title": "Zeitplan",
     "text": "Kurzfristige Aufträge erfordern Überstunden in der Fertigung."
+   }
+  ],
+  "it": [
+   {
+    "title": "Superficie e tipo di stand",
+    "text": "In linea, ad angolo, a penisola o a isola: più sono i lati aperti, più aumentano manodopera e materiali."
+   },
+   {
+    "title": "Sistema e materiali",
+    "text": "Tra uno stand in legno realizzato da zero nel nostro laboratorio e il sistema modulare riutilizzabile Maxima c'è una differenza netta."
+   },
+   {
+    "title": "Tecnologia e illuminazione",
+    "text": "Ledwall, illuminazione su misura e postazioni interattive aumentano il budget."
+   },
+   {
+    "title": "Logistica e allestimento",
+    "text": "Nelle fiere all'estero trasporto, alloggio della squadra e tempi di montaggio sono una voce importante."
+   },
+   {
+    "title": "Tempistiche",
+    "text": "Per gli ordini effettuati a ridosso della fiera la produzione richiede lavoro straordinario."
+   }
+  ],
+  "fr": [
+   {
+    "title": "Surface et type de stand",
+    "text": "En ligne, en angle, en péninsule ou en îlot : plus il y a de côtés ouverts, plus la main-d'œuvre et les matériaux augmentent."
+   },
+   {
+    "title": "Système et matériaux",
+    "text": "Entre un stand en bois fabriqué de A à Z dans notre atelier et le système modulaire réutilisable Maxima, l'écart de prix est net."
+   },
+   {
+    "title": "Technologie et éclairage",
+    "text": "Murs LED, éclairage sur mesure et dispositifs interactifs augmentent le budget."
+   },
+   {
+    "title": "Logistique et montage",
+    "text": "Pour les salons à l'étranger, le transport, l'hébergement de l'équipe et la durée de montage sont un poste important."
+   },
+   {
+    "title": "Calendrier",
+    "text": "Pour les commandes passées peu avant le salon, la production se fait en heures supplémentaires."
    }
   ]
  }

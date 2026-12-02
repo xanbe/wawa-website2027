@@ -1539,5 +1539,1041 @@
    "title": "Mall-Stand und Kiosk-Design | WAWA Interiors",
    "description": "Mall-Stände und Kioske für die langfristige Nutzung in Einkaufszentren: Design, Fertigung in eigener Werkstatt und Montage. Mall-Stände für Golden Rose und Gardrops."
   }
+ },
+ {
+  "key": "construction",
+  "path": "/it/costruzioni-appalti/",
+  "lang": "it",
+  "title": "Costruzioni e appalti",
+  "lead": "Ci occupiamo anche delle opere edili e della realizzazione degli spazi che progettiamo. Progetto, cantiere e consegna restano in mano a un unico team.",
+  "image": "/images/hero/acarkent-villa.webp",
+  "sections": [
+   {
+    "h": "Un’unica responsabilità dal progetto al cantiere",
+    "p": "WAWA è uno studio di architettura d’interni che offre anche servizi di costruzione e appalto. Progettazione e disegni tecnici vengono elaborati internamente; opere edili, produzione degli arredi e realizzazione sono gestite da un unico interlocutore. Il team che prepara i disegni verifica anche che le decisioni vengano applicate correttamente in cantiere."
+   },
+   {
+    "h": "La giusta sequenza delle lavorazioni",
+    "p": "In fase di realizzazione, opere edili, impianti elettrici, impianti idraulici, tinteggiatura e montaggio degli arredi sono lavorazioni che dipendono l’una dall’altra. Impostare correttamente la sequenza fin dall’inizio determina i tempi; colleghiamo ogni fase al cronoprogramma e la verifichiamo in cantiere."
+   },
+   {
+    "h": "Ambito per iscritto, nessuna sorpresa",
+    "p": "Nei progetti chiavi in mano gestiamo tutte le fasi, esclusi i permessi. Le lavorazioni incluse vengono definite voce per voce nel preventivo e nel contratto."
+   }
+  ],
+  "points": [
+   "Opere grezze e di finitura",
+   "Coordinamento di impianti elettrici e idraulici",
+   "Cronoprogramma e gestione del cantiere",
+   "Verifica sul posto e consegna"
+  ],
+  "projectCategories": [
+   "/portfolio-category/konut-villa/",
+   "/portfolio-category/klinik-tasarim/",
+   "/portfolio-category/cafe-restoran-tasarim/"
+  ],
+  "seo": {
+   "title": "Costruzioni, appalti e realizzazione | WAWA Interiors",
+   "description": "Gestiamo da un unico interlocutore le opere edili e la realizzazione dei progetti d’interni: cronoprogramma, gestione del cantiere, verifica sul posto e consegna chiavi in mano."
+  },
+  "group": "/insaat-taahhut/"
+ },
+ {
+  "key": "furniture",
+  "path": "/it/produzione-arredi-su-misura/",
+  "lang": "it",
+  "title": "Produzione di arredi",
+  "lead": "Produciamo nel nostro laboratorio gli arredi e gli allestimenti fissi su misura per ogni progetto e li montiamo in cantiere.",
+  "image": "/images/process/konsept.webp",
+  "sections": [
+   {
+    "h": "Il nostro laboratorio",
+    "p": "WAWA dispone di un proprio laboratorio di arredi. I dettagli di produzione vengono affrontati sotto lo stesso tetto della progettazione e dei disegni tecnici; le decisioni su misure, materiali e giunzioni passano dal tavolo da disegno al laboratorio senza perdersi per strada."
+   },
+   {
+    "h": "Preparati in laboratorio, montati in cantiere",
+    "p": "Elementi come armadi, piani di lavoro, banconi e rivestimenti a parete vengono preparati in laboratorio; in cantiere si esegue solo il montaggio. Così i tempi in cantiere si riducono e la qualità della lavorazione resta sotto controllo."
+   },
+   {
+    "h": "Abitazioni, spazi commerciali e stand fieristici",
+    "p": "Realizziamo produzioni su misura per ogni progetto: dalle abitazioni e ville a cliniche, negozi, uffici e ristoranti, fino agli stand fieristici in legno."
+   }
+  ],
+  "points": [
+   "Arredi su misura per il progetto",
+   "Allestimenti fissi e rivestimenti",
+   "Scelta di materiali e campioni",
+   "Trasporto e montaggio"
+  ],
+  "projectCategories": [
+   "/portfolio-category/cafe-restoran-tasarim/",
+   "/portfolio-category/ofis-tasarimi/",
+   "/portfolio-category/magaza-tasarim/"
+  ],
+  "seo": {
+   "title": "Produzione di arredi su misura | WAWA Interiors",
+   "description": "Produciamo nel nostro laboratorio arredi e allestimenti fissi su misura per ogni progetto e li montiamo in cantiere. Progettazione, produzione e montaggio da un unico interlocutore."
+  },
+  "group": "/mobilya-uretim/"
+ },
+ {
+  "key": "sector",
+  "path": "/it/progettazione-interni-gioielleria/",
+  "lang": "it",
+  "title": "Architettura d’interni per gioiellerie",
+  "lead": "Luce che valorizza il prodotto, un layout che trasmette fiducia e vetrine su misura per il marchio: progettiamo gioiellerie e le produciamo nel nostro laboratorio.",
+  "image": "/images/projects/dila-exclusive.jpg",
+  "sections": [
+   {
+    "h": "La luce valorizza il prodotto",
+    "p": "In gioielleria la luce è al centro del progetto. Creiamo uno schema di illuminazione che tratta separatamente il calore dell’oro, la brillantezza del diamante e il tono freddo dell’argento, ed equilibriamo l’illuminazione interna delle vetrine, quella del banco e quella generale perché non si sovrastino a vicenda."
+   },
+   {
+    "h": "Vetrine e banco, il cuore del negozio",
+    "p": "Vetrine, banchi vendita ed espositori vengono prodotti su misura. I dettagli di materiali, vetri e serrature vengono risolti in fase di progettazione; gli elementi vengono preparati nel nostro laboratorio e montati in cantiere."
+   },
+   {
+    "h": "Senso di sicurezza e flussi",
+    "p": "Pianifichiamo un layout in cui il cliente può guardare con calma e il consulente di vendita può presentare il prodotto in sicurezza. Il flusso tra ingresso, attesa, area per colloqui riservati e cassa viene concepito in base all’attività quotidiana del negozio."
+   }
+  ],
+  "points": [
+   "Vetrine ed espositori",
+   "Illuminazione studiata per il prodotto",
+   "Banco vendita e area per colloqui riservati",
+   "Stand per fiere di gioielleria"
+  ],
+  "projectPaths": [
+   "/portfolio/dila-exclusive/",
+   "/portfolio/midas/",
+   "/portfolio/midas-2024/"
+  ],
+  "faq": [
+   {
+    "q": "Qual è l’aspetto più importante nella progettazione di una gioielleria?",
+    "a": "Che il prodotto sia visto nella luce giusta e che il cliente si senta al sicuro. Illuminazione, disposizione delle vetrine e area vendita vengono pianificate insieme."
+   },
+   {
+    "q": "Le vetrine e i banchi li producete voi?",
+    "a": "Sì. Vetrine, banchi ed espositori vengono prodotti su misura per il progetto nel nostro laboratorio e montati in cantiere."
+   },
+   {
+    "q": "Progettate anche stand per fiere di gioielleria?",
+    "a": "Sì. Per le fiere di gioielleria ci occupiamo anche di progettazione, produzione e allestimento degli stand."
+   }
+  ],
+  "seo": {
+   "title": "Architettura d’interni e progettazione di gioiellerie | WAWA Interiors",
+   "description": "Architettura d’interni per gioiellerie: illuminazione studiata per il prodotto, vetrine e banchi su misura, un layout che trasmette fiducia. Progettazione, produzione e realizzazione da un unico interlocutore."
+  },
+  "group": "/kuyumcu-ic-mimari/"
+ },
+ {
+  "key": "sector",
+  "path": "/it/progettazione-studi-dentistici/",
+  "lang": "it",
+  "title": "Progettazione di studi dentistici",
+  "lead": "Uno studio sereno per il paziente ed efficiente per il team. Progettiamo e realizziamo studi dentistici, dalla disposizione dei riuniti al flusso di sterilizzazione.",
+  "image": "/images/hero/halide-akinci-klinik.webp",
+  "sections": [
+   {
+    "h": "Comfort e fiducia del paziente",
+    "p": "Dall’area di attesa alla sala di trattamento consideriamo tutto ciò che il paziente vede, sente e percepisce. Le decisioni su materiali, colori e luce vengono prese insieme per creare un’atmosfera serena che riduca l’ansia."
+   },
+   {
+    "h": "Riuniti, sterilizzazione e flussi del personale",
+    "p": "In uno studio dentistico i riuniti, lo spazio di movimento del medico e del personale di assistenza, l’illuminazione e i processi di pulizia vengono considerati insieme. Gli allacciamenti delle apparecchiature e i punti degli impianti vengono definiti con i dati tecnici del produttore, l’organizzazione d’uso con il team sanitario."
+   },
+   {
+    "h": "Igiene e facilità di pulizia",
+    "p": "Superfici, dettagli dei giunti e mobili contenitori vengono scelti in modo da essere facili da pulire. Lo stoccaggio e l’accesso ai materiali vengono pianificati per facilitare il lavoro del medico durante il trattamento."
+   }
+  ],
+  "points": [
+   "Attesa e reception",
+   "Sala di trattamento e disposizione dei riuniti",
+   "Sterilizzazione e stoccaggio",
+   "Coordinamento di impianti elettrici e idraulici"
+  ],
+  "projectPaths": [
+   "/portfolio/halide-akinci-klinik-tasarim/",
+   "/portfolio/fulya-klinik-tasarim/"
+  ],
+  "faq": [
+   {
+    "q": "Le pratiche per i permessi sono incluse?",
+    "a": "No. Nei progetti chiavi in mano gestiamo tutte le fasi, esclusi i permessi; le pratiche autorizzative sono di responsabilità dello studio."
+   },
+   {
+    "q": "Come pianificate la disposizione delle apparecchiature?",
+    "a": "Definiamo i punti di allacciamento dei riuniti e delle apparecchiature con i dati tecnici del produttore e l’organizzazione d’uso insieme al team sanitario."
+   },
+   {
+    "q": "Potete rinnovare uno studio esistente?",
+    "a": "Sì. Esaminiamo misure e impianti dello spazio esistente e definiamo insieme l’ambito del rinnovo dopo il sopralluogo."
+   }
+  ],
+  "seo": {
+   "title": "Progettazione e architettura d’interni di studi dentistici | WAWA Interiors",
+   "description": "Progettazione di studi dentistici: comfort del paziente, disposizione dei riuniti, sterilizzazione e flussi del personale. Architettura d’interni per studi dentistici chiavi in mano, dalla progettazione alla realizzazione, esclusi i permessi."
+  },
+  "group": "/dis-klinigi-ic-mimari/"
+ },
+ {
+  "key": "sector",
+  "path": "/it/progettazione-interni-farmacia/",
+  "lang": "it",
+  "title": "Architettura d’interni per farmacie",
+  "lead": "Progettiamo e realizziamo farmacie con scaffalature, banco e flusso del magazzino ben organizzati, in cui il cliente trova facilmente ciò che cerca.",
+  "image": "/images/process/konsept.webp",
+  "sections": [
+   {
+    "h": "Disposizione delle scaffalature e visibilità",
+    "p": "Farmaci con e senza ricetta, dermocosmesi e cura della persona vengono organizzati in modo che il cliente possa muoversi comodamente. Altezze degli scaffali, spazi per le etichette e illuminazione vengono definiti per rendere i prodotti facili da trovare."
+   },
+   {
+    "h": "Banco e retro",
+    "p": "Il flusso tra banco vendita, punto consulenza e magazzino sul retro viene concepito in base ai movimenti del farmacista durante la giornata. Cassettiere e contenitori vengono prodotti su misura."
+   },
+   {
+    "h": "Uno spazio sobrio che trasmette fiducia",
+    "p": "Un interno pulito, ordinato e luminoso sostiene il senso di fiducia in un ambito sanitario. I materiali vengono scelti tra soluzioni resistenti e facili da pulire."
+   }
+  ],
+  "points": [
+   "Sistemi di scaffalature ed esposizione",
+   "Banco vendita e punto consulenza",
+   "Magazzino e cassettiere",
+   "Illuminazione e facciata"
+  ],
+  "projectCategories": [
+   "/portfolio-category/magaza-tasarim/",
+   "/portfolio-category/klinik-tasarim/"
+  ],
+  "faq": [
+   {
+    "q": "Scaffalature e mobili li producete voi?",
+    "a": "Sì. Sistemi di scaffalature, banco e contenitori vengono prodotti su misura nel nostro laboratorio e montati in cantiere."
+   },
+   {
+    "q": "È possibile rinnovare la farmacia mentre resta aperta?",
+    "a": "In base all’ambito dei lavori possiamo pianificarli suddividendoli in fasi. Definiamo insieme il calendario della realizzazione dopo il sopralluogo."
+   }
+  ],
+  "seo": {
+   "title": "Architettura d’interni e progettazione di farmacie | WAWA Interiors",
+   "description": "Architettura d’interni per farmacie: scaffalature ed esposizione, banco vendita, flusso del magazzino e illuminazione. Produzione su misura e realizzazione da un unico interlocutore."
+  },
+  "group": "/eczane-ic-mimari/"
+ },
+ {
+  "key": "sector",
+  "path": "/it/progettazione-centri-estetici-spa/",
+  "lang": "it",
+  "title": "Progettazione di centri estetici & spa",
+  "lead": "Dalle cabine di trattamento all’area di attesa, progettiamo centri estetici, saloni di bellezza e spa in cui gli ospiti si sentono a proprio agio.",
+  "image": "/images/hero/fulya-klinik.webp",
+  "sections": [
+   {
+    "h": "Prima impressione e attesa",
+    "p": "L’ingresso e la reception definiscono il carattere del salone. Progettiamo un’area di accoglienza in cui l’ospite si sente a proprio agio e che porta con sé l’identità del marchio."
+   },
+   {
+    "h": "Cabine di trattamento e riservatezza",
+    "p": "Le cabine di trattamento vengono studiate singolarmente dal punto di vista della riservatezza, dell’acustica e della luce. I punti per apparecchiature e impianti vengono pianificati in base all’organizzazione d’uso."
+   },
+   {
+    "h": "Igiene e materiali resistenti",
+    "p": "Per le superfici pulite di frequente si scelgono materiali resistenti; contenitori ed espositori per i prodotti vengono prodotti su misura."
+   }
+  ],
+  "points": [
+   "Reception e attesa",
+   "Cabine di trattamento",
+   "Esposizione prodotti e stoccaggio",
+   "Illuminazione e acustica"
+  ],
+  "projectCategories": [
+   "/portfolio-category/klinik-tasarim/",
+   "/portfolio-category/magaza-tasarim/"
+  ],
+  "seo": {
+   "title": "Architettura d’interni per saloni di bellezza e centri di medicina estetica | WAWA Interiors",
+   "description": "Architettura d’interni per saloni di bellezza e centri di medicina estetica: accoglienza, cabine di trattamento, riservatezza e igiene. Un unico team dalla progettazione alla realizzazione."
+  },
+  "group": "/guzellik-salonu-ic-mimari/"
+ },
+ {
+  "key": "sector",
+  "path": "/it/progettazione-interni-showroom/",
+  "lang": "it",
+  "title": "Architettura d’interni per showroom",
+  "lead": "Showroom che presentano il prodotto come parte di una storia: portiamo l’identità del marchio nello spazio e realizziamo tutto nel nostro laboratorio.",
+  "image": "/images/hero/instreet-havalimani.webp",
+  "sections": [
+   {
+    "h": "La storia del prodotto",
+    "p": "Lo showroom mostra il prodotto non su uno scaffale, ma su un palcoscenico. Definiamo insieme al marchio le categorie di prodotto, il percorso del visitatore e i punti da mettere in evidenza."
+   },
+   {
+    "h": "Esposizione flessibile",
+    "p": "Progettiamo sistemi espositivi che si possono riorganizzare al cambiare delle collezioni. Espositori e allestimenti fissi vengono prodotti nel nostro laboratorio."
+   },
+   {
+    "h": "Con l’esperienza delle fiere",
+    "p": "L’esperienza maturata negli stand fieristici si riflette anche negli spazi permanenti, in soluzioni espositive che valorizzano il prodotto."
+   }
+  ],
+  "points": [
+   "Concept coerente con l’identità del marchio",
+   "Sistemi espositivi flessibili",
+   "Illuminazione e vetrine",
+   "Area riunioni e presentazioni"
+  ],
+  "projectCategories": [
+   "/portfolio-category/magaza-tasarim/",
+   "/portfolio-category/ofis-tasarimi/"
+  ],
+  "seo": {
+   "title": "Architettura d’interni e progettazione di showroom | WAWA Interiors",
+   "description": "Architettura d’interni per showroom: concept coerente con l’identità del marchio, sistemi espositivi flessibili e illuminazione. Progettazione, produzione e realizzazione da un unico interlocutore."
+  },
+  "group": "/showroom-ic-mimari/"
+ },
+ {
+  "key": "sector",
+  "path": "/it/progettazione-interni-hotel/",
+  "lang": "it",
+  "title": "Progettazione di hotel & strutture ricettive",
+  "lead": "Dalla hall alle camere, dal ristorante alle aree comuni: progettiamo e realizziamo hotel e strutture ricettive pensando insieme al comfort degli ospiti e all’organizzazione quotidiana della struttura.",
+  "image": "/images/hero/acarkent-villa.webp",
+  "sections": [
+   {
+    "h": "La prima impressione dell’ospite",
+    "p": "Ingresso, hall e reception definiscono il carattere dell’hotel. Concepiamo le aree di accoglienza, attesa e orientamento come un insieme in cui l’ospite trova facilmente la propria strada e che porta con sé l’identità del marchio."
+   },
+   {
+    "h": "Le camere e i dettagli che si ripetono",
+    "p": "Risolviamo le tipologie di camera partendo da una camera campione e pianifichiamo i dettagli di arredi, illuminazione, bagni e contenitori in modo che si ripetano con la stessa qualità in ogni camera. Gli arredi fissi vengono prodotti nel nostro laboratorio."
+   },
+   {
+    "h": "Aree comuni e flussi di gestione",
+    "p": "Ristorante, caffetteria, sale riunioni e aree relax vengono considerati insieme ai percorsi del personale e del servizio. Le superfici che l’ospite vede e il retroscena della struttura non si ostacolano a vicenda."
+   },
+   {
+    "h": "Durata e manutenzione",
+    "p": "Nelle aree a uso intenso si scelgono materiali facili da pulire e di lunga durata. Nei progetti di rinnovo i lavori vengono suddivisi in fasi che non interferiscono con le parti dell’hotel che restano aperte."
+   }
+  ],
+  "points": [
+   "Hall e reception",
+   "Progettazione di camere e suite",
+   "Ristorante e aree comuni",
+   "Rinnovo per fasi"
+  ],
+  "projectCategories": [
+   "/portfolio-category/konut-villa/",
+   "/portfolio-category/cafe-restoran-tasarim/"
+  ],
+  "faq": [
+   {
+    "q": "È possibile rinnovare l’hotel mentre è aperto?",
+    "a": "Sì. I lavori vengono suddivisi in fasi per piano, blocco o area e pianificati in modo da non interferire con le parti utilizzate dagli ospiti."
+   },
+   {
+    "q": "Gli arredi delle camere li producete voi?",
+    "a": "Sì. Gli arredi fissi e gli elementi su misura per il progetto vengono prodotti nel nostro laboratorio e montati in cantiere."
+   },
+   {
+    "q": "Realizzate anche progetti di boutique hotel e pensioni?",
+    "a": "Sì. Lavoriamo in base al programma delle esigenze, dai piccoli boutique hotel alle strutture ricettive più grandi."
+   }
+  ],
+  "seo": {
+   "title": "Architettura d’interni per hotel e strutture ricettive | WAWA Interiors",
+   "description": "Architettura d’interni per hotel e strutture ricettive: hall, camere, ristorante e aree comuni. Progettazione, produzione di arredi su misura e realizzazione con un unico team."
+  },
+  "group": "/otel-ic-mimari/"
+ },
+ {
+  "key": "sector",
+  "path": "/it/progettazione-palestre-studi-fitness/",
+  "lang": "it",
+  "title": "Progettazione di palestre & studi",
+  "lead": "Per palestre, studi di pilates e yoga e spazi boutique di allenamento progettiamo e realizziamo ambienti facili da usare, resistenti e capaci di riflettere il marchio.",
+  "image": "/images/process/konsept.webp",
+  "sections": [
+   {
+    "h": "La giusta suddivisione dello spazio",
+    "p": "Aree cardio, pesi, allenamento funzionale e lezioni di gruppo vengono disposte in base alle dimensioni delle attrezzature e all’organizzazione dei corsi. La circolazione dei membri e le aree di allenamento non si intralciano."
+   },
+   {
+    "h": "Pavimenti, acustica e ventilazione",
+    "p": "Pavimenti resistenti agli urti, isolamento acustico e un adeguato ricambio d’aria sono la base delle aree di allenamento. Queste decisioni vengono prese all’inizio della progettazione insieme agli impianti."
+   },
+   {
+    "h": "Spogliatoi e bagni",
+    "p": "Spogliatoi, docce e armadietti vengono pianificati per un uso intenso e una pulizia facile; i materiali vengono scelti resistenti all’umidità."
+   },
+   {
+    "h": "Esperienza del marchio",
+    "p": "Le aree di accoglienza, attesa e vendita portano con sé l’identità dello studio. Con illuminazione, colori e grafica si crea un’atmosfera specifica per ogni area."
+   }
+  ],
+  "points": [
+   "Layout delle aree di allenamento",
+   "Studi per lezioni di gruppo",
+   "Spogliatoi e bagni",
+   "Pavimenti, acustica e ventilazione"
+  ],
+  "projectCategories": [
+   "/portfolio-category/ofis-tasarimi/",
+   "/portfolio-category/magaza-tasarim/"
+  ],
+  "faq": [
+   {
+    "q": "Lavorate anche per piccoli spazi come studi di pilates o yoga?",
+    "a": "Sì. Lavoriamo in base al programma delle esigenze, dai boutique studio con una sola sala alle palestre con più reparti."
+   },
+   {
+    "q": "La disposizione delle attrezzature la pianificate voi?",
+    "a": "Pianifichiamo il layout in base alle dimensioni delle attrezzature che avete scelto o sceglierete e risolviamo di conseguenza i dettagli elettrici e dei pavimenti."
+   },
+   {
+    "q": "Potete rinnovare una palestra esistente?",
+    "a": "Sì. I lavori possono essere suddivisi in fasi che non interferiscono con le parti della palestra che restano aperte."
+   }
+  ],
+  "seo": {
+   "title": "Architettura d’interni per palestre e studi | WAWA Interiors",
+   "description": "Architettura d’interni per palestre e studi di pilates e yoga: layout degli spazi, pavimenti, acustica, spogliatoi. Un unico team dalla progettazione alla realizzazione."
+  },
+  "group": "/spor-salonu-ic-mimari/"
+ },
+ {
+  "key": "stand",
+  "path": "/it/stand-plus/",
+  "lang": "it",
+  "title": "Stand Plus",
+  "lead": "La versione su larga scala del sistema modulare Maxima: negli stand fieristici di grande metratura uniamo la praticità del sistema modulare all’impatto di uno stand su misura.",
+  "image": "/wp-content/uploads/2024/08/daly-maximastand-1.webp",
+  "sections": [
+   {
+    "h": "Un sistema modulare per stand di grandi dimensioni.",
+    "p": "Lo stand Plus è la versione del sistema modulare Maxima concepita per stand di metratura maggiore. Aree di accoglienza, riunione ed esposizione dei prodotti vengono risolte all’interno dello stesso sistema; allestimento e smontaggio procedono in modo pianificato e rapido."
+   },
+   {
+    "h": "Struttura riutilizzabile",
+    "p": "Gli elementi del sistema vengono riallestiti di fiera in fiera. Grafiche, espositori e layout vengono riorganizzati a ogni partecipazione in base al vostro marchio e all’area dello stand."
+   },
+   {
+    "h": "Un aspetto completato dalla produzione su misura",
+    "p": "Banconi di accoglienza, scaffali e vetrine vengono prodotti nel nostro laboratorio; alla struttura modulare si aggiungono dettagli su misura per il vostro marchio."
+   },
+   {
+    "h": "Un unico team dalla progettazione all’allestimento",
+    "p": "Concept, progettazione 3D, approvazione tecnica, produzione, logistica e allestimento sono gestiti da un unico interlocutore; nelle fiere in Turchia e all’estero in cantiere c’è lo stesso team."
+   }
+  ],
+  "points": [
+   "Grandi metrature",
+   "Struttura modulare",
+   "Riutilizzabile",
+   "Produzione su misura per il marchio"
+  ],
+  "projectCategories": [
+   "/portfolio-category/maxima-stand/"
+  ],
+  "faq": [
+   {
+    "q": "Qual è la differenza tra lo stand Plus e lo stand Maxima?",
+    "a": "Entrambi si basano sullo stesso sistema modulare. Lo stand Plus è pensato per stand di metratura maggiore e configurazioni più complesse; Maxima offre una soluzione rapida ed economica per stand più compatti."
+   },
+   {
+    "q": "Lo stand Plus è riutilizzabile?",
+    "a": "Sì. Gli elementi del sistema vengono riallestiti nelle fiere successive; grafiche ed espositori possono essere rinnovati a ogni partecipazione."
+   },
+   {
+    "q": "Da che cosa dipende il prezzo di uno stand Plus?",
+    "a": "Il costo totale dipende da metri quadrati, numero di lati aperti, ambito degli elementi prodotti su misura, grafica e illuminazione e sede della fiera. Prepariamo il preventivo quando ci comunicate le informazioni sulla fiera."
+   }
+  ],
+  "seo": {
+   "title": "Stand Plus | Stand fieristico modulare su larga scala | WAWA Interiors",
+   "description": "Lo stand Plus, versione su larga scala del sistema modulare Maxima: stand fieristici di grande metratura, riutilizzabili e completati da una produzione su misura per il marchio."
+  },
+  "group": "/plus-stand/"
+ },
+ {
+  "key": "stand",
+  "path": "/it/stand-centri-commerciali/",
+  "lang": "it",
+  "title": "Stand per centri commerciali",
+  "lead": "Progettiamo e produciamo nel nostro laboratorio stand e chioschi per centri commerciali, pensati per un uso prolungato e per dare risalto al vostro marchio.",
+  "image": "/wp-content/uploads/2024/07/golden-rose-bursa-3.webp",
+  "sections": [
+   {
+    "h": "Un negozio efficace in poco spazio.",
+    "p": "Lo stand per centri commerciali, detto anche chiosco, diventa il volto del vostro marchio nelle piazze e nelle aree centrali del centro commerciale. Dopo il montaggio si usa come un piccolo negozio; i prodotti sono esposti in modo facilmente accessibile e il visitatore decide in poco tempo."
+   },
+   {
+    "h": "La differenza rispetto allo stand fieristico",
+    "p": "Sia lo stand per centri commerciali sia lo stand fieristico mettono in contatto il marchio con il suo pubblico. La differenza sta nella durata: lo stand fieristico si usa in eventi di breve durata, lo stand per centri commerciali per lungo tempo. Per questo materiali, resistenza e praticità d’uso quotidiano sono al centro del progetto."
+   },
+   {
+    "h": "Un progetto visibile da ogni lato",
+    "p": "Si possono progettare modelli con o senza angoli, con l’aspetto di un mini bar, aperti tutt’intorno o chiusi su quattro lati. Colori del marchio, illuminazione e posizione del logo vengono pianificati insieme perché lo stand si noti da ogni direzione."
+   },
+   {
+    "h": "Stand per lanci",
+    "p": "Prepariamo anche stand per centri commerciali di breve durata per lanci di prodotto e campagne stagionali; lo stand di lancio Gardrops all’Akasya AVM è uno di questi."
+   }
+  ],
+  "points": [
+   "Uso prolungato",
+   "Progetto incentrato sul prodotto",
+   "Produzione nel nostro laboratorio",
+   "Allestimento e montaggio"
+  ],
+  "projectCategories": [
+   "/portfolio-category/avm-standi/"
+  ],
+  "faq": [
+   {
+    "q": "Da che cosa dipendono i prezzi di uno stand per centri commerciali?",
+    "a": "Il prezzo varia in base alle dimensioni dello stand, alle caratteristiche che avrà e ai dettagli del progetto. Prepariamo il preventivo una volta definiti materiali, illuminazione, espositori e ambito dell’allestimento."
+   },
+   {
+    "q": "Qual è la differenza tra uno stand per centri commerciali e uno stand fieristico?",
+    "a": "Entrambi mettono in risalto il marchio e i prodotti. Gli stand per centri commerciali si usano per lungo tempo, mentre gli stand fieristici si scelgono di solito per eventi di breve durata."
+   },
+   {
+    "q": "Quali modelli di stand per centri commerciali si possono realizzare?",
+    "a": "Si possono realizzare modelli con o senza angoli, con l’aspetto di un mini bar, aperti tutt’intorno o chiusi su quattro lati; su richiesta del cliente si può aggiungere qualsiasi elemento di design su misura."
+   }
+  ],
+  "seo": {
+   "title": "Progettazione di stand e chioschi per centri commerciali | WAWA Interiors",
+   "description": "Progettazione di stand e chioschi per centri commerciali pensati per un uso prolungato, con produzione e montaggio nel nostro laboratorio. Stand per centri commerciali Golden Rose e Gardrops."
+  },
+  "group": "/avm-standi/"
+ },
+ {
+  "key": "construction",
+  "path": "/fr/construction-entreprise-generale/",
+  "lang": "fr",
+  "title": "Construction et entreprise générale",
+  "lead": "Nous prenons aussi en charge la construction et la réalisation des espaces que nous concevons. Le projet, le chantier et la livraison restent entre les mains d'une seule équipe.",
+  "image": "/images/hero/acarkent-villa.webp",
+  "sections": [
+   {
+    "h": "Une seule responsabilité, de la conception au chantier",
+    "p": "WAWA est une entreprise d'architecture intérieure qui assure aussi des prestations de construction et d'entreprise générale. Nous réalisons la conception et les plans techniques en interne, et nous gérons la construction, la fabrication du mobilier et la réalisation avec un seul interlocuteur. L'équipe qui prépare les plans vérifie aussi sur le chantier que les décisions sont correctement mises en œuvre."
+   },
+   {
+    "h": "Le bon ordre des postes de travaux",
+    "p": "Lors de la réalisation, la construction, l'électricité, la plomberie, la peinture et le montage du mobilier sont des postes qui dépendent les uns des autres. Établir le bon enchaînement dès le départ détermine la durée ; nous rattachons chaque phase au planning des travaux et la contrôlons sur le chantier."
+   },
+   {
+    "h": "Un périmètre écrit, pas de surprise",
+    "p": "Dans les projets clé en main, nous gérons toutes les étapes hors autorisations. Les travaux inclus sont précisés poste par poste dans le devis et le contrat."
+   }
+  ],
+  "points": [
+   "Gros œuvre et second œuvre",
+   "Coordination de l'électricité et de la plomberie",
+   "Planning des travaux et gestion de chantier",
+   "Contrôle sur place et livraison"
+  ],
+  "projectCategories": [
+   "/portfolio-category/konut-villa/",
+   "/portfolio-category/klinik-tasarim/",
+   "/portfolio-category/cafe-restoran-tasarim/"
+  ],
+  "seo": {
+   "title": "Construction et réalisation | WAWA Interiors",
+   "description": "Nous gérons la construction et la réalisation des projets d'architecture intérieure avec un seul interlocuteur : planning des travaux, gestion de chantier, contrôle sur place et livraison clé en main."
+  },
+  "group": "/insaat-taahhut/"
+ },
+ {
+  "key": "furniture",
+  "path": "/fr/fabrication-mobilier-sur-mesure/",
+  "lang": "fr",
+  "title": "Fabrication de mobilier",
+  "lead": "Nous fabriquons dans notre propre atelier le mobilier et les agencements fixes propres à chaque projet, et nous les montons sur site.",
+  "image": "/images/process/konsept.webp",
+  "sections": [
+   {
+    "h": "Notre propre atelier",
+    "p": "WAWA dispose de son propre atelier de mobilier. Les détails de fabrication sont traités sous le même toit que la conception et les plans techniques ; les décisions de dimensions, de matériaux et d'assemblage passent de la table à dessin à l'atelier sans se perdre."
+   },
+   {
+    "h": "Préparé à l'atelier, monté sur site",
+    "p": "Les éléments comme les placards, plans de travail, comptoirs ou habillages muraux sont préparés à l'atelier ; sur le chantier, il ne reste que le montage. Le temps passé sur le chantier est ainsi réduit et la qualité d'exécution reste maîtrisée."
+   },
+   {
+    "h": "Logements, espaces commerciaux et stands d'exposition",
+    "p": "Des projets de logements et de villas aux cliniques, magasins, bureaux et restaurants, jusqu'aux stands d'exposition en bois, nous réalisons des fabrications propres à chaque projet."
+   }
+  ],
+  "points": [
+   "Mobilier sur mesure",
+   "Agencements fixes et habillages",
+   "Choix des matériaux et des échantillons",
+   "Transport et montage"
+  ],
+  "projectCategories": [
+   "/portfolio-category/cafe-restoran-tasarim/",
+   "/portfolio-category/ofis-tasarimi/",
+   "/portfolio-category/magaza-tasarim/"
+  ],
+  "seo": {
+   "title": "Fabrication de mobilier sur mesure | WAWA Interiors",
+   "description": "Nous fabriquons dans notre propre atelier le mobilier et les agencements fixes propres à chaque projet, et nous les montons sur site. Conception, fabrication et montage avec un seul interlocuteur."
+  },
+  "group": "/mobilya-uretim/"
+ },
+ {
+  "key": "sector",
+  "path": "/fr/architecture-interieure-bijouterie/",
+  "lang": "fr",
+  "title": "Architecture intérieure de bijouteries",
+  "lead": "Une lumière qui met le produit en valeur, une organisation qui inspire confiance et des vitrines propres à votre marque : nous concevons des bijouteries et les fabriquons dans notre propre atelier.",
+  "image": "/images/projects/dila-exclusive.jpg",
+  "sections": [
+   {
+    "h": "La lumière porte le produit",
+    "p": "En bijouterie, la lumière est au cœur de la conception. Nous créons un éclairage qui traite séparément la chaleur de l'or, l'éclat du diamant et la teinte froide de l'argent ; nous équilibrons l'éclairage des vitrines, des comptoirs et l'éclairage général pour qu'ils ne se concurrencent pas."
+   },
+   {
+    "h": "Vitrines et comptoirs, le cœur de la boutique",
+    "p": "Les vitrines, les comptoirs de vente et les meubles d'exposition sont fabriqués sur mesure. Les détails des matériaux, du verre et des serrures sont résolus dès la conception ; les meubles sont préparés dans notre atelier et montés sur site."
+   },
+   {
+    "h": "Sentiment de confiance et circulation",
+    "p": "Nous planifions un aménagement où le client peut regarder en toute tranquillité et où le conseiller peut présenter le produit en toute sécurité. La circulation entre l'entrée, l'attente, l'espace de conseil privé et la caisse est pensée selon le fonctionnement quotidien de la boutique."
+   }
+  ],
+  "points": [
+   "Vitrines et meubles d'exposition",
+   "Éclairage adapté aux produits",
+   "Comptoir de vente et espace de conseil privé",
+   "Stands pour salons de la bijouterie"
+  ],
+  "projectPaths": [
+   "/portfolio/dila-exclusive/",
+   "/portfolio/midas/",
+   "/portfolio/midas-2024/"
+  ],
+  "faq": [
+   {
+    "q": "Quel est le point le plus important dans la conception d'une bijouterie ?",
+    "a": "Que le produit soit vu sous la bonne lumière et que le client se sente en sécurité. L'éclairage, la disposition des vitrines et l'espace de vente sont planifiés ensemble."
+   },
+   {
+    "q": "Fabriquez-vous les vitrines et les comptoirs vous-mêmes ?",
+    "a": "Oui. Les vitrines, comptoirs et meubles d'exposition sont fabriqués sur mesure pour chaque projet dans notre propre atelier, puis montés sur site."
+   },
+   {
+    "q": "Concevez-vous aussi des stands pour les salons de la bijouterie ?",
+    "a": "Oui. Nous prenons également en charge la conception, la fabrication et le montage de stands pour les salons de la bijouterie."
+   }
+  ],
+  "seo": {
+   "title": "Architecture intérieure et conception de bijouteries | WAWA Interiors",
+   "description": "Architecture intérieure pour bijouteries : éclairage adapté aux produits, vitrines et comptoirs sur mesure, aménagement qui inspire confiance. Conception, fabrication et réalisation avec un seul interlocuteur."
+  },
+  "group": "/kuyumcu-ic-mimari/"
+ },
+ {
+  "key": "sector",
+  "path": "/fr/conception-cabinet-dentaire/",
+  "lang": "fr",
+  "title": "Conception de cabinets dentaires",
+  "lead": "Un cabinet serein pour les patients, efficace pour l'équipe. De l'implantation des fauteuils au circuit de stérilisation, nous concevons et réalisons des cabinets dentaires.",
+  "image": "/images/hero/halide-akinci-klinik.webp",
+  "sections": [
+   {
+    "h": "Confort et confiance du patient",
+    "p": "De la salle d'attente à la salle de soins, nous prenons en compte tout ce que le patient voit, entend et ressent. Les choix de matériaux, de couleurs et de lumière sont faits ensemble pour créer une atmosphère calme qui réduit l'anxiété."
+   },
+   {
+    "h": "Fauteuils, stérilisation et circulation du personnel",
+    "p": "Dans un cabinet dentaire, les fauteuils, l'espace de mouvement du praticien et de l'assistant, l'éclairage et les procédures de nettoyage sont traités ensemble. Les raccordements des équipements et les points de réseaux sont définis à partir des données techniques du fabricant, et l'organisation de l'utilisation avec l'équipe soignante."
+   },
+   {
+    "h": "Hygiène et nettoyage facile",
+    "p": "Les surfaces, les détails de jonction et les placards sont choisis pour être faciles à nettoyer. Le stockage et l'accès au matériel sont planifiés pour faciliter le travail du praticien pendant les soins."
+   }
+  ],
+  "points": [
+   "Attente et accueil",
+   "Salle de soins et implantation des fauteuils",
+   "Stérilisation et stockage",
+   "Coordination de l'électricité et de la plomberie"
+  ],
+  "projectPaths": [
+   "/portfolio/halide-akinci-klinik-tasarim/",
+   "/portfolio/fulya-klinik-tasarim/"
+  ],
+  "faq": [
+   {
+    "q": "Les autorisations sont-elles incluses ?",
+    "a": "Non. Dans les projets clé en main, nous gérons toutes les étapes hors autorisations ; les démarches d'autorisation relèvent de la responsabilité du cabinet."
+   },
+   {
+    "q": "Comment planifiez-vous l'implantation des équipements ?",
+    "a": "Nous définissons les points de raccordement des fauteuils et des équipements à partir des données techniques du fabricant, et l'organisation de l'utilisation avec l'équipe soignante."
+   },
+   {
+    "q": "Pouvez-vous rénover un cabinet existant ?",
+    "a": "Oui. Nous examinons les dimensions et les réseaux de l'espace existant et définissons ensemble le périmètre de la rénovation après la visite technique."
+   }
+  ],
+  "seo": {
+   "title": "Conception et architecture intérieure de cabinets dentaires | WAWA Interiors",
+   "description": "Conception de cabinets dentaires : confort des patients, implantation des fauteuils, stérilisation et circulation du personnel. Architecture intérieure de cabinets dentaires clé en main, de la conception à la réalisation, hors autorisations."
+  },
+  "group": "/dis-klinigi-ic-mimari/"
+ },
+ {
+  "key": "sector",
+  "path": "/fr/architecture-interieure-pharmacie/",
+  "lang": "fr",
+  "title": "Architecture intérieure de pharmacies",
+  "lead": "Nous concevons et réalisons des pharmacies où l'agencement des étagères, le comptoir et la circulation vers la réserve sont bien pensés, et où le client trouve facilement ce qu'il cherche.",
+  "image": "/images/process/konsept.webp",
+  "sections": [
+   {
+    "h": "Agencement des étagères et visibilité",
+    "p": "Les produits sur ordonnance et sans ordonnance, la dermocosmétique et les rayons d'hygiène et de soin sont organisés pour que le client puisse circuler facilement. La hauteur des étagères, les zones d'étiquetage et l'éclairage sont définis pour que les produits soient faciles à trouver."
+   },
+   {
+    "h": "Comptoir et arrière-boutique",
+    "p": "La circulation entre le comptoir de vente, le point de conseil et la réserve est pensée selon les déplacements du pharmacien au fil de la journée. Les armoires à tiroirs et les meubles de rangement sont fabriqués sur mesure."
+   },
+   {
+    "h": "Un espace sobre qui inspire confiance",
+    "p": "Un intérieur propre, ordonné et lumineux renforce le sentiment de confiance dans le domaine de la santé. Les matériaux sont choisis parmi des options résistantes et faciles à nettoyer."
+   }
+  ],
+  "points": [
+   "Systèmes d'étagères et de présentation",
+   "Comptoir de vente et point de conseil",
+   "Réserve et armoires à tiroirs",
+   "Éclairage et façade"
+  ],
+  "projectCategories": [
+   "/portfolio-category/magaza-tasarim/",
+   "/portfolio-category/klinik-tasarim/"
+  ],
+  "faq": [
+   {
+    "q": "Fabriquez-vous les étagères et les armoires vous-mêmes ?",
+    "a": "Oui. Les systèmes d'étagères, le comptoir et les meubles de rangement sont fabriqués sur mesure dans notre propre atelier et montés sur site."
+   },
+   {
+    "q": "Peut-on rénover la pharmacie sans interrompre son activité ?",
+    "a": "Selon le périmètre, nous pouvons planifier les travaux en les découpant en phases. Nous précisons ensemble le calendrier de réalisation après la visite technique."
+   }
+  ],
+  "seo": {
+   "title": "Architecture intérieure et conception de pharmacies | WAWA Interiors",
+   "description": "Architecture intérieure pour pharmacies : agencement des étagères et de la présentation, comptoir de vente, circulation vers la réserve et éclairage. Fabrication sur mesure et réalisation avec un seul interlocuteur."
+  },
+  "group": "/eczane-ic-mimari/"
+ },
+ {
+  "key": "sector",
+  "path": "/fr/conception-institut-beaute-spa/",
+  "lang": "fr",
+  "title": "Conception d'instituts de beauté & de spas",
+  "lead": "Des cabines de soins à l'espace d'attente, nous concevons des instituts de beauté, des centres esthétiques et des spas où les clients se sentent bien.",
+  "image": "/images/hero/fulya-klinik.webp",
+  "sections": [
+   {
+    "h": "Première impression et attente",
+    "p": "L'entrée et l'accueil définissent le caractère de l'institut. Nous concevons un espace d'accueil où les clients se sentent à l'aise et qui porte l'identité de la marque."
+   },
+   {
+    "h": "Cabines de soins et intimité",
+    "p": "Les cabines de soins sont traitées une à une sur le plan de l'intimité, du son et de la lumière. Les points de raccordement des appareils et des réseaux sont planifiés selon l'organisation de l'utilisation."
+   },
+   {
+    "h": "Hygiène et matériaux résistants",
+    "p": "Des matériaux résistants sont choisis pour les surfaces nettoyées fréquemment ; les meubles de rangement et de présentation des produits sont fabriqués sur mesure."
+   }
+  ],
+  "points": [
+   "Accueil et attente",
+   "Cabines de soins",
+   "Présentation des produits et rangement",
+   "Éclairage et acoustique"
+  ],
+  "projectCategories": [
+   "/portfolio-category/klinik-tasarim/",
+   "/portfolio-category/magaza-tasarim/"
+  ],
+  "seo": {
+   "title": "Architecture intérieure d'instituts de beauté et de centres esthétiques | WAWA Interiors",
+   "description": "Architecture intérieure pour instituts de beauté et centres esthétiques : accueil, cabines de soins, intimité et hygiène. Une seule équipe, de la conception à la réalisation."
+  },
+  "group": "/guzellik-salonu-ic-mimari/"
+ },
+ {
+  "key": "sector",
+  "path": "/fr/architecture-interieure-showroom/",
+  "lang": "fr",
+  "title": "Architecture intérieure de showrooms",
+  "lead": "Des showrooms qui présentent le produit comme une partie d'une histoire : nous traduisons l'identité de marque dans l'espace et fabriquons dans notre propre atelier.",
+  "image": "/images/hero/instreet-havalimani.webp",
+  "sections": [
+   {
+    "h": "L'histoire du produit",
+    "p": "Un showroom montre le produit non pas sur une étagère, mais sur une scène. Nous définissons avec la marque les gammes de produits, l'ordre de circulation du visiteur et les points à mettre en valeur."
+   },
+   {
+    "h": "Une présentation flexible",
+    "p": "Nous concevons des systèmes de présentation qui se réorganisent au fil des collections. Les meubles de présentation et les agencements fixes sont fabriqués dans notre atelier."
+   },
+   {
+    "h": "Avec l'expérience des salons",
+    "p": "L'expérience acquise sur les stands d'exposition se retrouve aussi dans les espaces permanents, avec des solutions de présentation qui mettent le produit en avant."
+   }
+  ],
+  "points": [
+   "Concept adapté à l'identité de marque",
+   "Systèmes de présentation flexibles",
+   "Éclairage et vitrine",
+   "Espace de réunion et de présentation"
+  ],
+  "projectCategories": [
+   "/portfolio-category/magaza-tasarim/",
+   "/portfolio-category/ofis-tasarimi/"
+  ],
+  "seo": {
+   "title": "Architecture intérieure et conception de showrooms | WAWA Interiors",
+   "description": "Architecture intérieure pour showrooms : concept adapté à l'identité de marque, systèmes de présentation flexibles et éclairage. Conception, fabrication et réalisation avec un seul interlocuteur."
+  },
+  "group": "/showroom-ic-mimari/"
+ },
+ {
+  "key": "sector",
+  "path": "/fr/architecture-interieure-hotel/",
+  "lang": "fr",
+  "title": "Conception d'hôtels & d'hébergements",
+  "lead": "Du hall aux chambres, du restaurant aux espaces communs : nous concevons et réalisons des hôtels et des lieux d'hébergement qui prennent en compte à la fois le confort des clients et le fonctionnement quotidien de l'établissement.",
+  "image": "/images/hero/acarkent-villa.webp",
+  "sections": [
+   {
+    "h": "La première impression du client",
+    "p": "L'entrée, le hall et la réception définissent le caractère de l'hôtel. Nous pensons l'accueil, l'attente et l'orientation comme un ensemble où le client trouve facilement son chemin et qui porte l'identité de la marque."
+   },
+   {
+    "h": "Les chambres et les détails répétés",
+    "p": "Nous résolvons les types de chambres à partir d'une chambre témoin ; nous planifions le mobilier, l'éclairage, les salles d'eau et le rangement pour qu'ils se répètent avec la même qualité dans chaque chambre. Le mobilier fixe est fabriqué dans notre propre atelier."
+   },
+   {
+    "h": "Les espaces communs et le fonctionnement de l'établissement",
+    "p": "Le restaurant, le café, les salles de réunion et les espaces de détente sont traités en même temps que les circulations du personnel et du service. Les surfaces vues par le client et les coulisses de l'établissement ne se gênent pas."
+   },
+   {
+    "h": "Durabilité et entretien",
+    "p": "Dans les zones très fréquentées, on choisit des matériaux durables et faciles à nettoyer. Dans les projets de rénovation, les travaux sont découpés en phases pour ne pas perturber les parties de l'hôtel qui restent ouvertes."
+   }
+  ],
+  "points": [
+   "Hall et réception",
+   "Conception des chambres et suites",
+   "Restaurant et espaces communs",
+   "Rénovation par phases"
+  ],
+  "projectCategories": [
+   "/portfolio-category/konut-villa/",
+   "/portfolio-category/cafe-restoran-tasarim/"
+  ],
+  "faq": [
+   {
+    "q": "Peut-on rénover un hôtel pendant qu'il reste ouvert ?",
+    "a": "Oui. Les travaux sont découpés en phases par étage, par bâtiment ou par zone ; ils sont planifiés pour ne pas perturber les parties utilisées par les clients."
+   },
+   {
+    "q": "Fabriquez-vous le mobilier des chambres vous-mêmes ?",
+    "a": "Oui. Le mobilier fixe et les meubles propres au projet sont fabriqués dans notre propre atelier et montés sur site."
+   },
+   {
+    "q": "Réalisez-vous aussi des projets d'hôtels de charme et de maisons d'hôtes ?",
+    "a": "Oui. Des petits hôtels de charme aux établissements d'hébergement plus importants, nous travaillons selon le programme des besoins."
+   }
+  ],
+  "seo": {
+   "title": "Architecture intérieure d'hôtels et conception d'hébergements | WAWA Interiors",
+   "description": "Architecture intérieure pour hôtels et établissements d'hébergement : hall, chambres, restaurant et espaces communs. Conception, fabrication de mobilier sur mesure et réalisation par une seule équipe."
+  },
+  "group": "/otel-ic-mimari/"
+ },
+ {
+  "key": "sector",
+  "path": "/fr/conception-salle-de-sport-studio/",
+  "lang": "fr",
+  "title": "Conception de salles de sport & de studios",
+  "lead": "Pour les salles de fitness, les studios de Pilates et de yoga et les espaces d'entraînement boutique, nous concevons et réalisons des espaces faciles à utiliser, résistants et à l'image de la marque.",
+  "image": "/images/process/konsept.webp",
+  "sections": [
+   {
+    "h": "Bien découper l'espace",
+    "p": "Les zones de cardio, de musculation, d'entraînement fonctionnel et de cours collectifs sont implantées selon les dimensions des équipements et l'organisation des cours. La circulation des membres et les zones d'entraînement ne se croisent pas."
+   },
+   {
+    "h": "Sol, acoustique et ventilation",
+    "p": "Un sol résistant aux chocs, une isolation acoustique et un renouvellement d'air suffisant sont la base des zones d'entraînement. Ces décisions sont prises dès le début de la conception, en même temps que les réseaux."
+   },
+   {
+    "h": "Vestiaires et salles d'eau",
+    "p": "Les vestiaires, les douches et les casiers sont planifiés pour un usage intensif et un nettoyage facile ; les matériaux sont choisis pour résister à l'humidité."
+   },
+   {
+    "h": "L'expérience de marque",
+    "p": "Les espaces d'accueil, d'attente et de vente portent l'identité du studio. L'atmosphère de chaque espace est créée séparément par l'éclairage, la couleur et le graphisme."
+   }
+  ],
+  "points": [
+   "Aménagement des zones d'entraînement",
+   "Studios de cours collectifs",
+   "Vestiaires et salles d'eau",
+   "Sol, acoustique et ventilation"
+  ],
+  "projectCategories": [
+   "/portfolio-category/ofis-tasarimi/",
+   "/portfolio-category/magaza-tasarim/"
+  ],
+  "faq": [
+   {
+    "q": "Travaillez-vous aussi sur de petits espaces comme un studio de Pilates ou de yoga ?",
+    "a": "Oui. Des studios boutique à une seule salle aux salles de sport à plusieurs espaces, nous travaillons selon le programme des besoins."
+   },
+   {
+    "q": "Planifiez-vous l'implantation des équipements ?",
+    "a": "Nous planifions l'implantation selon les dimensions des équipements que vous avez choisis ou que vous allez choisir, et nous résolvons les détails d'électricité et de sol en conséquence."
+   },
+   {
+    "q": "Pouvez-vous rénover une salle existante ?",
+    "a": "Oui. Les travaux peuvent être découpés en phases pour ne pas perturber les parties de la salle qui restent ouvertes."
+   }
+  ],
+  "seo": {
+   "title": "Architecture intérieure de salles de sport et de studios | WAWA Interiors",
+   "description": "Architecture intérieure pour salles de fitness, studios de Pilates et de yoga : aménagement de l'espace, sol, acoustique, vestiaires. Une seule équipe, de la conception à la réalisation."
+  },
+  "group": "/spor-salonu-ic-mimari/"
+ },
+ {
+  "key": "stand",
+  "path": "/fr/stand-plus/",
+  "lang": "fr",
+  "title": "Stand Plus",
+  "lead": "La version grand format du système modulaire Maxima : pour les stands d'exposition de grande surface, nous associons la praticité du système modulaire à l'impact d'un stand sur mesure.",
+  "image": "/wp-content/uploads/2024/08/daly-maximastand-1.webp",
+  "sections": [
+   {
+    "h": "Un système modulaire pour les grands stands.",
+    "p": "Le stand Plus est la version du système modulaire Maxima conçue pour les stands de plus grande surface. Les espaces d'accueil, de réunion et d'exposition des produits sont résolus dans un même système ; le montage et le démontage avancent de façon planifiée et rapide."
+   },
+   {
+    "h": "Une structure réutilisable",
+    "p": "Les éléments du système se remontent d'un salon à l'autre. Les visuels, les meubles de présentation et l'aménagement sont réorganisés à chaque participation selon votre marque et l'espace du stand."
+   },
+   {
+    "h": "Un aspect complété par la fabrication sur mesure",
+    "p": "Les comptoirs d'accueil, les étagères et les vitrines sont fabriqués dans notre propre atelier ; des détails propres à votre marque viennent compléter la structure modulaire."
+   },
+   {
+    "h": "Une seule équipe, de la conception au montage",
+    "p": "Le concept, la conception 3D, la validation technique, la fabrication, la logistique et le montage sont gérés par un seul interlocuteur ; la même équipe est sur place pour les salons en Turquie comme à l'étranger."
+   }
+  ],
+  "points": [
+   "Grande surface",
+   "Ossature modulaire",
+   "Réutilisable",
+   "Fabrication propre à votre marque"
+  ],
+  "projectCategories": [
+   "/portfolio-category/maxima-stand/"
+  ],
+  "faq": [
+   {
+    "q": "Quelle est la différence entre le stand Plus et le stand Maxima ?",
+    "a": "Les deux reposent sur le même système modulaire. Le stand Plus est préparé pour des configurations de plus grande surface et plus complètes ; Maxima offre une solution rapide et économique pour des stands plus compacts."
+   },
+   {
+    "q": "Le stand Plus est-il réutilisable ?",
+    "a": "Oui. Les éléments du système se remontent lors des salons suivants ; les visuels et les meubles de présentation peuvent être renouvelés à chaque participation."
+   },
+   {
+    "q": "Comment le prix d'un stand Plus est-il fixé ?",
+    "a": "La surface, le nombre de côtés ouverts, l'étendue des éléments fabriqués sur mesure, les visuels et l'éclairage ainsi que le lieu du salon déterminent le coût total. Nous préparons un devis dès que vous nous communiquez les informations sur le salon."
+   }
+  ],
+  "seo": {
+   "title": "Stand Plus | Stand d'exposition modulaire grand format | WAWA Interiors",
+   "description": "Le stand Plus, version grand format du système modulaire Maxima : des stands d'exposition de grande surface, réutilisables et complétés par une fabrication propre à votre marque."
+  },
+  "group": "/plus-stand/"
+ },
+ {
+  "key": "stand",
+  "path": "/fr/stand-centre-commercial/",
+  "lang": "fr",
+  "title": "Stand de centre commercial",
+  "lead": "Nous concevons et fabriquons dans notre propre atelier des stands et des kiosques de centre commercial, utilisés sur de longues périodes, qui mettent votre marque en avant.",
+  "image": "/wp-content/uploads/2024/07/golden-rose-bursa-3.webp",
+  "sections": [
+   {
+    "h": "Une boutique forte sur un petit espace.",
+    "p": "Le stand de centre commercial, aussi appelé kiosque, devient le visage de votre marque sur les places et dans les allées centrales du centre commercial. Une fois monté, il s'utilise comme une mini-boutique ; les produits sont exposés de façon facilement accessible et le visiteur se décide rapidement."
+   },
+   {
+    "h": "La différence avec un stand d'exposition",
+    "p": "Le stand de centre commercial comme le stand d'exposition met la marque en relation avec son public cible. La différence tient à la durée : le stand d'exposition sert lors d'événements de courte durée, le stand de centre commercial est utilisé sur une longue période. C'est pourquoi les matériaux, la durabilité et la facilité d'utilisation au quotidien sont au cœur de la conception."
+   },
+   {
+    "h": "Une conception visible de tous les côtés",
+    "p": "Il est possible de concevoir des modèles avec ou sans angles, en forme de mini-bar, ouverts sur tous les côtés ou fermés sur les quatre côtés. Les couleurs de la marque, l'éclairage et la position du logo sont planifiés ensemble pour que le stand soit remarqué de tous les côtés."
+   },
+   {
+    "h": "Stands de lancement",
+    "p": "Nous préparons aussi des stands de centre commercial de courte durée pour les lancements de produits et les campagnes saisonnières ; le stand de lancement Gardrops à Akasya AVM en fait partie."
+   }
+  ],
+  "points": [
+   "Utilisation de longue durée",
+   "Conception centrée sur le produit",
+   "Fabrication dans notre propre atelier",
+   "Installation et montage"
+  ],
+  "projectCategories": [
+   "/portfolio-category/avm-standi/"
+  ],
+  "faq": [
+   {
+    "q": "De quoi dépend le prix d'un stand de centre commercial ?",
+    "a": "Le prix varie selon les dimensions du stand, ses caractéristiques et les détails de conception. Nous préparons un devis une fois précisés les matériaux, l'éclairage, les meubles de présentation et le périmètre du montage."
+   },
+   {
+    "q": "Quelle est la différence entre un stand de centre commercial et un stand d'exposition ?",
+    "a": "Tous deux mettent en avant la marque et ses produits. Les stands de centre commercial sont utilisés sur de longues périodes, tandis que les stands d'exposition servent généralement lors d'événements de courte durée."
+   },
+   {
+    "q": "Quels modèles de stands de centre commercial peut-on réaliser ?",
+    "a": "On peut réaliser des modèles avec ou sans angles, en forme de mini-bar, ouverts sur tous les côtés ou fermés sur les quatre côtés ; tout élément de conception sur mesure peut être ajouté selon la demande du client."
+   }
+  ],
+  "seo": {
+   "title": "Conception de stands et de kiosques de centre commercial | WAWA Interiors",
+   "description": "Conception de stands et de kiosques de centre commercial destinés à une utilisation de longue durée, fabrication dans notre propre atelier et montage. Stands de centre commercial Golden Rose et Gardrops."
+  },
+  "group": "/avm-standi/"
  }
 ]

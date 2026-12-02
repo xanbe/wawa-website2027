@@ -3,7 +3,7 @@
 // Blog: yazı listesi, ekleme/düzenleme (TR; istenirse EN/DE sürümleri), taslak.
 import { useEffect, useState } from "react";
 import { EyeOff, Loader2, Pencil, Plus, Search, Trash2 } from "lucide-react";
-import { LINE, LangTabs, Label, PageHead, SaveBar, btn, btnDark, call, errText, get, input, show, textarea, ImageField, RichText, type Blob, type Lang, type LangState, type Text } from "./ui";
+import { LINE, LangTabs, Label, PageHead, SaveBar, btn, btnDark, call, errText, get, input, show, textarea, ImageField, RichText, type Blob, type Lang, type LangState, type Text, POST_LANGS } from "./ui";
 
 export type PostRow = { path: string; title: string; date: string | null; featuredImage: string | null; draft: boolean; langs: Lang[] };
 type PostItem = { path: string; title: string; html: string; featuredImage: string | null; seo: { description: string | null }; draft?: boolean };
@@ -100,6 +100,7 @@ export function PostForm({ path, canTranslate, onClose, onSaved }: { path: strin
       <div className="mt-10">
         <LangTabs
           tr={tr}
+          only={POST_LANGS}
           langs={langs}
           dirty={dirty}
           blobs={blobs}

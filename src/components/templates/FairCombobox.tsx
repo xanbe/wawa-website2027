@@ -9,11 +9,13 @@ import type { Lang } from "@/lib/i18n";
 
 const LIMIT = 8;
 const norm = (s: string) => s.toLocaleLowerCase("tr-TR").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ı/g, "i");
-const LOCALE: Record<string, string> = { tr: "tr-TR", en: "en-GB", de: "de-DE", it: "it-IT", fr: "fr-FR" };
-const T: Record<string, { upcoming: string; none: string; more: (n: number) => string }> = {
+const LOCALE: Record<Lang, string> = { tr: "tr-TR", en: "en-GB", de: "de-DE", it: "it-IT", fr: "fr-FR" };
+const T: Record<Lang, { upcoming: string; none: string; more: (n: number) => string }> = {
   tr: { upcoming: "Yaklaşan fuarlar", none: "Listede bulunamadı; yazdığınız ad kullanılacak.", more: (n) => `${n} sonuç daha, aramayı daraltın` },
   en: { upcoming: "Upcoming fairs", none: "Not in the list; we will use what you typed.", more: (n) => `${n} more, refine your search` },
   de: { upcoming: "Kommende Messen", none: "Nicht in der Liste; Ihre Eingabe wird übernommen.", more: (n) => `${n} weitere, Suche verfeinern` },
+  it: { upcoming: "Prossime fiere", none: "Non è in elenco; useremo il nome che avete scritto.", more: (n) => `Altri ${n} risultati, affinate la ricerca` },
+  fr: { upcoming: "Salons à venir", none: "Absent de la liste ; nous utiliserons le nom saisi.", more: (n) => `${n} résultats de plus, affinez votre recherche` },
 };
 
 export function FairCombobox({
@@ -44,7 +46,7 @@ export function FairCombobox({
   const [active, setActive] = useState(0);
   const [today] = useState(() => new Date().toISOString().slice(0, 10));
   const box = useRef<HTMLUListElement>(null);
-  const t = T[lang] ?? T.en;
+  const t = T[lang];
   const dark = theme === "dark";
 
   const { items, rest } = useMemo(() => {
@@ -67,7 +69,7 @@ export function FairCombobox({
     return { items: scored.slice(0, LIMIT).map((x) => x.p), rest: Math.max(0, scored.length - LIMIT) };
   }, [value, picks, today]);
 
-  const month = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString(LOCALE[lang] ?? "en-GB", { month: "short", year: "numeric", timeZone: "UTC" });
+  const month = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString(LOCALE[lang], { month: "short", year: "numeric", timeZone: "UTC" });
   const choose = (p: FairPick) => {
     onChange(p.v);
     setOpen(false);

@@ -11,9 +11,9 @@ const FOCUS = { tr: "Neye dikkat ediyoruz?", en: "What we focus on", de: "Worauf
 export function ExtraServiceTemplate({ page }: { page: ExtraPage }) {
   const lang = page.lang;
   const [first, ...rest] = page.sections;
-  // Süreç ve kapsam metinleri TR, EN ve DE; IT ve FR İngilizceyi kullanır
+  // Süreç ve kapsam metinleri: TR kendi verisinden, diğer diller process.json'dan
   const tr = lang === "tr";
-  const l = lang === "de" ? "de" : "en";
+  const l = lang === "tr" ? "en" : lang;
   const landing: Landing = {
     kicker: page.title,
     title: page.title,

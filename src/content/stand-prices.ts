@@ -5,8 +5,8 @@ import data from "./stand-prices.json";
 
 export type StandSystem = "ahsap" | "maxima";
 export type PriceRegion = "tr" | "abroad";
-// Diğer diller (İngilizce, Almanca); IT ve FR İngilizce sayfaları kullanır
-export type PriceLang = "tr" | "en" | "de";
+// Beş dilin her biri kendi metinlerini kullanır
+export type PriceLang = "tr" | "en" | "de" | "it" | "fr";
 
 const D = data as {
   year: number;
@@ -38,7 +38,8 @@ export const euroRange = ([a, b]: [number, number]) => `${euro(a)} – ${euro(b)
 export const PRICE_FACTORS: { title: string; text: string }[] = D.factors.tr;
 
 export const SYSTEM_LABELS: Record<PriceLang, Record<StandSystem, string>> = D.systemLabels;
-const EURO_LOCALE: Record<PriceLang, string> = { tr: "tr-TR", en: "en-GB", de: "de-DE" };
-export const euroL = (n: number, lang: PriceLang) => (lang === "de" ? `${n.toLocaleString("de-DE")} €` : `€${n.toLocaleString(EURO_LOCALE[lang])}`);
+const EURO_LOCALE: Record<PriceLang, string> = { tr: "tr-TR", en: "en-GB", de: "de-DE", it: "it-IT", fr: "fr-FR" };
+// Almanca ve Fransızca "12.000 €" / "12 000 €", diğerleri "€12.000" biçiminde yazar
+export const euroL = (n: number, lang: PriceLang) => (lang === "de" || lang === "fr" ? `${n.toLocaleString(EURO_LOCALE[lang])} €` : `€${n.toLocaleString(EURO_LOCALE[lang])}`);
 export const euroRangeL = ([a, b]: [number, number], lang: PriceLang) => `${euroL(a, lang)} – ${euroL(b, lang)}`;
 export const PRICE_FACTORS_L: Record<PriceLang, { title: string; text: string }[]> = D.factors;

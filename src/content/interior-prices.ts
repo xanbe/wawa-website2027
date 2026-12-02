@@ -1,4 +1,5 @@
-// İç mimarlık fiyat rehberi (TR /ic-mimarlik-fiyatlari/, EN /en/interior-design-prices/, DE /de/innenarchitektur-preise/).
+// İç mimarlık fiyat rehberi (TR /ic-mimarlik-fiyatlari/, EN /en/interior-design-prices/, DE /de/innenarchitektur-preise/,
+// IT /it/prezzi-interior-design/, FR /fr/prix-architecture-interieure/).
 // Şimdilik rakam verilmez: bütçenin nasıl oluştuğu, fiyatı belirleyen kalemler ve teklif öncesi hazırlık anlatılır.
 // Tasarım bedeli Türkçede /butce-planlama/ aracıyla hesaplanır; diğer dillerde teklif formuna yönlenir.
 // Metinler interior-prices.json içinde; yönetim paneli bu dosyayı düzenleyip commit eder.

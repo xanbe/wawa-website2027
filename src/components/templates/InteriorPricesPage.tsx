@@ -14,7 +14,7 @@ export function interiorPricesMetadata(lang: PageLang): Metadata {
   return {
     title: { absolute: c.metaTitle },
     description: c.metaDesc,
-    alternates: { canonical: P[lang], languages: { tr: P.tr, en: P.en, de: P.de } },
+    alternates: { canonical: P[lang], languages: { tr: P.tr, en: P.en, de: P.de, it: P.it, fr: P.fr } },
     openGraph: { title: c.metaTitle, description: c.metaDesc },
   };
 }

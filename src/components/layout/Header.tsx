@@ -17,14 +17,23 @@ import {
   MessageCircle,
 } from "lucide-react";
 import { NAV, contactInfo } from "./navigation";
-import { ROUTES, langFromPath } from "@/lib/i18n";
+import { ROUTES, langFromPath, type Lang } from "@/lib/i18n";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 
 
-function NewBadge() {
+// Ekran okuyucu etiketleri ve "yeni" rozeti, sayfanın dilinde
+const A11Y: Record<Lang, { home: string; main: string; mobile: string; isNew: string }> = {
+  tr: { home: "WAWA Interiors anasayfa", main: "Ana menü", mobile: "Mobil menü", isNew: "Yeni" },
+  en: { home: "WAWA Interiors home", main: "Main menu", mobile: "Mobile menu", isNew: "New" },
+  de: { home: "WAWA Interiors Startseite", main: "Hauptmenü", mobile: "Mobiles Menü", isNew: "Neu" },
+  it: { home: "Pagina iniziale WAWA Interiors", main: "Menu principale", mobile: "Menu mobile", isNew: "Nuovo" },
+  fr: { home: "Accueil WAWA Interiors", main: "Menu principal", mobile: "Menu mobile", isNew: "Nouveau" },
+};
+
+function NewBadge({ lang }: { lang: Lang }) {
   return (
     <span className="bg-wawa-accent px-1.5 py-0.5 text-[10px] font-bold uppercase leading-none tracking-wider text-wawa-charcoal">
-      Yeni
+      {A11Y[lang].isNew}
     </span>
   );
 }
@@ -49,9 +58,9 @@ function Signature({ lines, play, className }: { lines: string[]; play: boolean;
   );
 }
 
-function Logo({ onClick, href = "/" }: { onClick?: () => void; href?: string }) {
+function Logo({ onClick, href = "/", label }: { onClick?: () => void; href?: string; label: string }) {
   return (
-    <Link href={href} onClick={onClick} className="flex flex-col leading-none" aria-label="WAWA Interiors anasayfa">
+    <Link href={href} onClick={onClick} className="flex flex-col leading-none" aria-label={label}>
       <span className="text-[28px] font-bold tracking-tight text-wawa-charcoal">WAWA</span>
       <span className="mt-1 text-[9px] font-medium tracking-[0.62em] text-wawa-gray">INTERIORS</span>
     </Link>
@@ -175,8 +184,8 @@ export function Header() {
       </div>
 
       <div className="container-wide">
-        <nav className="flex h-20 items-center justify-between" aria-label="Ana menü">
-          <Logo href={ROUTES[lang].home} />
+        <nav className="flex h-20 items-center justify-between" aria-label={A11Y[lang].main}>
+          <Logo href={ROUTES[lang].home} label={A11Y[lang].home} />
 
           {/* Masaüstü menü */}
           <div className="hidden items-center lg:flex">
@@ -228,10 +237,10 @@ export function Header() {
                 <SheetTitle className="sr-only">Menü</SheetTitle>
                 <div className="flex h-full flex-col">
                   <div className="flex h-20 shrink-0 items-center border-b border-black/10 px-6">
-                    <Logo onClick={closeMenus} href={ROUTES[lang].home} />
+                    <Logo onClick={closeMenus} href={ROUTES[lang].home} label={A11Y[lang].home} />
                   </div>
 
-                  <nav className="flex-1 overflow-y-auto px-6 py-2" aria-label="Mobil menü">
+                  <nav className="flex-1 overflow-y-auto px-6 py-2" aria-label={A11Y[lang].mobile}>
                     {navBefore.map((item) => (
                       <Link key={item.href} href={item.href} onClick={closeMenus} className={mobileRowClass(isActive(item.href))}>
                         {item.name}
@@ -276,7 +285,7 @@ export function Header() {
                                     }`}
                                   >
                                     {item.name}
-                                    {item.isNew && <NewBadge />}
+                                    {item.isNew && <NewBadge lang={lang} />}
                                   </Link>
                                 </li>
                               ))}
@@ -399,7 +408,7 @@ export function Header() {
                     >
                       <span className="flex items-center gap-2">
                         {item.name}
-                        {item.isNew && <NewBadge />}
+                        {item.isNew && <NewBadge lang={lang} />}
                       </span>
                       <ArrowRight className="h-4 w-4 -translate-x-2 text-wawa-charcoal opacity-0 transition-all duration-200 group-hover/item:translate-x-0 group-hover/item:opacity-100" />
                     </Link>

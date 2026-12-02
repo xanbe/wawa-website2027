@@ -10,6 +10,8 @@ const T = {
   tr: { system: "Stand sistemi", where: "Fuar nerede?", tr: "Türkiye", abroad: "Yurt dışı", abroadLc: "yurt dışı", area: "Stand alanı (m²)", result: "Yaklaşık bütçe · KDV hariç", note: "Planlama tahminidir, teklif değildir.", cta: "Bu stand için teklif alın", offer: "/teklif-al/", locale: "tr-TR" },
   en: { system: "Stand system", where: "Where is the fair?", tr: "Türkiye", abroad: "Abroad", abroadLc: "abroad", area: "Stand area (m²)", result: "Approximate budget · excl. VAT", note: "A planning estimate, not an offer.", cta: "Get an offer for this stand", offer: "/en/get-offer/", locale: "en-GB" },
   de: { system: "Standsystem", where: "Wo findet die Messe statt?", tr: "Türkei", abroad: "Ausland", abroadLc: "Ausland", area: "Standfläche (m²)", result: "Ungefähres Budget · zzgl. MwSt.", note: "Eine Planungsschätzung, kein Angebot.", cta: "Angebot für diesen Stand anfragen", offer: "/de/angebot-erhalten/", locale: "de-DE" },
+  it: { system: "Sistema dello stand", where: "Dove si svolge la fiera?", tr: "Turchia", abroad: "Estero", abroadLc: "estero", area: "Superficie dello stand (m²)", result: "Budget indicativo · IVA esclusa", note: "È una stima per la pianificazione, non un preventivo.", cta: "Richiedete un preventivo per questo stand", offer: "/it/richiedi-preventivo/", locale: "it-IT" },
+  fr: { system: "Système de stand", where: "Où se tient le salon ?", tr: "Turquie", abroad: "Étranger", abroadLc: "étranger", area: "Surface du stand (m²)", result: "Budget indicatif · hors TVA", note: "Il s'agit d'une estimation de planification, pas d'un devis.", cta: "Demandez un devis pour ce stand", offer: "/fr/demande-de-devis/", locale: "fr-FR" },
 };
 
 const AREAS = [12, 18, 24, 36, 54, 100];
@@ -84,11 +86,13 @@ export function PriceCalculator({ lang = "tr" }: { lang?: PriceLang }) {
           <p className="text-[12px] tracking-[0.12em] text-wawa-charcoal/60 uppercase">{t.result}</p>
           <p className="mt-3 font-heading text-[28px] leading-tight tabular-nums text-wawa-charcoal sm:text-[34px]">{range
               ? // Başlık yazı tipinde € işareti yok; işaret metin yazı tipiyle yazılır
+                // Fransızcada işaret rakamdan sonra gelir (12 000 €)
                 range.map((n, i) => (
                   <span key={i}>
                     {i > 0 && " – "}
-                    <span className="font-sans font-medium">€</span>
+                    {lang !== "fr" && <span className="font-sans font-medium">€</span>}
                     {n.toLocaleString(t.locale)}
+                    {lang === "fr" && <span className="font-sans font-medium"> €</span>}
                   </span>
                 ))
               : "-"}</p>

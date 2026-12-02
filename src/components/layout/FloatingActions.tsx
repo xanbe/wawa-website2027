@@ -10,7 +10,7 @@ const MSG = {
   tr: { page: (t: string) => `Merhaba, web sitenizden yazıyorum. "${t}" sayfasını inceledim, bilgi almak istiyorum.`, home: "Merhaba, web sitenizden yazıyorum. Bilgi almak istiyorum.", label: "WhatsApp ile yazın" },
   en: { page: (t: string) => `Hello, I am writing from your website. I looked at "${t}" and would like more information.`, home: "Hello, I am writing from your website and would like more information.", label: "Message us on WhatsApp" },
   de: { page: (t: string) => `Hallo, ich schreibe über Ihre Website. Ich habe mir „${t}“ angesehen und hätte gern weitere Informationen.`, home: "Hallo, ich schreibe über Ihre Website und hätte gern weitere Informationen.", label: "Per WhatsApp schreiben" },
-  it: { page: (t: string) => `Buongiorno, vi scrivo dal vostro sito. Ho visto "${t}" e vorrei maggiori informazioni.`, home: "Buongiorno, vi scrivo dal vostro sito e vorrei maggiori informazioni.", label: "Scrivici su WhatsApp" },
+  it: { page: (t: string) => `Buongiorno, vi scrivo dal vostro sito. Ho visto "${t}" e vorrei maggiori informazioni.`, home: "Buongiorno, vi scrivo dal vostro sito e vorrei maggiori informazioni.", label: "Scriveteci su WhatsApp" },
   fr: { page: (t: string) => `Bonjour, je vous écris depuis votre site. J'ai consulté « ${t} » et je souhaiterais plus d'informations.`, home: "Bonjour, je vous écris depuis votre site et je souhaiterais plus d'informations.", label: "Écrivez-nous sur WhatsApp" },
 };
 // Sayfa başlığından site adı ekleri atılır ("… | WAWA Interiors")

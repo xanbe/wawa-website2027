@@ -10,10 +10,11 @@ import { BRANDS } from "@/components/sections/brands-data";
 import { ContactForm } from "./ContactForm";
 import { Prose } from "./parts";
 
-export type SvcLang = "tr" | "en" | "de";
-export const svcLang = (lang: Lang): SvcLang => (lang === "tr" || lang === "de" ? lang : "en");
+// Beş dilin her biri kendi metinlerine sahiptir
+export type SvcLang = "tr" | "en" | "de" | "it" | "fr";
+export const svcLang = (lang: Lang): SvcLang => lang;
 
-export const AI_HREF: Record<SvcLang, string> = { tr: "/yapay-zeka/", en: "/en/design-with-ai/", de: "/de/messestand-mit-ki/" };
+export const AI_HREF: Record<SvcLang, string> = { tr: "/yapay-zeka/", en: "/en/design-with-ai/", de: "/de/messestand-mit-ki/", it: "/it/progettare-con-ia/", fr: "/fr/concevoir-avec-ia/" };
 
 const T = {
   tr: {
@@ -72,6 +73,44 @@ const T = {
     quoteStand: "Welche Messe steht als Nächstes an?",
     quoteRoom: "Erzählen Sie uns von Ihrem Projekt.",
     quoteLead: "Füllen Sie das Formular aus, wir melden uns am selben Tag. Oder schreiben Sie direkt:",
+  },
+  it: {
+    offerFree: "Richiedete un preventivo di progettazione gratuito",
+    projects: "Scoprite i progetti",
+    brandsStand: "Abbiamo realizzato gli stand fieristici di questi marchi.",
+    brands: "I marchi con cui lavoriamo.",
+    pathsStand: "Tre soluzioni, in base al vostro budget.",
+    paths: "Due soluzioni, in base alle vostre esigenze.",
+    design: "Progettazione",
+    scope: "Ambito",
+    forWho: "Per chi",
+    aiKicker: "Con l'IA",
+    aiStand: "Vedete il vostro stand con l'IA.",
+    aiRoom: "Vedete il vostro spazio con l'IA.",
+    aiLead: "Inserite le misure: lo spazio viene disegnato subito in 3D e l'IA lo trasforma in un'immagine realistica.",
+    aiCta: "Provate subito",
+    quoteStand: "Qual è la vostra prossima fiera?",
+    quoteRoom: "Raccontateci il vostro progetto.",
+    quoteLead: "Compilate il modulo, vi risponderemo in giornata. Oppure scriveteci direttamente:",
+  },
+  fr: {
+    offerFree: "Demandez un devis de conception gratuit",
+    projects: "Découvrez les projets",
+    brandsStand: "Nous avons réalisé les stands d'exposition de ces marques.",
+    brands: "Les marques avec lesquelles nous travaillons.",
+    pathsStand: "Trois solutions, selon votre budget.",
+    paths: "Deux solutions, selon vos besoins.",
+    design: "Conception",
+    scope: "Périmètre",
+    forWho: "Pour qui",
+    aiKicker: "Avec l'IA",
+    aiStand: "Visualisez votre stand avec l'IA.",
+    aiRoom: "Visualisez votre espace avec l'IA.",
+    aiLead: "Saisissez vos dimensions : l'espace est dessiné instantanément en 3D et l'IA le transforme en image réaliste.",
+    aiCta: "Essayez maintenant",
+    quoteStand: "Quel est votre prochain salon ?",
+    quoteRoom: "Parlez-nous de votre projet.",
+    quoteLead: "Remplissez le formulaire, nous vous répondons le jour même. Ou écrivez-nous directement :",
   },
 };
 
@@ -205,6 +244,22 @@ const STAND_PATHS: Record<SvcLang, Paths> = {
     ],
     strip: { bold: "Beides lässt sich kombinieren:", text: "Maxima-Rahmen mit Holzverkleidung. Individueller Look bei mittlerem Budget.", cta: "Angebot für eine Hybridlösung", href: "#teklif" },
   },
+  it: {
+    items: [
+      { no: "01", kicker: "Design su misura", title: "Stand in legno", text: "Progettato da zero e realizzato nel nostro laboratorio. Una struttura unica, pensata per il vostro marchio.", design: "Completamente libero", who: "Partecipazioni orientate all'immagine, grandi metrature", cta: "Preventivo per uno stand in legno", href: "#teklif", image: "/wp-content/uploads/2025/07/koluman-plastikfuar-fuarstandi-1.jpg" },
+      { no: "02", kicker: "Sistema modulare", title: "Stand Maxima", text: "Si monta con un sistema di profili in alluminio. È rapido, si smonta e si riutilizza alla fiera successiva.", design: "Modulare", who: "Prima fiera, fiere frequenti, budget limitato", cta: "Preventivo per uno stand Maxima", href: "/it/servizi/stand-maxima/", image: "/wp-content/uploads/2024/08/tatko-maximastand-1.webp" },
+      { no: "03", kicker: "Modulare su larga scala", title: "Stand Plus", text: "La versione su larga scala del sistema Maxima. Sulle grandi metrature unisce la praticità del sistema modulare all'effetto di un design su misura.", design: "Modulare + produzione su misura", who: "Grandi metrature, fiere frequenti", cta: "Preventivo per uno stand Plus", href: "#teklif", image: "/wp-content/uploads/2024/08/daly-maximastand-1.webp" },
+    ],
+    strip: { bold: "Possiamo combinare le due soluzioni:", text: "struttura Maxima, rivestimento in legno. Un aspetto su misura con un budget medio.", cta: "Preventivo per una soluzione ibrida", href: "#teklif" },
+  },
+  fr: {
+    items: [
+      { no: "01", kicker: "Conception sur mesure", title: "Stand en bois", text: "Conçu de A à Z et fabriqué dans notre atelier. Une structure unique, réalisée pour votre marque.", design: "Entièrement libre", who: "Participations axées sur l'image, grandes surfaces", cta: "Devis pour un stand en bois", href: "#teklif", image: "/wp-content/uploads/2025/07/koluman-plastikfuar-fuarstandi-1.jpg" },
+      { no: "02", kicker: "Système modulaire", title: "Stand Maxima", text: "Monté avec un système de profilés en aluminium. Rapide, il se démonte et se réutilise au salon suivant.", design: "Modulaire", who: "Premier salon, salons fréquents, budget limité", cta: "Devis pour un stand Maxima", href: "/fr/services/stand-maxima/", image: "/wp-content/uploads/2024/08/tatko-maximastand-1.webp" },
+      { no: "03", kicker: "Modulaire grand format", title: "Stand Plus", text: "La version grand format du système Maxima. Sur les grandes surfaces, elle allie la praticité du système modulaire à l'effet d'une conception sur mesure.", design: "Modulaire + fabrication sur mesure", who: "Grandes surfaces, salons fréquents", cta: "Devis pour un stand Plus", href: "#teklif", image: "/wp-content/uploads/2024/08/daly-maximastand-1.webp" },
+    ],
+    strip: { bold: "Nous pouvons combiner les deux :", text: "ossature Maxima, habillage en bois. Un rendu sur mesure pour un budget moyen.", cta: "Devis pour une solution hybride", href: "#teklif" },
+  },
 };
 
 const ROOM_PATHS: Record<SvcLang, Omit<Paths, "items"> & { items: [Omit<Path, "image">, Omit<Path, "image">] }> = {
@@ -228,6 +283,20 @@ const ROOM_PATHS: Record<SvcLang, Omit<Paths, "items"> & { items: [Omit<Path, "i
       { no: "02", kicker: "Schlüsselfertig", title: "Planung und Umsetzung", text: "Planung, Fertigung, Bau und Montage aus einer Hand; Möbel aus unserer eigenen Werkstatt.", design: "Komplett", who: "Kunden, die einen Ansprechpartner wünschen", cta: "Schlüsselfertiges Angebot", href: "#teklif" },
     ],
     strip: { bold: "Auch die Möbel fertigen wir:", text: "maßgefertigte Möbel aus unserer eigenen Werkstatt.", cta: "Möbelproduktion", href: "/de/moebelproduktion/" },
+  },
+  it: {
+    items: [
+      { no: "01", kicker: "Progetto", title: "Progettazione e progetto esecutivo", text: "Concept, render 3D e disegni tecnici pronti per l'esecuzione. I lavori li fate realizzare dalla vostra squadra.", design: "Progettazione", who: "Chi ha una propria squadra per i lavori", cta: "Richiedete un preventivo", href: "#teklif" },
+      { no: "02", kicker: "Chiavi in mano", title: "Progettazione e realizzazione", text: "Progettazione, produzione, costruzione e montaggio con un'unica squadra; gli arredi sono prodotti nel nostro laboratorio.", design: "Dall'inizio alla fine", who: "Chi desidera un unico interlocutore", cta: "Preventivo chiavi in mano", href: "#teklif" },
+    ],
+    strip: { bold: "Realizziamo anche gli arredi:", text: "arredi su misura per il progetto, prodotti nel nostro laboratorio.", cta: "Arredi su misura", href: "/it/produzione-arredi-su-misura/" },
+  },
+  fr: {
+    items: [
+      { no: "01", kicker: "Projet", title: "Conception et plans techniques", text: "Concept, visuels 3D et plans techniques prêts pour l'exécution. Vous faites réaliser les travaux par votre propre équipe.", design: "Conception", who: "Clients disposant de leur propre équipe de réalisation", cta: "Demandez un devis", href: "#teklif" },
+      { no: "02", kicker: "Clé en main", title: "Conception et réalisation", text: "Conception, fabrication, construction et montage par une seule équipe ; le mobilier est fabriqué dans notre propre atelier.", design: "De bout en bout", who: "Clients qui souhaitent un interlocuteur unique", cta: "Devis clé en main", href: "#teklif" },
+    ],
+    strip: { bold: "Nous fabriquons aussi le mobilier :", text: "mobilier sur mesure pour le projet, fabriqué dans notre propre atelier.", cta: "Mobilier sur mesure", href: "/fr/fabrication-mobilier-sur-mesure/" },
   },
 };
 
@@ -294,6 +363,8 @@ const AI_STEPS = {
   tr: { tabs: ["Ölçüler", "İçerik", "Stil", "Üret"], steps: ["Ölçülerinizi girin", "3D taslak anında çizilir", "Yapay zeka gerçekçi görsele dönüştürür"], window: "Yapay zeka stüdyosu", generate: "Görseli üret", stand: "6 × 4 m · 24 m² · Köşe stand", room: "Salon · 5 × 6 m · 30 m²" },
   en: { tabs: ["Size", "Content", "Style", "Create"], steps: ["Enter your dimensions", "A 3D draft is drawn instantly", "AI turns it into a realistic image"], window: "AI studio", generate: "Create image", stand: "6 × 4 m · 24 m² · Corner stand", room: "Living room · 5 × 6 m · 30 m²" },
   de: { tabs: ["Maße", "Inhalt", "Stil", "Erstellen"], steps: ["Maße eingeben", "Der 3D-Entwurf entsteht sofort", "Die KI macht daraus ein realistisches Bild"], window: "KI-Studio", generate: "Bild erstellen", stand: "6 × 4 m · 24 m² · Eckstand", room: "Wohnzimmer · 5 × 6 m · 30 m²" },
+  it: { tabs: ["Misure", "Contenuti", "Stile", "Genera"], steps: ["Inserite le vostre misure", "La bozza 3D viene disegnata subito", "L'IA la trasforma in un'immagine realistica"], window: "Studio IA", generate: "Genera l'immagine", stand: "6 × 4 m · 24 m² · Stand ad angolo", room: "Soggiorno · 5 × 6 m · 30 m²" },
+  fr: { tabs: ["Dimensions", "Contenu", "Style", "Générer"], steps: ["Saisissez vos dimensions", "L'ébauche 3D est dessinée instantanément", "L'IA la transforme en image réaliste"], window: "Studio IA", generate: "Générer l'image", stand: "6 × 4 m · 24 m² · Stand d'angle", room: "Salon · 5 × 6 m · 30 m²" },
 };
 
 export function AiTeaser({ lang, stand }: { lang: Lang; stand: boolean }) {
@@ -414,6 +485,8 @@ const FAQ_T = {
   tr: { title: "Merak edilenler", faqTitle: "Sıkça sorulan sorular", boxTitle: "Sorularınıza yanıt bulamadınız mı?", box: "Bizimle iletişime geçin", more: "Devamını okuyun", all: "Tüm konuları göster" },
   en: { title: "Good to know", faqTitle: "Frequently asked questions", boxTitle: "Didn't find your answer?", box: "Get in touch", more: "Read more", all: "Show all topics" },
   de: { title: "Wissenswertes", faqTitle: "Häufige Fragen", boxTitle: "Keine Antwort gefunden?", box: "Kontakt aufnehmen", more: "Weiterlesen", all: "Alle Themen anzeigen" },
+  it: { title: "Buono a sapersi", faqTitle: "Domande frequenti", boxTitle: "Non avete trovato la risposta?", box: "Contattateci", more: "Continua a leggere", all: "Mostra tutti gli argomenti" },
+  fr: { title: "Bon à savoir", faqTitle: "Questions fréquentes", boxTitle: "Vous n'avez pas trouvé de réponse ?", box: "Contactez-nous", more: "Lire la suite", all: "Afficher tous les sujets" },
 };
 
 const FAQ_VISIBLE = 6;

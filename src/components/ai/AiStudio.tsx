@@ -44,12 +44,16 @@ const STAGE_T = {
   tr: { names: ["Alan ve ölçüler", "Sektör ve stil", "Görsel"], next: "Devam", back: "Geri" },
   en: { names: ["Space and size", "Industry and style", "Image"], next: "Continue", back: "Back" },
   de: { names: ["Fläche und Maße", "Branche und Stil", "Bild"], next: "Weiter", back: "Zurück" },
+  it: { names: ["Spazio e misure", "Settore e stile", "Immagine"], next: "Avanti", back: "Indietro" },
+  fr: { names: ["Espace et dimensions", "Secteur et style", "Image"], next: "Continuer", back: "Retour" },
 };
 // Sektör önerileri: yazarken listeden seçilebilir, listede olmayan da yazılabilir
 const SECTORS = {
   tr: ["Enerji", "Gıda ve içecek", "Tekstil ve hazır giyim", "Otomotiv", "Makine ve metal", "Plastik ve ambalaj", "İnşaat ve yapı", "Mobilya ve dekorasyon", "Sağlık ve ilaç", "Kozmetik", "Teknoloji ve yazılım", "Lojistik", "Kuyum", "Savunma", "Turizm"],
   en: ["Energy", "Food and beverage", "Textile and apparel", "Automotive", "Machinery and metal", "Plastics and packaging", "Construction", "Furniture and decoration", "Healthcare and pharma", "Cosmetics", "Technology and software", "Logistics", "Jewellery", "Defence", "Tourism"],
   de: ["Energie", "Lebensmittel und Getränke", "Textil und Bekleidung", "Automobil", "Maschinenbau und Metall", "Kunststoff und Verpackung", "Bau", "Möbel und Einrichtung", "Gesundheit und Pharma", "Kosmetik", "Technologie und Software", "Logistik", "Schmuck", "Verteidigung", "Tourismus"],
+  it: ["Energia", "Alimentare e bevande", "Tessile e abbigliamento", "Automotive", "Macchinari e metallo", "Plastica e imballaggio", "Edilizia e costruzioni", "Arredamento e decorazione", "Sanità e farmaceutica", "Cosmetica", "Tecnologia e software", "Logistica", "Gioielleria", "Difesa", "Turismo"],
+  fr: ["Énergie", "Agroalimentaire et boissons", "Textile et habillement", "Automobile", "Machines et métallurgie", "Plasturgie et emballage", "Construction et bâtiment", "Ameublement et décoration", "Santé et pharmacie", "Cosmétique", "Technologie et logiciels", "Logistique", "Bijouterie-joaillerie", "Défense", "Tourisme"],
 };
 // 3D sahnedeki sürükleme ve logo yükleme metinleri
 const SCENE_T = {
@@ -152,9 +156,75 @@ const SCENE_T = {
     logoRemove: "Logo entfernen",
     logoError: "Datei konnte nicht geöffnet werden. Bitte PNG, JPG, SVG oder WebP unter 2 MB wählen.",
   },
+  it: {
+    previewLead: "Generate l'immagine gratuitamente. Se vi piace, verificate il vostro telefono per ottenere la versione ad alta risoluzione; il vostro progetto arriva anche al nostro team.",
+    budgetTitle: "Budget indicativo · Turchia, IVA esclusa",
+    budgetNote: "È una stima di pianificazione; per le fiere all'estero la forbice è più alta.",
+    priceGuide: "Guida ai prezzi",
+    feeLink: "Calcolate il budget per la progettazione d'interni",
+    systems: { ahsap: "Legno (design su misura)", maxima: "Maxima (modulare, disponibile anche a noleggio)" },
+    previewBadge: "Anteprima",
+    unlockCta: "Ottenete l'immagine ad alta risoluzione",
+    unlockTitle: "Immagine ad alta risoluzione",
+    unlockLead: "Verificate con il codice ricevuto sul telefono; l'immagine senza filigrana si apre sullo schermo e il vostro progetto viene inviato al nostro team.",
+    verifyAndGet: "Verificate e ottenete l'immagine",
+    toOffer: "Richiedete un preventivo per questo progetto",
+    limitPreview: "Avete esaurito le 2 anteprime gratuite di oggi. Verificate il vostro telefono per continuare a generare immagini.",
+    expired: "L'anteprima è scaduta. Generate di nuovo l'immagine.",
+    testNote: "Modalità test: l'intelligenza artificiale è disattivata, perciò al posto dell'immagine viene mostrata la bozza 3D.",
+    offNote: "La generazione di immagini è al momento disattivata. Potete richiedere direttamente un preventivo con le vostre misure.",
+    failNote: "Al momento non è stato possibile generare l'immagine. Riprovate tra poco o richiedete direttamente un preventivo con le vostre misure.",
+    sendCode: "Invia il codice di verifica",
+    sending: "Invio del codice…",
+    codeLabel: "Codice a 6 cifre ricevuto sul telefono",
+    codeSent: "Vi abbiamo inviato il codice via SMS.",
+    resend: "Invia di nuovo il codice",
+    codeNeed: "Inserite il codice a 6 cifre ricevuto sul telefono.",
+    testHint: "Modalità test: non viene inviato alcun SMS, il codice è 123456.",
+    verified: "Il vostro telefono è stato verificato.",
+    free: "Inserite le misure e l'altezza del vostro spazio; l'intelligenza artificiale rispetta queste misure e crea da sé un progetto adatto al vostro settore.",
+    logo: "Logo del marchio (facoltativo)",
+    logoPick: "Caricate il logo",
+    logoHint: "PNG, JPG, SVG o WebP · massimo 2 MB",
+    logoRemove: "Rimuovi il logo",
+    logoError: "Impossibile aprire il file. Scegliete un PNG, JPG, SVG o WebP inferiore a 2 MB.",
+  },
+  fr: {
+    previewLead: "Générez l'image gratuitement. Si elle vous plaît, vérifiez votre téléphone pour obtenir la version haute résolution ; votre projet est également transmis à notre équipe.",
+    budgetTitle: "Budget estimé · Turquie, hors TVA",
+    budgetNote: "Estimation indicative ; pour les salons à l'étranger, les fourchettes sont plus élevées.",
+    priceGuide: "Guide des prix",
+    feeLink: "Calculez votre budget d'architecture intérieure",
+    systems: { ahsap: "Bois (sur mesure)", maxima: "Maxima (modulaire, également en location)" },
+    previewBadge: "Aperçu",
+    unlockCta: "Obtenir l'image haute résolution",
+    unlockTitle: "Image haute résolution",
+    unlockLead: "Vérifiez avec le code reçu sur votre téléphone ; l'image sans filigrane s'affiche à l'écran et votre projet est transmis à notre équipe.",
+    verifyAndGet: "Vérifier et obtenir l'image",
+    toOffer: "Demander un devis pour ce projet",
+    limitPreview: "Vous avez utilisé vos 2 aperçus gratuits du jour. Vérifiez votre téléphone pour continuer à générer des images.",
+    expired: "L'aperçu a expiré. Veuillez générer l'image à nouveau.",
+    testNote: "Mode test : l'IA est désactivée, l'esquisse 3D est donc affichée à la place de l'image.",
+    offNote: "La génération d'images est actuellement désactivée. Vous pouvez demander directement un devis avec vos dimensions.",
+    failNote: "L'image n'a pas pu être générée pour le moment. Réessayez dans quelques instants ou demandez directement un devis avec vos dimensions.",
+    sendCode: "Envoyer le code de vérification",
+    sending: "Envoi du code…",
+    codeLabel: "Code à 6 chiffres reçu sur votre téléphone",
+    codeSent: "Nous vous avons envoyé le code par SMS.",
+    resend: "Renvoyer le code",
+    codeNeed: "Saisissez le code à 6 chiffres reçu sur votre téléphone.",
+    testHint: "Mode test : aucun SMS n'est envoyé, le code est 123456.",
+    verified: "Votre téléphone est vérifié.",
+    free: "Indiquez les dimensions et la hauteur de votre espace ; l'IA respecte ces dimensions et conçoit elle-même un projet adapté à votre secteur.",
+    logo: "Logo de la marque (facultatif)",
+    logoPick: "Importer le logo",
+    logoHint: "PNG, JPG, SVG ou WebP · 2 Mo maximum",
+    logoRemove: "Supprimer le logo",
+    logoError: "Impossible d'ouvrir le fichier. Choisissez un PNG, JPG, SVG ou WebP de moins de 2 Mo.",
+  },
 };
 const TONE_SWATCH = { sicak: "#C9AE8A", notr: "#C8C2B8", acik: "#E2DCD1", koyu: "#6E5B48" } as const;
-const fmtNum = (n: number, lang: StudioLang) => n.toLocaleString(lang === "tr" ? "tr-TR" : lang === "de" ? "de-DE" : "en-GB", { maximumFractionDigits: 2 });
+const fmtNum = (n: number, lang: StudioLang) => n.toLocaleString({ tr: "tr-TR", en: "en-GB", de: "de-DE", it: "it-IT", fr: "fr-FR" }[lang], { maximumFractionDigits: 2 });
 
 // ---------------------------------------------------------------- Küçük parçalar
 function Field({ label, children }: { label: string; children: ReactNode }) {
@@ -206,7 +276,7 @@ const ROOM_PRESETS: [number, number][] = [
   [6, 8],
   [8, 10],
 ];
-const PRESET_T = { tr: "Hazır ölçüler", en: "Common sizes", de: "Gängige Größen" };
+const PRESET_T = { tr: "Hazır ölçüler", en: "Common sizes", de: "Gängige Größen", it: "Misure comuni", fr: "Dimensions courantes" };
 
 function Presets({ label, list, active, onPick }: { label: string; list: [number, number][]; active: [number, number]; onPick: (a: number, b: number) => void }) {
   return (

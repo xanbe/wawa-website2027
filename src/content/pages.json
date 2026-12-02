@@ -22,8 +22,8 @@
   "path": "/",
   "lang": "tr",
   "alternates": {
-   "en": "/en/homepage/",
-   "de": "/de/startseite/",
+   "en": "/en/",
+   "de": "/de/",
    "tr": "/"
   },
   "seo": {
@@ -201,7 +201,13 @@
  {
   "path": "/bodrum-ic-mimarlik/",
   "lang": "tr",
-  "alternates": {},
+  "alternates": {
+   "tr": "/bodrum-ic-mimarlik/",
+   "en": "/en/bodrum-interior-design/",
+   "de": "/de/innenarchitektur-bodrum/",
+   "it": "/it/architettura-interni-bodrum/",
+   "fr": "/fr/architecture-interieure-bodrum/"
+  },
   "seo": {
    "title": "Bodrum İç Mimar ve İç Mimarlık",
    "fullTitle": "Bodrum İç Mimar ve İç Mimarlık | Wawa Interiors",
@@ -313,7 +319,13 @@
  {
   "path": "/antalya-ic-mimarlik/",
   "lang": "tr",
-  "alternates": {},
+  "alternates": {
+   "tr": "/antalya-ic-mimarlik/",
+   "en": "/en/antalya-interior-design/",
+   "de": "/de/innenarchitektur-antalya/",
+   "it": "/it/architettura-interni-antalya/",
+   "fr": "/fr/architecture-interieure-antalya/"
+  },
   "seo": {
    "title": "Antalya İç Mimar ve İç Mimarlık",
    "fullTitle": "Antalya İç Mimar ve İç Mimarlık | Wawa Interiors",
@@ -425,7 +437,13 @@
  {
   "path": "/izmir-ic-mimarlik/",
   "lang": "tr",
-  "alternates": {},
+  "alternates": {
+   "tr": "/izmir-ic-mimarlik/",
+   "en": "/en/izmir-interior-design/",
+   "de": "/de/innenarchitektur-izmir/",
+   "it": "/it/architettura-interni-smirne/",
+   "fr": "/fr/architecture-interieure-izmir/"
+  },
   "seo": {
    "title": "İzmir İç Mimar ve İç Mimarlık",
    "fullTitle": "İzmir İç Mimar ve İç Mimarlık | Wawa Interiors",
@@ -540,7 +558,9 @@
   "alternates": {
    "en": "/en/design-with-ai/",
    "de": "/de/messestand-mit-ki/",
-   "tr": "/yapay-zeka/"
+   "tr": "/yapay-zeka/",
+   "it": "/it/progettare-con-ia/",
+   "fr": "/fr/concevoir-avec-ia/"
   },
   "seo": {
    "title": "Messestand-Design mit KI",
@@ -559,7 +579,9 @@
   "alternates": {
    "en": "/en/design-with-ai/",
    "de": "/de/messestand-mit-ki/",
-   "tr": "/yapay-zeka/"
+   "tr": "/yapay-zeka/",
+   "it": "/it/progettare-con-ia/",
+   "fr": "/fr/concevoir-avec-ia/"
   },
   "seo": {
    "title": "AI Exhibition Stand Design",
@@ -578,7 +600,9 @@
   "alternates": {
    "en": "/en/design-with-ai/",
    "de": "/de/messestand-mit-ki/",
-   "tr": "/yapay-zeka/"
+   "tr": "/yapay-zeka/",
+   "it": "/it/progettare-con-ia/",
+   "fr": "/fr/concevoir-avec-ia/"
   },
   "seo": {
    "title": "Yapay Zeka ile Fuar Standı Tasarımı",
@@ -1244,8 +1268,8 @@
   "path": "/de/",
   "lang": "de",
   "alternates": {
-   "en": "/en/homepage/",
-   "de": "/de/startseite/",
+   "en": "/en/",
+   "de": "/de/",
    "tr": "/"
   },
   "seo": {
@@ -2085,8 +2109,8 @@
   "path": "/en/",
   "lang": "en",
   "alternates": {
-   "en": "/en/homepage/",
-   "de": "/de/startseite/",
+   "en": "/en/",
+   "de": "/de/",
    "tr": "/"
   },
   "seo": {
@@ -2874,7 +2898,13 @@
  {
   "path": "/app/",
   "lang": "tr",
-  "alternates": {},
+  "alternates": {
+   "tr": "/app/",
+   "en": "/en/ai-exhibition-stand-design/",
+   "de": "/de/ki-messestand-design/",
+   "it": "/it/progettazione-stand-ia/",
+   "fr": "/fr/conception-stand-ia/"
+  },
   "seo": {
    "title": "Yapay Zeka ile Fuar Stand Tasarımı: Wawa İçmimarlık",
    "fullTitle": "Yapay Zeka ile Fuar Stand Tasarımı: Wawa İçmimarlık",
@@ -2951,5 +2981,1547 @@
     "alt": "Etkileşim Odaklı Fuar Standları"
    }
   ]
+ },
+ {
+  "path": "/en/bodrum-interior-design/",
+  "lang": "en",
+  "alternates": {
+   "tr": "/bodrum-ic-mimarlik/",
+   "en": "/en/bodrum-interior-design/",
+   "de": "/de/innenarchitektur-bodrum/",
+   "it": "/it/architettura-interni-bodrum/",
+   "fr": "/fr/architecture-interieure-bodrum/"
+  },
+  "seo": {
+   "title": "Bodrum Interior Designer and Interior Architecture",
+   "fullTitle": "Bodrum Interior Designer and Interior Architecture | WAWA Interiors",
+   "description": "Interior design decisions for holiday villas and boutique hotels in Bodrum. Review coastal conditions, maintenance and the custom furniture approach with WAWA.",
+   "ogImage": "/wp-content/uploads/elementor/thumbs/bodrum-yan-1-ruqn83j8e98ezumcfunch2sh84mppyi4295grgszl4.webp"
+  },
+  "slug": "bodrum-interior-design",
+  "title": "Bodrum Interior Design",
+  "html": "<p>When looking for an interior designer in Bodrum, the starting point of the design is how summer life will be lived in the space. A villa planned in Yalıkavak or Türkbükü and a boutique hotel in Bitez or Gündoğan have different expectations in terms of layout and maintenance. In a seaside space, a material's suitability for the conditions of use must be assessed as carefully as its appearance.</p>\n<p>WAWA Interiors is an Istanbul-based construction and contracting company with its own furniture workshop. It carries out design, technical drawings, construction and furniture production under one roof. When defining the scope of your Bodrum interior design project, the way the home or business is used, its exposure to coastal conditions and the elements to be retained should be considered together.</p>\n<img src=\"/wp-content/uploads/elementor/thumbs/bodrum-yan-1-ruqn83j8e98ezumcfunch2sh84mppyi4295grgszl4.webp\" alt=\"Bodrum terrace idea: timber armchair in front of a white wall, textured cushion and natural stone side table — illustrative image\">\n<img src=\"/wp-content/uploads/elementor/thumbs/bodrum-yan-2-ruqn87aje04lc1awcgcjjyk702e9p89g8aqg9atp38.webp\" alt=\"Bodrum villa idea: timber bed, light linen bedding and a whitewashed bedroom opening onto the sea — illustrative image\">\n<h2>From design to turnkey delivery in Bodrum</h2>\n<h2>How are indoor and outdoor living connected in a holiday villa?</h2>\n<p>In a holiday villa, the transition between indoor and outdoor spaces is a core part of daily use. When planning a home in Yalıkavak or Türkbükü, the relationship between the terrace, living room and kitchen should be examined on the plan. Eating outdoors, coming back into the house with wet things and hosting guests all create different storage needs.</p>\n<p>While the seating area faces the view, circulation routes should not be blocked. The opening of the terrace door, the use of curtains and where items taken outside are kept should be resolved together. It is not right to select outdoor and indoor furniture against the same product conditions; exposure and maintenance requirements must be assessed separately.</p>\n<ul><li>Storage at the entrance for beach gear and everyday items.</li><li>Easy access from the kitchen to the outdoor dining area.</li><li>Meeting the privacy and storage needs of the guest rooms.</li><li>Keeping the passage between terrace and living room independent of the furniture.</li></ul>\n<h2>How do humidity and salty air affect the choice of materials?</h2>\n<p>By the sea, humidity and salty air call for a more careful assessment of products' areas of use and maintenance requirements. The effect varies depending on whether the space opens directly to the outside and where the product is positioned. The same material should not be assumed to face the same conditions in every part of the house.</p>\n<p>The corrosion suitability of metal hardware, surface and edge protection for timber and board products, and drying and cleaning conditions for textiles should be checked. Simply describing a product as “durable” does not provide enough information. The manufacturer's area of use, care instructions and limitations should be reviewed at the time of selection.</p>\n<p>A humidity problem cannot be solved by choosing furniture alone. Ventilation, existing water leaks and the condition of surfaces must be assessed separately. A material recommendation is no substitute for fixing a structural or plumbing-related problem.</p>\n<h2>How should maintenance be planned in a seasonally used home?</h2>\n<p>With seasonal use, the design must also account for maintenance needs during the periods when the house is closed. Accessible cupboard interiors, storage for textiles and fewer hard-to-clean corners can be discussed at the decision stage. The same maintenance approach should not be recommended for every surface without knowing how the house is used.</p>\n<p>In our meeting, tell us which pieces stay outdoors, which items are put away at the end of a stay and who looks after the house. Removable upholstery covers or accessible connection details are among the options; every solution must be checked against the product conditions. For maintenance, it is important to keep the product instructions and to know how each surface should be cleaned.</p>\n<h2>How does a boutique hotel in Bitez and Gündoğan differ?</h2>\n<p>In a boutique hotel, the design must bring the guest experience and day-to-day operations together in the same plan. In a business planned in Bitez or Gündoğan, the visual language of the common areas and the rooms can be consistent; even so, the function of each area must be resolved separately. Guest belongings, cleaning equipment and service supplies require separate storage.</p>\n<p>In the rooms, where the suitcase will be opened, circulation around the bed, access to sockets and night lighting should be considered together. In the common areas, furniture that is easy to move and clean matters for everyday use. Being able to reach a piece when maintenance is needed is as meaningful a selection criterion as how the surface looks on day one.</p>\n<p>For custom furniture, recurring room requirements and site-specific dimensions should be drawn together. WAWA has its own workshop; production details are handled under the same roof as design and technical drawings.</p>\n<h2>How are scope and organisation defined for a Bodrum project?</h2>\n<p>Project scope relies on clearly defining the construction and furniture work that follows from the design decisions. In WAWA's turnkey approach, all processes except permits are managed. Pricing is per m² and per project; interventions in the building, materials and the need for custom production change the content of the quote.</p>\n<p>In addition to plans and photographs, it helps to point out areas exposed to the coast, existing signs of damp and pieces you would like to keep. Exact dimensions and responsibilities for production and installation should be confirmed in writing before work begins. A seasonal-use or hotel-opening target is not a substitute for a confirmed work schedule.</p>\n<p>On projects in Bodrum, our team from Istanbul works alongside the local team we collaborate with in the region. Design, technical drawing and implementation decisions are managed from one central point, so you can follow the process remotely even when you are not in Bodrum.</p>\n<h2>Which real projects can you look at for the villa approach?</h2>\n<p>In Istanbul, <a href=\"/en/portfolio/acarkent-villa-design/\">Acarkent Villa Design</a> and <a href=\"/en/portfolio/resadiye-villa-design/\">Reşadiye Villa Design</a> are examples from WAWA's real residential portfolio. You can study the images in terms of layout, furniture and the overall design language of the space.</p>\n<p>Consider the elements you like in these examples in light of how your own holiday home is used. Whether a villa solution can be applied directly to a building in Bodrum, or whether it suits coastal conditions, cannot be deduced from images alone. Material and detail decisions must be checked again for each specific project.</p>\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp\" alt=\"Mb_Konut_Tasarimi_1\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp\" alt=\"Mb_Konut_Tasarimi_2\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp\" alt=\"Mb_Konut_Tasarimi_3\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp\" alt=\"Mb_Konut_Tasarimi_10\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp\" alt=\"Iran_Tabriz_Mm_Projesi_1\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp\" alt=\"Iran_Tabriz_Mm_Projesi_13\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp\" alt=\"Iran_Tabriz_Mm_Projesi_8\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp\" alt=\"Iran_Tabriz_Mm_Projesi_7\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp\" alt=\"Iran_Tabriz_Mm_Projesi_36\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp\" alt=\"Iran_Tabriz_Mm_Projesi_34\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp\" alt=\"Modern-Villa-Modelleri-2\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp\" alt=\"Modern-Villa-Modelleri-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-2\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-3\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1_\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-1.webp\" alt=\"Almanya-Icmimar-1\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-5.webp\" alt=\"Almanya-Icmimar-5\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-8.webp\" alt=\"Almanya-Icmimar-8\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-11.webp\" alt=\"Almanya-Icmimar-11\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-12.webp\" alt=\"Almanya-Icmimar-12\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-4.webp\" alt=\"Almanya-Icmimar-4\">\n<h3>Frequently asked questions</h3>\n<p><a href=\"/en/get-offer/\">Let's talk about your Bodrum project</a>. Share the plan and requirements of your holiday home or boutique business. Phone: 0 (212) 706 2832.</p>\n<h3>Bodrum Interior Design</h3>",
+  "images": [
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/bodrum-yan-1-ruqn83j8e98ezumcfunch2sh84mppyi4295grgszl4.webp",
+    "alt": "Bodrum Teras Fikrinde Beyaz Duvar Önünde Ahşap Koltuk, Dokulu Minder Ve Doğal Taş Sehpa — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/bodrum-yan-2-ruqn87aje04lc1awcgcjjyk702e9p89g8aqg9atp38.webp",
+    "alt": "Bodrum Villa Fikrinde Ahşap Yatak, Açık Renk Keten Örtü Ve Denize Açılan Beyaz Badanalı Yatak Odası — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp",
+    "alt": "Mb_Konut_Tasarimi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp",
+    "alt": "Mb_Konut_Tasarimi_2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp",
+    "alt": "Mb_Konut_Tasarimi_3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp",
+    "alt": "Mb_Konut_Tasarimi_10"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_13"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_7"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_36"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_34"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp",
+    "alt": "Modern-Villa-Modelleri-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp",
+    "alt": "Modern-Villa-Modelleri-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1_"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-1.webp",
+    "alt": "Almanya-Icmimar-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-5.webp",
+    "alt": "Almanya-Icmimar-5"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-8.webp",
+    "alt": "Almanya-Icmimar-8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-11.webp",
+    "alt": "Almanya-Icmimar-11"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-12.webp",
+    "alt": "Almanya-Icmimar-12"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-4.webp",
+    "alt": "Almanya-Icmimar-4"
+   }
+  ]
+ },
+ {
+  "path": "/en/antalya-interior-design/",
+  "lang": "en",
+  "alternates": {
+   "tr": "/antalya-ic-mimarlik/",
+   "en": "/en/antalya-interior-design/",
+   "de": "/de/innenarchitektur-antalya/",
+   "it": "/it/architettura-interni-antalya/",
+   "fr": "/fr/architecture-interieure-antalya/"
+  },
+  "seo": {
+   "title": "Antalya Interior Designer and Interior Architecture",
+   "fullTitle": "Antalya Interior Designer and Interior Architecture | WAWA Interiors",
+   "description": "Interior design in Antalya for villas and boutique businesses: sun, flow of use and material decisions. Explore WAWA's approach.",
+   "ogImage": "/wp-content/uploads/elementor/thumbs/antalya-yan-1-rug51cxnjpokq8sdyb00i7jgm3y1wjxlvjx5rliii0.webp"
+  },
+  "slug": "antalya-interior-design",
+  "title": "Antalya Interior Design",
+  "html": "<p>When choosing an interior designer in Antalya, a space's relationship with the sun and the way it is used matter as much as how it looks. A villa in Lara or Konyaaltı and a boutique business planned in Kemer or Kaş have different needs. Everyday comfort in a home, and the guest experience and service flow in a business, should all be assessed together.</p>\n<p>WAWA Interiors is an Istanbul-based construction and contracting company. With its own furniture workshop, it handles design, technical drawings, construction and furniture production from a single source. The starting point for your Antalya interior design project is defining the existing condition of the building, its intended use and the scope of work between design and implementation.</p>\n<img src=\"/wp-content/uploads/elementor/thumbs/antalya-yan-1-rug51cxnjpokq8sdyb00i7jgm3y1wjxlvjx5rliii0.webp\" alt=\"Antalya villa idea: linen armchair, natural stone side table and a window corner lit through palm shadows — illustrative image\">\n<img src=\"/wp-content/uploads/elementor/thumbs/antalya-yan-2-rug51fr4cmjgqtib0eal0ljpsnu8o4l7pguns5km6c.webp\" alt=\"Antalya boutique hotel idea: natural stone reception, timber sun louvres and a lobby opening onto a courtyard — illustrative image\">\n<h2>From design to turnkey delivery in Antalya</h2>\n<h2>How do sun and heat affect design in Antalya?</h2>\n<p>Sun and heat influence design decisions, from how the area in front of a window is used to the choice of surfaces. How a room receives light throughout the day should be assessed before seating and work areas are positioned. Glare on an armchair facing the view, or direct light falling on a screen, can reduce comfort in use.</p>\n<p>Curtain and shading options should be planned to provide privacy without shutting out daylight completely. For textiles, timber and cladding products exposed to the sun, the manufacturer's usage information should be reviewed. Colour choice alone does not solve a heat problem; glazed surfaces, shading and air-conditioning needs must be addressed together.</p>\n<p>The position of air-conditioning units should not be left out of the furniture plan either. Airflow aimed directly at seating or sleeping spots, and maintenance access blocked by a cupboard, are issues to check during the drawing stage.</p>\n<h2>How should a villa layout be set up in Lara and Konyaaltı?</h2>\n<p>A villa layout should connect daily life in the house with the use of the garden and terrace. In a home planned in Lara or Konyaaltı, movement between the kitchen, dining area and outdoor space deserves particular attention. Situations such as the route to the garden passing through the seating group can be resolved on the plan.</p>\n<p>The family's habits, the way guests are hosted and the need to work from home define the function of each room. Having a large area does not mean every part must be filled with a lot of furniture. A balance between circulation, storage and privacy must be struck. An entrance area set aside for things brought in from outside can help keep the living room in order day to day.</p>\n<h2>Which flows should be separated in a boutique business in Kemer and Kaş?</h2>\n<p>In a boutique hotel or seasonal business, guest flow and service flow should be drawn together and the points where they get in each other's way identified. The concept of a business planned in Kemer or Kaş should be supported by how the reception, relaxation, dining and service areas work. A layout that looks good but does not meet day-to-day operational needs should be reconsidered.</p>\n<ul><li>A clear route from reception to the common areas.</li><li>Accessible storage for service and cleaning equipment.</li><li>Space in the rooms for luggage, personal belongings and everyday use.</li><li>Access to furniture and lighting fittings for maintenance.</li></ul>\n<p>The business's busy and quiet periods should be stated in the design brief. The room layout, use of the common areas and space set aside for cleaning are assessed with this information. How WAWA would organise implementation in this city around the season calendar should be confirmed separately.</p>\n<h2>How are materials and furniture chosen for intensive use?</h2>\n<p>Materials should be chosen according to how often they are touched and how they are cleaned. A villa bedroom and the entrance area of a business are not subject to the same wear. Stain removal, care instructions and, where needed, replacement of parts should be assessed as well as the look of the surface.</p>\n<p>Slip resistance, the product's suitability for wet or dry areas and surface junctions should be discussed during selection. It should not be assumed that every product can be used in every area. The cleaning method for upholstery fabric, edge details on furniture and conditions of use for metal parts should be checked against the product information.</p>\n<p>WAWA's own furniture workshop allows design and production to be handled together. For a custom reception desk, room wardrobe or storage unit, the use scenario and technical details should be defined within the same project.</p>\n<h2>How are the quote and scope of work defined for an Antalya project?</h2>\n<p>Scope is defined by assessing the design goal together with the interventions to be made in the existing building. On turnkey projects, WAWA manages all processes except permits. Construction and furniture production are part of this approach; the work items included in the project should be clearly set out in the quote and contract.</p>\n<p>Pricing is per m² and per project. The condition of the existing building services, the areas to be renovated, material choices and the need for custom furniture affect the quote. If the plan is for a business, the target opening date and the parts that will remain in use should also be shared. These should not be taken as a firm delivery commitment.</p>\n<p>On projects in Antalya, our team from Istanbul works alongside the local team we collaborate with in the region. Design, technical drawing and implementation decisions are managed from one central point, so you can follow the process remotely even when you are not in Antalya.</p>\n<h2>Which WAWA projects can help with the design meeting?</h2>\n<p><a href=\"/en/portfolio/resadiye-villa-design/\">Reşadiye Villa Design</a> in Istanbul is a real example from the WAWA portfolio for exploring the residential approach. <a href=\"/en/portfolio/gurme-restaurant-2/\">Gurme Bahçeşehir Restaurant Project</a> is a restaurant project in Istanbul. These links let you explore villa and restaurant design in their own categories.</p>\n<p>When reviewing these projects, note both the atmosphere you like and the points that do not suit your own use. The sun orientation, operational layout and existing plan of your space in Antalya are separate inputs to the design meeting.</p>\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp\" alt=\"Mb_Konut_Tasarimi_1\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp\" alt=\"Mb_Konut_Tasarimi_2\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp\" alt=\"Mb_Konut_Tasarimi_3\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp\" alt=\"Mb_Konut_Tasarimi_10\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp\" alt=\"Iran_Tabriz_Mm_Projesi_1\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp\" alt=\"Iran_Tabriz_Mm_Projesi_13\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp\" alt=\"Iran_Tabriz_Mm_Projesi_8\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp\" alt=\"Iran_Tabriz_Mm_Projesi_7\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp\" alt=\"Iran_Tabriz_Mm_Projesi_36\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp\" alt=\"Iran_Tabriz_Mm_Projesi_34\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp\" alt=\"Modern-Villa-Modelleri-2\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp\" alt=\"Modern-Villa-Modelleri-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-2\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-3\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1_\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-1.webp\" alt=\"Almanya-Icmimar-1\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-5.webp\" alt=\"Almanya-Icmimar-5\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-8.webp\" alt=\"Almanya-Icmimar-8\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-11.webp\" alt=\"Almanya-Icmimar-11\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-12.webp\" alt=\"Almanya-Icmimar-12\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-4.webp\" alt=\"Almanya-Icmimar-4\">\n<h3>Frequently asked questions</h3>\n<p><a href=\"/en/get-offer/\">Let's talk about your Antalya project</a>. Share the requirements of your villa or business. Phone: 0 (212) 706 2832.</p>\n<h3>Antalya Interior Design</h3>",
+  "images": [
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/antalya-yan-1-rug51cxnjpokq8sdyb00i7jgm3y1wjxlvjx5rliii0.webp",
+    "alt": "Antalya Villa Fikrinde Keten Koltuk, Doğal Taş Sehpa Ve Palmiye Gölgeleriyle Aydınlanan Pencere Köşesi — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/antalya-yan-2-rug51fr4cmjgqtib0eal0ljpsnu8o4l7pguns5km6c.webp",
+    "alt": "Antalya Butik Otel Fikrinde Doğal Taş Resepsiyon, Ahşap Güneş Kırıcılar Ve Avluya Açılan Lobi — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp",
+    "alt": "Mb_Konut_Tasarimi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp",
+    "alt": "Mb_Konut_Tasarimi_2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp",
+    "alt": "Mb_Konut_Tasarimi_3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp",
+    "alt": "Mb_Konut_Tasarimi_10"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_13"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_7"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_36"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_34"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp",
+    "alt": "Modern-Villa-Modelleri-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp",
+    "alt": "Modern-Villa-Modelleri-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1_"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-1.webp",
+    "alt": "Almanya-Icmimar-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-5.webp",
+    "alt": "Almanya-Icmimar-5"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-8.webp",
+    "alt": "Almanya-Icmimar-8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-11.webp",
+    "alt": "Almanya-Icmimar-11"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-12.webp",
+    "alt": "Almanya-Icmimar-12"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-4.webp",
+    "alt": "Almanya-Icmimar-4"
+   }
+  ]
+ },
+ {
+  "path": "/en/izmir-interior-design/",
+  "lang": "en",
+  "alternates": {
+   "tr": "/izmir-ic-mimarlik/",
+   "en": "/en/izmir-interior-design/",
+   "de": "/de/innenarchitektur-izmir/",
+   "it": "/it/architettura-interni-smirne/",
+   "fr": "/fr/architecture-interieure-izmir/"
+  },
+  "seo": {
+   "title": "Izmir Interior Designer and Interior Architecture",
+   "fullTitle": "Izmir Interior Designer and Interior Architecture | WAWA Interiors",
+   "description": "Interior design decisions for homes, offices and holiday homes in Izmir. Explore WAWA's approach to design, construction and furniture, and let's talk about your project.",
+   "ogImage": "/wp-content/uploads/elementor/thumbs/izmir-yan-1-rug510pr2v7ujba4xnpv3smgw3ma4hl3hvfuj00mqw.webp"
+  },
+  "slug": "izmir-interior-design",
+  "title": "Izmir Interior Design",
+  "html": "<p>When looking for an interior designer in Izmir, the first decision is how the space will be used. A city apartment in Alsancak, an office in Bornova and a holiday home in Urla cannot be resolved with the same layout. Daily life, working patterns or seasonal use change the design priorities, from storage to lighting.</p>\n<p>WAWA Interiors is an Istanbul-based construction and contracting company with its own furniture workshop. It brings design, technical drawings, construction and furniture production together under one roof. When assessing your Izmir interior design project, the first step is to clearly define the usage needs, the existing building and the limits of the work to be carried out.</p>\n<img src=\"/wp-content/uploads/elementor/thumbs/izmir-yan-1-rug510pr2v7ujba4xnpv3smgw3ma4hl3hvfuj00mqw.webp\" alt=\"Izmir city home idea: sea-view kitchen with timber cabinets, natural stone worktop and linen curtain — illustrative image\">\n<img src=\"/wp-content/uploads/elementor/thumbs/izmir-yan-2-rug514h22m40vhyou9f26oe6o1du3rcfnx0u0u1c90.webp\" alt=\"Seating corner evoking holiday homes in Alaçatı and Urla, with stone walls, timber beams and linen armchairs — illustrative image\">\n<h2>From design to turnkey delivery in Izmir</h2>\n<h2>How should the plan of a city home in Izmir be approached?</h2>\n<p>In a city home, the layout should make everyday movement easier and use the existing space in a balanced way. When renovating a flat in Alsancak or Karşıyaka, focusing only on the look of the living room is not enough. Needs such as dropping things off at the entrance, preparing food in the kitchen, working from home and hosting guests should be considered together.</p>\n<p>In an existing flat, door swings, columns and service points are the starting data for the drawings. If changes to walls are being considered, their feasibility must be assessed separately. Narrowing circulation to enlarge a room, or moving all storage into the living room, can simply shift the problem elsewhere.</p>\n<ul><li>An entrance cupboard large enough for shoes and everyday items.</li><li>Keeping the passage between kitchen and dining area open.</li><li>Defining the light, power socket and quiet needs of the work corner.</li><li>Fitting the furniture to be kept into the new plan with its dimensions.</li></ul>\n<h2>Which decisions matter most in Bornova and city-centre offices?</h2>\n<p>In office design, the priority is that staff and visitor flows work well together. In a workspace planned in Bornova or Alsancak, the needs for meetings, phone calls, focused work and reception should each be described separately. An open-plan layout does not give the same result for every team.</p>\n<p>Screens need to be positioned in relation to the windows, sound spread in the meeting area assessed and cable routes drawn together with the furniture. Storage is not just cupboard volume; access to frequently used documents and the location of shared equipment also affect workflow. The office's brand language should be built on top of these decisions.</p>\n<h2>What changes in holiday homes in Çeşme, Alaçatı and Urla?</h2>\n<p>In planning a holiday home, seasonal use, guest arrangements and the transition from outside to inside come to the fore. For a home in Çeşme, Alaçatı or Urla, it should first be established whether the house will be used only on holiday or all year round. If the same house has different periods of use, storage and seating arrangements are planned accordingly.</p>\n<p>The relationship between terrace and living room, storage for items used outdoors and how the guest room will be used day to day are all part of the design. Indoor and outdoor furniture have different selection criteria. Washable textiles and easy-to-clean surfaces are among the options; suitability should be checked against the product's area of use and care instructions.</p>\n<h2>How does custom furniture contribute to the layout?</h2>\n<p>Custom furniture is considered to resolve dimensions and usage needs that an off-the-shelf piece cannot meet. For a narrow entrance, a home working corner or an office archive, it should first be determined what will be stored and how it will be accessed. The interior organisation of a cupboard should be included in the drawings as well as its exterior.</p>\n<p>WAWA has its own furniture workshop. Running design and technical drawings under the same roof as furniture production means that dimension and detail decisions are handled together. Door openings, socket access, appliance recesses and surface junctions should be discussed before production. When reviewing material samples, cleaning and usage expectations are assessed as well as colour.</p>\n<h2>How are scope and working arrangements clarified for an Izmir project?</h2>\n<p>For the quote to be clear, the scope of design, construction and furniture work should be defined separately. In WAWA's turnkey approach, all processes except permits are managed from a single source. Pricing is per m² and per project; the existing condition, material decisions and the need for custom production affect the quote.</p>\n<p>Coming to the first meeting with the existing plan, photographs, the pieces to be kept and your usage needs helps define the scope. Dimensions on a plan and dimensions measured on site should not be treated as interchangeable. Who will carry out the work, in which stages, and the scope of delivery should be confirmed in writing.</p>\n<p>On projects in Izmir, our team from Istanbul works alongside the local team we collaborate with in the region. Design, technical drawing and implementation decisions are managed from one central point, so you can follow the process remotely even when you are not in Izmir.</p>\n<h2>Examples of WAWA projects</h2>\n<p>WAWA's <a href=\"/en/portfolio/tatbik-i-office-project/\">Tatbik-i Office Project</a> in Istanbul is a portfolio example for a workspace. <a href=\"/en/portfolio/acarkent-villa-design/\">Acarkent Villa Design</a>, meanwhile, can be viewed as a residential project in Istanbul. These projects show the design approach across different types of space.</p>\n<p>Before the meeting, you can note the layout, colour or furniture decisions you like. Rather than copying a solution directly from a project, it is more meaningful to assess it against the dimensions and way of life of your own space.</p>\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp\" alt=\"Mb_Konut_Tasarimi_1\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp\" alt=\"Mb_Konut_Tasarimi_2\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp\" alt=\"Mb_Konut_Tasarimi_3\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp\" alt=\"Mb_Konut_Tasarimi_10\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp\" alt=\"Iran_Tabriz_Mm_Projesi_1\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp\" alt=\"Iran_Tabriz_Mm_Projesi_13\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp\" alt=\"Iran_Tabriz_Mm_Projesi_8\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp\" alt=\"Iran_Tabriz_Mm_Projesi_7\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp\" alt=\"Iran_Tabriz_Mm_Projesi_36\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp\" alt=\"Iran_Tabriz_Mm_Projesi_34\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp\" alt=\"Modern-Villa-Modelleri-2\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp\" alt=\"Modern-Villa-Modelleri-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-2\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-3\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1_\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-1.webp\" alt=\"Almanya-Icmimar-1\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-5.webp\" alt=\"Almanya-Icmimar-5\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-8.webp\" alt=\"Almanya-Icmimar-8\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-11.webp\" alt=\"Almanya-Icmimar-11\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-12.webp\" alt=\"Almanya-Icmimar-12\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-4.webp\" alt=\"Almanya-Icmimar-4\">\n<h3>Frequently asked questions</h3>\n<p><a href=\"/en/get-offer/\">Let's talk about your Izmir project</a>. Share the plan of your space and your requirements. Phone: 0 (212) 706 2832.</p>\n<h3>Izmir Interior Design</h3>",
+  "images": [
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/izmir-yan-1-rug510pr2v7ujba4xnpv3smgw3ma4hl3hvfuj00mqw.webp",
+    "alt": "İzmir Kent Konutu Fikrinde Denize Bakan Mutfakta Ahşap Dolap, Doğal Taş Tezgâh Ve Keten Perde — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/izmir-yan-2-rug514h22m40vhyou9f26oe6o1du3rcfnx0u0u1c90.webp",
+    "alt": "Alaçatı Ve Urla Yazlıklarını Çağrıştıran Taş Duvarlı, Ahşap Kirişli Ve Keten Koltuklu Oturma Köşesi — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp",
+    "alt": "Mb_Konut_Tasarimi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp",
+    "alt": "Mb_Konut_Tasarimi_2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp",
+    "alt": "Mb_Konut_Tasarimi_3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp",
+    "alt": "Mb_Konut_Tasarimi_10"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_13"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_7"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_36"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_34"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp",
+    "alt": "Modern-Villa-Modelleri-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp",
+    "alt": "Modern-Villa-Modelleri-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1_"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-1.webp",
+    "alt": "Almanya-Icmimar-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-5.webp",
+    "alt": "Almanya-Icmimar-5"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-8.webp",
+    "alt": "Almanya-Icmimar-8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-11.webp",
+    "alt": "Almanya-Icmimar-11"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-12.webp",
+    "alt": "Almanya-Icmimar-12"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-4.webp",
+    "alt": "Almanya-Icmimar-4"
+   }
+  ]
+ },
+ {
+  "path": "/en/ai-exhibition-stand-design/",
+  "lang": "en",
+  "alternates": {
+   "tr": "/app/",
+   "en": "/en/ai-exhibition-stand-design/",
+   "de": "/de/ki-messestand-design/",
+   "it": "/it/progettazione-stand-ia/",
+   "fr": "/fr/conception-stand-ia/"
+  },
+  "seo": {
+   "title": "AI Exhibition Stand Design: WAWA Interiors",
+   "fullTitle": "AI Exhibition Stand Design | WAWA Interiors",
+   "description": "WAWA Interiors is revolutionising exhibition stand design with artificial intelligence. Discover us for innovative solutions.",
+   "ogImage": null
+  },
+  "slug": "ai-exhibition-stand-design",
+  "title": "AI Exhibition Stand Design: WAWA Interiors",
+  "html": "<p>At WAWA Interiors, we are opening a new era in <a href=\"/en/service/expo-design/\"><strong>exhibition stand</strong></a> design, and we make this groundbreaking process possible with artificial intelligence technology. Thanks to the superior speed, accuracy and detailed analysis that AI offers, we bring to life eye-catching stand designs that best reflect your brand identity and maximise functionality. In every project, we deliver original designs that attract visitors' attention and help you stay ahead of your competitors at the trade fair. Beyond strengthening your brand image, this innovative approach lets you make an unforgettable impression at your first contact with visitors, while also ensuring that your stand is used efficiently. Supported by AI, this process both creates visual appeal that increases your brand's impact and welcomes your visitors at the trade fair in the most effective way.</p>\n<h3>App</h3>",
+  "images": []
+ },
+ {
+  "path": "/de/innenarchitektur-bodrum/",
+  "lang": "de",
+  "alternates": {
+   "tr": "/bodrum-ic-mimarlik/",
+   "en": "/en/bodrum-interior-design/",
+   "de": "/de/innenarchitektur-bodrum/",
+   "it": "/it/architettura-interni-bodrum/",
+   "fr": "/fr/architecture-interieure-bodrum/"
+  },
+  "seo": {
+   "title": "Innenarchitekt und Innenarchitektur in Bodrum",
+   "fullTitle": "Innenarchitekt und Innenarchitektur in Bodrum | WAWA Interiors",
+   "description": "Innenarchitektonische Entscheidungen für Ferienvillen und Boutique-Hotels in Bodrum. Bewerten Sie Küstenbedingungen, Pflege und Möbel nach Maß gemeinsam mit WAWA.",
+   "ogImage": "/wp-content/uploads/elementor/thumbs/bodrum-yan-1-ruqn83j8e98ezumcfunch2sh84mppyi4295grgszl4.webp"
+  },
+  "slug": "innenarchitektur-bodrum",
+  "title": "Innenarchitektur Bodrum",
+  "html": "<p>Wenn Sie in Bodrum einen Innenarchitekten suchen, ist der Ausgangspunkt der Planung, wie das Leben im Sommer dort gestaltet werden soll. Eine Villa in Yalıkavak oder Türkbükü und ein Boutique-Hotel in Bitez oder Gündoğan stellen unterschiedliche Anforderungen an Raumaufteilung und Pflege. In einem Raum direkt am Meer muss neben dem Aussehen eines Materials auch seine Eignung für die Nutzungsbedingungen geprüft werden.</p>\n<p>WAWA Interiors ist ein in Istanbul ansässiges Bau- und Bauausführungsunternehmen mit eigener Möbelwerkstatt. Planung, technische Zeichnungen, Bau und Möbelfertigung erfolgen unter einem Dach. Bei der Festlegung des Umfangs Ihres Innenarchitekturprojekts in Bodrum sollten die Nutzung des Hauses oder Betriebs, die Belastung durch das Küstenklima und die zu erhaltenden Elemente gemeinsam betrachtet werden.</p>\n<img src=\"/wp-content/uploads/elementor/thumbs/bodrum-yan-1-ruqn83j8e98ezumcfunch2sh84mppyi4295grgszl4.webp\" alt=\"Terrassenidee für Bodrum: Holzsessel vor weißer Wand, strukturiertes Kissen und Beistelltisch aus Naturstein — Symbolbild\">\n<img src=\"/wp-content/uploads/elementor/thumbs/bodrum-yan-2-ruqn87aje04lc1awcgcjjyk702e9p89g8aqg9atp38.webp\" alt=\"Villenidee für Bodrum: Holzbett, helle Leinenbettwäsche und weiß gekalktes Schlafzimmer mit Öffnung zum Meer — Symbolbild\">\n<h2>Von der Planung bis zur schlüsselfertigen Umsetzung in Bodrum</h2>\n<h2>Wie werden Innen- und Außenleben in einer Ferienvilla verbunden?</h2>\n<p>In einer Ferienvilla ist der Übergang zwischen Innen- und Außenbereich ein zentraler Teil der täglichen Nutzung. Bei der Planung eines Hauses in Yalıkavak oder Türkbükü sollte das Zusammenspiel von Terrasse, Wohnzimmer und Küche anhand des Grundrisses untersucht werden. Das Essen im Freien, das Zurückkommen mit nassen Sachen und die Bewirtung von Gästen schaffen jeweils eigenen Stauraumbedarf.</p>\n<p>Während der Sitzbereich auf die Aussicht ausgerichtet ist, dürfen die Laufwege nicht verstellt werden. Das Öffnen der Terrassentür, die Nutzung der Vorhänge und der Platz für Dinge, die nach draußen getragen werden, sollten gemeinsam gelöst werden. Außen- und Innenmöbel nach denselben Produktbedingungen auszuwählen, ist nicht sinnvoll; Beanspruchung und Pflegebedarf müssen getrennt bewertet werden.</p>\n<ul><li>Stauraum am Eingang für Strandsachen und den täglichen Bedarf.</li><li>Bequemer Zugang von der Küche zum Essbereich im Freien.</li><li>Lösungen für Privatsphäre und Stauraum in den Gästezimmern.</li><li>Ein Übergang zwischen Terrasse und Wohnzimmer, der von Möbeln unabhängig bleibt.</li></ul>\n<h2>Wie beeinflussen Feuchtigkeit und salzhaltige Luft die Materialwahl?</h2>\n<p>Feuchtigkeit und salzhaltige Luft am Meer erfordern eine sorgfältigere Prüfung von Einsatzbereich und Pflegebedarf der Produkte. Die Wirkung hängt davon ab, ob der Raum direkt nach außen offen ist und wo das Produkt platziert wird. Man sollte nicht davon ausgehen, dass dasselbe Material in allen Teilen des Hauses denselben Bedingungen ausgesetzt ist.</p>\n<p>Bei Metallbeschlägen ist die Korrosionsbeständigkeit des Produkts zu prüfen, bei Holz- und Plattenwerkstoffen der Oberflächen- und Kantenschutz, bei Textilien die Trocknungs- und Reinigungsbedingungen. Die bloße Bezeichnung eines Produkts als „strapazierfähig“ ist keine ausreichende Information. Einsatzbereich, Pflegeanleitung und Einschränkungen des Herstellers sollten bei der Auswahl eingesehen werden.</p>\n<p>Ein Feuchtigkeitsproblem lässt sich nicht allein durch die Möbelwahl lösen. Belüftung, bestehende Wasserundichtigkeiten und der Zustand der Oberflächen müssen gesondert bewertet werden. Eine Materialempfehlung ersetzt nicht die Behebung eines baulich oder installationstechnisch bedingten Problems.</p>\n<h2>Wie sollte die Pflege in einem saisonal genutzten Haus geplant werden?</h2>\n<p>Bei saisonaler Nutzung muss die Planung auch den Pflegebedarf in den Zeiten berücksichtigen, in denen das Haus geschlossen ist. Gut zugängliche Schrankinnenräume, die Aufbewahrung von Textilien und weniger schwer zu reinigende Ecken können bereits in der Entscheidungsphase besprochen werden. Ohne die Nutzung des Hauses zu kennen, sollte nicht für jede Oberfläche derselbe Pflegeansatz empfohlen werden.</p>\n<p>Teilen Sie uns im Gespräch mit, welche Teile draußen bleiben, welche Gegenstände nach dem Aufenthalt weggeräumt werden und wer sich um das Haus kümmert. Abnehmbare Polsterbezüge oder zugängliche Verbindungsdetails gehören zu den Optionen; jede Lösung muss anhand der Produktbedingungen geprüft werden. Für die Pflege ist es wichtig, die Produktanleitungen aufzubewahren und zu wissen, wie welche Oberfläche zu reinigen ist.</p>\n<h2>Was ist bei einem Boutique-Hotel in Bitez und Gündoğan anders?</h2>\n<p>In einem Boutique-Hotel muss die Planung das Gästeerlebnis und den täglichen Betriebsablauf in einem Grundriss zusammenführen. Bei einem Betrieb in Bitez oder Gündoğan kann die Gestaltungssprache von Gemeinschaftsbereichen und Zimmern einheitlich sein; dennoch muss die Funktion jedes Bereichs eigens gelöst werden. Gästegepäck, Reinigungsgeräte und Servicematerial erfordern getrennten Stauraum.</p>\n<p>In den Zimmern sollten der Platz zum Öffnen des Koffers, die Bewegungsfläche um das Bett, der Zugang zu Steckdosen und die Nachtbeleuchtung gemeinsam bedacht werden. In den Gemeinschaftsbereichen ist es für die Nutzung wichtig, dass sich die Möbel leicht umstellen und reinigen lassen. Ein Teil bei Bedarf für die Wartung erreichen zu können, ist ein ebenso wichtiges Auswahlkriterium wie das Aussehen der Oberfläche am ersten Tag.</p>\n<p>Bei Möbeln nach Maß sollten wiederkehrende Zimmeranforderungen und raumspezifische Maße gemeinsam gezeichnet werden. WAWA verfügt über eine eigene Werkstatt; Fertigungsdetails werden unter einem Dach mit Planung und technischen Zeichnungen bearbeitet.</p>\n<h2>Wie werden Umfang und Organisation eines Projekts in Bodrum festgelegt?</h2>\n<p>Der Projektumfang beruht darauf, dass die aus den Planungsentscheidungen folgenden Bau- und Möbelarbeiten klar definiert werden. Beim schlüsselfertigen Ansatz von WAWA werden alle Abläufe außer Genehmigungen gesteuert. Die Preisgestaltung erfolgt pro m² und projektbezogen; Eingriffe in die Bausubstanz, Materialien und der Bedarf an Sonderanfertigungen verändern den Inhalt des Angebots.</p>\n<p>Zusätzlich zu Grundrissen und Fotos ist es hilfreich, die der Küste zugewandten Bereiche, vorhandene Feuchtigkeitsspuren und die Teile anzugeben, die Sie behalten möchten. Genaue Maße sowie die Verantwortlichkeiten für Fertigung und Montage sollten vor Beginn der Ausführung schriftlich festgelegt werden. Ein Ziel wie die saisonale Nutzung oder eine Hoteleröffnung ersetzt keinen bestätigten Bauzeitenplan.</p>\n<p>Bei Projekten in Bodrum arbeitet unser Team aus Istanbul mit einem lokalen Team zusammen, mit dem wir in der Region kooperieren. Planungs-, Zeichnungs- und Ausführungsentscheidungen werden zentral gesteuert; so können Sie den Ablauf auch dann aus der Ferne verfolgen, wenn Sie nicht in Bodrum sind.</p>\n<h2>Welche realisierten Projekte zeigen den Ansatz für Villen?</h2>\n<p>Das <a href=\"/de/portfolio/acarkent-villenentwurf/\">Villenprojekt Acarkent</a> und das <a href=\"/de/portfolio/resadiye-villenentwurf/\">Villenprojekt Reşadiye</a> in Istanbul sind Beispiele aus dem realen Wohnportfolio von WAWA. Sie können die Bilder im Hinblick auf Raumaufteilung, Möbel und die allgemeine Gestaltungssprache des Raums betrachten.</p>\n<p>Bewerten Sie die Elemente, die Ihnen in diesen Beispielen gefallen, mit Blick auf die Nutzung Ihres eigenen Ferienhauses. Ob sich eine Villenlösung direkt auf ein Gebäude in Bodrum übertragen lässt oder für Küstenbedingungen geeignet ist, lässt sich aus Bildern allein nicht ableiten. Material- und Detailentscheidungen müssen projektspezifisch erneut geprüft werden.</p>\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp\" alt=\"Mb_Konut_Tasarimi_1\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp\" alt=\"Mb_Konut_Tasarimi_2\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp\" alt=\"Mb_Konut_Tasarimi_3\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp\" alt=\"Mb_Konut_Tasarimi_10\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp\" alt=\"Iran_Tabriz_Mm_Projesi_1\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp\" alt=\"Iran_Tabriz_Mm_Projesi_13\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp\" alt=\"Iran_Tabriz_Mm_Projesi_8\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp\" alt=\"Iran_Tabriz_Mm_Projesi_7\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp\" alt=\"Iran_Tabriz_Mm_Projesi_36\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp\" alt=\"Iran_Tabriz_Mm_Projesi_34\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp\" alt=\"Modern-Villa-Modelleri-2\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp\" alt=\"Modern-Villa-Modelleri-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-2\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-3\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1_\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-1.webp\" alt=\"Almanya-Icmimar-1\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-5.webp\" alt=\"Almanya-Icmimar-5\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-8.webp\" alt=\"Almanya-Icmimar-8\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-11.webp\" alt=\"Almanya-Icmimar-11\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-12.webp\" alt=\"Almanya-Icmimar-12\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-4.webp\" alt=\"Almanya-Icmimar-4\">\n<h3>Häufig gestellte Fragen</h3>\n<p><a href=\"/de/angebot-erhalten/\">Sprechen wir über Ihr Projekt in Bodrum</a>. Teilen Sie uns den Grundriss und die Anforderungen Ihres Ferienhauses oder Boutique-Betriebs mit. Telefon: 0 (212) 706 2832.</p>\n<h3>Innenarchitektur Bodrum</h3>",
+  "images": [
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/bodrum-yan-1-ruqn83j8e98ezumcfunch2sh84mppyi4295grgszl4.webp",
+    "alt": "Bodrum Teras Fikrinde Beyaz Duvar Önünde Ahşap Koltuk, Dokulu Minder Ve Doğal Taş Sehpa — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/bodrum-yan-2-ruqn87aje04lc1awcgcjjyk702e9p89g8aqg9atp38.webp",
+    "alt": "Bodrum Villa Fikrinde Ahşap Yatak, Açık Renk Keten Örtü Ve Denize Açılan Beyaz Badanalı Yatak Odası — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp",
+    "alt": "Mb_Konut_Tasarimi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp",
+    "alt": "Mb_Konut_Tasarimi_2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp",
+    "alt": "Mb_Konut_Tasarimi_3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp",
+    "alt": "Mb_Konut_Tasarimi_10"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_13"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_7"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_36"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_34"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp",
+    "alt": "Modern-Villa-Modelleri-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp",
+    "alt": "Modern-Villa-Modelleri-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1_"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-1.webp",
+    "alt": "Almanya-Icmimar-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-5.webp",
+    "alt": "Almanya-Icmimar-5"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-8.webp",
+    "alt": "Almanya-Icmimar-8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-11.webp",
+    "alt": "Almanya-Icmimar-11"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-12.webp",
+    "alt": "Almanya-Icmimar-12"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-4.webp",
+    "alt": "Almanya-Icmimar-4"
+   }
+  ]
+ },
+ {
+  "path": "/de/innenarchitektur-antalya/",
+  "lang": "de",
+  "alternates": {
+   "tr": "/antalya-ic-mimarlik/",
+   "en": "/en/antalya-interior-design/",
+   "de": "/de/innenarchitektur-antalya/",
+   "it": "/it/architettura-interni-antalya/",
+   "fr": "/fr/architecture-interieure-antalya/"
+  },
+  "seo": {
+   "title": "Innenarchitekt und Innenarchitektur in Antalya",
+   "fullTitle": "Innenarchitekt und Innenarchitektur in Antalya | WAWA Interiors",
+   "description": "Innenarchitektur in Antalya für Villen und Boutique-Betriebe: Sonne, Nutzungsabläufe und Materialentscheidungen. Lernen Sie den Ansatz von WAWA kennen.",
+   "ogImage": "/wp-content/uploads/elementor/thumbs/antalya-yan-1-rug51cxnjpokq8sdyb00i7jgm3y1wjxlvjx5rliii0.webp"
+  },
+  "slug": "innenarchitektur-antalya",
+  "title": "Innenarchitektur Antalya",
+  "html": "<p>Bei der Wahl eines Innenarchitekten in Antalya zählen der Bezug eines Raums zur Sonne und seine Nutzung ebenso wie sein Aussehen. Eine Villa in Lara oder Konyaaltı und ein Boutique-Betrieb in Kemer oder Kaş haben unterschiedliche Anforderungen. Der tägliche Komfort im Wohnhaus sowie Gästeerlebnis und Serviceablauf im Betrieb sollten gemeinsam betrachtet werden.</p>\n<p>WAWA Interiors ist ein in Istanbul ansässiges Bau- und Bauausführungsunternehmen. Mit der eigenen Möbelwerkstatt deckt es Planung, technische Zeichnungen, Bau und Möbelfertigung aus einer Hand ab. Ausgangspunkt für Ihr Innenarchitekturprojekt in Antalya ist die Definition des Bestandszustands, des Nutzungszwecks und des Leistungsumfangs zwischen Planung und Ausführung.</p>\n<img src=\"/wp-content/uploads/elementor/thumbs/antalya-yan-1-rug51cxnjpokq8sdyb00i7jgm3y1wjxlvjx5rliii0.webp\" alt=\"Villenidee für Antalya: Leinensessel, Beistelltisch aus Naturstein und eine von Palmenschatten erhellte Fensterecke — Symbolbild\">\n<img src=\"/wp-content/uploads/elementor/thumbs/antalya-yan-2-rug51fr4cmjgqtib0eal0ljpsnu8o4l7pguns5km6c.webp\" alt=\"Boutique-Hotel-Idee für Antalya: Empfang aus Naturstein, Sonnenschutzlamellen aus Holz und eine zum Innenhof offene Lobby — Symbolbild\">\n<h2>Von der Planung bis zur schlüsselfertigen Umsetzung in Antalya</h2>\n<h2>Wie beeinflussen Sonne und Hitze die Planung in Antalya?</h2>\n<p>Sonne und Hitze beeinflussen Planungsentscheidungen – von der Nutzung vor dem Fenster bis zur Wahl der Oberflächen. Wie ein Raum im Tagesverlauf Licht erhält, sollte geprüft werden, bevor Sitz- und Arbeitsbereiche platziert werden. Blendung an einem zur Aussicht gerichteten Sessel oder direktes Licht auf einem Bildschirm können den Nutzungskomfort mindern.</p>\n<p>Vorhänge und Verschattung sollten so geplant werden, dass sie Privatsphäre bieten, ohne das Tageslicht ganz auszusperren. Bei Textilien, Holz- und Belagsprodukten, die der Sonne ausgesetzt sind, sollten die Nutzungshinweise des Herstellers geprüft werden. Die Farbwahl allein löst kein Hitzeproblem; Glasflächen, Verschattung und Klimatisierungsbedarf müssen gemeinsam betrachtet werden.</p>\n<p>Auch die Position der Klimageräte darf nicht getrennt von der Möbelplanung betrachtet werden. Ein Luftstrom, der direkt auf Sitz- oder Schlafplätze gerichtet ist, oder ein Wartungszugang, der von einem Schrank verdeckt wird, sind Punkte, die beim Zeichnen geprüft werden müssen.</p>\n<h2>Wie sollte die Raumaufteilung einer Villa in Lara und Konyaaltı aufgebaut sein?</h2>\n<p>Die Raumaufteilung einer Villa sollte das tägliche Leben im Haus mit der Nutzung von Garten und Terrasse verbinden. Bei einem Haus in Lara oder Konyaaltı verdienen die Wege zwischen Küche, Essbereich und Außenbereich besondere Aufmerksamkeit. Situationen wie ein Weg in den Garten, der mitten durch die Sitzgruppe führt, lassen sich im Grundriss lösen.</p>\n<p>Die Gewohnheiten der Familie, die Art, Gäste zu empfangen, und der Bedarf, von zu Hause aus zu arbeiten, bestimmen die Funktionen der Räume. Eine große Fläche bedeutet nicht, dass jeder Bereich mit vielen Möbeln gefüllt werden muss. Bewegungsflächen, Stauraum und Privatsphäre müssen im Gleichgewicht stehen. Ein eigener Eingangsbereich für Dinge, die von draußen hereinkommen, kann helfen, die tägliche Ordnung im Wohnzimmer zu bewahren.</p>\n<h2>Welche Abläufe sollten in einem Boutique-Betrieb in Kemer und Kaş getrennt werden?</h2>\n<p>In einem Boutique-Hotel oder Saisonbetrieb sollten Gäste- und Serviceabläufe gemeinsam gezeichnet und die Stellen ermittelt werden, an denen sie sich gegenseitig behindern. Das Konzept eines Betriebs in Kemer oder Kaş sollte durch die Funktionsweise von Empfang, Ruhe-, Speise- und Servicebereichen getragen werden. Eine Raumaufteilung, die gut aussieht, aber den täglichen Betriebsbedarf nicht erfüllt, sollte überdacht werden.</p>\n<ul><li>Ein gut verständlicher Weg vom Empfang zu den Gemeinschaftsbereichen.</li><li>Gut zugängliche Aufbewahrung für Service- und Reinigungsgeräte.</li><li>Platz in den Zimmern für Koffer, persönliche Gegenstände und den täglichen Gebrauch.</li><li>Zugang zu Möbeln und Leuchten für die Wartung.</li></ul>\n<p>Die stark und schwach ausgelasteten Zeiten des Betriebs sollten im Planungsbriefing angegeben werden. Zimmeraufteilung, Nutzung der Gemeinschaftsbereiche und Flächen für die Reinigung werden anhand dieser Angaben bewertet. Wie WAWA die Ausführung in dieser Stadt entsprechend dem Saisonkalender organisieren würde, ist gesondert abzustimmen.</p>\n<h2>Wie werden Materialien und Möbel für intensive Nutzung ausgewählt?</h2>\n<p>Materialien sollten nach Berührungshäufigkeit und Reinigungsart ausgewählt werden. Ein Villenschlafzimmer und der Eingangsbereich eines Betriebs unterliegen nicht derselben Abnutzung. Neben dem Aussehen der Oberfläche sollten auch Fleckenreinigung, Pflegeanleitung und gegebenenfalls der Austausch von Teilen bewertet werden.</p>\n<p>Rutschfestigkeit, die Eignung des Produkts für Nass- oder Trockenbereiche und Oberflächenanschlüsse sollten bei der Auswahl besprochen werden. Es sollte nicht angenommen werden, dass jedes Produkt in allen Bereichen eingesetzt werden kann. Reinigungsmethode bei Polsterstoffen, Kantendetails bei Möbeln und Einsatzbedingungen bei Metallteilen sollten anhand der Produktinformationen geprüft werden.</p>\n<p>Die eigene Möbelwerkstatt von WAWA ermöglicht es, Planung und Fertigung gemeinsam zu bearbeiten. Für eine maßgefertigte Empfangstheke, einen Zimmerschrank oder ein Stauraummöbel sollten Nutzungsszenario und technische Details im selben Projekt festgelegt werden.</p>\n<h2>Wie werden Angebot und Ausführungsumfang eines Projekts in Antalya festgelegt?</h2>\n<p>Der Umfang ergibt sich aus der gemeinsamen Betrachtung des Planungsziels und der Eingriffe in den Bestand. Bei schlüsselfertigen Aufträgen steuert WAWA alle Abläufe außer Genehmigungen. Bau und Möbelfertigung sind Teil dieses Ansatzes; die im Projekt enthaltenen Leistungen sollten in Angebot und Vertrag klar festgelegt werden.</p>\n<p>Die Preisgestaltung erfolgt pro m² und projektbezogen. Der Zustand der vorhandenen Haustechnik, die zu erneuernden Bereiche, die Materialwahl und der Bedarf an Möbeln nach Maß beeinflussen das Angebot. Wird ein Plan für einen Betrieb erstellt, sollten auch das angestrebte Eröffnungsdatum und die Bereiche, die in Betrieb bleiben, mitgeteilt werden. Diese Angaben sind nicht als verbindliche Fertigstellungszusage zu verstehen.</p>\n<p>Bei Projekten in Antalya arbeitet unser Team aus Istanbul mit einem lokalen Team zusammen, mit dem wir in der Region kooperieren. Planungs-, Zeichnungs- und Ausführungsentscheidungen werden zentral gesteuert; so können Sie den Ablauf auch dann aus der Ferne verfolgen, wenn Sie nicht in Antalya sind.</p>\n<h2>Welche Arbeiten von WAWA helfen beim Planungsgespräch?</h2>\n<p>Das <a href=\"/de/portfolio/resadiye-villenentwurf/\">Villenprojekt Reşadiye</a> in Istanbul ist ein reales Beispiel aus dem WAWA-Portfolio, um den Ansatz im Wohnbereich kennenzulernen. Das <a href=\"/de/portfolio/gurme-restaurant/\">Restaurantprojekt Gurme Bahçeşehir</a> zeigt eine Restaurantarbeit in Istanbul. Über diese Links können Sie Villen- und Restaurantplanung in ihren jeweiligen Kategorien ansehen.</p>\n<p>Notieren Sie beim Betrachten dieser Projekte sowohl die Atmosphäre, die Ihnen gefällt, als auch die Punkte, die nicht zu Ihrer eigenen Nutzung passen. Sonnenausrichtung, Betriebsablauf und vorhandener Grundriss Ihres Raums in Antalya sind eigene Grundlagen für das Planungsgespräch.</p>\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp\" alt=\"Mb_Konut_Tasarimi_1\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp\" alt=\"Mb_Konut_Tasarimi_2\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp\" alt=\"Mb_Konut_Tasarimi_3\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp\" alt=\"Mb_Konut_Tasarimi_10\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp\" alt=\"Iran_Tabriz_Mm_Projesi_1\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp\" alt=\"Iran_Tabriz_Mm_Projesi_13\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp\" alt=\"Iran_Tabriz_Mm_Projesi_8\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp\" alt=\"Iran_Tabriz_Mm_Projesi_7\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp\" alt=\"Iran_Tabriz_Mm_Projesi_36\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp\" alt=\"Iran_Tabriz_Mm_Projesi_34\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp\" alt=\"Modern-Villa-Modelleri-2\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp\" alt=\"Modern-Villa-Modelleri-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-2\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-3\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1_\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-1.webp\" alt=\"Almanya-Icmimar-1\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-5.webp\" alt=\"Almanya-Icmimar-5\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-8.webp\" alt=\"Almanya-Icmimar-8\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-11.webp\" alt=\"Almanya-Icmimar-11\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-12.webp\" alt=\"Almanya-Icmimar-12\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-4.webp\" alt=\"Almanya-Icmimar-4\">\n<h3>Häufig gestellte Fragen</h3>\n<p><a href=\"/de/angebot-erhalten/\">Sprechen wir über Ihr Projekt in Antalya</a>. Teilen Sie uns die Anforderungen Ihrer Villa oder Ihres Betriebs mit. Telefon: 0 (212) 706 2832.</p>\n<h3>Innenarchitektur Antalya</h3>",
+  "images": [
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/antalya-yan-1-rug51cxnjpokq8sdyb00i7jgm3y1wjxlvjx5rliii0.webp",
+    "alt": "Antalya Villa Fikrinde Keten Koltuk, Doğal Taş Sehpa Ve Palmiye Gölgeleriyle Aydınlanan Pencere Köşesi — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/antalya-yan-2-rug51fr4cmjgqtib0eal0ljpsnu8o4l7pguns5km6c.webp",
+    "alt": "Antalya Butik Otel Fikrinde Doğal Taş Resepsiyon, Ahşap Güneş Kırıcılar Ve Avluya Açılan Lobi — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp",
+    "alt": "Mb_Konut_Tasarimi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp",
+    "alt": "Mb_Konut_Tasarimi_2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp",
+    "alt": "Mb_Konut_Tasarimi_3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp",
+    "alt": "Mb_Konut_Tasarimi_10"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_13"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_7"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_36"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_34"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp",
+    "alt": "Modern-Villa-Modelleri-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp",
+    "alt": "Modern-Villa-Modelleri-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1_"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-1.webp",
+    "alt": "Almanya-Icmimar-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-5.webp",
+    "alt": "Almanya-Icmimar-5"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-8.webp",
+    "alt": "Almanya-Icmimar-8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-11.webp",
+    "alt": "Almanya-Icmimar-11"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-12.webp",
+    "alt": "Almanya-Icmimar-12"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-4.webp",
+    "alt": "Almanya-Icmimar-4"
+   }
+  ]
+ },
+ {
+  "path": "/de/innenarchitektur-izmir/",
+  "lang": "de",
+  "alternates": {
+   "tr": "/izmir-ic-mimarlik/",
+   "en": "/en/izmir-interior-design/",
+   "de": "/de/innenarchitektur-izmir/",
+   "it": "/it/architettura-interni-smirne/",
+   "fr": "/fr/architecture-interieure-izmir/"
+  },
+  "seo": {
+   "title": "Innenarchitekt und Innenarchitektur in Izmir",
+   "fullTitle": "Innenarchitekt und Innenarchitektur in Izmir | WAWA Interiors",
+   "description": "Innenarchitektonische Entscheidungen für Wohnungen, Büros und Ferienhäuser in Izmir. Lernen Sie den Ansatz von WAWA für Planung, Bau und Möbel kennen und sprechen Sie mit uns über Ihr Projekt.",
+   "ogImage": "/wp-content/uploads/elementor/thumbs/izmir-yan-1-rug510pr2v7ujba4xnpv3smgw3ma4hl3hvfuj00mqw.webp"
+  },
+  "slug": "innenarchitektur-izmir",
+  "title": "Innenarchitektur Izmir",
+  "html": "<p>Wenn Sie in Izmir einen Innenarchitekten suchen, ist die erste Entscheidung, wie der Raum genutzt werden soll. Eine Stadtwohnung in Alsancak, ein Büro in Bornova und ein Ferienhaus in Urla lassen sich nicht mit derselben Raumaufteilung lösen. Alltag, Arbeitsweise oder saisonale Nutzung verändern die Prioritäten der Planung – vom Stauraum bis zur Beleuchtung.</p>\n<p>WAWA Interiors ist ein in Istanbul ansässiges Bau- und Bauausführungsunternehmen mit eigener Möbelwerkstatt. Planung, technische Zeichnungen, Bau und Möbelfertigung sind unter einem Dach vereint. Bei der Bewertung Ihres Innenarchitekturprojekts in Izmir sollten zunächst die Nutzungsanforderungen, der Bestand und die Grenzen der auszuführenden Arbeiten klar definiert werden.</p>\n<img src=\"/wp-content/uploads/elementor/thumbs/izmir-yan-1-rug510pr2v7ujba4xnpv3smgw3ma4hl3hvfuj00mqw.webp\" alt=\"Idee für eine Stadtwohnung in Izmir: Küche mit Meerblick, Holzschränke, Arbeitsplatte aus Naturstein und Leinenvorhang — Symbolbild\">\n<img src=\"/wp-content/uploads/elementor/thumbs/izmir-yan-2-rug514h22m40vhyou9f26oe6o1du3rcfnx0u0u1c90.webp\" alt=\"An Ferienhäuser in Alaçatı und Urla erinnernde Sitzecke mit Steinwand, Holzbalken und Leinensesseln — Symbolbild\">\n<h2>Von der Planung bis zur schlüsselfertigen Umsetzung in Izmir</h2>\n<h2>Wie sollte der Grundriss einer Stadtwohnung in Izmir angegangen werden?</h2>\n<p>In einer Stadtwohnung sollte die Raumaufteilung die täglichen Wege erleichtern und die vorhandene Fläche ausgewogen nutzen. Bei der Renovierung einer Wohnung in Alsancak oder Karşıyaka reicht es nicht, sich nur auf das Aussehen des Wohnzimmers zu konzentrieren. Ablageflächen im Eingang, die Vorbereitung in der Küche, das Arbeiten von zu Hause und die Bewirtung von Gästen sollten gemeinsam bedacht werden.</p>\n<p>In einer bestehenden Wohnung sind Türaufschläge, Stützen und Installationspunkte die Ausgangsdaten der Planung. Werden Wandänderungen erwogen, muss deren Umsetzbarkeit gesondert geprüft werden. Wer Laufwege verengt, um einen Raum zu vergrößern, oder den gesamten Stauraum ins Wohnzimmer verlegt, verlagert das Nutzungsproblem womöglich nur an eine andere Stelle.</p>\n<ul><li>Ein Garderobenschrank, der für Schuhe und Alltagsgegenstände ausreicht.</li><li>Ein offener Übergang zwischen Küche und Essbereich.</li><li>Klärung von Licht-, Steckdosen- und Ruhebedarf für die Arbeitsecke.</li><li>Maßgenaue Einplanung der zu erhaltenden Möbel im neuen Grundriss.</li></ul>\n<h2>Welche Entscheidungen stehen bei Büros in Bornova und im Stadtzentrum im Vordergrund?</h2>\n<p>Bei der Büroplanung hat das reibungslose Zusammenspiel der Wege von Mitarbeitenden und Besuchern Priorität. Bei einem Arbeitsbereich in Bornova oder Alsancak sollten die Anforderungen an Besprechungen, Telefonate, konzentriertes Arbeiten und Empfang jeweils gesondert beschrieben werden. Ein Großraumbüro führt nicht bei jedem Team zum gleichen Ergebnis.</p>\n<p>Bildschirme müssen im Verhältnis zu den Fenstern positioniert, die Schallausbreitung im Besprechungsbereich bewertet und die Kabelführung zusammen mit den Möbeln geplant werden. Stauraum ist nicht nur Schrankvolumen; auch der Zugriff auf häufig genutzte Unterlagen und der Standort gemeinsam genutzter Geräte beeinflussen den Arbeitsablauf. Die Markensprache des Büros sollte auf diesen Entscheidungen aufbauen.</p>\n<h2>Was ist bei Ferienhäusern in Çeşme, Alaçatı und Urla anders?</h2>\n<p>Bei der Planung eines Ferienhauses stehen saisonale Nutzung, die Unterbringung von Gästen und der Übergang von draußen nach drinnen im Vordergrund. Bei einem Haus in Çeşme, Alaçatı oder Urla sollte zunächst geklärt werden, ob es nur im Urlaub oder ganzjährig genutzt wird. Gibt es im selben Haus unterschiedliche Nutzungszeiten, werden Stauraum und Sitzanordnung entsprechend geplant.</p>\n<p>Der Bezug zwischen Terrasse und Wohnzimmer, die Aufbewahrung von Dingen, die draußen genutzt werden, und die Nutzung des Gästezimmers im Alltag sind Teil der Planung. Für Innen- und Außenmöbel gelten unterschiedliche Auswahlkriterien. Waschbare Textilien und leicht zu reinigende Oberflächen gehören zu den Optionen; die Eignung sollte anhand des Einsatzbereichs und der Pflegeanleitung des Produkts geprüft werden.</p>\n<h2>Wie tragen Möbel nach Maß zur Raumaufteilung bei?</h2>\n<p>Möbel nach Maß kommen in Betracht, um Maße und Nutzungsanforderungen zu lösen, zu denen ein Fertigmöbel nicht passt. Bei einem schmalen Eingang, einer Arbeitsecke zu Hause oder einem Büroarchiv sollte zunächst festgelegt werden, was aufbewahrt wird und wie man darauf zugreift. Neben dem äußeren Erscheinungsbild eines Schranks muss auch seine Inneneinteilung in die Zeichnung einfließen.</p>\n<p>WAWA verfügt über eine eigene Möbelwerkstatt. Da Planung und technische Zeichnungen unter einem Dach mit der Möbelfertigung erfolgen, werden Maß- und Detailentscheidungen gemeinsam getroffen. Öffnung der Fronten, Zugang zu Steckdosen, Gerätenischen und Oberflächenanschlüsse sollten vor der Fertigung besprochen werden. Bei der Prüfung von Materialmustern werden neben der Farbe auch Reinigung und Nutzungserwartungen bewertet.</p>\n<h2>Wie werden Umfang und Arbeitsorganisation eines Projekts in Izmir geklärt?</h2>\n<p>Damit das Angebot nachvollziehbar ist, sollte der Umfang von Planungs-, Bau- und Möbelarbeiten jeweils gesondert definiert werden. Beim schlüsselfertigen Ansatz von WAWA werden alle Abläufe außer Genehmigungen aus einer Hand gesteuert. Die Preisgestaltung erfolgt pro m² und projektbezogen; Bestand, Materialentscheidungen und der Bedarf an Sonderanfertigungen beeinflussen das Angebot.</p>\n<p>Wenn Sie zum ersten Gespräch den vorhandenen Grundriss, Fotos, die zu erhaltenden Teile und Ihre Nutzungsanforderungen mitbringen, lässt sich der Umfang leichter bestimmen. Maße aus dem Plan und vor Ort genommene Maße sind nicht gleichzusetzen. Wer die Arbeiten in welchen Phasen ausführt und welcher Leistungsumfang übergeben wird, sollte schriftlich festgelegt werden.</p>\n<p>Bei Projekten in Izmir arbeitet unser Team aus Istanbul mit einem lokalen Team zusammen, mit dem wir in der Region kooperieren. Planungs-, Zeichnungs- und Ausführungsentscheidungen werden zentral gesteuert; so können Sie den Ablauf auch dann aus der Ferne verfolgen, wenn Sie nicht in Izmir sind.</p>\n<h2>Beispiele aus WAWA-Projekten</h2>\n<p>Das <a href=\"/de/portfolio/tatbik-i-bueroprojekt/\">Büroprojekt Tatbik-i</a> von WAWA in Istanbul ist ein Portfoliobeispiel für einen Arbeitsbereich. Das <a href=\"/de/portfolio/acarkent-villenentwurf/\">Villenprojekt Acarkent</a> lässt sich als Wohnprojekt in Istanbul betrachten. Diese Arbeiten zeigen den Planungsansatz bei unterschiedlichen Raumtypen.</p>\n<p>Vor dem Gespräch können Sie Raumaufteilungen, Farben oder Möbelentscheidungen notieren, die Ihnen gefallen. Statt eine Lösung aus einem Projekt direkt zu übernehmen, ist es sinnvoller, sie anhand der Maße und der Lebensweise in Ihrem eigenen Raum zu bewerten.</p>\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp\" alt=\"Mb_Konut_Tasarimi_1\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp\" alt=\"Mb_Konut_Tasarimi_2\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp\" alt=\"Mb_Konut_Tasarimi_3\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp\" alt=\"Mb_Konut_Tasarimi_10\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp\" alt=\"Iran_Tabriz_Mm_Projesi_1\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp\" alt=\"Iran_Tabriz_Mm_Projesi_13\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp\" alt=\"Iran_Tabriz_Mm_Projesi_8\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp\" alt=\"Iran_Tabriz_Mm_Projesi_7\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp\" alt=\"Iran_Tabriz_Mm_Projesi_36\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp\" alt=\"Iran_Tabriz_Mm_Projesi_34\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp\" alt=\"Modern-Villa-Modelleri-2\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp\" alt=\"Modern-Villa-Modelleri-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-2\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-3\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1_\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-1.webp\" alt=\"Almanya-Icmimar-1\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-5.webp\" alt=\"Almanya-Icmimar-5\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-8.webp\" alt=\"Almanya-Icmimar-8\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-11.webp\" alt=\"Almanya-Icmimar-11\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-12.webp\" alt=\"Almanya-Icmimar-12\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-4.webp\" alt=\"Almanya-Icmimar-4\">\n<h3>Häufig gestellte Fragen</h3>\n<p><a href=\"/de/angebot-erhalten/\">Sprechen wir über Ihr Projekt in Izmir</a>. Teilen Sie uns den Grundriss Ihres Raums und Ihre Anforderungen mit. Telefon: 0 (212) 706 2832.</p>\n<h3>Innenarchitektur Izmir</h3>",
+  "images": [
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/izmir-yan-1-rug510pr2v7ujba4xnpv3smgw3ma4hl3hvfuj00mqw.webp",
+    "alt": "İzmir Kent Konutu Fikrinde Denize Bakan Mutfakta Ahşap Dolap, Doğal Taş Tezgâh Ve Keten Perde — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/izmir-yan-2-rug514h22m40vhyou9f26oe6o1du3rcfnx0u0u1c90.webp",
+    "alt": "Alaçatı Ve Urla Yazlıklarını Çağrıştıran Taş Duvarlı, Ahşap Kirişli Ve Keten Koltuklu Oturma Köşesi — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp",
+    "alt": "Mb_Konut_Tasarimi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp",
+    "alt": "Mb_Konut_Tasarimi_2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp",
+    "alt": "Mb_Konut_Tasarimi_3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp",
+    "alt": "Mb_Konut_Tasarimi_10"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_13"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_7"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_36"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_34"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp",
+    "alt": "Modern-Villa-Modelleri-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp",
+    "alt": "Modern-Villa-Modelleri-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1_"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-1.webp",
+    "alt": "Almanya-Icmimar-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-5.webp",
+    "alt": "Almanya-Icmimar-5"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-8.webp",
+    "alt": "Almanya-Icmimar-8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-11.webp",
+    "alt": "Almanya-Icmimar-11"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-12.webp",
+    "alt": "Almanya-Icmimar-12"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-4.webp",
+    "alt": "Almanya-Icmimar-4"
+   }
+  ]
+ },
+ {
+  "path": "/de/ki-messestand-design/",
+  "lang": "de",
+  "alternates": {
+   "tr": "/app/",
+   "en": "/en/ai-exhibition-stand-design/",
+   "de": "/de/ki-messestand-design/",
+   "it": "/it/progettazione-stand-ia/",
+   "fr": "/fr/conception-stand-ia/"
+  },
+  "seo": {
+   "title": "Messestanddesign mit KI: WAWA Interiors",
+   "fullTitle": "Messestanddesign mit KI | WAWA Interiors",
+   "description": "WAWA Interiors revolutioniert das Messestanddesign mit künstlicher Intelligenz. Entdecken Sie uns für innovative Lösungen.",
+   "ogImage": null
+  },
+  "slug": "ki-messestand-design",
+  "title": "Messestanddesign mit KI: WAWA Interiors",
+  "html": "<p>Bei WAWA Interiors eröffnen wir eine neue Ära in der Gestaltung von <a href=\"/de/service/messe-stand/\"><strong>Messeständen</strong></a> und machen diesen bahnbrechenden Prozess mit Technologie der künstlichen Intelligenz möglich. Dank der überlegenen Geschwindigkeit, Genauigkeit und Detailanalyse, die KI bietet, setzen wir auffällige Standdesigns um, die die Identität Ihrer Marke bestmöglich widerspiegeln und die Funktionalität maximieren. In jedem Projekt bieten wir originelle Designs, die die Aufmerksamkeit der Besucher auf sich ziehen und Ihnen helfen, Ihre Mitbewerber auf der Messe hinter sich zu lassen. Über die Stärkung Ihres Markenimages hinaus ermöglicht Ihnen dieser innovative Ansatz, beim ersten Kontakt mit Ihren Besuchern einen unvergesslichen Eindruck zu hinterlassen, und gewährleistet zugleich eine effiziente Nutzung Ihres Stands. Dieser KI-gestützte Prozess schafft eine visuelle Anziehungskraft, die die Wirkung Ihrer Marke steigert, und empfängt Ihre Besucher auf der Messe auf die wirkungsvollste Weise.</p>\n<h3>App</h3>",
+  "images": []
+ },
+ {
+  "path": "/it/architettura-interni-bodrum/",
+  "lang": "it",
+  "alternates": {
+   "tr": "/bodrum-ic-mimarlik/",
+   "en": "/en/bodrum-interior-design/",
+   "de": "/de/innenarchitektur-bodrum/",
+   "it": "/it/architettura-interni-bodrum/",
+   "fr": "/fr/architecture-interieure-bodrum/"
+  },
+  "seo": {
+   "title": "Architetto d'interni e architettura d'interni a Bodrum",
+   "fullTitle": "Architetto d'interni e architettura d'interni a Bodrum | WAWA Interiors",
+   "description": "Scelte di architettura d'interni per ville per le vacanze e boutique hotel a Bodrum. Valutate con WAWA condizioni costiere, manutenzione e approccio agli arredi su misura.",
+   "ogImage": "/wp-content/uploads/elementor/thumbs/bodrum-yan-1-ruqn83j8e98ezumcfunch2sh84mppyi4295grgszl4.webp"
+  },
+  "slug": "architettura-interni-bodrum",
+  "title": "Architettura d'interni a Bodrum",
+  "html": "<p>Quando cercate un architetto d'interni a Bodrum, il punto di partenza del progetto è il modo in cui si vivrà l'estate. Una villa pensata a Yalıkavak o Türkbükü e un boutique hotel a Bitez o Gündoğan hanno esigenze diverse in termini di distribuzione degli spazi e manutenzione. In un ambiente in riva al mare, l'idoneità di un materiale alle condizioni d'uso va valutata con la stessa attenzione del suo aspetto.</p>\n<p>WAWA Interiors è un'impresa di costruzioni e appalti con sede a Istanbul, dotata di un proprio laboratorio per la produzione di arredi. Progettazione, disegni tecnici, costruzione e produzione di arredi sono gestiti sotto lo stesso tetto. Nel definire la portata del vostro progetto di architettura d'interni a Bodrum, occorre considerare insieme l'organizzazione d'uso della casa o dell'attività, l'esposizione alle condizioni costiere e gli elementi da conservare.</p>\n<img src=\"/wp-content/uploads/elementor/thumbs/bodrum-yan-1-ruqn83j8e98ezumcfunch2sh84mppyi4295grgszl4.webp\" alt=\"Idea di terrazza a Bodrum: poltrona in legno davanti a un muro bianco, cuscino materico e tavolino in pietra naturale — immagine illustrativa\">\n<img src=\"/wp-content/uploads/elementor/thumbs/bodrum-yan-2-ruqn87aje04lc1awcgcjjyk702e9p89g8aqg9atp38.webp\" alt=\"Idea di villa a Bodrum: letto in legno, biancheria in lino chiaro e camera da letto imbiancata a calce che si apre sul mare — immagine illustrativa\">\n<h2>Dal progetto alla realizzazione chiavi in mano a Bodrum</h2>\n<h2>Come si collegano vita interna ed esterna in una villa per le vacanze?</h2>\n<p>In una villa per le vacanze, il passaggio tra interno ed esterno è una parte fondamentale dell'uso quotidiano. Quando si progetta una casa a Yalıkavak o Türkbükü, il rapporto tra terrazza, soggiorno e cucina va studiato sulla pianta. Mangiare all'aperto, rientrare in casa con oggetti bagnati e ospitare persone creano esigenze di contenimento diverse.</p>\n<p>Mentre la zona giorno si orienta verso la vista, i percorsi non devono essere ostruiti. L'apertura della porta della terrazza, l'uso delle tende e la collocazione degli oggetti da portare all'esterno vanno risolti insieme. Non è corretto scegliere arredi da esterno e da interno secondo le stesse condizioni di prodotto; esposizione ed esigenze di manutenzione vanno valutate separatamente.</p>\n<ul><li>Spazio di contenimento all'ingresso per l'attrezzatura da spiaggia e l'uso quotidiano.</li><li>Accesso agevole dalla cucina alla zona pranzo esterna.</li><li>Soluzioni per la privacy e il contenimento nelle camere degli ospiti.</li><li>Un passaggio tra terrazza e soggiorno indipendente dagli arredi.</li></ul>\n<h2>In che modo umidità e salsedine influiscono sulla scelta dei materiali?</h2>\n<p>In riva al mare, umidità e salsedine richiedono una valutazione più attenta del campo d'impiego e delle esigenze di manutenzione dei prodotti. L'effetto varia a seconda che l'ambiente si apra o meno direttamente sull'esterno e della posizione del prodotto. Non bisogna dare per scontato che lo stesso materiale si trovi nelle stesse condizioni in tutte le parti della casa.</p>\n<p>Occorre verificare l'idoneità alla corrosione della ferramenta metallica, la protezione di superfici e bordi nei prodotti in legno e pannelli e le condizioni di asciugatura e pulizia dei tessili. Definire un prodotto semplicemente “resistente” non fornisce informazioni sufficienti. Al momento della scelta vanno consultati il campo d'impiego indicato dal produttore, le istruzioni di manutenzione e le limitazioni.</p>\n<p>Un problema di umidità non si risolve solo scegliendo gli arredi. Ventilazione, eventuali infiltrazioni d'acqua e stato delle superfici vanno valutati a parte. Un suggerimento sui materiali non sostituisce la risoluzione di un problema di origine strutturale o impiantistica.</p>\n<h2>Come pensare la manutenzione in una casa abitata stagionalmente?</h2>\n<p>Con un uso stagionale, il progetto deve tenere conto anche delle esigenze di manutenzione nei periodi in cui la casa resta chiusa. Interni degli armadi facilmente accessibili, la conservazione dei tessili e la riduzione degli angoli difficili da pulire possono essere discussi in fase decisionale. Senza conoscere il modo in cui la casa viene vissuta, non si dovrebbe proporre lo stesso approccio di manutenzione per ogni superficie.</p>\n<p>Durante il colloquio indicateci quali elementi restano all'esterno, quali oggetti vengono riposti al termine del soggiorno e chi si occupa della casa. Rivestimenti sfoderabili o dettagli di giunzione accessibili sono tra le opzioni possibili; ogni soluzione va verificata rispetto alle condizioni del prodotto. Per la manutenzione è importante conservare le istruzioni dei prodotti e sapere come pulire ciascuna superficie.</p>\n<h2>In che cosa si distingue un boutique hotel a Bitez e Gündoğan?</h2>\n<p>In un boutique hotel, il progetto deve far convivere nella stessa pianta l'esperienza di soggiorno e l'organizzazione quotidiana della struttura. In un'attività pensata a Bitez o Gündoğan, il linguaggio visivo delle aree comuni e delle camere può essere coerente; ciononostante la funzione di ogni ambiente va risolta separatamente. Bagagli degli ospiti, attrezzature per le pulizie e materiale di servizio richiedono spazi di contenimento distinti.</p>\n<p>Nelle camere vanno considerati insieme il punto in cui aprire la valigia, la circolazione intorno al letto, l'accesso alle prese e l'illuminazione notturna. Nelle aree comuni è importante, per l'uso quotidiano, che gli arredi siano facili da spostare e da pulire. Poter raggiungere un elemento quando serve una manutenzione è un criterio di scelta significativo quanto l'aspetto della superficie il primo giorno.</p>\n<p>Negli arredi su misura, le esigenze ricorrenti delle camere e le misure specifiche dello spazio vanno disegnate insieme. WAWA dispone di un proprio laboratorio; i dettagli di produzione vengono affrontati sotto lo stesso tetto della progettazione e dei disegni tecnici.</p>\n<h2>Come si definiscono portata e organizzazione di un progetto a Bodrum?</h2>\n<p>La portata del progetto si basa sulla chiara definizione dei lavori edili e di arredo che derivano dalle scelte progettuali. Nell'approccio chiavi in mano di WAWA vengono gestiti tutti i processi, esclusi i permessi. I prezzi sono calcolati al m² e per progetto; interventi sull'edificio, materiali e necessità di produzione su misura modificano il contenuto del preventivo.</p>\n<p>Oltre a piante e fotografie, è utile indicare le zone esposte verso la costa, eventuali tracce di umidità e gli elementi che desiderate conservare. Misure definitive e responsabilità di produzione e montaggio vanno chiarite per iscritto prima dell'avvio dei lavori. L'obiettivo di un uso stagionale o dell'apertura di un hotel non sostituisce un cronoprogramma confermato.</p>\n<p>Nei progetti a Bodrum, il nostro team che arriva da Istanbul lavora insieme alla squadra con cui collaboriamo sul posto. Le decisioni di progettazione, disegno tecnico e realizzazione sono gestite da un'unica sede; potete seguire il processo a distanza anche nei periodi in cui non siete a Bodrum.</p>\n<h2>Quali progetti reali si possono consultare per l'approccio alle ville?</h2>\n<p>Il <a href=\"/it/progetti/acarkent-villa-tasarimi/\">Progetto Villa Acarkent</a> e il <a href=\"/it/progetti/resadiye-villa-tasarimi/\">Progetto Villa Reşadiye</a> a Istanbul sono esempi tratti dal portfolio residenziale reale di WAWA. Potete osservare le immagini dal punto di vista della distribuzione, degli arredi e del linguaggio progettuale complessivo dello spazio.</p>\n<p>Valutate gli elementi che vi piacciono in questi esempi in base all'uso della vostra casa per le vacanze. Dalle sole immagini non si può dedurre se una soluzione per una villa sia applicabile direttamente a un edificio di Bodrum o adatta alle condizioni costiere. Le scelte di materiali e dettagli vanno riverificate per ogni singolo progetto.</p>\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp\" alt=\"Mb_Konut_Tasarimi_1\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp\" alt=\"Mb_Konut_Tasarimi_2\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp\" alt=\"Mb_Konut_Tasarimi_3\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp\" alt=\"Mb_Konut_Tasarimi_10\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp\" alt=\"Iran_Tabriz_Mm_Projesi_1\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp\" alt=\"Iran_Tabriz_Mm_Projesi_13\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp\" alt=\"Iran_Tabriz_Mm_Projesi_8\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp\" alt=\"Iran_Tabriz_Mm_Projesi_7\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp\" alt=\"Iran_Tabriz_Mm_Projesi_36\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp\" alt=\"Iran_Tabriz_Mm_Projesi_34\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp\" alt=\"Modern-Villa-Modelleri-2\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp\" alt=\"Modern-Villa-Modelleri-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-2\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-3\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1_\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-1.webp\" alt=\"Almanya-Icmimar-1\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-5.webp\" alt=\"Almanya-Icmimar-5\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-8.webp\" alt=\"Almanya-Icmimar-8\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-11.webp\" alt=\"Almanya-Icmimar-11\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-12.webp\" alt=\"Almanya-Icmimar-12\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-4.webp\" alt=\"Almanya-Icmimar-4\">\n<h3>Domande frequenti</h3>\n<p><a href=\"/it/richiedi-preventivo/\">Parliamo del vostro progetto a Bodrum</a>. Condividete la pianta e le esigenze della vostra casa per le vacanze o della vostra attività boutique. Telefono: 0 (212) 706 2832.</p>\n<h3>Architettura d'interni a Bodrum</h3>",
+  "images": [
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/bodrum-yan-1-ruqn83j8e98ezumcfunch2sh84mppyi4295grgszl4.webp",
+    "alt": "Bodrum Teras Fikrinde Beyaz Duvar Önünde Ahşap Koltuk, Dokulu Minder Ve Doğal Taş Sehpa — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/bodrum-yan-2-ruqn87aje04lc1awcgcjjyk702e9p89g8aqg9atp38.webp",
+    "alt": "Bodrum Villa Fikrinde Ahşap Yatak, Açık Renk Keten Örtü Ve Denize Açılan Beyaz Badanalı Yatak Odası — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp",
+    "alt": "Mb_Konut_Tasarimi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp",
+    "alt": "Mb_Konut_Tasarimi_2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp",
+    "alt": "Mb_Konut_Tasarimi_3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp",
+    "alt": "Mb_Konut_Tasarimi_10"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_13"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_7"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_36"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_34"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp",
+    "alt": "Modern-Villa-Modelleri-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp",
+    "alt": "Modern-Villa-Modelleri-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1_"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-1.webp",
+    "alt": "Almanya-Icmimar-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-5.webp",
+    "alt": "Almanya-Icmimar-5"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-8.webp",
+    "alt": "Almanya-Icmimar-8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-11.webp",
+    "alt": "Almanya-Icmimar-11"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-12.webp",
+    "alt": "Almanya-Icmimar-12"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-4.webp",
+    "alt": "Almanya-Icmimar-4"
+   }
+  ]
+ },
+ {
+  "path": "/it/architettura-interni-antalya/",
+  "lang": "it",
+  "alternates": {
+   "tr": "/antalya-ic-mimarlik/",
+   "en": "/en/antalya-interior-design/",
+   "de": "/de/innenarchitektur-antalya/",
+   "it": "/it/architettura-interni-antalya/",
+   "fr": "/fr/architecture-interieure-antalya/"
+  },
+  "seo": {
+   "title": "Architetto d'interni e architettura d'interni ad Antalya",
+   "fullTitle": "Architetto d'interni e architettura d'interni ad Antalya | WAWA Interiors",
+   "description": "Architettura d'interni ad Antalya per ville e attività boutique: sole, flussi d'uso e scelta dei materiali. Scoprite l'approccio di WAWA.",
+   "ogImage": "/wp-content/uploads/elementor/thumbs/antalya-yan-1-rug51cxnjpokq8sdyb00i7jgm3y1wjxlvjx5rliii0.webp"
+  },
+  "slug": "architettura-interni-antalya",
+  "title": "Architettura d'interni ad Antalya",
+  "html": "<p>Nella scelta di un architetto d'interni ad Antalya, il rapporto dello spazio con il sole e la sua organizzazione d'uso contano quanto il suo aspetto. Una villa a Lara o Konyaaltı e un'attività boutique pensata a Kemer o Kaş hanno esigenze diverse. Il comfort quotidiano nella casa, così come l'esperienza dell'ospite e il flusso di servizio nell'attività, vanno valutati insieme.</p>\n<p>WAWA Interiors è un'impresa di costruzioni e appalti con sede a Istanbul. Con il proprio laboratorio di arredi, segue progettazione, disegni tecnici, costruzione e produzione di arredi con un unico referente. Il punto di partenza per il vostro progetto di architettura d'interni ad Antalya è la definizione dello stato attuale dell'edificio, della destinazione d'uso e dell'ambito dei lavori tra progettazione e realizzazione.</p>\n<img src=\"/wp-content/uploads/elementor/thumbs/antalya-yan-1-rug51cxnjpokq8sdyb00i7jgm3y1wjxlvjx5rliii0.webp\" alt=\"Idea di villa ad Antalya: poltrona in lino, tavolino in pietra naturale e angolo finestra illuminato tra le ombre delle palme — immagine illustrativa\">\n<img src=\"/wp-content/uploads/elementor/thumbs/antalya-yan-2-rug51fr4cmjgqtib0eal0ljpsnu8o4l7pguns5km6c.webp\" alt=\"Idea di boutique hotel ad Antalya: reception in pietra naturale, frangisole in legno e lobby aperta sulla corte — immagine illustrativa\">\n<h2>Dal progetto alla realizzazione chiavi in mano ad Antalya</h2>\n<h2>In che modo sole e caldo influiscono sul progetto ad Antalya?</h2>\n<p>Sole e caldo incidono sulle scelte progettuali, dall'uso dello spazio davanti alle finestre alla scelta delle superfici. Il modo in cui una stanza riceve la luce durante la giornata va valutato prima di posizionare le zone di seduta e di lavoro. L'abbagliamento su una poltrona rivolta verso la vista o la luce diretta su uno schermo possono ridurre il comfort d'uso.</p>\n<p>Tende e schermature vanno pensate per garantire privacy senza escludere del tutto la luce naturale. Per tessili, legno e rivestimenti esposti al sole occorre consultare le indicazioni d'uso del produttore. La scelta del colore da sola non risolve il problema del calore; superfici vetrate, schermature ed esigenze di climatizzazione vanno affrontate insieme.</p>\n<p>Anche la posizione degli apparecchi di climatizzazione non va separata dal progetto d'arredo. Un flusso d'aria diretto verso i punti di seduta o di riposo e un accesso per la manutenzione ostruito da un armadio sono aspetti da verificare in fase di disegno.</p>\n<h2>Come impostare la distribuzione di una villa a Lara e Konyaaltı?</h2>\n<p>La distribuzione di una villa deve collegare la vita quotidiana in casa con l'uso del giardino e della terrazza. In una casa pensata a Lara o Konyaaltı, i movimenti tra cucina, zona pranzo e spazio esterno meritano particolare attenzione. Situazioni come un passaggio verso il giardino che attraversa il gruppo di sedute possono essere risolte sulla pianta.</p>\n<p>Le abitudini della famiglia, il modo di accogliere gli ospiti e l'esigenza di lavorare da casa determinano le funzioni delle stanze. Disporre di un'ampia superficie non significa dover riempire ogni ambiente di arredi. Occorre trovare un equilibrio tra circolazione, contenimento e privacy. Una zona d'ingresso dedicata agli oggetti che arrivano dall'esterno può aiutare a mantenere l'ordine quotidiano del soggiorno.</p>\n<h2>Quali flussi separare in un'attività boutique a Kemer e Kaş?</h2>\n<p>In un boutique hotel o in un'attività stagionale, il flusso degli ospiti e quello del servizio vanno disegnati insieme, individuando i punti in cui si ostacolano a vicenda. Il concept di un'attività pensata a Kemer o Kaş deve essere sostenuto dal funzionamento delle zone di accoglienza, relax, ristorazione e servizio. Una distribuzione bella da vedere ma che non risponde alle esigenze operative quotidiane va riconsiderata.</p>\n<ul><li>Un percorso chiaro dall'accoglienza alle aree comuni.</li><li>Un deposito accessibile per le attrezzature di servizio e pulizia.</li><li>Spazio nelle camere per valigie, effetti personali e uso quotidiano.</li><li>Accessibilità di arredi e corpi illuminanti per la manutenzione.</li></ul>\n<p>Nel brief di progetto vanno indicati i periodi di alta e bassa affluenza dell'attività. Con queste informazioni si valutano la disposizione delle camere, l'uso delle aree comuni e gli spazi da riservare alle pulizie. Il modo in cui WAWA organizzerebbe i lavori in questa città in base al calendario stagionale va verificato a parte.</p>\n<h2>Come scegliere materiali e arredi per un uso intensivo?</h2>\n<p>I materiali vanno scelti in base alla frequenza di contatto e al metodo di pulizia. La camera di una villa e l'ingresso di un'attività non sono soggetti alla stessa usura. Oltre all'aspetto della superficie vanno valutate la rimozione delle macchie, le istruzioni di manutenzione e, se necessario, la sostituzione dei componenti.</p>\n<p>Scivolosità, idoneità del prodotto a zone umide o asciutte e giunzioni tra le superfici vanno discusse durante la scelta. Non si deve presumere che ogni prodotto possa essere utilizzato ovunque. Il metodo di pulizia dei tessuti d'arredo, i dettagli dei bordi dei mobili e le condizioni d'uso delle parti metalliche vanno verificati sulla base delle informazioni di prodotto.</p>\n<p>Il laboratorio di arredi di WAWA consente di affrontare insieme progettazione e produzione. Per un bancone reception su misura, un armadio per le camere o un'unità di contenimento, scenario d'uso e dettagli tecnici vanno definiti all'interno dello stesso progetto.</p>\n<h2>Come si definiscono preventivo e ambito dei lavori di un progetto ad Antalya?</h2>\n<p>L'ambito si definisce valutando l'obiettivo progettuale insieme agli interventi da eseguire sull'edificio esistente. Nei lavori chiavi in mano WAWA gestisce tutti i processi, esclusi i permessi. Costruzione e produzione di arredi fanno parte di questo approccio; le voci di lavoro incluse nel progetto vanno chiarite nel preventivo e nel contratto.</p>\n<p>I prezzi sono calcolati al m² e per progetto. Lo stato degli impianti esistenti, le zone da rinnovare, la scelta dei materiali e la necessità di arredi su misura incidono sul preventivo. Se si sta preparando un progetto per un'attività, vanno comunicati anche l'obiettivo di apertura e le parti che resteranno in funzione. Questi elementi non vanno intesi come una promessa di consegna vincolante.</p>\n<p>Nei progetti ad Antalya, il nostro team che arriva da Istanbul lavora insieme alla squadra con cui collaboriamo sul posto. Le decisioni di progettazione, disegno tecnico e realizzazione sono gestite da un'unica sede; potete seguire il processo a distanza anche nei periodi in cui non siete ad Antalya.</p>\n<h2>Quali lavori di WAWA possono contribuire al colloquio di progettazione?</h2>\n<p>Il <a href=\"/it/progetti/resadiye-villa-tasarimi/\">Progetto Villa Reşadiye</a> a Istanbul è un esempio reale del portfolio WAWA per approfondire l'approccio residenziale. Il <a href=\"/it/progetti/gurme-restoran/\">Progetto ristorante Gurme Bahçeşehir</a> è invece un lavoro di ristorazione a Istanbul. Questi link vi permettono di esplorare la progettazione di ville e ristoranti nelle rispettive categorie.</p>\n<p>Esaminando questi progetti, annotate sia l'atmosfera che vi piace sia gli aspetti che non si adattano al vostro uso. L'orientamento solare, l'organizzazione operativa e la pianta esistente del vostro spazio ad Antalya sono input distinti per il colloquio di progettazione.</p>\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp\" alt=\"Mb_Konut_Tasarimi_1\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp\" alt=\"Mb_Konut_Tasarimi_2\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp\" alt=\"Mb_Konut_Tasarimi_3\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp\" alt=\"Mb_Konut_Tasarimi_10\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp\" alt=\"Iran_Tabriz_Mm_Projesi_1\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp\" alt=\"Iran_Tabriz_Mm_Projesi_13\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp\" alt=\"Iran_Tabriz_Mm_Projesi_8\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp\" alt=\"Iran_Tabriz_Mm_Projesi_7\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp\" alt=\"Iran_Tabriz_Mm_Projesi_36\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp\" alt=\"Iran_Tabriz_Mm_Projesi_34\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp\" alt=\"Modern-Villa-Modelleri-2\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp\" alt=\"Modern-Villa-Modelleri-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-2\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-3\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1_\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-1.webp\" alt=\"Almanya-Icmimar-1\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-5.webp\" alt=\"Almanya-Icmimar-5\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-8.webp\" alt=\"Almanya-Icmimar-8\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-11.webp\" alt=\"Almanya-Icmimar-11\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-12.webp\" alt=\"Almanya-Icmimar-12\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-4.webp\" alt=\"Almanya-Icmimar-4\">\n<h3>Domande frequenti</h3>\n<p><a href=\"/it/richiedi-preventivo/\">Parliamo del vostro progetto ad Antalya</a>. Condividete le esigenze della vostra villa o della vostra attività. Telefono: 0 (212) 706 2832.</p>\n<h3>Architettura d'interni ad Antalya</h3>",
+  "images": [
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/antalya-yan-1-rug51cxnjpokq8sdyb00i7jgm3y1wjxlvjx5rliii0.webp",
+    "alt": "Antalya Villa Fikrinde Keten Koltuk, Doğal Taş Sehpa Ve Palmiye Gölgeleriyle Aydınlanan Pencere Köşesi — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/antalya-yan-2-rug51fr4cmjgqtib0eal0ljpsnu8o4l7pguns5km6c.webp",
+    "alt": "Antalya Butik Otel Fikrinde Doğal Taş Resepsiyon, Ahşap Güneş Kırıcılar Ve Avluya Açılan Lobi — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp",
+    "alt": "Mb_Konut_Tasarimi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp",
+    "alt": "Mb_Konut_Tasarimi_2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp",
+    "alt": "Mb_Konut_Tasarimi_3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp",
+    "alt": "Mb_Konut_Tasarimi_10"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_13"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_7"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_36"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_34"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp",
+    "alt": "Modern-Villa-Modelleri-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp",
+    "alt": "Modern-Villa-Modelleri-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1_"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-1.webp",
+    "alt": "Almanya-Icmimar-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-5.webp",
+    "alt": "Almanya-Icmimar-5"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-8.webp",
+    "alt": "Almanya-Icmimar-8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-11.webp",
+    "alt": "Almanya-Icmimar-11"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-12.webp",
+    "alt": "Almanya-Icmimar-12"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-4.webp",
+    "alt": "Almanya-Icmimar-4"
+   }
+  ]
+ },
+ {
+  "path": "/it/architettura-interni-smirne/",
+  "lang": "it",
+  "alternates": {
+   "tr": "/izmir-ic-mimarlik/",
+   "en": "/en/izmir-interior-design/",
+   "de": "/de/innenarchitektur-izmir/",
+   "it": "/it/architettura-interni-smirne/",
+   "fr": "/fr/architecture-interieure-izmir/"
+  },
+  "seo": {
+   "title": "Architetto d'interni e architettura d'interni a Smirne",
+   "fullTitle": "Architetto d'interni e architettura d'interni a Smirne | WAWA Interiors",
+   "description": "Scelte di architettura d'interni per abitazioni, uffici e case per le vacanze a Smirne. Scoprite l'approccio di WAWA a progettazione, costruzione e arredi e parliamo del vostro progetto.",
+   "ogImage": "/wp-content/uploads/elementor/thumbs/izmir-yan-1-rug510pr2v7ujba4xnpv3smgw3ma4hl3hvfuj00mqw.webp"
+  },
+  "slug": "architettura-interni-smirne",
+  "title": "Architettura d'interni a Smirne",
+  "html": "<p>Quando cercate un architetto d'interni a Smirne (Izmir), la prima decisione riguarda il modo in cui lo spazio verrà utilizzato. Un appartamento in città ad Alsancak, un ufficio a Bornova e una casa per le vacanze a Urla non si risolvono con la stessa distribuzione. Vita quotidiana, organizzazione del lavoro o uso stagionale cambiano le priorità del progetto, dal contenimento all'illuminazione.</p>\n<p>WAWA Interiors è un'impresa di costruzioni e appalti con sede a Istanbul, dotata di un proprio laboratorio per la produzione di arredi. Riunisce sotto lo stesso tetto progettazione, disegni tecnici, costruzione e produzione di arredi. Nel valutare il vostro progetto di architettura d'interni a Smirne, è necessario innanzitutto definire con chiarezza le esigenze d'uso, l'edificio esistente e i limiti dei lavori da eseguire.</p>\n<img src=\"/wp-content/uploads/elementor/thumbs/izmir-yan-1-rug510pr2v7ujba4xnpv3smgw3ma4hl3hvfuj00mqw.webp\" alt=\"Idea di abitazione urbana a Smirne: cucina vista mare con mobili in legno, piano di lavoro in pietra naturale e tenda di lino — immagine illustrativa\">\n<img src=\"/wp-content/uploads/elementor/thumbs/izmir-yan-2-rug514h22m40vhyou9f26oe6o1du3rcfnx0u0u1c90.webp\" alt=\"Angolo salotto che richiama le case per le vacanze di Alaçatı e Urla, con muri in pietra, travi in legno e poltrone in lino — immagine illustrativa\">\n<h2>Dal progetto alla realizzazione chiavi in mano a Smirne</h2>\n<h2>Come affrontare la pianta di un'abitazione in città a Smirne?</h2>\n<p>In un'abitazione urbana, la distribuzione deve facilitare i movimenti quotidiani e sfruttare in modo equilibrato lo spazio disponibile. Quando si ristruttura un appartamento ad Alsancak o Karşıyaka, non basta concentrarsi sull'aspetto del soggiorno. Le esigenze di appoggio all'ingresso, di preparazione in cucina, di lavoro da casa e di accoglienza degli ospiti vanno considerate insieme.</p>\n<p>In un appartamento esistente, aperture delle porte, pilastri e punti impiantistici sono i dati di partenza del disegno. Se si pensa di modificare delle pareti, la fattibilità va valutata a parte. Restringere i percorsi per ingrandire una stanza o spostare tutto il contenimento nel soggiorno può semplicemente trasferire il problema altrove.</p>\n<ul><li>Un armadio d'ingresso sufficiente per scarpe e oggetti di uso quotidiano.</li><li>Un passaggio libero tra cucina e zona pranzo.</li><li>Definire le esigenze di luce, prese e silenzio dell'angolo studio.</li><li>Inserire nella nuova pianta, con le loro misure, gli arredi da conservare.</li></ul>\n<h2>Quali scelte contano di più negli uffici a Bornova e in centro città?</h2>\n<p>Nella progettazione di un ufficio, la priorità è la compatibilità tra i flussi di dipendenti e visitatori. In uno spazio di lavoro pensato a Bornova o ad Alsancak, le esigenze di riunioni, telefonate, concentrazione e accoglienza vanno descritte separatamente. Un open space non dà lo stesso risultato per ogni team.</p>\n<p>Occorre posizionare gli schermi rispetto alle finestre, valutare la propagazione del suono nella zona riunioni e disegnare il percorso dei cavi insieme agli arredi. Il contenimento non è solo volume degli armadi; anche l'accesso ai documenti di uso frequente e la posizione delle attrezzature condivise influiscono sul flusso di lavoro. L'identità di marca dell'ufficio va costruita su queste scelte.</p>\n<h2>Che cosa cambia nelle case per le vacanze di Çeşme, Alaçatı e Urla?</h2>\n<p>Nella pianta di una casa per le vacanze emergono l'uso stagionale, l'accoglienza degli ospiti e il passaggio dall'esterno all'interno. Per una casa a Çeşme, Alaçatı o Urla, occorre stabilire prima di tutto se sarà usata solo in vacanza o tutto l'anno. Se nella stessa casa ci sono periodi d'uso diversi, contenimento e disposizione delle sedute vengono pensati di conseguenza.</p>\n<p>Il rapporto tra terrazza e soggiorno, la conservazione degli oggetti usati all'aperto e l'uso quotidiano della camera degli ospiti fanno parte del progetto. Gli arredi da interno e da esterno hanno criteri di scelta diversi. Tessili lavabili e superfici facili da pulire sono tra le opzioni; l'idoneità va verificata in base al campo d'impiego e alle istruzioni di manutenzione del prodotto.</p>\n<h2>Come contribuiscono gli arredi su misura alla distribuzione?</h2>\n<p>Gli arredi su misura si valutano per risolvere misure ed esigenze d'uso a cui un elemento di serie non si adatta. Per un ingresso stretto, un angolo studio in casa o un archivio d'ufficio, va stabilito prima che cosa si conserverà e come vi si accederà. Nel disegno deve rientrare l'organizzazione interna dell'armadio, non solo il suo aspetto esterno.</p>\n<p>WAWA dispone di un proprio laboratorio di arredi. Gestire progettazione e disegni tecnici sotto lo stesso tetto della produzione di arredi permette di affrontare insieme le scelte di misure e dettagli. Apertura delle ante, accesso alle prese, vani per elettrodomestici e giunzioni delle superfici vanno discussi prima della produzione. Nell'esame dei campioni di materiale si valutano, oltre al colore, anche la pulizia e le aspettative d'uso.</p>\n<h2>Come si chiariscono ambito e organizzazione del lavoro in un progetto a Smirne?</h2>\n<p>Perché il preventivo sia chiaro, l'ambito dei lavori di progettazione, costruzione e arredo va definito separatamente. Nell'approccio chiavi in mano di WAWA, tutti i processi, esclusi i permessi, sono gestiti da un unico referente. I prezzi sono calcolati al m² e per progetto; stato esistente, scelte dei materiali e necessità di produzione su misura incidono sul preventivo.</p>\n<p>Presentarsi al primo incontro con la pianta esistente, fotografie, gli elementi da conservare e le vostre esigenze d'uso aiuta a definire l'ambito. Le misure riportate in pianta e quelle rilevate in loco non vanno considerate equivalenti. Chi eseguirà i lavori, in quali fasi e l'ambito della consegna vanno chiariti per iscritto.</p>\n<p>Nei progetti a Smirne, il nostro team che arriva da Istanbul lavora insieme alla squadra con cui collaboriamo sul posto. Le decisioni di progettazione, disegno tecnico e realizzazione sono gestite da un'unica sede; potete seguire il processo a distanza anche nei periodi in cui non siete a Smirne.</p>\n<h2>Esempi dai progetti WAWA</h2>\n<p>Il <a href=\"/it/progetti/acik-ofis-tasarimlari/\">Progetto uffici Tatbik-i</a> di WAWA a Istanbul è un esempio di portfolio per uno spazio di lavoro. Il <a href=\"/it/progetti/acarkent-villa-tasarimi/\">Progetto Villa Acarkent</a> può invece essere consultato come progetto residenziale a Istanbul. Questi lavori vi permettono di vedere l'approccio progettuale in diverse tipologie di spazio.</p>\n<p>Prima del colloquio potete annotare le scelte di distribuzione, colore o arredo che vi piacciono. Anziché copiare direttamente la soluzione di un progetto, è più sensato valutarla in base alle misure e allo stile di vita del vostro spazio.</p>\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp\" alt=\"Mb_Konut_Tasarimi_1\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp\" alt=\"Mb_Konut_Tasarimi_2\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp\" alt=\"Mb_Konut_Tasarimi_3\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp\" alt=\"Mb_Konut_Tasarimi_10\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp\" alt=\"Iran_Tabriz_Mm_Projesi_1\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp\" alt=\"Iran_Tabriz_Mm_Projesi_13\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp\" alt=\"Iran_Tabriz_Mm_Projesi_8\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp\" alt=\"Iran_Tabriz_Mm_Projesi_7\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp\" alt=\"Iran_Tabriz_Mm_Projesi_36\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp\" alt=\"Iran_Tabriz_Mm_Projesi_34\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp\" alt=\"Modern-Villa-Modelleri-2\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp\" alt=\"Modern-Villa-Modelleri-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-2\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-3\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1_\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-1.webp\" alt=\"Almanya-Icmimar-1\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-5.webp\" alt=\"Almanya-Icmimar-5\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-8.webp\" alt=\"Almanya-Icmimar-8\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-11.webp\" alt=\"Almanya-Icmimar-11\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-12.webp\" alt=\"Almanya-Icmimar-12\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-4.webp\" alt=\"Almanya-Icmimar-4\">\n<h3>Domande frequenti</h3>\n<p><a href=\"/it/richiedi-preventivo/\">Parliamo del vostro progetto a Smirne</a>. Condividete la pianta del vostro spazio e le vostre esigenze. Telefono: 0 (212) 706 2832.</p>\n<h3>Architettura d'interni a Smirne</h3>",
+  "images": [
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/izmir-yan-1-rug510pr2v7ujba4xnpv3smgw3ma4hl3hvfuj00mqw.webp",
+    "alt": "İzmir Kent Konutu Fikrinde Denize Bakan Mutfakta Ahşap Dolap, Doğal Taş Tezgâh Ve Keten Perde — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/izmir-yan-2-rug514h22m40vhyou9f26oe6o1du3rcfnx0u0u1c90.webp",
+    "alt": "Alaçatı Ve Urla Yazlıklarını Çağrıştıran Taş Duvarlı, Ahşap Kirişli Ve Keten Koltuklu Oturma Köşesi — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp",
+    "alt": "Mb_Konut_Tasarimi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp",
+    "alt": "Mb_Konut_Tasarimi_2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp",
+    "alt": "Mb_Konut_Tasarimi_3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp",
+    "alt": "Mb_Konut_Tasarimi_10"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_13"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_7"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_36"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_34"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp",
+    "alt": "Modern-Villa-Modelleri-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp",
+    "alt": "Modern-Villa-Modelleri-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1_"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-1.webp",
+    "alt": "Almanya-Icmimar-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-5.webp",
+    "alt": "Almanya-Icmimar-5"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-8.webp",
+    "alt": "Almanya-Icmimar-8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-11.webp",
+    "alt": "Almanya-Icmimar-11"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-12.webp",
+    "alt": "Almanya-Icmimar-12"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-4.webp",
+    "alt": "Almanya-Icmimar-4"
+   }
+  ]
+ },
+ {
+  "path": "/it/progettazione-stand-ia/",
+  "lang": "it",
+  "alternates": {
+   "tr": "/app/",
+   "en": "/en/ai-exhibition-stand-design/",
+   "de": "/de/ki-messestand-design/",
+   "it": "/it/progettazione-stand-ia/",
+   "fr": "/fr/conception-stand-ia/"
+  },
+  "seo": {
+   "title": "Progettazione di stand fieristici con l'IA: WAWA Interiors",
+   "fullTitle": "Progettazione di stand fieristici con l'IA | WAWA Interiors",
+   "description": "WAWA Interiors rivoluziona la progettazione di stand fieristici con l'intelligenza artificiale. Scopriteci per soluzioni innovative.",
+   "ogImage": null
+  },
+  "slug": "progettazione-stand-ia",
+  "title": "Progettazione di stand fieristici con l'IA: WAWA Interiors",
+  "html": "<p>Noi di WAWA Interiors apriamo una nuova era nella progettazione di <a href=\"/it/servizi/progettazione-stand-fieristici/\"><strong>stand fieristici</strong></a> e rendiamo possibile questo processo rivoluzionario con la tecnologia dell'intelligenza artificiale. Grazie alla velocità, alla precisione e all'analisi dei dettagli superiori offerte dall'IA, diamo vita a progetti di stand d'impatto che riflettono al meglio l'identità del vostro marchio e ne massimizzano la funzionalità. In ogni progetto proponiamo soluzioni originali che attirano l'attenzione dei visitatori e vi aiutano a superare i concorrenti in fiera. Oltre a rafforzare l'immagine del vostro marchio, questo approccio innovativo vi permette di lasciare un'impressione indimenticabile fin dal primo contatto con i visitatori, garantendo al contempo un uso efficiente del vostro stand. Supportato dall'intelligenza artificiale, questo processo crea un'attrattiva visiva che aumenta l'impatto del vostro marchio e accoglie i vostri visitatori in fiera nel modo più efficace.</p>\n<h3>App</h3>",
+  "images": []
+ },
+ {
+  "path": "/fr/architecture-interieure-bodrum/",
+  "lang": "fr",
+  "alternates": {
+   "tr": "/bodrum-ic-mimarlik/",
+   "en": "/en/bodrum-interior-design/",
+   "de": "/de/innenarchitektur-bodrum/",
+   "it": "/it/architettura-interni-bodrum/",
+   "fr": "/fr/architecture-interieure-bodrum/"
+  },
+  "seo": {
+   "title": "Architecte d'intérieur et architecture intérieure à Bodrum",
+   "fullTitle": "Architecte d'intérieur et architecture intérieure à Bodrum | WAWA Interiors",
+   "description": "Choix d'architecture intérieure pour villas de vacances et hôtels-boutiques à Bodrum. Évaluez avec WAWA les conditions côtières, l'entretien et l'approche du mobilier sur mesure.",
+   "ogImage": "/wp-content/uploads/elementor/thumbs/bodrum-yan-1-ruqn83j8e98ezumcfunch2sh84mppyi4295grgszl4.webp"
+  },
+  "slug": "architecture-interieure-bodrum",
+  "title": "Architecture intérieure à Bodrum",
+  "html": "<p>Lorsque vous cherchez un architecte d'intérieur à Bodrum, le point de départ du projet est la manière dont la vie estivale s'y déroulera. Une villa envisagée à Yalıkavak ou Türkbükü et un hôtel-boutique à Bitez ou Gündoğan n'ont pas les mêmes attentes en matière d'aménagement et d'entretien. Dans un lieu en bord de mer, l'adéquation d'un matériau aux conditions d'usage doit être évaluée autant que son aspect.</p>\n<p>WAWA Interiors est une entreprise de construction et de travaux basée à Istanbul, dotée de son propre atelier de mobilier. Elle réunit sous un même toit la conception, les plans techniques, la construction et la fabrication de mobilier. Pour définir le périmètre de votre projet d'architecture intérieure à Bodrum, il faut considérer ensemble l'usage de la maison ou de l'établissement, l'exposition aux conditions côtières et les éléments à conserver.</p>\n<img src=\"/wp-content/uploads/elementor/thumbs/bodrum-yan-1-ruqn83j8e98ezumcfunch2sh84mppyi4295grgszl4.webp\" alt=\"Idée de terrasse à Bodrum : fauteuil en bois devant un mur blanc, coussin texturé et table d'appoint en pierre naturelle — image d'illustration\">\n<img src=\"/wp-content/uploads/elementor/thumbs/bodrum-yan-2-ruqn87aje04lc1awcgcjjyk702e9p89g8aqg9atp38.webp\" alt=\"Idée de villa à Bodrum : lit en bois, linge de lit en lin clair et chambre blanchie à la chaux ouverte sur la mer — image d'illustration\">\n<h2>De la conception à la réalisation clé en main à Bodrum</h2>\n<h2>Comment relier vie intérieure et extérieure dans une villa de vacances ?</h2>\n<p>Dans une villa de vacances, la transition entre intérieur et extérieur est un élément essentiel de l'usage quotidien. Pour une maison envisagée à Yalıkavak ou Türkbükü, la relation entre la terrasse, le séjour et la cuisine doit être étudiée sur plan. Manger dehors, rentrer avec des affaires mouillées et recevoir des invités créent des besoins de rangement différents.</p>\n<p>Si le coin salon s'oriente vers la vue, les circulations ne doivent pas pour autant être obstruées. L'ouverture de la porte de la terrasse, l'usage des rideaux et l'emplacement des objets à sortir doivent être résolus ensemble. Il n'est pas judicieux de choisir le mobilier extérieur et intérieur selon les mêmes conditions produit ; l'exposition et les besoins d'entretien doivent être évalués séparément.</p>\n<ul><li>Un rangement à l'entrée pour les affaires de plage et l'usage quotidien.</li><li>Un accès aisé de la cuisine à l'espace repas extérieur.</li><li>Des solutions d'intimité et de rangement dans les chambres d'amis.</li><li>Un passage entre terrasse et séjour indépendant du mobilier.</li></ul>\n<h2>Comment l'humidité et l'air salin influencent-ils le choix des matériaux ?</h2>\n<p>En bord de mer, l'humidité et l'air salin imposent d'évaluer plus attentivement le domaine d'emploi et les besoins d'entretien des produits. L'effet varie selon que l'espace s'ouvre directement sur l'extérieur ou non, et selon l'emplacement du produit. Il ne faut pas considérer qu'un même matériau est soumis aux mêmes conditions dans toutes les pièces de la maison.</p>\n<p>Il convient de vérifier l'adéquation de la quincaillerie métallique face à la corrosion, la protection des surfaces et des chants pour les produits en bois et en panneaux, ainsi que les conditions de séchage et de nettoyage des textiles. Qualifier simplement un produit de « résistant » ne donne pas assez d'informations. Le domaine d'emploi indiqué par le fabricant, les instructions d'entretien et les limites d'utilisation doivent être consultés au moment du choix.</p>\n<p>Un problème d'humidité ne se règle pas uniquement par le choix du mobilier. La ventilation, les fuites d'eau existantes et l'état des surfaces doivent être évalués à part. Une recommandation de matériau ne remplace pas la résolution d'un problème d'origine structurelle ou lié aux installations.</p>\n<h2>Comment penser l'entretien d'une maison occupée de façon saisonnière ?</h2>\n<p>En cas d'usage saisonnier, la conception doit aussi tenir compte des besoins d'entretien pendant les périodes où la maison reste fermée. Des intérieurs de placards accessibles, le rangement des textiles et la réduction des recoins difficiles à nettoyer peuvent être abordés dès la phase de décision. Sans connaître la façon dont la maison est utilisée, il ne faut pas proposer la même approche d'entretien pour toutes les surfaces.</p>\n<p>Lors de notre entretien, indiquez-nous les éléments qui restent dehors, les objets rangés à la fin de chaque séjour et qui s'occupe de la maison. Des housses amovibles ou des détails d'assemblage accessibles font partie des options ; chaque solution doit être vérifiée au regard des conditions du produit. Pour l'entretien, il est important de conserver les notices des produits et de savoir comment nettoyer chaque surface.</p>\n<h2>En quoi un hôtel-boutique à Bitez et Gündoğan se distingue-t-il ?</h2>\n<p>Dans un hôtel-boutique, la conception doit réunir dans un même plan l'expérience des clients et le fonctionnement quotidien de l'établissement. Pour un établissement envisagé à Bitez ou Gündoğan, le langage visuel des espaces communs et des chambres peut être cohérent ; la fonction de chaque espace doit néanmoins être résolue séparément. Les bagages des clients, le matériel de ménage et les fournitures de service nécessitent des rangements distincts.</p>\n<p>Dans les chambres, l'endroit où ouvrir la valise, la circulation autour du lit, l'accès aux prises et l'éclairage de nuit doivent être pensés ensemble. Dans les espaces communs, un mobilier facile à déplacer et à nettoyer compte pour l'usage. Pouvoir accéder à un élément lorsqu'une intervention est nécessaire est un critère de choix aussi important que l'aspect de la surface au premier jour.</p>\n<p>Pour le mobilier sur mesure, les besoins récurrents des chambres et les dimensions propres au lieu doivent être dessinés ensemble. WAWA dispose de son propre atelier ; les détails de fabrication sont traités sous le même toit que la conception et les plans techniques.</p>\n<h2>Comment définir le périmètre et l'organisation d'un projet à Bodrum ?</h2>\n<p>Le périmètre du projet repose sur une définition claire des travaux de construction et de mobilier découlant des choix de conception. Dans l'approche clé en main de WAWA, toutes les étapes sont gérées, hors autorisations. La tarification se fait au m² et par projet ; les interventions sur le bâtiment, les matériaux et les besoins de fabrication sur mesure modifient le contenu du devis.</p>\n<p>En plus des plans et des photos, il est utile de signaler les zones exposées au littoral, les traces d'humidité existantes et les éléments que vous souhaitez conserver. Les cotes définitives ainsi que les responsabilités de fabrication et de pose doivent être précisées par écrit avant le début des travaux. Un objectif d'usage saisonnier ou d'ouverture d'hôtel ne remplace pas un planning de travaux validé.</p>\n<p>Sur nos projets à Bodrum, notre équipe venue d'Istanbul travaille avec l'équipe locale avec laquelle nous collaborons dans la région. Les décisions de conception, de plans techniques et de réalisation sont pilotées depuis un même centre ; vous pouvez suivre le projet à distance, même lorsque vous n'êtes pas à Bodrum.</p>\n<h2>Quels projets réels consulter pour l'approche villa ?</h2>\n<p>Le <a href=\"/fr/nos-projets/acarkent-villa-tasarimi/\">Projet Villa Acarkent</a> et le <a href=\"/fr/nos-projets/resadiye-villa-tasarimi/\">Projet Villa Reşadiye</a>, à Istanbul, sont des exemples tirés du portfolio résidentiel réel de WAWA. Vous pouvez étudier les images sous l'angle de l'aménagement, du mobilier et du langage de conception général du lieu.</p>\n<p>Évaluez les éléments qui vous plaisent dans ces exemples en fonction de l'usage de votre propre maison de vacances. Les images seules ne permettent pas de déduire qu'une solution conçue pour une villa s'applique directement à un bâtiment de Bodrum ou qu'elle convient aux conditions côtières. Les choix de matériaux et de détails doivent être revérifiés pour chaque projet.</p>\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp\" alt=\"Mb_Konut_Tasarimi_1\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp\" alt=\"Mb_Konut_Tasarimi_2\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp\" alt=\"Mb_Konut_Tasarimi_3\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp\" alt=\"Mb_Konut_Tasarimi_10\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp\" alt=\"Iran_Tabriz_Mm_Projesi_1\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp\" alt=\"Iran_Tabriz_Mm_Projesi_13\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp\" alt=\"Iran_Tabriz_Mm_Projesi_8\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp\" alt=\"Iran_Tabriz_Mm_Projesi_7\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp\" alt=\"Iran_Tabriz_Mm_Projesi_36\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp\" alt=\"Iran_Tabriz_Mm_Projesi_34\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp\" alt=\"Modern-Villa-Modelleri-2\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp\" alt=\"Modern-Villa-Modelleri-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-2\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-3\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1_\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-1.webp\" alt=\"Almanya-Icmimar-1\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-5.webp\" alt=\"Almanya-Icmimar-5\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-8.webp\" alt=\"Almanya-Icmimar-8\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-11.webp\" alt=\"Almanya-Icmimar-11\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-12.webp\" alt=\"Almanya-Icmimar-12\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-4.webp\" alt=\"Almanya-Icmimar-4\">\n<h3>Questions fréquentes</h3>\n<p><a href=\"/fr/demande-de-devis/\">Parlons de votre projet à Bodrum</a>. Partagez le plan et les besoins de votre maison de vacances ou de votre établissement boutique. Téléphone : 0 (212) 706 2832.</p>\n<h3>Architecture intérieure à Bodrum</h3>",
+  "images": [
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/bodrum-yan-1-ruqn83j8e98ezumcfunch2sh84mppyi4295grgszl4.webp",
+    "alt": "Bodrum Teras Fikrinde Beyaz Duvar Önünde Ahşap Koltuk, Dokulu Minder Ve Doğal Taş Sehpa — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/bodrum-yan-2-ruqn87aje04lc1awcgcjjyk702e9p89g8aqg9atp38.webp",
+    "alt": "Bodrum Villa Fikrinde Ahşap Yatak, Açık Renk Keten Örtü Ve Denize Açılan Beyaz Badanalı Yatak Odası — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp",
+    "alt": "Mb_Konut_Tasarimi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp",
+    "alt": "Mb_Konut_Tasarimi_2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp",
+    "alt": "Mb_Konut_Tasarimi_3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp",
+    "alt": "Mb_Konut_Tasarimi_10"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_13"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_7"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_36"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_34"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp",
+    "alt": "Modern-Villa-Modelleri-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp",
+    "alt": "Modern-Villa-Modelleri-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1_"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-1.webp",
+    "alt": "Almanya-Icmimar-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-5.webp",
+    "alt": "Almanya-Icmimar-5"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-8.webp",
+    "alt": "Almanya-Icmimar-8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-11.webp",
+    "alt": "Almanya-Icmimar-11"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-12.webp",
+    "alt": "Almanya-Icmimar-12"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-4.webp",
+    "alt": "Almanya-Icmimar-4"
+   }
+  ]
+ },
+ {
+  "path": "/fr/architecture-interieure-antalya/",
+  "lang": "fr",
+  "alternates": {
+   "tr": "/antalya-ic-mimarlik/",
+   "en": "/en/antalya-interior-design/",
+   "de": "/de/innenarchitektur-antalya/",
+   "it": "/it/architettura-interni-antalya/",
+   "fr": "/fr/architecture-interieure-antalya/"
+  },
+  "seo": {
+   "title": "Architecte d'intérieur et architecture intérieure à Antalya",
+   "fullTitle": "Architecte d'intérieur et architecture intérieure à Antalya | WAWA Interiors",
+   "description": "Architecture intérieure à Antalya pour villas et établissements boutique : soleil, flux d'usage et choix des matériaux. Découvrez l'approche de WAWA.",
+   "ogImage": "/wp-content/uploads/elementor/thumbs/antalya-yan-1-rug51cxnjpokq8sdyb00i7jgm3y1wjxlvjx5rliii0.webp"
+  },
+  "slug": "architecture-interieure-antalya",
+  "title": "Architecture intérieure à Antalya",
+  "html": "<p>Dans le choix d'un architecte d'intérieur à Antalya, la relation d'un lieu avec le soleil et son organisation d'usage comptent autant que son apparence. Une villa à Lara ou Konyaaltı et un établissement boutique envisagé à Kemer ou Kaş n'ont pas les mêmes besoins. Le confort quotidien dans un logement, ainsi que l'expérience client et le flux de service dans un établissement, doivent être évalués ensemble.</p>\n<p>WAWA Interiors est une entreprise de construction et de travaux basée à Istanbul. Grâce à son propre atelier de mobilier, elle prend en charge la conception, les plans techniques, la construction et la fabrication de mobilier avec un interlocuteur unique. Le point de départ de votre projet d'architecture intérieure à Antalya est la définition de l'état existant du bâtiment, de sa destination et du périmètre des travaux entre conception et réalisation.</p>\n<img src=\"/wp-content/uploads/elementor/thumbs/antalya-yan-1-rug51cxnjpokq8sdyb00i7jgm3y1wjxlvjx5rliii0.webp\" alt=\"Idée de villa à Antalya : fauteuil en lin, table d'appoint en pierre naturelle et coin fenêtre éclairé à travers l'ombre des palmiers — image d'illustration\">\n<img src=\"/wp-content/uploads/elementor/thumbs/antalya-yan-2-rug51fr4cmjgqtib0eal0ljpsnu8o4l7pguns5km6c.webp\" alt=\"Idée d'hôtel-boutique à Antalya : réception en pierre naturelle, brise-soleil en bois et hall ouvert sur une cour — image d'illustration\">\n<h2>De la conception à la réalisation clé en main à Antalya</h2>\n<h2>Comment le soleil et la chaleur influencent-ils la conception à Antalya ?</h2>\n<p>Le soleil et la chaleur influencent les choix de conception, de l'usage de l'espace devant les fenêtres jusqu'au choix des surfaces. La manière dont une pièce reçoit la lumière au fil de la journée doit être évaluée avant de placer les espaces d'assise et de travail. Un éblouissement sur un fauteuil tourné vers la vue ou une lumière directe sur un écran peuvent réduire le confort d'usage.</p>\n<p>Les rideaux et les protections solaires doivent être pensés pour préserver l'intimité sans supprimer complètement la lumière du jour. Pour les textiles, le bois et les revêtements exposés au soleil, il convient de consulter les indications d'usage du fabricant. Le choix des couleurs ne résout pas à lui seul un problème de chaleur ; surfaces vitrées, protections solaires et besoins de climatisation doivent être traités ensemble.</p>\n<p>L'emplacement des appareils de climatisation ne doit pas non plus être dissocié du plan de mobilier. Un flux d'air dirigé directement vers les places assises ou de couchage, ou un accès de maintenance masqué par un placard, sont des points à vérifier lors du dessin.</p>\n<h2>Comment organiser l'aménagement d'une villa à Lara et Konyaaltı ?</h2>\n<p>L'aménagement d'une villa doit relier la vie quotidienne dans la maison à l'usage du jardin et de la terrasse. Pour une maison envisagée à Lara ou Konyaaltı, les déplacements entre la cuisine, l'espace repas et l'extérieur méritent une attention particulière. Des situations comme un accès au jardin qui traverse le coin salon peuvent être résolues sur plan.</p>\n<p>Les habitudes de la famille, la manière de recevoir et le besoin de travailler à domicile déterminent la fonction des pièces. Disposer d'une grande surface n'oblige pas à remplir chaque espace de nombreux meubles. Il faut trouver l'équilibre entre circulation, rangement et intimité. Une zone d'entrée réservée aux affaires venant de l'extérieur peut aider à préserver l'ordre quotidien du séjour.</p>\n<h2>Quels flux séparer dans un établissement boutique à Kemer et Kaş ?</h2>\n<p>Dans un hôtel-boutique ou un établissement saisonnier, le flux des clients et celui du service doivent être dessinés ensemble, en repérant les points où ils se gênent. Le concept d'un établissement envisagé à Kemer ou Kaş doit être porté par le fonctionnement des espaces d'accueil, de détente, de restauration et de service. Un aménagement esthétique qui ne répond pas aux besoins d'exploitation quotidiens doit être reconsidéré.</p>\n<ul><li>Un passage lisible de l'accueil aux espaces communs.</li><li>Un rangement accessible pour le matériel de service et de ménage.</li><li>De la place dans les chambres pour les bagages, les effets personnels et l'usage quotidien.</li><li>Un accès au mobilier et aux luminaires pour l'entretien.</li></ul>\n<p>Les périodes de forte et de faible fréquentation de l'établissement doivent figurer dans le brief de conception. La disposition des chambres, l'usage des espaces communs et la surface consacrée au ménage sont évalués à partir de ces informations. La façon dont WAWA organiserait la réalisation dans cette ville selon le calendrier de la saison doit être vérifiée séparément.</p>\n<h2>Comment choisir matériaux et mobilier pour un usage intensif ?</h2>\n<p>Les matériaux doivent être choisis selon la fréquence de contact et le mode de nettoyage. Une chambre de villa et l'entrée d'un établissement ne subissent pas la même usure. Outre l'aspect de la surface, il faut évaluer le détachage, les instructions d'entretien et, si nécessaire, le remplacement des pièces.</p>\n<p>La glissance, l'adéquation du produit aux zones humides ou sèches et les jonctions de surfaces doivent être discutées lors du choix. Il ne faut pas supposer que chaque produit peut être utilisé partout. La méthode de nettoyage des tissus d'ameublement, les détails de chants du mobilier et les conditions d'usage des pièces métalliques doivent être vérifiés à partir des informations produit.</p>\n<p>L'atelier de mobilier de WAWA permet de traiter conception et fabrication ensemble. Pour une banque d'accueil sur mesure, une armoire de chambre ou un meuble de rangement, le scénario d'usage et les détails techniques doivent être définis dans le même projet.</p>\n<h2>Comment définir le devis et le périmètre de réalisation d'un projet à Antalya ?</h2>\n<p>Le périmètre se définit en évaluant l'objectif de conception avec les interventions à mener sur le bâtiment existant. Pour les projets clé en main, WAWA gère toutes les étapes hors autorisations. La construction et la fabrication de mobilier font partie de cette approche ; les postes inclus dans le projet doivent être précisés dans le devis et le contrat.</p>\n<p>La tarification se fait au m² et par projet. L'état des installations existantes, les zones à rénover, le choix des matériaux et le besoin de mobilier sur mesure influencent le devis. Si le projet concerne un établissement, l'objectif d'ouverture et les parties qui resteront en exploitation doivent aussi être communiqués. Ces éléments ne doivent pas être considérés comme un engagement ferme de livraison.</p>\n<p>Sur nos projets à Antalya, notre équipe venue d'Istanbul travaille avec l'équipe locale avec laquelle nous collaborons dans la région. Les décisions de conception, de plans techniques et de réalisation sont pilotées depuis un même centre ; vous pouvez suivre le projet à distance, même lorsque vous n'êtes pas à Antalya.</p>\n<h2>Quelles réalisations de WAWA peuvent nourrir l'entretien de conception ?</h2>\n<p>Le <a href=\"/fr/nos-projets/resadiye-villa-tasarimi/\">Projet Villa Reşadiye</a>, à Istanbul, est un exemple réel du portfolio WAWA pour découvrir l'approche résidentielle. Le <a href=\"/fr/nos-projets/gurme-restoran/\">Projet de restaurant Gurme Bahçeşehir</a> est quant à lui une réalisation de restaurant à Istanbul. Ces liens vous permettent d'explorer la conception de villas et de restaurants dans leurs catégories respectives.</p>\n<p>En consultant ces projets, notez à la fois l'atmosphère qui vous plaît et les points qui ne correspondent pas à votre usage. L'orientation solaire, l'organisation d'exploitation et le plan existant de votre lieu à Antalya sont des données distinctes pour l'entretien de conception.</p>\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp\" alt=\"Mb_Konut_Tasarimi_1\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp\" alt=\"Mb_Konut_Tasarimi_2\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp\" alt=\"Mb_Konut_Tasarimi_3\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp\" alt=\"Mb_Konut_Tasarimi_10\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp\" alt=\"Iran_Tabriz_Mm_Projesi_1\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp\" alt=\"Iran_Tabriz_Mm_Projesi_13\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp\" alt=\"Iran_Tabriz_Mm_Projesi_8\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp\" alt=\"Iran_Tabriz_Mm_Projesi_7\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp\" alt=\"Iran_Tabriz_Mm_Projesi_36\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp\" alt=\"Iran_Tabriz_Mm_Projesi_34\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp\" alt=\"Modern-Villa-Modelleri-2\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp\" alt=\"Modern-Villa-Modelleri-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-2\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-3\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1_\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-1.webp\" alt=\"Almanya-Icmimar-1\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-5.webp\" alt=\"Almanya-Icmimar-5\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-8.webp\" alt=\"Almanya-Icmimar-8\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-11.webp\" alt=\"Almanya-Icmimar-11\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-12.webp\" alt=\"Almanya-Icmimar-12\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-4.webp\" alt=\"Almanya-Icmimar-4\">\n<h3>Questions fréquentes</h3>\n<p><a href=\"/fr/demande-de-devis/\">Parlons de votre projet à Antalya</a>. Partagez les besoins de votre villa ou de votre établissement. Téléphone : 0 (212) 706 2832.</p>\n<h3>Architecture intérieure à Antalya</h3>",
+  "images": [
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/antalya-yan-1-rug51cxnjpokq8sdyb00i7jgm3y1wjxlvjx5rliii0.webp",
+    "alt": "Antalya Villa Fikrinde Keten Koltuk, Doğal Taş Sehpa Ve Palmiye Gölgeleriyle Aydınlanan Pencere Köşesi — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/antalya-yan-2-rug51fr4cmjgqtib0eal0ljpsnu8o4l7pguns5km6c.webp",
+    "alt": "Antalya Butik Otel Fikrinde Doğal Taş Resepsiyon, Ahşap Güneş Kırıcılar Ve Avluya Açılan Lobi — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp",
+    "alt": "Mb_Konut_Tasarimi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp",
+    "alt": "Mb_Konut_Tasarimi_2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp",
+    "alt": "Mb_Konut_Tasarimi_3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp",
+    "alt": "Mb_Konut_Tasarimi_10"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_13"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_7"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_36"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_34"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp",
+    "alt": "Modern-Villa-Modelleri-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp",
+    "alt": "Modern-Villa-Modelleri-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1_"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-1.webp",
+    "alt": "Almanya-Icmimar-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-5.webp",
+    "alt": "Almanya-Icmimar-5"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-8.webp",
+    "alt": "Almanya-Icmimar-8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-11.webp",
+    "alt": "Almanya-Icmimar-11"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-12.webp",
+    "alt": "Almanya-Icmimar-12"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-4.webp",
+    "alt": "Almanya-Icmimar-4"
+   }
+  ]
+ },
+ {
+  "path": "/fr/architecture-interieure-izmir/",
+  "lang": "fr",
+  "alternates": {
+   "tr": "/izmir-ic-mimarlik/",
+   "en": "/en/izmir-interior-design/",
+   "de": "/de/innenarchitektur-izmir/",
+   "it": "/it/architettura-interni-smirne/",
+   "fr": "/fr/architecture-interieure-izmir/"
+  },
+  "seo": {
+   "title": "Architecte d'intérieur et architecture intérieure à Izmir",
+   "fullTitle": "Architecte d'intérieur et architecture intérieure à Izmir | WAWA Interiors",
+   "description": "Choix d'architecture intérieure pour logements, bureaux et maisons de vacances à Izmir. Découvrez l'approche de WAWA en conception, construction et mobilier, et parlons de votre projet.",
+   "ogImage": "/wp-content/uploads/elementor/thumbs/izmir-yan-1-rug510pr2v7ujba4xnpv3smgw3ma4hl3hvfuj00mqw.webp"
+  },
+  "slug": "architecture-interieure-izmir",
+  "title": "Architecture intérieure à Izmir",
+  "html": "<p>Lorsque vous cherchez un architecte d'intérieur à Izmir, la première décision porte sur l'usage du lieu. Un appartement en ville à Alsancak, un bureau à Bornova et une maison de vacances à Urla ne se conçoivent pas avec le même aménagement. Vie quotidienne, organisation du travail ou usage saisonnier modifient les priorités du projet, du rangement à l'éclairage.</p>\n<p>WAWA Interiors est une entreprise de construction et de travaux basée à Istanbul, dotée de son propre atelier de mobilier. Elle réunit sous un même toit la conception, les plans techniques, la construction et la fabrication de mobilier. Pour évaluer votre projet d'architecture intérieure à Izmir, il faut d'abord définir clairement les besoins d'usage, le bâtiment existant et les limites des travaux à réaliser.</p>\n<img src=\"/wp-content/uploads/elementor/thumbs/izmir-yan-1-rug510pr2v7ujba4xnpv3smgw3ma4hl3hvfuj00mqw.webp\" alt=\"Idée de logement urbain à Izmir : cuisine face à la mer avec placards en bois, plan de travail en pierre naturelle et rideau en lin — image d'illustration\">\n<img src=\"/wp-content/uploads/elementor/thumbs/izmir-yan-2-rug514h22m40vhyou9f26oe6o1du3rcfnx0u0u1c90.webp\" alt=\"Coin salon évoquant les maisons de vacances d'Alaçatı et d'Urla, avec murs en pierre, poutres en bois et fauteuils en lin — image d'illustration\">\n<h2>De la conception à la réalisation clé en main à Izmir</h2>\n<h2>Comment aborder le plan d'un logement urbain à Izmir ?</h2>\n<p>Dans un logement urbain, l'aménagement doit faciliter les déplacements quotidiens et exploiter l'espace existant de façon équilibrée. Lors de la rénovation d'un appartement à Alsancak ou Karşıyaka, se concentrer uniquement sur l'aspect du séjour ne suffit pas. Les besoins de dépose à l'entrée, de préparation en cuisine, de télétravail et de réception doivent être pensés ensemble.</p>\n<p>Dans un appartement existant, les ouvertures de portes, les poteaux et les points d'installations sont les données de départ du dessin. Si des modifications de cloisons sont envisagées, leur faisabilité doit être évaluée séparément. Réduire les circulations pour agrandir une pièce ou déplacer tout le rangement dans le séjour peut simplement reporter le problème ailleurs.</p>\n<ul><li>Un placard d'entrée suffisant pour les chaussures et les affaires du quotidien.</li><li>Un passage dégagé entre la cuisine et l'espace repas.</li><li>La définition des besoins en lumière, en prises et en calme du coin bureau.</li><li>L'intégration à leurs dimensions, dans le nouveau plan, des meubles à conserver.</li></ul>\n<h2>Quelles décisions priment dans les bureaux de Bornova et du centre-ville ?</h2>\n<p>En conception de bureaux, la priorité est la bonne cohabitation des flux de collaborateurs et de visiteurs. Pour un espace de travail envisagé à Bornova ou à Alsancak, les besoins en réunions, appels téléphoniques, concentration et accueil doivent être décrits séparément. Un open space ne donne pas le même résultat pour toutes les équipes.</p>\n<p>Il faut positionner les écrans par rapport aux fenêtres, évaluer la propagation du son dans l'espace de réunion et dessiner le cheminement des câbles avec le mobilier. Le rangement ne se limite pas au volume des placards ; l'accès aux documents fréquemment utilisés et l'emplacement des équipements partagés influencent aussi le flux de travail. L'identité de marque du bureau doit se construire sur ces décisions.</p>\n<h2>Qu'est-ce qui change dans les maisons de vacances de Çeşme, Alaçatı et Urla ?</h2>\n<p>Dans le plan d'une maison de vacances, l'usage saisonnier, l'accueil des invités et le passage de l'extérieur à l'intérieur passent au premier plan. Pour une maison à Çeşme, Alaçatı ou Urla, il faut d'abord déterminer si elle sera occupée uniquement pendant les vacances ou toute l'année. Si la même maison connaît différentes périodes d'occupation, le rangement et la disposition des assises sont pensés en conséquence.</p>\n<p>La relation entre la terrasse et le séjour, le rangement des objets utilisés dehors et l'usage quotidien de la chambre d'amis font partie de la conception. Le mobilier intérieur et extérieur obéit à des critères de choix différents. Les textiles lavables et les surfaces faciles à nettoyer font partie des options ; leur adéquation doit être vérifiée au regard du domaine d'emploi et des instructions d'entretien du produit.</p>\n<h2>Comment le mobilier sur mesure contribue-t-il à l'aménagement ?</h2>\n<p>Le mobilier sur mesure est envisagé pour répondre à des dimensions et à des besoins d'usage auxquels un meuble standard ne s'adapte pas. Pour une entrée étroite, un coin bureau à la maison ou des archives de bureau, il faut d'abord déterminer ce qui sera rangé et comment on y accédera. L'organisation intérieure d'un placard doit figurer dans le dessin, autant que son aspect extérieur.</p>\n<p>WAWA dispose de son propre atelier de mobilier. Mener la conception et les plans techniques sous le même toit que la fabrication du mobilier permet de traiter ensemble les décisions de dimensions et de détails. L'ouverture des façades, l'accès aux prises, les niches pour appareils et les jonctions de surfaces doivent être discutés avant la fabrication. Lors de l'examen des échantillons de matériaux, on évalue non seulement la couleur, mais aussi le nettoyage et les attentes d'usage.</p>\n<h2>Comment préciser le périmètre et l'organisation du travail d'un projet à Izmir ?</h2>\n<p>Pour que le devis soit clair, le périmètre des travaux de conception, de construction et de mobilier doit être défini séparément. Dans l'approche clé en main de WAWA, toutes les étapes hors autorisations sont gérées par un interlocuteur unique. La tarification se fait au m² et par projet ; l'état existant, les choix de matériaux et les besoins de fabrication sur mesure influencent le devis.</p>\n<p>Venir au premier rendez-vous avec le plan existant, des photos, les éléments à conserver et vos besoins d'usage aide à définir le périmètre. Les cotes du plan et les mesures prises sur place ne doivent pas être considérées comme interchangeables. Qui réalisera les travaux, à quelles étapes, ainsi que le périmètre de livraison doivent être précisés par écrit.</p>\n<p>Sur nos projets à Izmir, notre équipe venue d'Istanbul travaille avec l'équipe locale avec laquelle nous collaborons dans la région. Les décisions de conception, de plans techniques et de réalisation sont pilotées depuis un même centre ; vous pouvez suivre le projet à distance, même lorsque vous n'êtes pas à Izmir.</p>\n<h2>Exemples de projets WAWA</h2>\n<p>Le <a href=\"/fr/nos-projets/acik-ofis-tasarimlari/\">Projet de bureaux Tatbik-i</a> de WAWA à Istanbul est un exemple de portfolio pour un espace de travail. Le <a href=\"/fr/nos-projets/acarkent-villa-tasarimi/\">Projet Villa Acarkent</a> peut quant à lui être consulté comme projet résidentiel à Istanbul. Ces réalisations vous montrent l'approche de conception pour différents types de lieux.</p>\n<p>Avant l'entretien, vous pouvez noter les choix d'aménagement, de couleurs ou de mobilier qui vous plaisent. Plutôt que de copier directement la solution d'un projet, il est plus pertinent de l'évaluer à partir des dimensions et du mode de vie de votre propre lieu.</p>\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp\" alt=\"Mb_Konut_Tasarimi_1\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp\" alt=\"Mb_Konut_Tasarimi_2\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp\" alt=\"Mb_Konut_Tasarimi_3\">\n<img src=\"/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp\" alt=\"Mb_Konut_Tasarimi_10\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp\" alt=\"Iran_Tabriz_Mm_Projesi_1\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp\" alt=\"Iran_Tabriz_Mm_Projesi_13\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp\" alt=\"Iran_Tabriz_Mm_Projesi_8\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp\" alt=\"Iran_Tabriz_Mm_Projesi_7\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp\" alt=\"Iran_Tabriz_Mm_Projesi_36\">\n<img src=\"/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp\" alt=\"Iran_Tabriz_Mm_Projesi_34\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp\" alt=\"Modern-Villa-Modelleri-2\">\n<img src=\"/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp\" alt=\"Modern-Villa-Modelleri-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-2\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-3\">\n<img src=\"/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp\" alt=\"Ic-Mimar-Ev-Tasarimlari-1_\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-1.webp\" alt=\"Almanya-Icmimar-1\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-5.webp\" alt=\"Almanya-Icmimar-5\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-8.webp\" alt=\"Almanya-Icmimar-8\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-11.webp\" alt=\"Almanya-Icmimar-11\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-12.webp\" alt=\"Almanya-Icmimar-12\">\n<img src=\"/wp-content/uploads/2024/07/almanya-icmimar-4.webp\" alt=\"Almanya-Icmimar-4\">\n<h3>Questions fréquentes</h3>\n<p><a href=\"/fr/demande-de-devis/\">Parlons de votre projet à Izmir</a>. Partagez le plan de votre lieu et vos besoins. Téléphone : 0 (212) 706 2832.</p>\n<h3>Architecture intérieure à Izmir</h3>",
+  "images": [
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/izmir-yan-1-rug510pr2v7ujba4xnpv3smgw3ma4hl3hvfuj00mqw.webp",
+    "alt": "İzmir Kent Konutu Fikrinde Denize Bakan Mutfakta Ahşap Dolap, Doğal Taş Tezgâh Ve Keten Perde — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/elementor/thumbs/izmir-yan-2-rug514h22m40vhyou9f26oe6o1du3rcfnx0u0u1c90.webp",
+    "alt": "Alaçatı Ve Urla Yazlıklarını Çağrıştıran Taş Duvarlı, Ahşap Kirişli Ve Keten Koltuklu Oturma Köşesi — Temsilî Görsel"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_1.webp",
+    "alt": "Mb_Konut_Tasarimi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_2.webp",
+    "alt": "Mb_Konut_Tasarimi_2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_3.webp",
+    "alt": "Mb_Konut_Tasarimi_3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/05/MB_Konut_Tasarimi_10.webp",
+    "alt": "Mb_Konut_Tasarimi_10"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_1.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_13.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_13"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_8.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_7.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_7"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_36.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_36"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/Iran_Tabriz_MM_Projesi_34.webp",
+    "alt": "Iran_Tabriz_Mm_Projesi_34"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-2.webp",
+    "alt": "Modern-Villa-Modelleri-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/modern-villa-modelleri-1.webp",
+    "alt": "Modern-Villa-Modelleri-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-2.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-2"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-3.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-3"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/ic-mimar-ev-tasarimlari-1_.webp",
+    "alt": "Ic-Mimar-Ev-Tasarimlari-1_"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-1.webp",
+    "alt": "Almanya-Icmimar-1"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-5.webp",
+    "alt": "Almanya-Icmimar-5"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-8.webp",
+    "alt": "Almanya-Icmimar-8"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-11.webp",
+    "alt": "Almanya-Icmimar-11"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-12.webp",
+    "alt": "Almanya-Icmimar-12"
+   },
+   {
+    "src": "/wp-content/uploads/2024/07/almanya-icmimar-4.webp",
+    "alt": "Almanya-Icmimar-4"
+   }
+  ]
+ },
+ {
+  "path": "/fr/conception-stand-ia/",
+  "lang": "fr",
+  "alternates": {
+   "tr": "/app/",
+   "en": "/en/ai-exhibition-stand-design/",
+   "de": "/de/ki-messestand-design/",
+   "it": "/it/progettazione-stand-ia/",
+   "fr": "/fr/conception-stand-ia/"
+  },
+  "seo": {
+   "title": "Conception de stands d'exposition par l'IA : WAWA Interiors",
+   "fullTitle": "Conception de stands d'exposition par l'IA | WAWA Interiors",
+   "description": "WAWA Interiors révolutionne la conception de stands d'exposition grâce à l'intelligence artificielle. Découvrez-nous pour des solutions innovantes.",
+   "ogImage": null
+  },
+  "slug": "conception-stand-ia",
+  "title": "Conception de stands d'exposition par l'IA : WAWA Interiors",
+  "html": "<p>Chez WAWA Interiors, nous ouvrons une nouvelle ère dans la conception de <a href=\"/fr/services/conception-stands-exposition/\"><strong>stands d'exposition</strong></a> et rendons ce processus novateur possible à l'aide de la technologie de l'intelligence artificielle. Grâce à la rapidité, à la précision et à l'analyse détaillée supérieures qu'offre l'IA, nous donnons vie à des stands accrocheurs qui reflètent au mieux l'identité de votre marque et optimisent leur fonctionnalité. Dans chaque projet, nous proposons des créations originales qui attirent l'attention des visiteurs et vous aident à devancer vos concurrents sur le salon. Au-delà du renforcement de votre image de marque, cette approche innovante vous permet de laisser une impression inoubliable dès le premier contact avec vos visiteurs, tout en garantissant une utilisation efficace de votre stand. Soutenu par l'intelligence artificielle, ce processus crée un attrait visuel qui renforce l'impact de votre marque et accueille vos visiteurs de la manière la plus efficace sur le salon.</p>\n<h3>App</h3>",
+  "images": []
+ },
+ {
+  "path": "/it/progettare-con-ia/",
+  "lang": "it",
+  "alternates": {
+   "tr": "/yapay-zeka/",
+   "de": "/de/messestand-mit-ki/",
+   "en": "/en/design-with-ai/",
+   "it": "/it/progettare-con-ia/",
+   "fr": "/fr/concevoir-avec-ia/"
+  },
+  "seo": {
+   "title": "Progettazione stand fieristici con l'IA",
+   "fullTitle": "Progettazione stand fieristici con l'IA | WAWA Interiors",
+   "description": "Scegliete settore, misure e stile: l'IA crea in pochi secondi concept realistici per stand e interni. Il nostro team li trasforma in un preventivo.",
+   "ogImage": null
+  },
+  "slug": "progettare-con-ia",
+  "title": "Progettate il vostro stand fieristico con l'IA",
+  "html": "",
+  "images": []
+ },
+ {
+  "path": "/fr/concevoir-avec-ia/",
+  "lang": "fr",
+  "alternates": {
+   "tr": "/yapay-zeka/",
+   "de": "/de/messestand-mit-ki/",
+   "en": "/en/design-with-ai/",
+   "it": "/it/progettare-con-ia/",
+   "fr": "/fr/concevoir-avec-ia/"
+  },
+  "seo": {
+   "title": "Conception de stand d'exposition avec l'IA",
+   "fullTitle": "Conception de stand d'exposition avec l'IA | WAWA Interiors",
+   "description": "Choisissez secteur, dimensions et style : l'IA crée en quelques secondes des concepts réalistes de stand et d'intérieur. Notre équipe en fait un devis.",
+   "ogImage": null
+  },
+  "slug": "concevoir-avec-ia",
+  "title": "Concevez votre stand d'exposition avec l'IA",
+  "html": "",
+  "images": []
  }
 ]

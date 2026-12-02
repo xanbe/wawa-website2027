@@ -2176,5 +2176,1395 @@
    }
   ],
   "showBrands": true
+ },
+ "/it/servizi/progettazione-cliniche/": {
+  "kicker": "Progettazione di cliniche",
+  "title": "Cliniche serene per i pazienti, efficienti per il team.",
+  "lead": "Nei progetti di cliniche e studi dentistici consideriamo insieme comfort del paziente, igiene e flussi del personale, con realizzazione chiavi in mano.",
+  "heroImages": [
+   "/images/hero/halide-akinci-klinik.webp",
+   "/images/hero/fulya-klinik.webp"
+  ],
+  "highlights": [
+   {
+    "title": "Un unico team",
+    "text": "Progettazione, disegni tecnici, opere edili e produzione degli arredi sotto lo stesso tetto."
+   },
+   {
+    "title": "Il nostro laboratorio",
+    "text": "Gli arredi e gli allestimenti fissi su misura vengono realizzati nel nostro laboratorio e montati in cantiere."
+   },
+   {
+    "title": "Ambito per iscritto",
+    "text": "Le lavorazioni incluse vengono definite voce per voce nel preventivo e nel contratto."
+   },
+   {
+    "title": "Chiavi in mano",
+    "text": "Gestiamo tutte le fasi, esclusi i permessi; a voi restano solo le decisioni."
+   }
+  ],
+  "intro": {
+   "title": "Come pazienti e personale useranno lo spazio.",
+   "text": "Pianifichiamo le fasi di analisi delle esigenze, concept, pianificazione degli spazi, scelta di materiali e colori, disegni tecnici e realizzazione. Comfort del paziente, igiene, sicurezza e facilità d’uso sono i temi centrali della progettazione."
+  },
+  "projectCategories": [
+   "/portfolio-category/klinik-tasarim/"
+  ],
+  "process": [
+   {
+    "title": "Sopralluogo e analisi delle esigenze",
+    "text": "Lo spazio viene esaminato e misurato sul posto; scenario d’uso, programma delle esigenze e tempistiche vengono definiti insieme."
+   },
+   {
+    "title": "Concept e progettazione",
+    "text": "Pianificazione degli spazi, materiali e illuminazione prendono forma in un concept; le decisioni si prendono sulla base di visualizzazioni 3D."
+   },
+   {
+    "title": "Progetto tecnico",
+    "text": "Vengono preparati i progetti esecutivi, i disegni di dettaglio, l’abaco dei locali e il cronoprogramma dei lavori."
+   },
+   {
+    "title": "Produzione e realizzazione",
+    "text": "Arredi e allestimenti fissi vengono prodotti nel nostro laboratorio; opere edili e montaggio in cantiere sono affidati a un unico team."
+   },
+   {
+    "title": "Verifica e consegna",
+    "text": "I dettagli vengono verificati sul posto e lo spazio viene consegnato pronto all’uso. Tutte le fasi, esclusi i permessi, sono a nostro carico."
+   }
+  ],
+  "scope": [
+   {
+    "title": "Concept design",
+    "text": "Sviluppiamo concept originali adatti alle vostre esigenze e al vostro stile di vita.",
+    "features": [
+     "Mood board",
+     "Palette dei colori",
+     "Scelta dei materiali"
+    ]
+   },
+   {
+    "title": "Progetto tecnico",
+    "text": "Prepariamo disegni tecnici dettagliati pronti per la realizzazione e visualizzazioni 3D.",
+    "features": [
+     "Disegni AutoCAD",
+     "Modellazione 3D",
+     "Progetti di dettaglio"
+    ]
+   },
+   {
+    "title": "Realizzazione chiavi in mano",
+    "text": "Trasformiamo il progetto in realtà e gestiamo l’intera realizzazione con un unico team.",
+    "features": [
+     "Gestione del cantiere",
+     "Montaggio degli arredi",
+     "Decorazione"
+    ]
+   }
+  ],
+  "showBrands": true
+ },
+ "/it/servizi/progettazione-uffici/": {
+  "kicker": "Progettazione di uffici",
+  "title": "Uffici in cui il team lavora in modo efficiente.",
+  "lead": "Progettiamo open space, sale riunioni e aree di concentrazione in base al modo di lavorare della vostra azienda e possiamo realizzarli per fasi, anche mentre l’ufficio è operativo.",
+  "heroImages": [
+   "/images/projects/acik-ofis-tasarimlari.webp"
+  ],
+  "highlights": [
+   {
+    "title": "Un unico team",
+    "text": "Progettazione, disegni tecnici, opere edili e produzione degli arredi sotto lo stesso tetto."
+   },
+   {
+    "title": "Il nostro laboratorio",
+    "text": "Gli arredi e gli allestimenti fissi su misura vengono realizzati nel nostro laboratorio e montati in cantiere."
+   },
+   {
+    "title": "Ambito per iscritto",
+    "text": "Le lavorazioni incluse vengono definite voce per voce nel preventivo e nel contratto."
+   },
+   {
+    "title": "Chiavi in mano",
+    "text": "Gestiamo tutte le fasi, esclusi i permessi; a voi restano solo le decisioni."
+   }
+  ],
+  "intro": {
+   "title": "Un layout pensato per il vostro modo di lavorare.",
+   "text": "Open space, sale riunioni, aree di concentrazione e spazi sociali vengono pianificati in base alle esigenze del team durante la giornata. Se il rinnovo deve avvenire con l’ufficio operativo, i lavori vengono suddivisi in fasi."
+  },
+  "projectCategories": [
+   "/portfolio-category/ofis-tasarimi/"
+  ],
+  "process": [
+   {
+    "title": "Sopralluogo e analisi delle esigenze",
+    "text": "Lo spazio viene esaminato e misurato sul posto; scenario d’uso, programma delle esigenze e tempistiche vengono definiti insieme."
+   },
+   {
+    "title": "Concept e progettazione",
+    "text": "Pianificazione degli spazi, materiali e illuminazione prendono forma in un concept; le decisioni si prendono sulla base di visualizzazioni 3D."
+   },
+   {
+    "title": "Progetto tecnico",
+    "text": "Vengono preparati i progetti esecutivi, i disegni di dettaglio, l’abaco dei locali e il cronoprogramma dei lavori."
+   },
+   {
+    "title": "Produzione e realizzazione",
+    "text": "Arredi e allestimenti fissi vengono prodotti nel nostro laboratorio; opere edili e montaggio in cantiere sono affidati a un unico team."
+   },
+   {
+    "title": "Verifica e consegna",
+    "text": "I dettagli vengono verificati sul posto e lo spazio viene consegnato pronto all’uso. Tutte le fasi, esclusi i permessi, sono a nostro carico."
+   }
+  ],
+  "scope": [
+   {
+    "title": "Concept design",
+    "text": "Sviluppiamo concept originali adatti alle vostre esigenze e al vostro stile di vita.",
+    "features": [
+     "Mood board",
+     "Palette dei colori",
+     "Scelta dei materiali"
+    ]
+   },
+   {
+    "title": "Progetto tecnico",
+    "text": "Prepariamo disegni tecnici dettagliati pronti per la realizzazione e visualizzazioni 3D.",
+    "features": [
+     "Disegni AutoCAD",
+     "Modellazione 3D",
+     "Progetti di dettaglio"
+    ]
+   },
+   {
+    "title": "Realizzazione chiavi in mano",
+    "text": "Trasformiamo il progetto in realtà e gestiamo l’intera realizzazione con un unico team.",
+    "features": [
+     "Gestione del cantiere",
+     "Montaggio degli arredi",
+     "Decorazione"
+    ]
+   }
+  ],
+  "showBrands": true
+ },
+ "/it/servizi/progettazione-abitazioni-ville/": {
+  "kicker": "Abitazioni & ville",
+  "title": "Una casa progettata in base alla vita che vivete.",
+  "lead": "Nei progetti di abitazioni e ville gestiamo l’intero processo con un unico team: dal layout ai materiali, dagli arredi su misura alla realizzazione.",
+  "heroImages": [
+   "/images/hero/acarkent-villa.webp",
+   "/images/hero/caddebostan-konut.webp",
+   "/images/projects/acarkent-villa-tasarimi.webp"
+  ],
+  "highlights": [
+   {
+    "title": "Un unico team",
+    "text": "Progettazione, disegni tecnici, opere edili e produzione degli arredi sotto lo stesso tetto."
+   },
+   {
+    "title": "Il nostro laboratorio",
+    "text": "Gli arredi e gli allestimenti fissi su misura vengono realizzati nel nostro laboratorio e montati in cantiere."
+   },
+   {
+    "title": "Ambito per iscritto",
+    "text": "Le lavorazioni incluse vengono definite voce per voce nel preventivo e nel contratto."
+   },
+   {
+    "title": "Chiavi in mano",
+    "text": "Gestiamo tutte le fasi, esclusi i permessi; a voi restano solo le decisioni."
+   }
+  ],
+  "intro": {
+   "title": "Layout, luce e materiali allo stesso tavolo.",
+   "text": "Il layout della casa viene concepito in base ai movimenti dei membri della famiglia durante la giornata e alle loro abitudini. Materiali e arredi su misura vengono pianificati insieme già in fase di progettazione, così in fase di realizzazione non ci sono sorprese."
+  },
+  "projectCategories": [
+   "/portfolio-category/konut-villa/"
+  ],
+  "process": [
+   {
+    "title": "Sopralluogo e analisi delle esigenze",
+    "text": "Lo spazio viene esaminato e misurato sul posto; scenario d’uso, programma delle esigenze e tempistiche vengono definiti insieme."
+   },
+   {
+    "title": "Concept e progettazione",
+    "text": "Pianificazione degli spazi, materiali e illuminazione prendono forma in un concept; le decisioni si prendono sulla base di visualizzazioni 3D."
+   },
+   {
+    "title": "Progetto tecnico",
+    "text": "Vengono preparati i progetti esecutivi, i disegni di dettaglio, l’abaco dei locali e il cronoprogramma dei lavori."
+   },
+   {
+    "title": "Produzione e realizzazione",
+    "text": "Arredi e allestimenti fissi vengono prodotti nel nostro laboratorio; opere edili e montaggio in cantiere sono affidati a un unico team."
+   },
+   {
+    "title": "Verifica e consegna",
+    "text": "I dettagli vengono verificati sul posto e lo spazio viene consegnato pronto all’uso. Tutte le fasi, esclusi i permessi, sono a nostro carico."
+   }
+  ],
+  "scope": [
+   {
+    "title": "Concept design",
+    "text": "Sviluppiamo concept originali adatti alle vostre esigenze e al vostro stile di vita.",
+    "features": [
+     "Mood board",
+     "Palette dei colori",
+     "Scelta dei materiali"
+    ]
+   },
+   {
+    "title": "Progetto tecnico",
+    "text": "Prepariamo disegni tecnici dettagliati pronti per la realizzazione e visualizzazioni 3D.",
+    "features": [
+     "Disegni AutoCAD",
+     "Modellazione 3D",
+     "Progetti di dettaglio"
+    ]
+   },
+   {
+    "title": "Realizzazione chiavi in mano",
+    "text": "Trasformiamo il progetto in realtà e gestiamo l’intera realizzazione con un unico team.",
+    "features": [
+     "Gestione del cantiere",
+     "Montaggio degli arredi",
+     "Decorazione"
+    ]
+   }
+  ],
+  "showBrands": true
+ },
+ "/it/servizi/progettazione-negozi/": {
+  "kicker": "Progettazione di negozi",
+  "title": "Negozi che valorizzano il prodotto e sostengono le vendite.",
+  "lead": "Nei negozi su strada e nei centri commerciali portiamo l’identità del marchio nello spazio e produciamo gli espositori nel nostro laboratorio.",
+  "heroImages": [
+   "/images/hero/instreet-havalimani.webp",
+   "/images/projects/golden-rose-bursa.webp"
+  ],
+  "highlights": [
+   {
+    "title": "Un unico team",
+    "text": "Progettazione, disegni tecnici, opere edili e produzione degli arredi sotto lo stesso tetto."
+   },
+   {
+    "title": "Il nostro laboratorio",
+    "text": "Gli arredi e gli allestimenti fissi su misura vengono realizzati nel nostro laboratorio e montati in cantiere."
+   },
+   {
+    "title": "Ambito per iscritto",
+    "text": "Le lavorazioni incluse vengono definite voce per voce nel preventivo e nel contratto."
+   },
+   {
+    "title": "Chiavi in mano",
+    "text": "Gestiamo tutte le fasi, esclusi i permessi; a voi restano solo le decisioni."
+   }
+  ],
+  "intro": {
+   "title": "Il percorso del cliente, la visibilità del prodotto.",
+   "text": "Il percorso del cliente dall’ingresso alla cassa, le categorie di prodotto e l’illuminazione vengono concepiti insieme. Scaffali, vetrine ed espositori vengono prodotti su misura."
+  },
+  "projectCategories": [
+   "/portfolio-category/magaza-tasarim/"
+  ],
+  "projectPaths": [
+   "/portfolio/golden-rose-bursa/",
+   "/portfolio/golden-rose-akbati/",
+   "/portfolio/golden-rose-yekta-avm/"
+  ],
+  "process": [
+   {
+    "title": "Sopralluogo e analisi delle esigenze",
+    "text": "Lo spazio viene esaminato e misurato sul posto; scenario d’uso, programma delle esigenze e tempistiche vengono definiti insieme."
+   },
+   {
+    "title": "Concept e progettazione",
+    "text": "Pianificazione degli spazi, materiali e illuminazione prendono forma in un concept; le decisioni si prendono sulla base di visualizzazioni 3D."
+   },
+   {
+    "title": "Progetto tecnico",
+    "text": "Vengono preparati i progetti esecutivi, i disegni di dettaglio, l’abaco dei locali e il cronoprogramma dei lavori."
+   },
+   {
+    "title": "Produzione e realizzazione",
+    "text": "Arredi e allestimenti fissi vengono prodotti nel nostro laboratorio; opere edili e montaggio in cantiere sono affidati a un unico team."
+   },
+   {
+    "title": "Verifica e consegna",
+    "text": "I dettagli vengono verificati sul posto e lo spazio viene consegnato pronto all’uso. Tutte le fasi, esclusi i permessi, sono a nostro carico."
+   }
+  ],
+  "scope": [
+   {
+    "title": "Concept design",
+    "text": "Sviluppiamo concept originali adatti alle vostre esigenze e al vostro stile di vita.",
+    "features": [
+     "Mood board",
+     "Palette dei colori",
+     "Scelta dei materiali"
+    ]
+   },
+   {
+    "title": "Progetto tecnico",
+    "text": "Prepariamo disegni tecnici dettagliati pronti per la realizzazione e visualizzazioni 3D.",
+    "features": [
+     "Disegni AutoCAD",
+     "Modellazione 3D",
+     "Progetti di dettaglio"
+    ]
+   },
+   {
+    "title": "Realizzazione chiavi in mano",
+    "text": "Trasformiamo il progetto in realtà e gestiamo l’intera realizzazione con un unico team.",
+    "features": [
+     "Gestione del cantiere",
+     "Montaggio degli arredi",
+     "Decorazione"
+    ]
+   }
+  ],
+  "showBrands": true
+ },
+ "/it/servizi/progettazione-stand-congressi/": {
+  "kicker": "Stand per congressi",
+  "title": "Una presentazione prestigiosa in uno spazio compatto.",
+  "lead": "Progettiamo e allestiamo per congressi medici, farmaceutici, finanziari e tecnologici stand dal montaggio rapido, che mettono al centro la comunicazione dei contenuti e il colloquio diretto.",
+  "heroImages": [
+   "/wp-content/uploads/2024/07/mexc-kongrestand-1.webp",
+   "/wp-content/uploads/2024/08/zes-euf-fuarstandi-1.webp"
+  ],
+  "highlights": [
+   {
+    "title": "Compatto ed efficace",
+    "text": "Un’immagine professionale in pochi metri quadrati."
+   },
+   {
+    "title": "Allestimento rapido",
+    "text": "Sistemi modulari adatti ai tempi stretti dei congressi."
+   },
+   {
+    "title": "Schermi e luce",
+    "text": "Schermi e illuminazione integrati per presentazioni e comunicazione dei contenuti."
+   },
+   {
+    "title": "Area colloqui",
+    "text": "Sedute disposte per il colloquio diretto con il visitatore."
+   }
+  ],
+  "intro": {
+   "title": "Presentazioni brevi ed efficaci per settori ad alta intensità di informazione.",
+   "text": "Gli stand per congressi sono progettati per presentazioni brevi ma di grande impatto. Illuminazione, integrazione degli schermi e aree di seduta sono concepite per dare priorità al colloquio diretto con il visitatore e alla comunicazione dei contenuti."
+  },
+  "projectCategories": [
+   "/portfolio-category/fuar-stand-tasarimi/"
+  ],
+  "processTitle": "Come si prepara uno stand per congressi?",
+  "process": [
+   {
+    "title": "Brief e informazioni sulla fiera",
+    "text": "Si definiscono fiera, padiglione, numero dello stand, metri quadrati e numero di lati aperti, oltre all’obiettivo del vostro marchio e ai prodotti da esporre."
+   },
+   {
+    "title": "Concept e progettazione 3D",
+    "text": "Analizzando i vostri colori aziendali e il vostro pubblico di riferimento, prepariamo un concept di stand su misura per voi e le visualizzazioni 3D."
+   },
+   {
+    "title": "Progetto tecnico e approvazione",
+    "text": "Vengono preparati i disegni tecnici conformi al regolamento della fiera e il piano elettrico e di illuminazione; si ottiene l’approvazione dell’organizzatore."
+   },
+   {
+    "title": "Produzione in laboratorio",
+    "text": "Gli elementi dello stand e gli espositori vengono prodotti nel nostro laboratorio e controllati prima del montaggio."
+   },
+   {
+    "title": "Logistica e allestimento",
+    "text": "Trasporto in Turchia e all’estero, allestimento e assistenza tecnica per tutta la durata della fiera sono gestiti da un unico interlocutore."
+   },
+   {
+    "title": "Smontaggio e stoccaggio",
+    "text": "Al termine della fiera lo stand viene smontato; gli elementi riutilizzabili vengono valutati per le partecipazioni successive."
+   }
+  ],
+  "showBrands": true
+ },
+ "/it/servizi/stand-maxima/": {
+  "kicker": "Stand Maxima",
+  "h1": "Stand Maxima",
+  "title": "Lo stand modulare che si allestisce più e più volte.",
+  "lead": "Stand fieristici con il sistema modulare Maxima: allestimento rapido, smontabili e riutilizzabili, adattabili a metrature diverse.",
+  "heroImages": [
+   "/wp-content/uploads/2024/08/tatko-maximastand-1.webp"
+  ],
+  "highlights": [
+   {
+    "title": "Riutilizzabile",
+    "text": "Lo stesso sistema si riallestisce in fiere diverse."
+   },
+   {
+    "title": "Allestimento rapido",
+    "text": "Allestimento e smontaggio in tempi brevi grazie agli elementi modulari."
+   },
+   {
+    "title": "Adattabile",
+    "text": "Si riconfigura in base a metrature e tipologie di stand diverse."
+   },
+   {
+    "title": "Controllo del budget",
+    "text": "Un vantaggio economico per i marchi che partecipano spesso alle fiere."
+   }
+  ],
+  "intro": {
+   "title": "Un sistema razionale per i marchi che partecipano spesso alle fiere.",
+   "text": "Lo stand modulare Maxima unisce l’impatto visivo di uno stand in legno su misura a un sistema riutilizzabile. Grafiche ed espositori vengono rinnovati a ogni fiera in base al vostro marchio."
+  },
+  "projectCategories": [
+   "/portfolio-category/maxima-stand/"
+  ],
+  "processTitle": "Come si prepara uno stand Maxima?",
+  "process": [
+   {
+    "title": "Brief e informazioni sulla fiera",
+    "text": "Si definiscono fiera, padiglione, numero dello stand, metri quadrati e numero di lati aperti, oltre all’obiettivo del vostro marchio e ai prodotti da esporre."
+   },
+   {
+    "title": "Concept e progettazione 3D",
+    "text": "Analizzando i vostri colori aziendali e il vostro pubblico di riferimento, prepariamo un concept di stand su misura per voi e le visualizzazioni 3D."
+   },
+   {
+    "title": "Progetto tecnico e approvazione",
+    "text": "Vengono preparati i disegni tecnici conformi al regolamento della fiera e il piano elettrico e di illuminazione; si ottiene l’approvazione dell’organizzatore."
+   },
+   {
+    "title": "Produzione in laboratorio",
+    "text": "Gli elementi dello stand e gli espositori vengono prodotti nel nostro laboratorio e controllati prima del montaggio."
+   },
+   {
+    "title": "Logistica e allestimento",
+    "text": "Trasporto in Turchia e all’estero, allestimento e assistenza tecnica per tutta la durata della fiera sono gestiti da un unico interlocutore."
+   },
+   {
+    "title": "Smontaggio e stoccaggio",
+    "text": "Al termine della fiera lo stand viene smontato; gli elementi riutilizzabili vengono valutati per le partecipazioni successive."
+   }
+  ],
+  "showBrands": true
+ },
+ "/it/servizi/progettazione-bar-ristoranti/": {
+  "kicker": "Caffè & ristoranti",
+  "title": "Locali in cui gli ospiti vogliono tornare.",
+  "lead": "Nei progetti di caffè e ristoranti progettiamo e realizziamo insieme atmosfera, flusso del servizio e collegamenti con la cucina.",
+  "heroImages": [
+   "/images/projects/gurme-restoran.webp"
+  ],
+  "highlights": [
+   {
+    "title": "Un unico team",
+    "text": "Progettazione, disegni tecnici, opere edili e produzione degli arredi sotto lo stesso tetto."
+   },
+   {
+    "title": "Il nostro laboratorio",
+    "text": "Gli arredi e gli allestimenti fissi su misura vengono realizzati nel nostro laboratorio e montati in cantiere."
+   },
+   {
+    "title": "Ambito per iscritto",
+    "text": "Le lavorazioni incluse vengono definite voce per voce nel preventivo e nel contratto."
+   },
+   {
+    "title": "Chiavi in mano",
+    "text": "Gestiamo tutte le fasi, esclusi i permessi; a voi restano solo le decisioni."
+   }
+  ],
+  "intro": {
+   "title": "Atmosfera e funzionamento insieme.",
+   "text": "Disposizione delle sedute, flusso del servizio, collegamenti tra bar e cucina, illuminazione e acustica vengono concepiti insieme. Allestimenti fissi e arredi vengono prodotti nel nostro laboratorio."
+  },
+  "projectCategories": [
+   "/portfolio-category/cafe-restoran-tasarim/"
+  ],
+  "process": [
+   {
+    "title": "Sopralluogo e analisi delle esigenze",
+    "text": "Lo spazio viene esaminato e misurato sul posto; scenario d’uso, programma delle esigenze e tempistiche vengono definiti insieme."
+   },
+   {
+    "title": "Concept e progettazione",
+    "text": "Pianificazione degli spazi, materiali e illuminazione prendono forma in un concept; le decisioni si prendono sulla base di visualizzazioni 3D."
+   },
+   {
+    "title": "Progetto tecnico",
+    "text": "Vengono preparati i progetti esecutivi, i disegni di dettaglio, l’abaco dei locali e il cronoprogramma dei lavori."
+   },
+   {
+    "title": "Produzione e realizzazione",
+    "text": "Arredi e allestimenti fissi vengono prodotti nel nostro laboratorio; opere edili e montaggio in cantiere sono affidati a un unico team."
+   },
+   {
+    "title": "Verifica e consegna",
+    "text": "I dettagli vengono verificati sul posto e lo spazio viene consegnato pronto all’uso. Tutte le fasi, esclusi i permessi, sono a nostro carico."
+   }
+  ],
+  "scope": [
+   {
+    "title": "Concept design",
+    "text": "Sviluppiamo concept originali adatti alle vostre esigenze e al vostro stile di vita.",
+    "features": [
+     "Mood board",
+     "Palette dei colori",
+     "Scelta dei materiali"
+    ]
+   },
+   {
+    "title": "Progetto tecnico",
+    "text": "Prepariamo disegni tecnici dettagliati pronti per la realizzazione e visualizzazioni 3D.",
+    "features": [
+     "Disegni AutoCAD",
+     "Modellazione 3D",
+     "Progetti di dettaglio"
+    ]
+   },
+   {
+    "title": "Realizzazione chiavi in mano",
+    "text": "Trasformiamo il progetto in realtà e gestiamo l’intera realizzazione con un unico team.",
+    "features": [
+     "Gestione del cantiere",
+     "Montaggio degli arredi",
+     "Decorazione"
+    ]
+   }
+  ],
+  "showBrands": true
+ },
+ "/it/servizi/progettazione-stand-fieristici/": {
+  "kicker": "Stand fieristici",
+  "h1": "Stand fieristici",
+  "title": "Il vostro stand fieristico, il palcoscenico più forte del vostro marchio.",
+  "lead": "Per le fiere in Turchia e all’estero progettiamo il vostro stand, lo produciamo nel nostro laboratorio e lo gestiamo chiavi in mano, trasporto e allestimento compresi.",
+  "heroImages": [
+   "/images/projects/electrip-intersolar.webp",
+   "/images/projects/kardemir-metal-expo.webp",
+   "/images/projects/dubai-fuarstandi.webp",
+   "/wp-content/uploads/2025/07/Huzurplastik-Plasteurasia24-Fuarstandi-Wawainteriors.jpg"
+  ],
+  "highlights": [
+   {
+    "title": "Progetto originale",
+    "text": "Un concept di stand su misura per la vostra identità aziendale e il vostro pubblico di riferimento."
+   },
+   {
+    "title": "Produzione propria",
+    "text": "Gli elementi degli stand in legno e modulari vengono prodotti nel nostro laboratorio."
+   },
+   {
+    "title": "In Turchia e all’estero",
+    "text": "Allestimenti da Istanbul per fiere in Europa, America e Medio Oriente."
+   },
+   {
+    "title": "Consegna puntuale",
+    "text": "Logistica, allestimento e smontaggio gestiti da un unico interlocutore e pianificati in base al calendario della fiera."
+   }
+  ],
+  "intro": {
+   "title": "Non un singolo evento, ma un rapporto duraturo con il vostro marchio.",
+   "text": "La qualità e il prestigio del vostro stand fieristico rappresentano anche noi. Analizzando i vostri colori aziendali, il vostro marchio e il vostro pubblico di riferimento progettiamo per voi uno stand creativo su misura e gestiamo chiavi in mano progetti di ogni dimensione, dalla progettazione alla produzione, dalla logistica all’allestimento."
+  },
+  "offeringsTitle": "Tipologie di stand",
+  "offerings": [
+   {
+    "title": "Stand in legno su misura",
+    "text": "Stand completamente personalizzati, in cui i dettagli sono in primo piano. Per le fiere in cui desiderate rappresentare al meglio il vostro marchio e creare un impatto visivo unico.",
+    "image": "/wp-content/uploads/2025/07/Huzurplastik-Plasteurasia24-Fuarstandi-Wawainteriors-2.jpg"
+   },
+   {
+    "title": "Stand modulare (Maxima)",
+    "text": "Sistema modulare riutilizzabile, rapido da montare e smontare. Per i marchi che partecipano spesso alle fiere e vogliono tenere sotto controllo i costi.",
+    "image": "/wp-content/uploads/2024/08/tatko-maximastand-1.webp",
+    "href": "/it/servizi/stand-maxima/"
+   },
+   {
+    "title": "Stand per congressi",
+    "text": "Per un’impressione prestigiosa e professionale in uno spazio compatto, in settori ad alta intensità di informazione come medicina, farmaceutica, finanza e tecnologia.",
+    "image": "/wp-content/uploads/2024/07/mexc-kongrestand-1.webp",
+    "href": "/it/servizi/progettazione-stand-congressi/"
+   },
+   {
+    "title": "Stand per centri commerciali e pop-up",
+    "text": "Spazi di vendita ed esperienza trasportabili e riallestibili, che attirano l’attenzione nei luoghi ad alto passaggio pedonale.",
+    "image": "/wp-content/uploads/2024/08/alanya-magazatasarim-1.webp"
+   }
+  ],
+  "projectCategories": [
+   "/portfolio-category/fuar-stand-tasarimi/"
+  ],
+  "processTitle": "Come si prepara uno stand fieristico?",
+  "process": [
+   {
+    "title": "Brief e informazioni sulla fiera",
+    "text": "Si definiscono fiera, padiglione, numero dello stand, metri quadrati e numero di lati aperti, oltre all’obiettivo del vostro marchio e ai prodotti da esporre."
+   },
+   {
+    "title": "Concept e progettazione 3D",
+    "text": "Analizzando i vostri colori aziendali e il vostro pubblico di riferimento, prepariamo un concept di stand su misura per voi e le visualizzazioni 3D."
+   },
+   {
+    "title": "Progetto tecnico e approvazione",
+    "text": "Vengono preparati i disegni tecnici conformi al regolamento della fiera e il piano elettrico e di illuminazione; si ottiene l’approvazione dell’organizzatore."
+   },
+   {
+    "title": "Produzione in laboratorio",
+    "text": "Gli elementi dello stand e gli espositori vengono prodotti nel nostro laboratorio e controllati prima del montaggio."
+   },
+   {
+    "title": "Logistica e allestimento",
+    "text": "Trasporto in Turchia e all’estero, allestimento e assistenza tecnica per tutta la durata della fiera sono gestiti da un unico interlocutore."
+   },
+   {
+    "title": "Smontaggio e stoccaggio",
+    "text": "Al termine della fiera lo stand viene smontato; gli elementi riutilizzabili vengono valutati per le partecipazioni successive."
+   }
+  ],
+  "blocks": [
+   {
+    "title": "Uno stand pensato per il vostro settore",
+    "lead": "Ogni settore ha aspettative dei visitatori ed esigenze espositive diverse. Adattiamo la concezione dello stand al vostro settore.",
+    "items": [
+     {
+      "title": "Energia ed energie rinnovabili",
+      "text": "Pianta aperta adatta all’esposizione di grandi apparecchiature, materiali sostenibili e accenti tecnologici."
+     },
+     {
+      "title": "Alimenti e bevande",
+      "text": "Espositori igienici, aree di degustazione e ospitalità, un’atmosfera calda e accogliente."
+     },
+     {
+      "title": "Tessile e abbigliamento",
+      "text": "Sistemi di appenderia e vetrine adatti alla presentazione delle collezioni, illuminazione incisiva."
+     },
+     {
+      "title": "Automotive e meccanica",
+      "text": "Soluzioni per pavimenti in grado di sostenere prodotti pesanti e illuminazione scenografica incentrata sul prodotto."
+     }
+    ]
+   },
+   {
+    "title": "Che cosa determina il budget dello stand?",
+    "lead": "Il prezzo di uno stand fieristico non si spiega con una sola voce; il costo totale è la combinazione di diverse variabili.",
+    "items": [
+     {
+      "title": "Metri quadrati e tipo di stand",
+      "text": "A isola, a penisola, ad angolo o in linea; il numero di lati aperti determina il costo."
+     },
+     {
+      "title": "Materiali e manodopera",
+      "text": "Tra una produzione in legno interamente su misura e un sistema modulare c’è una differenza notevole."
+     },
+     {
+      "title": "Tecnologia e illuminazione",
+      "text": "LED, schermi e postazioni interattive aumentano il budget, ma anche l’impatto."
+     },
+     {
+      "title": "Logistica e allestimento",
+      "text": "Soprattutto nelle partecipazioni all’estero, trasporto e montaggio sono una voce importante."
+     }
+    ]
+   }
+  ],
+  "showReach": true,
+  "showBrands": true
+ },
+ "/fr/services/conception-amenagement-cliniques/": {
+  "kicker": "Conception de cliniques",
+  "title": "Des cliniques sereines pour les patients, efficaces pour l'équipe.",
+  "lead": "Dans nos projets de cliniques et de cabinets dentaires, nous traitons ensemble le confort des patients, l'hygiène et les flux du personnel, et nous réalisons le tout clé en main.",
+  "heroImages": [
+   "/images/hero/halide-akinci-klinik.webp",
+   "/images/hero/fulya-klinik.webp"
+  ],
+  "highlights": [
+   {
+    "title": "Une seule équipe",
+    "text": "Conception, plans techniques, construction et fabrication du mobilier sous un même toit."
+   },
+   {
+    "title": "Notre propre atelier",
+    "text": "Le mobilier et les agencements fixes propres au projet sont fabriqués dans notre atelier et montés sur site."
+   },
+   {
+    "title": "Un périmètre écrit",
+    "text": "Les travaux inclus sont précisés poste par poste dans le devis et le contrat."
+   },
+   {
+    "title": "Clé en main",
+    "text": "Nous gérons toutes les étapes hors autorisations ; vous n'avez qu'à prendre les décisions."
+   }
+  ],
+  "intro": {
+   "title": "La manière dont patients et personnel utiliseront l'espace.",
+   "text": "Nous planifions l'analyse des besoins, le concept, l'aménagement de l'espace, le choix des matériaux et des couleurs, les plans techniques et la réalisation. Le confort des patients, l'hygiène, la sécurité et la facilité d'utilisation sont au cœur de la conception."
+  },
+  "projectCategories": [
+   "/portfolio-category/klinik-tasarim/"
+  ],
+  "process": [
+   {
+    "title": "Visite technique et analyse des besoins",
+    "text": "L'espace est examiné sur place et mesuré ; le scénario d'utilisation, le programme des besoins et le calendrier sont définis ensemble."
+   },
+   {
+    "title": "Concept et conception",
+    "text": "L'aménagement de l'espace, les matériaux et l'éclairage prennent forme dans un concept ; les décisions se prennent sur visuels 3D."
+   },
+   {
+    "title": "Projet technique",
+    "text": "Les plans d'exécution, les plans de détail, le descriptif des locaux et le planning des travaux sont préparés."
+   },
+   {
+    "title": "Fabrication et réalisation",
+    "text": "Le mobilier et les agencements fixes sont fabriqués dans notre propre atelier ; la construction et le montage sur site sont assurés par une seule équipe."
+   },
+   {
+    "title": "Contrôle et livraison",
+    "text": "Les détails sont contrôlés sur place et l'espace est livré prêt à l'emploi. Toutes les étapes hors autorisations sont à notre charge."
+   }
+  ],
+  "scope": [
+   {
+    "title": "Conception du concept",
+    "text": "Nous développons des concepts originaux adaptés à vos besoins et à votre mode de vie.",
+    "features": [
+     "Planche d'ambiance",
+     "Palette de couleurs",
+     "Choix des matériaux"
+    ]
+   },
+   {
+    "title": "Projet technique",
+    "text": "Nous préparons des plans techniques détaillés, prêts pour l'exécution, et des visualisations 3D.",
+    "features": [
+     "Plans AutoCAD",
+     "Modélisation 3D",
+     "Plans de détail"
+    ]
+   },
+   {
+    "title": "Réalisation clé en main",
+    "text": "Nous donnons vie à la conception et gérons l'ensemble de la réalisation avec une seule équipe.",
+    "features": [
+     "Gestion des travaux",
+     "Montage du mobilier",
+     "Décoration"
+    ]
+   }
+  ],
+  "showBrands": true
+ },
+ "/fr/services/conception-amenagement-bureaux/": {
+  "kicker": "Conception de bureaux",
+  "title": "Des bureaux où l'équipe travaille efficacement.",
+  "lead": "Nous concevons les espaces ouverts, les zones de réunion et les espaces de concentration selon la façon de travailler de votre entreprise, et nous pouvons les réaliser par phases, même pendant votre activité.",
+  "heroImages": [
+   "/images/projects/acik-ofis-tasarimlari.webp"
+  ],
+  "highlights": [
+   {
+    "title": "Une seule équipe",
+    "text": "Conception, plans techniques, construction et fabrication du mobilier sous un même toit."
+   },
+   {
+    "title": "Notre propre atelier",
+    "text": "Le mobilier et les agencements fixes propres au projet sont fabriqués dans notre atelier et montés sur site."
+   },
+   {
+    "title": "Un périmètre écrit",
+    "text": "Les travaux inclus sont précisés poste par poste dans le devis et le contrat."
+   },
+   {
+    "title": "Clé en main",
+    "text": "Nous gérons toutes les étapes hors autorisations ; vous n'avez qu'à prendre les décisions."
+   }
+  ],
+  "intro": {
+   "title": "Un plan adapté à votre façon de travailler.",
+   "text": "Les espaces de travail ouverts, les salles de réunion, les zones de concentration et les espaces de convivialité sont planifiés selon les besoins de l'équipe au fil de la journée. Si la rénovation doit se faire pendant que le bureau fonctionne, les travaux sont découpés en phases."
+  },
+  "projectCategories": [
+   "/portfolio-category/ofis-tasarimi/"
+  ],
+  "process": [
+   {
+    "title": "Visite technique et analyse des besoins",
+    "text": "L'espace est examiné sur place et mesuré ; le scénario d'utilisation, le programme des besoins et le calendrier sont définis ensemble."
+   },
+   {
+    "title": "Concept et conception",
+    "text": "L'aménagement de l'espace, les matériaux et l'éclairage prennent forme dans un concept ; les décisions se prennent sur visuels 3D."
+   },
+   {
+    "title": "Projet technique",
+    "text": "Les plans d'exécution, les plans de détail, le descriptif des locaux et le planning des travaux sont préparés."
+   },
+   {
+    "title": "Fabrication et réalisation",
+    "text": "Le mobilier et les agencements fixes sont fabriqués dans notre propre atelier ; la construction et le montage sur site sont assurés par une seule équipe."
+   },
+   {
+    "title": "Contrôle et livraison",
+    "text": "Les détails sont contrôlés sur place et l'espace est livré prêt à l'emploi. Toutes les étapes hors autorisations sont à notre charge."
+   }
+  ],
+  "scope": [
+   {
+    "title": "Conception du concept",
+    "text": "Nous développons des concepts originaux adaptés à vos besoins et à votre mode de vie.",
+    "features": [
+     "Planche d'ambiance",
+     "Palette de couleurs",
+     "Choix des matériaux"
+    ]
+   },
+   {
+    "title": "Projet technique",
+    "text": "Nous préparons des plans techniques détaillés, prêts pour l'exécution, et des visualisations 3D.",
+    "features": [
+     "Plans AutoCAD",
+     "Modélisation 3D",
+     "Plans de détail"
+    ]
+   },
+   {
+    "title": "Réalisation clé en main",
+    "text": "Nous donnons vie à la conception et gérons l'ensemble de la réalisation avec une seule équipe.",
+    "features": [
+     "Gestion des travaux",
+     "Montage du mobilier",
+     "Décoration"
+    ]
+   }
+  ],
+  "showBrands": true
+ },
+ "/fr/services/architecture-interieure-maisons-villas/": {
+  "kicker": "Logement & villa",
+  "title": "Une maison conçue pour la vie que vous menez.",
+  "lead": "Dans nos projets de logements et de villas, nous menons l'ensemble du processus avec une seule équipe, de l'aménagement aux matériaux, et du mobilier sur mesure à la réalisation.",
+  "heroImages": [
+   "/images/hero/acarkent-villa.webp",
+   "/images/hero/caddebostan-konut.webp",
+   "/images/projects/acarkent-villa-tasarimi.webp"
+  ],
+  "highlights": [
+   {
+    "title": "Une seule équipe",
+    "text": "Conception, plans techniques, construction et fabrication du mobilier sous un même toit."
+   },
+   {
+    "title": "Notre propre atelier",
+    "text": "Le mobilier et les agencements fixes propres au projet sont fabriqués dans notre atelier et montés sur site."
+   },
+   {
+    "title": "Un périmètre écrit",
+    "text": "Les travaux inclus sont précisés poste par poste dans le devis et le contrat."
+   },
+   {
+    "title": "Clé en main",
+    "text": "Nous gérons toutes les étapes hors autorisations ; vous n'avez qu'à prendre les décisions."
+   }
+  ],
+  "intro": {
+   "title": "Aménagement, lumière et matériaux autour de la même table.",
+   "text": "L'aménagement de la maison est pensé selon les déplacements des membres de la famille au fil de la journée et leurs habitudes de vie. Les matériaux et le mobilier sur mesure sont planifiés ensemble dès la conception ; aucune surprise pendant la réalisation."
+  },
+  "projectCategories": [
+   "/portfolio-category/konut-villa/"
+  ],
+  "process": [
+   {
+    "title": "Visite technique et analyse des besoins",
+    "text": "L'espace est examiné sur place et mesuré ; le scénario d'utilisation, le programme des besoins et le calendrier sont définis ensemble."
+   },
+   {
+    "title": "Concept et conception",
+    "text": "L'aménagement de l'espace, les matériaux et l'éclairage prennent forme dans un concept ; les décisions se prennent sur visuels 3D."
+   },
+   {
+    "title": "Projet technique",
+    "text": "Les plans d'exécution, les plans de détail, le descriptif des locaux et le planning des travaux sont préparés."
+   },
+   {
+    "title": "Fabrication et réalisation",
+    "text": "Le mobilier et les agencements fixes sont fabriqués dans notre propre atelier ; la construction et le montage sur site sont assurés par une seule équipe."
+   },
+   {
+    "title": "Contrôle et livraison",
+    "text": "Les détails sont contrôlés sur place et l'espace est livré prêt à l'emploi. Toutes les étapes hors autorisations sont à notre charge."
+   }
+  ],
+  "scope": [
+   {
+    "title": "Conception du concept",
+    "text": "Nous développons des concepts originaux adaptés à vos besoins et à votre mode de vie.",
+    "features": [
+     "Planche d'ambiance",
+     "Palette de couleurs",
+     "Choix des matériaux"
+    ]
+   },
+   {
+    "title": "Projet technique",
+    "text": "Nous préparons des plans techniques détaillés, prêts pour l'exécution, et des visualisations 3D.",
+    "features": [
+     "Plans AutoCAD",
+     "Modélisation 3D",
+     "Plans de détail"
+    ]
+   },
+   {
+    "title": "Réalisation clé en main",
+    "text": "Nous donnons vie à la conception et gérons l'ensemble de la réalisation avec une seule équipe.",
+    "features": [
+     "Gestion des travaux",
+     "Montage du mobilier",
+     "Décoration"
+    ]
+   }
+  ],
+  "showBrands": true
+ },
+ "/fr/services/conception-amenagement-magasins/": {
+  "kicker": "Conception de magasins",
+  "title": "Des magasins qui mettent le produit en valeur et soutiennent les ventes.",
+  "lead": "Pour les boutiques en rue et en centre commercial, nous traduisons l'identité de marque dans l'espace et fabriquons les meubles de présentation dans notre propre atelier.",
+  "heroImages": [
+   "/images/hero/instreet-havalimani.webp",
+   "/images/projects/golden-rose-bursa.webp"
+  ],
+  "highlights": [
+   {
+    "title": "Une seule équipe",
+    "text": "Conception, plans techniques, construction et fabrication du mobilier sous un même toit."
+   },
+   {
+    "title": "Notre propre atelier",
+    "text": "Le mobilier et les agencements fixes propres au projet sont fabriqués dans notre atelier et montés sur site."
+   },
+   {
+    "title": "Un périmètre écrit",
+    "text": "Les travaux inclus sont précisés poste par poste dans le devis et le contrat."
+   },
+   {
+    "title": "Clé en main",
+    "text": "Nous gérons toutes les étapes hors autorisations ; vous n'avez qu'à prendre les décisions."
+   }
+  ],
+  "intro": {
+   "title": "La circulation du client, la visibilité du produit.",
+   "text": "Le parcours du client, de l'entrée à la caisse, les gammes de produits et l'éclairage sont pensés ensemble. Les étagères, vitrines et meubles de présentation sont fabriqués sur mesure."
+  },
+  "projectCategories": [
+   "/portfolio-category/magaza-tasarim/"
+  ],
+  "projectPaths": [
+   "/portfolio/golden-rose-bursa/",
+   "/portfolio/golden-rose-akbati/",
+   "/portfolio/golden-rose-yekta-avm/"
+  ],
+  "process": [
+   {
+    "title": "Visite technique et analyse des besoins",
+    "text": "L'espace est examiné sur place et mesuré ; le scénario d'utilisation, le programme des besoins et le calendrier sont définis ensemble."
+   },
+   {
+    "title": "Concept et conception",
+    "text": "L'aménagement de l'espace, les matériaux et l'éclairage prennent forme dans un concept ; les décisions se prennent sur visuels 3D."
+   },
+   {
+    "title": "Projet technique",
+    "text": "Les plans d'exécution, les plans de détail, le descriptif des locaux et le planning des travaux sont préparés."
+   },
+   {
+    "title": "Fabrication et réalisation",
+    "text": "Le mobilier et les agencements fixes sont fabriqués dans notre propre atelier ; la construction et le montage sur site sont assurés par une seule équipe."
+   },
+   {
+    "title": "Contrôle et livraison",
+    "text": "Les détails sont contrôlés sur place et l'espace est livré prêt à l'emploi. Toutes les étapes hors autorisations sont à notre charge."
+   }
+  ],
+  "scope": [
+   {
+    "title": "Conception du concept",
+    "text": "Nous développons des concepts originaux adaptés à vos besoins et à votre mode de vie.",
+    "features": [
+     "Planche d'ambiance",
+     "Palette de couleurs",
+     "Choix des matériaux"
+    ]
+   },
+   {
+    "title": "Projet technique",
+    "text": "Nous préparons des plans techniques détaillés, prêts pour l'exécution, et des visualisations 3D.",
+    "features": [
+     "Plans AutoCAD",
+     "Modélisation 3D",
+     "Plans de détail"
+    ]
+   },
+   {
+    "title": "Réalisation clé en main",
+    "text": "Nous donnons vie à la conception et gérons l'ensemble de la réalisation avec une seule équipe.",
+    "features": [
+     "Gestion des travaux",
+     "Montage du mobilier",
+     "Décoration"
+    ]
+   }
+  ],
+  "showBrands": true
+ },
+ "/fr/services/conception-stands-congres/": {
+  "kicker": "Stand de congrès",
+  "title": "Une présentation prestigieuse sur un espace compact.",
+  "lead": "Pour les congrès médicaux, pharmaceutiques, financiers et technologiques, nous concevons et montons des stands à installation rapide qui privilégient la transmission du contenu et les échanges en face à face.",
+  "heroImages": [
+   "/wp-content/uploads/2024/07/mexc-kongrestand-1.webp",
+   "/wp-content/uploads/2024/08/zes-euf-fuarstandi-1.webp"
+  ],
+  "highlights": [
+   {
+    "title": "Compact et efficace",
+    "text": "Une image professionnelle sur une surface limitée."
+   },
+   {
+    "title": "Montage rapide",
+    "text": "Des systèmes modulaires adaptés au calendrier serré des congrès."
+   },
+   {
+    "title": "Écrans et éclairage",
+    "text": "Écrans et éclairage intégrés pour la présentation et la transmission du contenu."
+   },
+   {
+    "title": "Espace de rendez-vous",
+    "text": "Des places assises pour les échanges en face à face avec les visiteurs."
+   }
+  ],
+  "intro": {
+   "title": "Des présentations courtes et efficaces pour les secteurs riches en information.",
+   "text": "Les stands de congrès sont conçus pour des présentations courtes mais à fort impact. L'éclairage, l'intégration des écrans et les espaces assis sont pensés pour privilégier les échanges en face à face avec le visiteur et la transmission du contenu."
+  },
+  "projectCategories": [
+   "/portfolio-category/fuar-stand-tasarimi/"
+  ],
+  "processTitle": "Comment prépare-t-on un stand de congrès ?",
+  "process": [
+   {
+    "title": "Brief et informations sur le salon",
+    "text": "Le salon, le hall, le numéro de stand, la surface et le nombre de côtés ouverts, ainsi que l'objectif de votre marque et les produits à exposer, sont précisés."
+   },
+   {
+    "title": "Concept et conception 3D",
+    "text": "Vos couleurs institutionnelles et votre public cible sont analysés pour préparer un concept de stand sur mesure et des visuels 3D."
+   },
+   {
+    "title": "Projet technique et validation",
+    "text": "Les plans techniques conformes au règlement du salon ainsi que le plan électrique et d'éclairage sont préparés ; la validation de l'organisateur est obtenue."
+   },
+   {
+    "title": "Fabrication en atelier",
+    "text": "Les éléments du stand et les meubles de présentation sont fabriqués dans notre propre atelier et contrôlés avant le montage."
+   },
+   {
+    "title": "Logistique et montage",
+    "text": "Le transport en Turquie et à l'étranger, le montage et l'assistance technique pendant toute la durée du salon sont gérés par un seul interlocuteur."
+   },
+   {
+    "title": "Démontage et stockage",
+    "text": "À la fin du salon, le stand est démonté ; les éléments réutilisables sont valorisés pour les participations suivantes."
+   }
+  ],
+  "showBrands": true
+ },
+ "/fr/services/stand-maxima/": {
+  "kicker": "Stand Maxima",
+  "h1": "Stand Maxima",
+  "title": "Le stand modulaire que l'on remonte encore et encore.",
+  "lead": "Des stands d'exposition qui se montent rapidement avec le système modulaire Maxima, se démontent pour être réutilisés et s'adaptent à différentes surfaces.",
+  "heroImages": [
+   "/wp-content/uploads/2024/08/tatko-maximastand-1.webp"
+  ],
+  "highlights": [
+   {
+    "title": "Réutilisable",
+    "text": "Le même système se remonte sur différents salons."
+   },
+   {
+    "title": "Montage rapide",
+    "text": "Montage et démontage rapides grâce aux éléments modulaires."
+   },
+   {
+    "title": "Adaptable",
+    "text": "Il se réorganise selon les surfaces et les types de stand."
+   },
+   {
+    "title": "Maîtrise du budget",
+    "text": "Un avantage de coût pour les marques qui participent souvent à des salons."
+   }
+  ],
+  "intro": {
+   "title": "Un système judicieux pour les marques qui participent souvent à des salons.",
+   "text": "Le stand modulaire Maxima associe l'impact visuel d'un stand en bois sur mesure à un système réutilisable. Les visuels et les meubles de présentation des produits sont renouvelés à chaque salon selon votre marque."
+  },
+  "projectCategories": [
+   "/portfolio-category/maxima-stand/"
+  ],
+  "processTitle": "Comment prépare-t-on un stand Maxima ?",
+  "process": [
+   {
+    "title": "Brief et informations sur le salon",
+    "text": "Le salon, le hall, le numéro de stand, la surface et le nombre de côtés ouverts, ainsi que l'objectif de votre marque et les produits à exposer, sont précisés."
+   },
+   {
+    "title": "Concept et conception 3D",
+    "text": "Vos couleurs institutionnelles et votre public cible sont analysés pour préparer un concept de stand sur mesure et des visuels 3D."
+   },
+   {
+    "title": "Projet technique et validation",
+    "text": "Les plans techniques conformes au règlement du salon ainsi que le plan électrique et d'éclairage sont préparés ; la validation de l'organisateur est obtenue."
+   },
+   {
+    "title": "Fabrication en atelier",
+    "text": "Les éléments du stand et les meubles de présentation sont fabriqués dans notre propre atelier et contrôlés avant le montage."
+   },
+   {
+    "title": "Logistique et montage",
+    "text": "Le transport en Turquie et à l'étranger, le montage et l'assistance technique pendant toute la durée du salon sont gérés par un seul interlocuteur."
+   },
+   {
+    "title": "Démontage et stockage",
+    "text": "À la fin du salon, le stand est démonté ; les éléments réutilisables sont valorisés pour les participations suivantes."
+   }
+  ],
+  "showBrands": true
+ },
+ "/fr/services/conception-amenagement-cafes-restaurants/": {
+  "kicker": "Café & restaurant",
+  "title": "Des lieux où les clients ont envie de revenir.",
+  "lead": "Pour les projets de cafés et de restaurants, nous concevons et réalisons ensemble l'atmosphère, le flux de service et les liaisons avec la cuisine.",
+  "heroImages": [
+   "/images/projects/gurme-restoran.webp"
+  ],
+  "highlights": [
+   {
+    "title": "Une seule équipe",
+    "text": "Conception, plans techniques, construction et fabrication du mobilier sous un même toit."
+   },
+   {
+    "title": "Notre propre atelier",
+    "text": "Le mobilier et les agencements fixes propres au projet sont fabriqués dans notre atelier et montés sur site."
+   },
+   {
+    "title": "Un périmètre écrit",
+    "text": "Les travaux inclus sont précisés poste par poste dans le devis et le contrat."
+   },
+   {
+    "title": "Clé en main",
+    "text": "Nous gérons toutes les étapes hors autorisations ; vous n'avez qu'à prendre les décisions."
+   }
+  ],
+  "intro": {
+   "title": "L'atmosphère et le fonctionnement, ensemble.",
+   "text": "La disposition des places, le flux de service, les liaisons entre le bar et la cuisine, l'éclairage et l'acoustique sont pensés ensemble. Les agencements fixes et le mobilier sont fabriqués dans notre propre atelier."
+  },
+  "projectCategories": [
+   "/portfolio-category/cafe-restoran-tasarim/"
+  ],
+  "process": [
+   {
+    "title": "Visite technique et analyse des besoins",
+    "text": "L'espace est examiné sur place et mesuré ; le scénario d'utilisation, le programme des besoins et le calendrier sont définis ensemble."
+   },
+   {
+    "title": "Concept et conception",
+    "text": "L'aménagement de l'espace, les matériaux et l'éclairage prennent forme dans un concept ; les décisions se prennent sur visuels 3D."
+   },
+   {
+    "title": "Projet technique",
+    "text": "Les plans d'exécution, les plans de détail, le descriptif des locaux et le planning des travaux sont préparés."
+   },
+   {
+    "title": "Fabrication et réalisation",
+    "text": "Le mobilier et les agencements fixes sont fabriqués dans notre propre atelier ; la construction et le montage sur site sont assurés par une seule équipe."
+   },
+   {
+    "title": "Contrôle et livraison",
+    "text": "Les détails sont contrôlés sur place et l'espace est livré prêt à l'emploi. Toutes les étapes hors autorisations sont à notre charge."
+   }
+  ],
+  "scope": [
+   {
+    "title": "Conception du concept",
+    "text": "Nous développons des concepts originaux adaptés à vos besoins et à votre mode de vie.",
+    "features": [
+     "Planche d'ambiance",
+     "Palette de couleurs",
+     "Choix des matériaux"
+    ]
+   },
+   {
+    "title": "Projet technique",
+    "text": "Nous préparons des plans techniques détaillés, prêts pour l'exécution, et des visualisations 3D.",
+    "features": [
+     "Plans AutoCAD",
+     "Modélisation 3D",
+     "Plans de détail"
+    ]
+   },
+   {
+    "title": "Réalisation clé en main",
+    "text": "Nous donnons vie à la conception et gérons l'ensemble de la réalisation avec une seule équipe.",
+    "features": [
+     "Gestion des travaux",
+     "Montage du mobilier",
+     "Décoration"
+    ]
+   }
+  ],
+  "showBrands": true
+ },
+ "/fr/services/conception-stands-exposition/": {
+  "kicker": "Stand d'exposition",
+  "h1": "Stand d'exposition",
+  "title": "Votre stand d'exposition, la scène la plus forte de votre marque.",
+  "lead": "Pour les salons en Turquie comme à l'étranger, nous concevons votre stand, le fabriquons dans notre propre atelier et gérons le transport et le montage clé en main.",
+  "heroImages": [
+   "/images/projects/electrip-intersolar.webp",
+   "/images/projects/kardemir-metal-expo.webp",
+   "/images/projects/dubai-fuarstandi.webp",
+   "/wp-content/uploads/2025/07/Huzurplastik-Plasteurasia24-Fuarstandi-Wawainteriors.jpg"
+  ],
+  "highlights": [
+   {
+    "title": "Une conception originale",
+    "text": "Un concept de stand sur mesure selon votre identité visuelle et votre public cible."
+   },
+   {
+    "title": "Notre propre fabrication",
+    "text": "Les éléments de stands en bois et modulaires sont fabriqués dans notre propre atelier."
+   },
+   {
+    "title": "En Turquie et à l'étranger",
+    "text": "Montage depuis Istanbul sur des salons en Europe, en Amérique et au Moyen-Orient."
+   },
+   {
+    "title": "Livraison dans les délais",
+    "text": "Logistique, montage et démontage par un seul interlocuteur, planifiés selon le calendrier du salon."
+   }
+  ],
+  "intro": {
+   "title": "Pas un simple événement, mais une relation durable avec votre marque.",
+   "text": "La qualité et le prestige de votre stand d'exposition nous représentent aussi. En analysant vos couleurs institutionnelles, votre marque et votre public cible, nous concevons un stand créatif et sur mesure ; nous gérons clé en main des projets de toutes tailles, de la conception à la fabrication et de la logistique au montage."
+  },
+  "offeringsTitle": "Types de stands",
+  "offerings": [
+   {
+    "title": "Stand en bois sur mesure",
+    "text": "Des stands entièrement personnalisés, qui mettent les détails en avant. Pour les salons où vous souhaitez refléter au mieux votre marque et créer un impact visuel unique.",
+    "image": "/wp-content/uploads/2025/07/Huzurplastik-Plasteurasia24-Fuarstandi-Wawainteriors-2.jpg"
+   },
+   {
+    "title": "Stand modulaire (Maxima)",
+    "text": "Un système modulaire réutilisable, qui se monte et se démonte rapidement. Pour les marques qui participent souvent à des salons et veulent maîtriser leurs coûts.",
+    "image": "/wp-content/uploads/2024/08/tatko-maximastand-1.webp",
+    "href": "/fr/services/stand-maxima/"
+   },
+   {
+    "title": "Stand de congrès",
+    "text": "Pour une impression prestigieuse et professionnelle sur un espace compact, dans des secteurs riches en information comme la médecine, la pharmacie, la finance et la technologie.",
+    "image": "/wp-content/uploads/2024/07/mexc-kongrestand-1.webp",
+    "href": "/fr/services/conception-stands-congres/"
+   },
+   {
+    "title": "Stand de centre commercial et pop-up",
+    "text": "Des espaces de vente et d'expérience qui attirent l'attention dans les lieux à forte fréquentation, transportables et remontables.",
+    "image": "/wp-content/uploads/2024/08/alanya-magazatasarim-1.webp"
+   }
+  ],
+  "projectCategories": [
+   "/portfolio-category/fuar-stand-tasarimi/"
+  ],
+  "processTitle": "Comment prépare-t-on un stand d'exposition ?",
+  "process": [
+   {
+    "title": "Brief et informations sur le salon",
+    "text": "Le salon, le hall, le numéro de stand, la surface et le nombre de côtés ouverts, ainsi que l'objectif de votre marque et les produits à exposer, sont précisés."
+   },
+   {
+    "title": "Concept et conception 3D",
+    "text": "Vos couleurs institutionnelles et votre public cible sont analysés pour préparer un concept de stand sur mesure et des visuels 3D."
+   },
+   {
+    "title": "Projet technique et validation",
+    "text": "Les plans techniques conformes au règlement du salon ainsi que le plan électrique et d'éclairage sont préparés ; la validation de l'organisateur est obtenue."
+   },
+   {
+    "title": "Fabrication en atelier",
+    "text": "Les éléments du stand et les meubles de présentation sont fabriqués dans notre propre atelier et contrôlés avant le montage."
+   },
+   {
+    "title": "Logistique et montage",
+    "text": "Le transport en Turquie et à l'étranger, le montage et l'assistance technique pendant toute la durée du salon sont gérés par un seul interlocuteur."
+   },
+   {
+    "title": "Démontage et stockage",
+    "text": "À la fin du salon, le stand est démonté ; les éléments réutilisables sont valorisés pour les participations suivantes."
+   }
+  ],
+  "blocks": [
+   {
+    "title": "Un stand adapté à votre secteur",
+    "lead": "Les attentes des visiteurs et les besoins d'exposition diffèrent selon les secteurs. Nous adaptons la configuration du stand à votre secteur.",
+    "items": [
+     {
+      "title": "Énergie et énergies renouvelables",
+      "text": "Des plans ouverts adaptés à l'exposition de gros équipements, des matériaux durables et des accents technologiques."
+     },
+     {
+      "title": "Alimentation et boissons",
+      "text": "Des meubles de présentation hygiéniques, des espaces de dégustation et d'accueil, une atmosphère chaleureuse et accueillante."
+     },
+     {
+      "title": "Textile et prêt-à-porter",
+      "text": "Des systèmes de penderies et de vitrines adaptés à la présentation des collections, un éclairage puissant."
+     },
+     {
+      "title": "Automobile et mécanique",
+      "text": "Des solutions de sol capables de supporter des produits lourds et un éclairage spectaculaire centré sur le produit."
+     }
+    ]
+   },
+   {
+    "title": "Qu'est-ce qui détermine le budget d'un stand ?",
+    "lead": "Le prix d'un stand d'exposition ne s'explique pas par un seul poste ; le coût total résulte de plusieurs variables.",
+    "items": [
+     {
+      "title": "Surface et type de stand",
+      "text": "Îlot, péninsule, angle ou stand en ligne ; le nombre de côtés ouverts détermine le coût."
+     },
+     {
+      "title": "Matériaux et main-d'œuvre",
+      "text": "Il existe une différence importante entre une fabrication en bois entièrement sur mesure et un système modulaire."
+     },
+     {
+      "title": "Technologie et éclairage",
+      "text": "Les LED, les écrans et les dispositifs interactifs augmentent le budget, mais renforcent l'impact."
+     },
+     {
+      "title": "Logistique et montage",
+      "text": "En particulier pour les participations à l'étranger, le transport et le montage représentent un poste important."
+     }
+    ]
+   }
+  ],
+  "showReach": true,
+  "showBrands": true
  }
 }

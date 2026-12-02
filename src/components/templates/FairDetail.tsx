@@ -1,5 +1,6 @@
 // Fuar sayfası (her dilde ortak): tarih ve salon, WAWA'nın o fuardaki projeleri, bütçe aralığı, fuar adı dolu teklif bağlantısı.
-// Türkçe /fuar-takvimi/<slug>/, İngilizce /en/trade-fair-calendar/<slug>/, Almanca /de/messekalender/<slug>/.
+// Türkçe /fuar-takvimi/<slug>/, İngilizce /en/trade-fair-calendar/<slug>/, Almanca /de/messekalender/<slug>/,
+// İtalyanca /it/calendario-fiere/<slug>/, Fransızca /fr/calendrier-des-salons/<slug>/.
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
@@ -14,7 +15,7 @@ import { ProjectCard } from "@/components/templates/parts";
 import { SetAlternates } from "@/components/layout/alternates";
 import { FairCountdown } from "@/components/templates/FairLive";
 
-const LOCALE: Record<PageLang, string> = { tr: "tr-TR", en: "en-GB", de: "de-DE" };
+const LOCALE: Record<PageLang, string> = { tr: "tr-TR", en: "en-GB", de: "de-DE", it: "it-IT", fr: "fr-FR" };
 
 const T = {
   tr: {
@@ -131,6 +132,82 @@ const T = {
     metaTitle: (n: string, y: string) => `${n} ${y} Messestand | WAWA Interiors`,
     metaDesc: (n: string, city: string, d: string) => `Messestand-Design, Fertigung und Aufbau für ${n} (${city}, ${d}). Budgetrahmen und unsere Stände auf dieser Messe.`,
   },
+  it: {
+    crumb: "Calendario fiere",
+    h1: (n: string) => `Stand fieristico per ${n}`,
+    lead: (n: string, city: string, local: boolean) => `Realizziamo il vostro stand per ${n} nel nostro laboratorio di Istanbul${local ? " e lo montiamo e smontiamo nel quartiere fieristico" : ", lo trasportiamo nella città della fiera e ci occupiamo di montaggio e smontaggio"}.`,
+    cta: (n: string) => `Richiedete un preventivo per ${n}`,
+    date: "Date",
+    city: "Città",
+    venue: "Sede",
+    sector: "Settore",
+    region: "Area",
+    official: "Sito ufficiale",
+    source: "Fonte",
+    status: "Stato",
+    unverified: "Le date non sono ancora state confermate sul sito dell'organizzatore; verificatele prima di partecipare.",
+    verified: "Le date sono tratte dall'annuncio dell'organizzatore; verificatele sul sito ufficiale prima di partecipare.",
+    exact: (n: string) => `I nostri stand alla fiera ${n}`,
+    latest: "I nostri ultimi stand fieristici",
+    allStands: "Tutti i progetti",
+    budget: "Budget indicativo",
+    budgetText: (tr: boolean) => `Fasce di prezzo al m² per le fiere ${tr ? "in Turchia" : "fuori dalla Turchia"}, IVA esclusa. È una stima per la pianificazione; il prezzo esatto si definisce nel preventivo in base a design e portata del lavoro.`,
+    guide: "Guida ai prezzi",
+    system: "Sistema",
+    maxima: "Maxima (modulare, anche a noleggio)",
+    others: "Altre fiere",
+    sameSector: "Prossime fiere di questo settore",
+    about: (n: string) => `Informazioni su ${n}`,
+    sources: "Fonti",
+    guideTitle: (n: string, y: string) => `${n} ${y}: date, sede e guida per gli espositori | WAWA Interiors`,
+    faq: "Domande frequenti",
+    qWhen: (n: string) => `Quando si svolge ${n}?`,
+    aWhen: (n: string, d: string, ok: boolean) => `${n} si svolge nelle seguenti date: ${d}. ${ok ? "Le date sono tratte dall'annuncio dell'organizzatore; verificatele sul sito ufficiale prima di partecipare." : "Le date non sono ancora state confermate sul sito dell'organizzatore; verificatele prima di partecipare."}`,
+    qWhere: (n: string) => `Dove si svolge ${n}?`,
+    aWhere: (n: string, place: string) => `${n} si svolge presso ${place}.`,
+    qCost: (n: string) => `Quanto costa uno stand fieristico per ${n}?`,
+    aCost: (tr: boolean, a: string, m: string) => `Per le fiere ${tr ? "in Turchia" : "fuori dalla Turchia"}, uno stand in legno su misura costa €${a} al m² e uno stand modulare Maxima €${m} al m² (IVA esclusa, stima di pianificazione ${PRICE_YEAR}). Il prezzo esatto si definisce nel preventivo in base a superficie, design e portata del lavoro.`,
+    metaTitle: (n: string, y: string) => `Stand fieristico per ${n} ${y} | WAWA Interiors`,
+    metaDesc: (n: string, city: string, d: string) => `Progettazione, produzione e allestimento di stand fieristici per ${n} (${city}, ${d}). Fascia di budget e i nostri stand in questa fiera.`,
+  },
+  fr: {
+    crumb: "Calendrier des salons",
+    h1: (n: string) => `Stand d'exposition pour ${n}`,
+    lead: (n: string, city: string, local: boolean) => `Nous fabriquons votre stand pour ${n} dans notre atelier d'Istanbul${local ? " et assurons son montage et son démontage sur le site du salon" : ", l'acheminons jusqu'à la ville du salon et assurons son montage et son démontage"}.`,
+    cta: (n: string) => `Demandez un devis pour ${n}`,
+    date: "Dates",
+    city: "Ville",
+    venue: "Lieu",
+    sector: "Secteur",
+    region: "Région",
+    official: "Site officiel",
+    source: "Source",
+    status: "Statut",
+    unverified: "Les dates n'ont pas encore pu être confirmées sur le site de l'organisateur ; vérifiez-les avant de participer.",
+    verified: "Les dates proviennent de l'annonce de l'organisateur ; vérifiez-les sur le site officiel avant de participer.",
+    exact: (n: string) => `Nos stands au salon ${n}`,
+    latest: "Nos derniers stands d'exposition",
+    allStands: "Tous les projets",
+    budget: "Budget indicatif",
+    budgetText: (tr: boolean) => `Fourchettes par m² pour les salons ${tr ? "en Turquie" : "hors de Turquie"}, hors TVA. Il s'agit d'une estimation de planification ; le prix exact est fixé dans notre devis selon la conception et le périmètre.`,
+    guide: "Guide des prix",
+    system: "Système",
+    maxima: "Maxima (modulaire, également en location)",
+    others: "Autres salons",
+    sameSector: "Prochains salons de ce secteur",
+    about: (n: string) => `À propos de ${n}`,
+    sources: "Sources",
+    guideTitle: (n: string, y: string) => `${n} ${y} : dates, lieu et guide de l'exposant | WAWA Interiors`,
+    faq: "Questions fréquentes",
+    qWhen: (n: string) => `Quand a lieu ${n} ?`,
+    aWhen: (n: string, d: string, ok: boolean) => `${n} a lieu aux dates suivantes : ${d}. ${ok ? "Les dates proviennent de l'annonce de l'organisateur ; vérifiez-les sur le site officiel avant de participer." : "Les dates n'ont pas encore été confirmées sur le site de l'organisateur ; vérifiez-les avant de participer."}`,
+    qWhere: (n: string) => `Où se tient ${n} ?`,
+    aWhere: (n: string, place: string) => `${n} se tient au lieu suivant : ${place}.`,
+    qCost: (n: string) => `Combien coûte un stand d'exposition pour ${n} ?`,
+    aCost: (tr: boolean, a: string, m: string) => `Pour les salons ${tr ? "en Turquie" : "hors de Turquie"}, un stand en bois sur mesure coûte ${a} € par m² et un stand modulaire Maxima ${m} € par m² (hors TVA, estimation de planification ${PRICE_YEAR}). Le prix exact est fixé dans notre devis selon la surface du stand, la conception et le périmètre.`,
+    metaTitle: (n: string, y: string) => `Stand d'exposition ${n} ${y} | WAWA Interiors`,
+    metaDesc: (n: string, city: string, d: string) => `Conception, fabrication et montage de stands d'exposition pour ${n} (${city}, ${d}). Fourchette de budget et nos stands sur ce salon.`,
+  },
 };
 
 export function fairDateRange(f: Pick<Fair, "start" | "end">, lang: PageLang) {
@@ -163,7 +240,7 @@ export function fairMetadata(fair: Fair | undefined, lang: PageLang): Metadata {
   return {
     title: { absolute: title },
     description,
-    alternates: { canonical: url, languages: { tr: fairPathL("tr", fair.slug), en: fairPathL("en", fair.slug), de: fairPathL("de", fair.slug) } },
+    alternates: { canonical: url, languages: { tr: fairPathL("tr", fair.slug), en: fairPathL("en", fair.slug), de: fairPathL("de", fair.slug), it: fairPathL("it", fair.slug), fr: fairPathL("fr", fair.slug) } },
     openGraph: { title, description, url },
   };
 }
@@ -224,7 +301,7 @@ export function FairDetail({ fair, lang }: { fair: Fair; lang: PageLang }) {
 
   return (
     <article className="bg-white" lang={lang}>
-      <SetAlternates lang={lang} alternates={{ tr: fairPathL("tr", fair.slug), en: fairPathL("en", fair.slug), de: fairPathL("de", fair.slug), it: fairPathL("en", fair.slug), fr: fairPathL("en", fair.slug) }} />
+      <SetAlternates lang={lang} alternates={{ tr: fairPathL("tr", fair.slug), en: fairPathL("en", fair.slug), de: fairPathL("de", fair.slug), it: fairPathL("it", fair.slug), fr: fairPathL("fr", fair.slug) }} />
       {/* Açılış */}
       <header className="container-wide pt-32 pb-10 lg:pt-44 lg:pb-14">
         <Link href={CALENDAR_PATH[lang]} className="text-[13px] tracking-[0.12em] text-wawa-charcoal/60 uppercase underline-offset-4 hover:underline">

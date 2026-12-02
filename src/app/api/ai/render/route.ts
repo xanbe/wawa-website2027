@@ -95,7 +95,7 @@ export async function POST(req: Request) {
   if (!body) return fail("invalid", 400);
   if (clean(body.website, 100)) return NextResponse.json({ ok: true, preview: null }); // bot tuzağı
 
-  const lang = body.lang === "en" || body.lang === "de" ? body.lang : "tr";
+  const lang = typeof body.lang === "string" && ["en", "de", "it", "fr"].includes(body.lang) ? body.lang : "tr";
   const brief = parseBrief(body.brief, AI_REFERENCE_SET);
   if (!brief) return fail("invalid", 400);
   const sketchUrl = typeof body.sketch === "string" ? body.sketch : "";

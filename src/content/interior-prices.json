@@ -528,6 +528,358 @@
     "cta": "Angebot anfragen",
     "href": "/de/angebot-erhalten/?tur=ic-mimarlik"
    }
+  },
+  "it": {
+   "metaTitle": "Prezzi interior design 2027: da cosa dipende il budget? | WAWA Interiors",
+   "metaDesc": "Come si forma il budget di un progetto d'interni e di una realizzazione chiavi in mano? Costi di progettazione e di realizzazione, voci che determinano il prezzo, costi per tipo di spazio e cosa preparare prima del preventivo.",
+   "title": "Prezzi interior design 2027",
+   "lead": "Il budget di ogni spazio nasce dalla sua portata. Questa guida spiega di quali voci si compone il prezzo e da cosa dipende; la cifra esatta si definisce nel preventivo scritto, dopo il sopralluogo e il progetto.",
+   "h": {
+    "parts": "Il budget si compone di due voci",
+    "modes": "Tre modalità di lavoro",
+    "factors": "Cosa determina il prezzo?",
+    "spaces": "Voci principali per tipo di spazio",
+    "prepare": "Cosa preparare per il preventivo?",
+    "faq": "Domande frequenti"
+   },
+   "parts": [
+    {
+     "title": "Compenso di progettazione",
+     "text": "Rilievo, concept, visualizzazioni 3D, progetti tecnici ed esecutivi. Si calcola in base al tipo e alla superficie dello spazio, indipendentemente da chi realizzerà i lavori.",
+     "cta": {
+      "label": "Richiedete un preventivo di progettazione",
+      "href": "/it/richiedi-preventivo/?tur=ic-mimarlik"
+     }
+    },
+    {
+     "title": "Costo di realizzazione",
+     "text": "Opere edili e di ristrutturazione, materiali, impianti, produzione di arredi su misura, montaggio e manodopera. Dopo il sopralluogo e il progetto viene offerto per iscritto, voce per voce.",
+     "cta": {
+      "label": "Richiedete un preventivo di realizzazione",
+      "href": "/it/richiedi-preventivo/?tur=ic-mimarlik"
+     }
+    }
+   ],
+   "modes": [
+    {
+     "title": "Solo progettazione",
+     "text": "Concept, visualizzazioni 3D e progetto tecnico pronto per la realizzazione. I lavori li eseguite con la vostra squadra.",
+     "items": [
+      "Rilievo e programma delle esigenze",
+      "Concept e visualizzazioni 3D",
+      "Disegni tecnici e di dettaglio",
+      "Abaco dei locali e computo metrico"
+     ]
+    },
+    {
+     "title": "Progettazione e realizzazione",
+     "text": "Chiavi in mano. Progettazione, produzione e realizzazione in un unico team: un solo interlocutore, un solo calendario.",
+     "items": [
+      "Tutte le fasi della progettazione",
+      "Opere edili e impianti",
+      "Arredi su misura dal nostro laboratorio",
+      "Verifica e consegna"
+     ]
+    },
+    {
+     "title": "Solo realizzazione",
+     "text": "Realizziamo il vostro progetto esistente. Il progetto viene verificato, i dettagli mancanti vengono completati e si redige il cronoprogramma dei lavori.",
+     "items": [
+      "Verifica del progetto",
+      "Computo metrico e cronoprogramma",
+      "Opere edili e montaggio",
+      "Gestione del cantiere"
+     ]
+    }
+   ],
+   "factors": [
+    {
+     "title": "Superficie",
+     "text": "Con l'aumentare dei metri quadri cresce il budget complessivo; il costo unitario invece di solito scende sulle superfici più grandi."
+    },
+    {
+     "title": "Stato dello spazio",
+     "text": "Rustico, locale vuoto o rinnovo di uno spazio in uso: demolizioni e lavori preparatori cambiano il budget."
+    },
+    {
+     "title": "Livello dei materiali",
+     "text": "I materiali e i marchi scelti per pavimenti, pareti e soffitti sono la voce che fa la differenza maggiore."
+    },
+    {
+     "title": "Quota di arredi su misura",
+     "text": "Più arredi e allestimenti fissi sono realizzati su misura, maggiore è la quota di produzione e manodopera."
+    },
+    {
+     "title": "Impianti",
+     "text": "La portata dei lavori elettrici, di illuminazione, meccanici e di climatizzazione, e quanto dell'impianto esistente si può riutilizzare."
+    },
+    {
+     "title": "Tempistiche",
+     "text": "Tempi di consegna brevi, lavori notturni o nel fine settimana e interventi per fasi con l'attività aperta richiedono una pianificazione aggiuntiva."
+    },
+    {
+     "title": "Ubicazione",
+     "text": "Per i progetti fuori Istanbul e all'estero si aggiungono al budget trasporto, alloggio e organizzazione del cantiere."
+    },
+    {
+     "title": "Regole e approvazioni",
+     "text": "Capitolati tecnici dei centri commerciali, regolamenti condominiali o requisiti specifici di settore (ad es. cliniche) incidono sulla portata dei lavori."
+    }
+   ],
+   "spaces": [
+    {
+     "title": "Abitazioni e ville",
+     "href": "/en/service/housing-villa-design/",
+     "items": [
+      "Bagni e cucina",
+      "Arredi su misura e armadi",
+      "Illuminazione e domotica"
+     ]
+    },
+    {
+     "title": "Negozi",
+     "href": "/en/service/store-design-and-implementation/",
+     "items": [
+      "Vetrine e unità espositive",
+      "Standard del marchio",
+      "Capitolato del centro commerciale e lavori notturni"
+     ]
+    },
+    {
+     "title": "Cliniche",
+     "href": "/en/service/clinic-design-and-implementation/",
+     "items": [
+      "Impianti medicali e superfici igieniche",
+      "Sterilizzazione e sale d'attesa",
+      "Requisiti specifici di settore"
+     ]
+    },
+    {
+     "title": "Caffè e ristoranti",
+     "href": "/en/service/cafe-restaurant-design-and-implementation/",
+     "items": [
+      "Cucina professionale e ventilazione",
+      "Acustica e illuminazione",
+      "Disposizione dei posti e bancone bar"
+     ]
+    },
+    {
+     "title": "Uffici",
+     "href": "/en/service/office-design-and-implementation/",
+     "items": [
+      "Infrastruttura dati ed elettrica",
+      "Acustica e sale riunioni",
+      "Lavori per fasi durante l'attività"
+     ]
+    }
+   ],
+   "prepare": [
+    "Pianta o misure dello spazio (se non le avete, le rileviamo noi al sopralluogo)",
+    "Foto dello stato attuale",
+    "Immagini di riferimento di spazi che vi piacciono",
+    "La vostra fascia di budget",
+    "La data di apertura o di trasloco"
+   ],
+   "faq": [
+    {
+     "q": "Il prezzo dell'interior design si calcola al metro quadro?",
+     "a": "Il compenso di progettazione si calcola in gran parte in base al tipo e alla superficie dello spazio. Il costo di realizzazione dipende invece più da materiali, impianti e arredi su misura che dai metri quadri; per questo viene offerto voce per voce dopo il sopralluogo."
+    },
+    {
+     "q": "Posso richiedere solo la progettazione?",
+     "a": "Sì. Consegniamo concept, visualizzazioni 3D e progetto tecnico pronto per la realizzazione; potete eseguire i lavori con la vostra squadra. Se lo desiderate, possiamo anche seguire la direzione lavori nella fase di realizzazione."
+    },
+    {
+     "q": "Il preventivo è gratuito?",
+     "a": "Sì. Quando ci inviate le informazioni sul vostro spazio, definiamo la portata dei lavori e prepariamo un preventivo gratuito."
+    },
+    {
+     "q": "Ho un budget definito: potete progettare in base a quello?",
+     "a": "Sì. Se ci comunicate subito il vostro budget, prendiamo le decisioni su materiali e arredi entro quella fascia e vi presentiamo alternative a confronto."
+    }
+   ],
+   "end": {
+    "title": "Definiamo insieme il budget del vostro spazio.",
+    "text": "Indicateci tipo di spazio, superficie e aspettative: definiremo la portata dei lavori e prepareremo un preventivo scritto e gratuito.",
+    "cta": "Richiedete un preventivo",
+    "href": "/it/richiedi-preventivo/?tur=ic-mimarlik"
+   }
+  },
+  "fr": {
+   "metaTitle": "Prix architecture intérieure 2027 : de quoi dépend le budget ? | WAWA Interiors",
+   "metaDesc": "Comment se construit le budget d'un projet d'architecture intérieure et d'une réalisation clé en main ? Coûts de conception et de réalisation, postes qui déterminent le prix, coûts par type d'espace et éléments à préparer avant le devis.",
+   "title": "Prix de l'architecture intérieure 2027",
+   "lead": "Le budget de chaque espace dépend de son propre périmètre. Ce guide explique de quels postes se compose le prix et ce qui le fait varier ; le montant exact est fixé dans un devis écrit, après la visite technique et le projet.",
+   "h": {
+    "parts": "Le budget se compose de deux postes",
+    "modes": "Trois façons de travailler",
+    "factors": "Qu'est-ce qui détermine le prix ?",
+    "spaces": "Postes clés par type d'espace",
+    "prepare": "Que préparer pour un devis ?",
+    "faq": "Questions fréquentes"
+   },
+   "parts": [
+    {
+     "title": "Honoraires de conception",
+     "text": "Relevé, concept, visuels 3D, plans techniques et d'exécution. Calculés selon le type et la surface de l'espace, indépendamment de qui réalise les travaux.",
+     "cta": {
+      "label": "Demandez un devis de conception",
+      "href": "/fr/demande-de-devis/?tur=ic-mimarlik"
+     }
+    },
+    {
+     "title": "Coût de réalisation",
+     "text": "Travaux de construction et de rénovation, matériaux, installations techniques, fabrication de mobilier sur mesure, montage et main-d'œuvre. Chiffré poste par poste, par écrit, après la visite technique et le projet.",
+     "cta": {
+      "label": "Demandez un devis de réalisation",
+      "href": "/fr/demande-de-devis/?tur=ic-mimarlik"
+     }
+    }
+   ],
+   "modes": [
+    {
+     "title": "Conception seule",
+     "text": "Concept, visuels 3D et dossier technique prêt à exécuter. Vous réalisez les travaux avec votre propre équipe.",
+     "items": [
+      "Relevé et programme des besoins",
+      "Concept et visuels 3D",
+      "Plans techniques et de détail",
+      "Descriptif par pièce et métrés"
+     ]
+    },
+    {
+     "title": "Conception et réalisation",
+     "text": "Clé en main. Conception, fabrication et réalisation au sein d'une seule équipe : un seul interlocuteur, un seul calendrier.",
+     "items": [
+      "Toutes les étapes de conception",
+      "Travaux et installations techniques",
+      "Mobilier sur mesure de notre atelier",
+      "Contrôle et livraison"
+     ]
+    },
+    {
+     "title": "Réalisation seule",
+     "text": "Nous réalisons votre projet existant. Le projet est vérifié, les détails manquants sont complétés et le planning des travaux est établi.",
+     "items": [
+      "Vérification du projet",
+      "Métrés et planning",
+      "Travaux et montage",
+      "Gestion de chantier"
+     ]
+    }
+   ],
+   "factors": [
+    {
+     "title": "Surface",
+     "text": "Plus la surface augmente, plus le budget total croît ; le coût au m² baisse en général sur les grandes surfaces."
+    },
+    {
+     "title": "État de l'espace",
+     "text": "Gros œuvre, local vide ou rénovation d'un espace occupé : la dépose et les travaux préparatoires modifient le budget."
+    },
+    {
+     "title": "Gamme de matériaux",
+     "text": "Les matériaux et les marques choisis pour les sols, les murs et les plafonds sont le poste qui fait la plus grande différence."
+    },
+    {
+     "title": "Part de mobilier sur mesure",
+     "text": "Plus il y a de mobilier et d'agencements fixes fabriqués sur mesure, plus la part de fabrication et de main-d'œuvre augmente."
+    },
+    {
+     "title": "Installations techniques",
+     "text": "L'étendue des travaux d'électricité, d'éclairage, de mécanique et de climatisation, et la part de l'installation existante qui peut être conservée."
+    },
+    {
+     "title": "Calendrier",
+     "text": "Délais courts, travail de nuit ou le week-end et travaux par phases pendant l'exploitation demandent une planification supplémentaire."
+    },
+    {
+     "title": "Localisation",
+     "text": "Pour les projets hors d'Istanbul et à l'étranger, le transport, l'hébergement et l'organisation du chantier s'ajoutent au budget."
+    },
+    {
+     "title": "Règles et autorisations",
+     "text": "Cahiers des charges techniques des centres commerciaux, règlements de copropriété ou exigences propres au secteur (par ex. cliniques) influencent le périmètre."
+    }
+   ],
+   "spaces": [
+    {
+     "title": "Logements et villas",
+     "href": "/en/service/housing-villa-design/",
+     "items": [
+      "Salles de bains et cuisine",
+      "Mobilier sur mesure et placards",
+      "Éclairage et domotique"
+     ]
+    },
+    {
+     "title": "Boutiques",
+     "href": "/en/service/store-design-and-implementation/",
+     "items": [
+      "Vitrine et mobilier de présentation",
+      "Standards de la marque",
+      "Cahier des charges du centre commercial et travail de nuit"
+     ]
+    },
+    {
+     "title": "Cliniques",
+     "href": "/en/service/clinic-design-and-implementation/",
+     "items": [
+      "Installations médicales et surfaces hygiéniques",
+      "Stérilisation et salles d'attente",
+      "Exigences propres au secteur"
+     ]
+    },
+    {
+     "title": "Cafés et restaurants",
+     "href": "/en/service/cafe-restaurant-design-and-implementation/",
+     "items": [
+      "Cuisine professionnelle et ventilation",
+      "Acoustique et éclairage",
+      "Disposition des places et bar"
+     ]
+    },
+    {
+     "title": "Bureaux",
+     "href": "/en/service/office-design-and-implementation/",
+     "items": [
+      "Infrastructure réseau et électrique",
+      "Acoustique et salles de réunion",
+      "Travaux par phases en cours d'activité"
+     ]
+    }
+   ],
+   "prepare": [
+    "Le plan ou les dimensions de l'espace (sinon, nous les relevons lors de la visite technique)",
+    "Des photos de l'état actuel",
+    "Des images de référence d'espaces qui vous plaisent",
+    "Votre fourchette de budget",
+    "Votre date d'ouverture ou d'emménagement"
+   ],
+   "faq": [
+    {
+     "q": "Le prix de l'architecture intérieure se calcule-t-il au mètre carré ?",
+     "a": "Les honoraires de conception dépendent en grande partie du type et de la surface de l'espace. Le coût de réalisation dépend davantage des matériaux, des installations techniques et du mobilier sur mesure que de la surface ; c'est pourquoi il est chiffré poste par poste après la visite technique."
+    },
+    {
+     "q": "Puis-je vous confier uniquement la conception ?",
+     "a": "Oui. Nous livrons le concept, les visuels 3D et le dossier technique prêt à exécuter ; vous pouvez réaliser les travaux avec votre propre équipe. Si vous le souhaitez, nous assurons aussi le suivi pendant la réalisation."
+    },
+    {
+     "q": "Le devis est-il gratuit ?",
+     "a": "Oui. Dès que vous nous communiquez les informations sur votre espace, nous précisons le périmètre et préparons un devis gratuit."
+    },
+    {
+     "q": "Mon budget est fixé. Pouvez-vous concevoir en conséquence ?",
+     "a": "Oui. Si vous nous indiquez votre budget dès le départ, nous faisons les choix de matériaux et de mobilier dans cette fourchette et vous présentons des alternatives comparées."
+    }
+   ],
+   "end": {
+    "title": "Établissons ensemble le budget de votre espace.",
+    "text": "Indiquez-nous le type d'espace, sa surface et vos attentes ; nous préciserons le périmètre et préparerons un devis écrit gratuit.",
+    "cta": "Demander un devis",
+    "href": "/fr/demande-de-devis/?tur=ic-mimarlik"
+   }
   }
  }
 }

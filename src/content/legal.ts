@@ -16,8 +16,10 @@ export type LegalPage = {
 
 const CONTROLLER_TR = "WAWA Interiors — Maltepe Mh. Eski Çırpıcı Yolu, Nef12 D:22, Zeytinburnu, İstanbul — info@wawainteriors.com — 0 (212) 706 28 32";
 const CONTROLLER_EN = "WAWA Interiors — Maltepe Mh. Eski Çırpıcı Yolu, Nef12 D:22, Zeytinburnu, Istanbul, Türkiye — info@wawainteriors.com — +90 212 706 28 32";
+const CONTROLLER_IT = "WAWA Interiors — Maltepe Mh. Eski Çırpıcı Yolu, Nef12 D:22, Zeytinburnu, Istanbul, Turchia — info@wawainteriors.com — +90 212 706 28 32";
+const CONTROLLER_FR = "WAWA Interiors — Maltepe Mh. Eski Çırpıcı Yolu, Nef12 D:22, Zeytinburnu, Istanbul, Turquie — info@wawainteriors.com — +90 212 706 28 32";
 
-const PRIVACY_ALT = { tr: "/gizlilik-politikasi/", en: "/en/privacy-policy/", de: "/de/datenschutz/" };
+const PRIVACY_ALT = { tr: "/gizlilik-politikasi/", en: "/en/privacy-policy/", de: "/de/datenschutz/", it: "/it/privacy/", fr: "/fr/confidentialite/" };
 
 export const legalPages: LegalPage[] = [
   {
@@ -223,8 +225,98 @@ export const legalPages: LegalPage[] = [
       },
     ],
   },
+  {
+    path: PRIVACY_ALT.it,
+    lang: "it",
+    title: "Informativa sulla privacy e sui cookie",
+    updated: "Novembre 2026",
+    alternates: PRIVACY_ALT,
+    seo: {
+      title: "Informativa sulla privacy e sui cookie | WAWA Interiors",
+      description: "Quali dati tratta il sito web di WAWA Interiors, per quali finalità e quali cookie utilizza.",
+    },
+    sections: [
+      { h: "Titolare del trattamento", p: [`${CONTROLLER_IT}`] },
+      {
+        h: "Dati trattati",
+        p: [
+          "Modulo di contatto e di richiesta preventivo: nome, azienda, telefono, e-mail, dati del progetto e il vostro messaggio.",
+          "Calcolatore del budget di progettazione (sito turco): numero di cellulare, tipo di spazio e superficie.",
+          "Dati tecnici: indirizzo IP e informazioni sul browser sono conservati per breve tempo nei log del server, per motivi di sicurezza e di prevenzione degli abusi.",
+        ],
+      },
+      {
+        h: "Finalità",
+        p: [
+          "Rispondere alla vostra richiesta, preparare un preventivo e contattarvi in merito al vostro progetto; verificare il numero di telefono nel calcolatore; garantire la sicurezza del sito web.",
+        ],
+      },
+      {
+        h: "Fornitori di servizi",
+        p: [
+          "Gli SMS di verifica sono inviati tramite Netgsm. Le notifiche dei moduli sono recapitate via e-mail tramite Resend (USA); il sito web è ospitato su Vercel (USA). I vostri dati possono quindi essere trasferiti su server all'estero. Non condividiamo i vostri dati con nessun altro, salvo obbligo di legge.",
+        ],
+      },
+      {
+        h: "Cookie",
+        p: [
+          "Il sito web non imposta cookie propri; non sono presenti cookie pubblicitari o di tracciamento e non vengono raccolte statistiche sui visitatori.",
+          "I contenuti di Google Maps e YouTube incorporati in alcune pagine possono impostare cookie propri di Google; i video di YouTube sono caricati dal dominio youtube-nocookie.com, che offre una maggiore tutela della privacy.",
+        ],
+      },
+      {
+        h: "I vostri diritti",
+        p: ["Potete richiedere l'accesso, la rettifica o la cancellazione dei vostri dati personali scrivendo a info@wawainteriors.com."],
+      },
+    ],
+  },
+  {
+    path: PRIVACY_ALT.fr,
+    lang: "fr",
+    title: "Politique de confidentialité et cookies",
+    updated: "Novembre 2026",
+    alternates: PRIVACY_ALT,
+    seo: {
+      title: "Politique de confidentialité et cookies | WAWA Interiors",
+      description: "Quelles données le site web de WAWA Interiors traite, dans quel but, et quels cookies il utilise.",
+    },
+    sections: [
+      { h: "Responsable du traitement", p: [`${CONTROLLER_FR}`] },
+      {
+        h: "Données traitées",
+        p: [
+          "Formulaire de contact et de demande de devis : nom, société, téléphone, e-mail, informations sur le projet et votre message.",
+          "Calculateur de budget de conception (site turc) : numéro de téléphone mobile, type d'espace et surface.",
+          "Données techniques : l'adresse IP et les informations du navigateur sont conservées brièvement dans les journaux du serveur, à des fins de sécurité et de prévention des abus.",
+        ],
+      },
+      {
+        h: "Finalités",
+        p: [
+          "Répondre à votre demande, préparer un devis et vous contacter au sujet de votre projet ; vérifier le numéro de téléphone dans le calculateur ; assurer la sécurité du site web.",
+        ],
+      },
+      {
+        h: "Prestataires",
+        p: [
+          "Les SMS de vérification sont envoyés via Netgsm. Les notifications des formulaires sont transmises par e-mail via Resend (États-Unis) ; le site web est hébergé chez Vercel (États-Unis). Vos données peuvent donc être transférées vers des serveurs à l'étranger. Nous ne partageons vos données avec personne d'autre, sauf obligation légale.",
+        ],
+      },
+      {
+        h: "Cookies",
+        p: [
+          "Le site web ne dépose aucun cookie propre ; il n'y a ni cookies publicitaires ni cookies de suivi, et aucune statistique de visite n'est collectée.",
+          "Les contenus Google Maps et YouTube intégrés sur certaines pages peuvent déposer les propres cookies de Google ; les vidéos YouTube sont chargées depuis le domaine youtube-nocookie.com, plus respectueux de la vie privée.",
+        ],
+      },
+      {
+        h: "Vos droits",
+        p: ["Vous pouvez demander l'accès à vos données personnelles, leur rectification ou leur suppression à l'adresse info@wawainteriors.com."],
+      },
+    ],
+  },
 ];
 
 export const getLegalPage = (path: string) => legalPages.find((p) => p.path === path);
-export const privacyPath = (lang: Lang) => (lang === "tr" ? PRIVACY_ALT.tr : lang === "de" ? PRIVACY_ALT.de : PRIVACY_ALT.en);
+export const privacyPath = (lang: Lang) => PRIVACY_ALT[lang];
 export const kvkkPath = "/kvkk-aydinlatma-metni/";

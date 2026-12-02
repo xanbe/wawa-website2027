@@ -36,7 +36,7 @@ function areaBounds(exact: string, range: string): [number, number] | null {
 }
 
 type Kind = "interior" | "stand";
-type L = "tr" | "en" | "de";
+type L = Lang;
 
 const T = {
   tr: {
@@ -267,6 +267,158 @@ const T = {
     nextSteps: ["Wir rufen Sie an und klären Bedarf und Umfang.", "Bei Bedarf besichtigen wir den Ort oder nehmen die Messedaten auf.", "Sie erhalten Ihr Angebot schriftlich."],
     home: "Zur Startseite",
   },
+  it: {
+    ownership: "Acquisto o noleggio?",
+    ownerships: ["Acquistare","Noleggiare","Non so"],
+    estimate: "Budget indicativo",
+    estimateNote: "Stima di pianificazione IVA esclusa; il prezzo definitivo viene fissato nel preventivo.",
+    files: "Allegate dei file (facoltativo)",
+    filesHint: "Planimetria, layout della fiera, brief o immagini · massimo 3 file, 3 MB in totale · PDF, JPG, PNG, DWG, DXF, ZIP",
+    filesError: "Impossibile allegare: massimo 3 file e 3 MB in totale; PDF, JPG, PNG, WebP, DWG, DXF o ZIP.",
+    filePick: "Scegliete i file",
+    meetTitle: "Scegliete l'orario della chiamata",
+    meetLead: "Scegliete l'orario che preferite e vi chiameremo a quell'ora. Se volete, potete continuare anche su WhatsApp.",
+    meetSend: "Chiamatemi a quest'ora",
+    meetSent: "Perfetto, vi chiameremo all'orario scelto.",
+    meetError: "Non è stato possibile inviare l'orario; vi chiameremo comunque in giornata.",
+    whatsapp: "Scriveteci su WhatsApp",
+    waText: "Buongiorno, ho inviato una richiesta di preventivo dal vostro sito.",
+    slots: ["10:00","12:00","14:00","16:00"],
+    time: "Richiede circa 1 minuto",
+    steps: ["Tipo di progetto", "Dettagli del progetto", "Tempi e budget", "Contatti"],
+    q0: "Per cosa desiderate un preventivo?",
+    kinds: {
+      interior: { title: "Architettura d'interni", text: "Abitazioni, negozi, cliniche, caffè, uffici: progettazione e realizzazione." },
+      stand: { title: "Stand fieristico", text: "Progettazione e allestimento di stand per fiere in Turchia e all'estero." },
+    },
+    space: "Tipo di spazio",
+    spaces: ["Abitazione / Villa", "Ufficio", "Negozio / Showroom", "Caffè / Ristorante", "Clinica / Sanità", "Hotel / Ospitalità", "Bellezza / Spa", "Palestra / Studio", "Altro"],
+    area: "Superficie (m²)",
+    areaPh: "Misura esatta (facoltativa)",
+    areasInterior: ["Meno di 50", "50–100", "100–250", "250–500", "500+"],
+    areasStand: ["9–18", "18–36", "36–54", "54–100", "100+"],
+    state: "Stato dello spazio",
+    states: ["Nuovo / vuoto", "Ristrutturazione", "Al grezzo"],
+    scope: "Quali servizi? (anche più di uno)",
+    scopes: ["Progettazione", "Realizzazione", "Arredi su misura"],
+    fair: "Quale fiera?",
+    fairPh: "Nome della fiera o città (lasciate vuoto se non è ancora definita)",
+    standType: "Tipo di stand",
+    standTypes: ["In linea", "Angolare", "Penisola", "Isola", "Non so"],
+    system: "Sistema dello stand",
+    systems: ["Legno (design su misura)", "Maxima (modulare)", "Non ho deciso"],
+    location: "Dove si trova il progetto?",
+    locationPh: "Città e quartiere (il paese, se all'estero)",
+    when: "Quando volete iniziare?",
+    whens: ["Subito", "Entro 1–3 mesi", "Entro 3–6 mesi", "Mi sto informando"],
+    fairDate: "Data della fiera",
+    fairDatePh: "Es. marzo 2027",
+    budget: "Il vostro orientamento di budget (facoltativo)",
+    budgets: ["Economico", "Equilibrato", "Fascia alta", "Non ancora definito"],
+    note: "Qualcosa da aggiungere? (facoltativo)",
+    notePh: "Es. abbiamo già un progetto, ci serve solo la realizzazione",
+    name: "Nome e cognome",
+    company: "Azienda (se presente)",
+    phone: "Telefono",
+    email: "E-mail (facoltativa)",
+    prefer: "Come preferite essere contattati?",
+    prefers: ["Telefono", "WhatsApp", "E-mail"],
+    consent: "Acconsento all'utilizzo dei miei dati per questa richiesta.",
+    consentLink: "Informativa sulla privacy",
+    next: "Avanti",
+    back: "Indietro",
+    send: "Richiedete il preventivo",
+    sending: "Invio in corso…",
+    needKind: "Scegliete un tipo di progetto.",
+    needContact: "Inserite nome e cognome e un numero di telefono valido, poi spuntate la casella del consenso.",
+    error: "Invio non riuscito. Riprovate o chiamateci.",
+    tooMany: "Troppi tentativi in poco tempo. Riprovate più tardi.",
+    summary: "Riepilogo della richiesta",
+    empty: "Le vostre scelte appariranno qui.",
+    promise: ["Il preventivo è gratuito", "Vi rispondiamo in giornata", "Progettazione, produzione e realizzazione con un unico team"],
+    quick: "Preferite non compilare un modulo?",
+    call: "Chiamateci",
+    doneTitle: "Abbiamo ricevuto la vostra richiesta.",
+    done: "Vi chiameremo in giornata per parlare del vostro progetto.",
+    nextSteps: ["Vi chiamiamo e definiamo insieme esigenze e portata del lavoro.", "Se necessario, effettuiamo un sopralluogo o raccogliamo le informazioni sulla fiera.", "Vi inviamo il preventivo per iscritto."],
+    home: "Torna alla home",
+  },
+  fr: {
+    ownership: "Acheter ou louer ?",
+    ownerships: ["Acheter","Louer","Je ne sais pas"],
+    estimate: "Budget estimé",
+    estimateNote: "Estimation indicative hors TVA ; le prix définitif est fixé dans le devis.",
+    files: "Joindre des fichiers (facultatif)",
+    filesHint: "Plan d'étage, plan d'implantation du salon, brief ou images · 3 fichiers maximum, 3 Mo au total · PDF, JPG, PNG, DWG, DXF, ZIP",
+    filesError: "Impossible de joindre le fichier : 3 fichiers maximum et 3 Mo au total ; PDF, JPG, PNG, WebP, DWG, DXF ou ZIP.",
+    filePick: "Choisir des fichiers",
+    meetTitle: "Choisissez un créneau d'appel",
+    meetLead: "Choisissez l'heure qui vous convient, nous vous appellerons à ce moment-là. Vous pouvez aussi poursuivre sur WhatsApp.",
+    meetSend: "Appelez-moi à cette heure",
+    meetSent: "C'est noté, nous vous appellerons à l'heure choisie.",
+    meetError: "L'horaire n'a pas pu être transmis ; nous vous appellerons tout de même dans la journée.",
+    whatsapp: "Écrivez-nous sur WhatsApp",
+    waText: "Bonjour, j'ai envoyé une demande de devis depuis votre site.",
+    slots: ["10:00","12:00","14:00","16:00"],
+    time: "Environ 1 minute",
+    steps: ["Type de projet", "Détails du projet", "Délais et budget", "Contact"],
+    q0: "Pour quel projet souhaitez-vous un devis ?",
+    kinds: {
+      interior: { title: "Architecture intérieure", text: "Logements, boutiques, cliniques, cafés, bureaux : conception et réalisation." },
+      stand: { title: "Stand d'exposition", text: "Conception et montage de stands pour des salons en Turquie et à l'étranger." },
+    },
+    space: "Type d'espace",
+    spaces: ["Logement / Villa", "Bureau", "Boutique / Showroom", "Café / Restaurant", "Clinique / Santé", "Hôtel / Hébergement", "Beauté / Spa", "Salle de sport / Studio", "Autre"],
+    area: "Surface (m²)",
+    areaPh: "Surface exacte (facultatif)",
+    areasInterior: ["Moins de 50", "50–100", "100–250", "250–500", "500+"],
+    areasStand: ["9–18", "18–36", "36–54", "54–100", "100+"],
+    state: "État de l'espace",
+    states: ["Neuf / vide", "Rénovation", "Gros œuvre"],
+    scope: "Quels services ? (choix multiple possible)",
+    scopes: ["Conception", "Réalisation", "Mobilier sur mesure"],
+    fair: "Quel salon ?",
+    fairPh: "Nom du salon ou ville (laissez vide si ce n'est pas encore décidé)",
+    standType: "Type de stand",
+    standTypes: ["Linéaire", "Angle", "Péninsule", "Îlot", "Je ne sais pas"],
+    system: "Système de stand",
+    systems: ["Bois (sur mesure)", "Maxima (modulaire)", "Pas encore décidé"],
+    location: "Où se situe le projet ?",
+    locationPh: "Ville et quartier (pays si à l'étranger)",
+    when: "Quand souhaitez-vous commencer ?",
+    whens: ["Immédiatement", "D'ici 1 à 3 mois", "D'ici 3 à 6 mois", "Je me renseigne"],
+    fairDate: "Date du salon",
+    fairDatePh: "Ex. mars 2027",
+    budget: "Votre approche budgétaire (facultatif)",
+    budgets: ["Économique", "Équilibrée", "Haut de gamme", "Pas encore définie"],
+    note: "Autre chose à ajouter ? (facultatif)",
+    notePh: "Ex. nous avons déjà un projet et souhaitons uniquement la réalisation",
+    name: "Nom et prénom",
+    company: "Entreprise (le cas échéant)",
+    phone: "Téléphone",
+    email: "E-mail (facultatif)",
+    prefer: "Comment préférez-vous être contacté ?",
+    prefers: ["Téléphone", "WhatsApp", "E-mail"],
+    consent: "J'accepte que mes données soient utilisées pour cette demande.",
+    consentLink: "Politique de confidentialité",
+    next: "Continuer",
+    back: "Retour",
+    send: "Demander un devis",
+    sending: "Envoi en cours…",
+    needKind: "Choisissez un type de projet.",
+    needContact: "Indiquez vos nom et prénom et un numéro de téléphone valide, puis cochez la case de consentement.",
+    error: "Envoi impossible. Veuillez réessayer ou nous appeler.",
+    tooMany: "Trop de tentatives en peu de temps. Veuillez réessayer plus tard.",
+    summary: "Récapitulatif de votre demande",
+    empty: "Vos choix apparaîtront ici.",
+    promise: ["Le devis est gratuit", "Nous vous répondons dans la journée", "Conception, fabrication et réalisation par une seule équipe"],
+    quick: "Vous préférez ne pas remplir de formulaire ?",
+    call: "Appelez-nous",
+    doneTitle: "Nous avons bien reçu votre demande.",
+    done: "Nous vous appellerons dans la journée pour parler de votre projet.",
+    nextSteps: ["Nous vous appelons pour préciser ensemble vos besoins et le périmètre du projet.", "Si nécessaire, nous effectuons une visite technique sur place ou recueillons les informations sur le salon.", "Nous vous envoyons notre devis par écrit."],
+    home: "Retour à l'accueil",
+  },
 };
 
 const LINE = "border-wawa-charcoal/15";
@@ -294,13 +446,15 @@ function Group({ label, children }: { label: string; children: ReactNode }) {
   );
 }
 
-function slotDays() {
+const LOCALE: Record<Lang, string> = { tr: "tr-TR", en: "en-GB", de: "de-DE", it: "it-IT", fr: "fr-FR" };
+const REMOVE: Record<Lang, string> = { tr: "kaldır", en: "remove", de: "entfernen", it: "rimuovi", fr: "retirer" };
+function slotDays(lang: Lang) {
   const out: { key: string; label: string }[] = [];
   const d = new Date();
   while (out.length < 4) {
     d.setDate(d.getDate() + 1);
     if (d.getDay() === 0 || d.getDay() === 6) continue;
-    out.push({ key: d.toDateString(), label: d.toLocaleDateString("tr-TR", { weekday: "short", day: "numeric", month: "short" }) });
+    out.push({ key: d.toDateString(), label: d.toLocaleDateString(LOCALE[lang], { weekday: "short", day: "numeric", month: "short" }) });
   }
   return out;
 }
@@ -308,7 +462,7 @@ function slotDays() {
 const EMPTY = { ownership: "", space: "", areaRange: "", area: "", state: "", scope: [] as string[], fair: "", standType: "", system: "", location: "", when: "", fairDate: "", budget: "", note: "", name: "", company: "", phone: "", email: "", prefer: "", consent: false, website: "" };
 
 export function OfferWizard({ lang, fairs, privacyHref }: { lang: Lang; fairs: FairPick[]; privacyHref: string }) {
-  const k: L = lang === "tr" || lang === "de" ? lang : "en";
+  const k: L = lang;
   const t = T[k];
   const [kind, setKind] = useState<Kind | null>(null);
   const [step, setStep] = useState(0);
@@ -509,7 +663,7 @@ export function OfferWizard({ lang, fairs, privacyHref }: { lang: Lang; fairs: F
           ) : (
             <>
               <div className="mt-4 grid gap-3">
-                {slotDays().map((d) => (
+                {slotDays(lang).map((d) => (
                   <div key={d.key} className="flex flex-wrap items-center gap-2">
                     <span className="w-28 shrink-0 text-[13px] text-wawa-charcoal/70">{d.label}</span>
                     {t.slots.map((h) => {
@@ -777,7 +931,7 @@ export function OfferWizard({ lang, fairs, privacyHref }: { lang: Lang; fairs: F
                           <span className="min-w-0 truncate">{x.name}</span>
                           <span className="flex shrink-0 items-center gap-2 text-wawa-charcoal/55">
                             {(x.size / 1024 / 1024).toFixed(1)} MB
-                            <button type="button" aria-label={`${x.name} kaldır`} onClick={() => setFiles(files.filter((_, k) => k !== i))} className="grid h-7 w-7 cursor-pointer place-items-center hover:text-wawa-charcoal">
+                            <button type="button" aria-label={`${x.name} ${REMOVE[lang]}`} onClick={() => setFiles(files.filter((_, k) => k !== i))} className="grid h-7 w-7 cursor-pointer place-items-center hover:text-wawa-charcoal">
                               <X className="h-3.5 w-3.5" aria-hidden />
                             </button>
                           </span>

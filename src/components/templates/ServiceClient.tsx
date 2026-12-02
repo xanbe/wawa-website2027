@@ -207,7 +207,7 @@ function Counter({ value, run, locale }: { value: number; run: boolean; locale: 
 
 export function CountStats({ lang, stats }: { lang: SvcLang; stats: { value: number; suffix?: string; unit?: string; label: string }[] }) {
   const [ref, seen] = useInView<HTMLDListElement>();
-  const locale = lang === "tr" ? "tr-TR" : lang === "de" ? "de-DE" : "en-GB";
+  const locale = lang === "tr" ? "tr-TR" : lang === "de" ? "de-DE" : lang === "it" ? "it-IT" : lang === "fr" ? "fr-FR" : "en-GB";
   return (
     <section className="bg-white">
       <div className="container-wide pb-14 lg:pb-16">
@@ -236,6 +236,8 @@ const FAIR_TEXT = {
   tr: { title: "Yaklaşan fuarlar", note: "Tarihleri resmî siteden teyit edin", next: "En yakın", opens: "açılışa", d: "gün", h: "sa", m: "dk", days: "gün", today: "Bugün", filters: { all: "Tümü", tr: "Türkiye", eu: "Avrupa", uk: "İngiltere", me: "Orta Doğu", am: "Amerika" }, all: "Tüm fuarlar", cta: "Fuar adına basın; bütçeyi ve o fuardaki işlerimizi görün." },
   en: { title: "Upcoming fairs", note: "Confirm dates on the official site", next: "Next", opens: "until opening", d: "days", h: "h", m: "min", days: "days", today: "Today", filters: { all: "All", tr: "Türkiye", eu: "Europe", uk: "UK", me: "Middle East", am: "Americas" }, all: "All fairs", cta: "Click a fair to see the budget and our work at that fair." },
   de: { title: "Kommende Messen", note: "Termine ohne Gewähr", next: "Nächste", opens: "bis zur Eröffnung", d: "Tage", h: "Std", m: "Min", days: "Tage", today: "Heute", filters: { all: "Alle", tr: "Türkei", eu: "Europa", uk: "UK", me: "Nahost", am: "Amerika" }, all: "Alle Messen", cta: "Messe anklicken: Budget und unsere Projekte auf dieser Messe." },
+  it: { title: "Prossime fiere", note: "Verificate le date sul sito ufficiale", next: "La più vicina", opens: "all'apertura", d: "giorni", h: "h", m: "min", days: "giorni", today: "Oggi", filters: { all: "Tutte", tr: "Turchia", eu: "Europa", uk: "Regno Unito", me: "Medio Oriente", am: "Americhe" }, all: "Tutte le fiere", cta: "Cliccate sul nome di una fiera per vedere il budget e i nostri lavori in quella fiera." },
+  fr: { title: "Salons à venir", note: "Vérifiez les dates sur le site officiel", next: "Le plus proche", opens: "avant l'ouverture", d: "jours", h: "h", m: "min", days: "jours", today: "Aujourd'hui", filters: { all: "Tous", tr: "Turquie", eu: "Europe", uk: "Royaume-Uni", me: "Moyen-Orient", am: "Amériques" }, all: "Tous les salons", cta: "Cliquez sur le nom d'un salon pour voir le budget et nos réalisations sur ce salon." },
 };
 
 // Dakikada bir yenilenen saat; sunucuda 0 döner (tarihler yalnızca tarayıcıda hesaplanır)
@@ -249,7 +251,7 @@ export function FairTimeline({ lang, fairs }: { lang: SvcLang; fairs: Fair[] }) 
   const t = FAIR_TEXT[lang];
   const now = useSyncExternalStore(subscribe, nowMinute, () => 0);
   const [region, setRegion] = useState<"all" | Fair["region"]>("all");
-  const locale = lang === "tr" ? "tr-TR" : lang === "de" ? "de-DE" : "en-GB";
+  const locale = lang === "tr" ? "tr-TR" : lang === "de" ? "de-DE" : lang === "it" ? "it-IT" : lang === "fr" ? "fr-FR" : "en-GB";
   const DAY = 86_400_000;
 
   const upcoming = now ? fairs.filter((f) => new Date(f.end).getTime() + DAY > now) : [];

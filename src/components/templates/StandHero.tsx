@@ -9,11 +9,11 @@ import { svcLang } from "./service-sections";
 import { VideoBackdrop } from "./VideoBackdrop";
 import { QuoteWizard } from "./QuoteWizard";
 
-const PROJECTS = { tr: "Projeleri inceleyin", en: "See projects", de: "Projekte ansehen" };
-// Fiyat rehberleri TR, EN ve DE; IT ve FR İngilizce rehbere gider
+const PROJECTS = { tr: "Projeleri inceleyin", en: "See projects", de: "Projekte ansehen", it: "Scoprite i progetti", fr: "Découvrez les projets" };
+// Fiyat rehberleri beş dilde
 const PRICES = {
-  stand: { label: { tr: "Fuar standı fiyatları", en: "Exhibition stand prices", de: "Messestand Preise" }, href: STAND_PRICES_PATH },
-  interior: { label: { tr: "İç mimarlık fiyatları", en: "Interior design prices", de: "Innenarchitektur Preise" }, href: INTERIOR_PRICES_PATHS },
+  stand: { label: { tr: "Fuar standı fiyatları", en: "Exhibition stand prices", de: "Messestand Preise", it: "Prezzi degli stand fieristici", fr: "Prix des stands d'exposition" }, href: STAND_PRICES_PATH },
+  interior: { label: { tr: "İç mimarlık fiyatları", en: "Interior design prices", de: "Innenarchitektur Preise", it: "Prezzi di architettura d'interni", fr: "Prix de l'architecture intérieure" }, href: INTERIOR_PRICES_PATHS },
 };
 
 export function StandHero({

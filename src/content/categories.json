@@ -209,7 +209,9 @@
   "alternates": {
    "en": "/en/portfolio-category/residential-villa/",
    "de": "/de/portfolio-category/wohnen-villa/",
-   "tr": "/portfolio-category/konut-villa/"
+   "tr": "/portfolio-category/konut-villa/",
+   "it": "/it/categoria-progetti/abitazioni-ville/",
+   "fr": "/fr/categorie-projets/logement-villa/"
   },
   "seo": {
    "title": "Konut - Villa",
@@ -235,7 +237,9 @@
   "alternates": {
    "en": "/en/portfolio-category/clinic-design/",
    "de": "/de/portfolio-category/klinikdesign/",
-   "tr": "/portfolio-category/klinik-tasarim/"
+   "tr": "/portfolio-category/klinik-tasarim/",
+   "it": "/it/categoria-progetti/progettazione-cliniche/",
+   "fr": "/fr/categorie-projets/conception-cliniques/"
   },
   "seo": {
    "title": "Klinik Tasarım",
@@ -257,7 +261,9 @@
   "alternates": {
    "en": "/en/portfolio-category/store-design/",
    "de": "/de/portfolio-category/ladendesign/",
-   "tr": "/portfolio-category/magaza-tasarim/"
+   "tr": "/portfolio-category/magaza-tasarim/",
+   "it": "/it/categoria-progetti/progettazione-negozi/",
+   "fr": "/fr/categorie-projets/conception-magasins/"
   },
   "seo": {
    "title": "Mağaza Tasarım",
@@ -279,7 +285,9 @@
   "alternates": {
    "en": "/en/portfolio-category/office-design/",
    "de": "/de/portfolio-category/buerodesign/",
-   "tr": "/portfolio-category/ofis-tasarimi/"
+   "tr": "/portfolio-category/ofis-tasarimi/",
+   "it": "/it/categoria-progetti/progettazione-uffici/",
+   "fr": "/fr/categorie-projets/conception-bureaux/"
   },
   "seo": {
    "title": "Ofis Tasarımı",
@@ -300,7 +308,9 @@
   "alternates": {
    "en": "/en/portfolio-category/cafe-restaurant-design/",
    "de": "/de/portfolio-category/cafe-restaurantdesign/",
-   "tr": "/portfolio-category/cafe-restoran-tasarim/"
+   "tr": "/portfolio-category/cafe-restoran-tasarim/",
+   "it": "/it/categoria-progetti/progettazione-bar-ristoranti/",
+   "fr": "/fr/categorie-projets/conception-cafe-restaurant/"
   },
   "seo": {
    "title": "Cafe - Restoran Tasarım",
@@ -322,7 +332,9 @@
   "alternates": {
    "en": "/en/portfolio-category/exhibition-stand-design/",
    "de": "/de/portfolio-category/messestanddesign/",
-   "tr": "/portfolio-category/fuar-stand-tasarimi/"
+   "tr": "/portfolio-category/fuar-stand-tasarimi/",
+   "it": "/it/categoria-progetti/progettazione-stand-fieristici/",
+   "fr": "/fr/categorie-projets/conception-stands-exposition/"
   },
   "seo": {
    "title": "Fuar Stand Tasarımı",
@@ -351,7 +363,9 @@
   "alternates": {
    "en": "/en/portfolio-category/mall-stand/",
    "de": "/de/portfolio-category/einkaufszentrum-stand/",
-   "tr": "/portfolio-category/avm-standi/"
+   "tr": "/portfolio-category/avm-standi/",
+   "it": "/it/categoria-progetti/stand-centri-commerciali/",
+   "fr": "/fr/categorie-projets/stand-centre-commercial/"
   },
   "seo": {
    "title": "Avm Standi",
@@ -374,7 +388,9 @@
   "alternates": {
    "en": "/en/portfolio-category/maxima-stand-en/",
    "de": "/de/portfolio-category/maxima-stand-de/",
-   "tr": "/portfolio-category/maxima-stand/"
+   "tr": "/portfolio-category/maxima-stand/",
+   "it": "/it/categoria-progetti/stand-maxima/",
+   "fr": "/fr/categorie-projets/stand-maxima/"
   },
   "seo": {
    "title": "Maxima Stand",
@@ -399,7 +415,9 @@
   "alternates": {
    "en": "/en/portfolio-category/mall-stand/",
    "de": "/de/portfolio-category/einkaufszentrum-stand/",
-   "tr": "/portfolio-category/avm-standi/"
+   "tr": "/portfolio-category/avm-standi/",
+   "it": "/it/categoria-progetti/stand-centri-commerciali/",
+   "fr": "/fr/categorie-projets/stand-centre-commercial/"
   },
   "seo": {
    "title": "Mall Stand",
@@ -422,7 +440,9 @@
   "alternates": {
    "en": "/en/portfolio-category/mall-stand/",
    "de": "/de/portfolio-category/einkaufszentrum-stand/",
-   "tr": "/portfolio-category/avm-standi/"
+   "tr": "/portfolio-category/avm-standi/",
+   "it": "/it/categoria-progetti/stand-centri-commerciali/",
+   "fr": "/fr/categorie-projets/stand-centre-commercial/"
   },
   "seo": {
    "title": "Einkaufszentrum-Stand",
@@ -445,7 +465,9 @@
   "alternates": {
    "en": "/en/portfolio-category/cafe-restaurant-design/",
    "de": "/de/portfolio-category/cafe-restaurantdesign/",
-   "tr": "/portfolio-category/cafe-restoran-tasarim/"
+   "tr": "/portfolio-category/cafe-restoran-tasarim/",
+   "it": "/it/categoria-progetti/progettazione-bar-ristoranti/",
+   "fr": "/fr/categorie-projets/conception-cafe-restaurant/"
   },
   "seo": {
    "title": "Café & Restaurant Design",
@@ -467,7 +489,9 @@
   "alternates": {
    "en": "/en/portfolio-category/cafe-restaurant-design/",
    "de": "/de/portfolio-category/cafe-restaurantdesign/",
-   "tr": "/portfolio-category/cafe-restoran-tasarim/"
+   "tr": "/portfolio-category/cafe-restoran-tasarim/",
+   "it": "/it/categoria-progetti/progettazione-bar-ristoranti/",
+   "fr": "/fr/categorie-projets/conception-cafe-restaurant/"
   },
   "seo": {
    "title": "Café- & Restaurantdesign",
@@ -489,7 +513,9 @@
   "alternates": {
    "en": "/en/portfolio-category/exhibition-stand-design/",
    "de": "/de/portfolio-category/messestanddesign/",
-   "tr": "/portfolio-category/fuar-stand-tasarimi/"
+   "tr": "/portfolio-category/fuar-stand-tasarimi/",
+   "it": "/it/categoria-progetti/progettazione-stand-fieristici/",
+   "fr": "/fr/categorie-projets/conception-stands-exposition/"
   },
   "seo": {
    "title": "Exhibition Stand Design",
@@ -518,7 +544,9 @@
   "alternates": {
    "en": "/en/portfolio-category/exhibition-stand-design/",
    "de": "/de/portfolio-category/messestanddesign/",
-   "tr": "/portfolio-category/fuar-stand-tasarimi/"
+   "tr": "/portfolio-category/fuar-stand-tasarimi/",
+   "it": "/it/categoria-progetti/progettazione-stand-fieristici/",
+   "fr": "/fr/categorie-projets/conception-stands-exposition/"
   },
   "seo": {
    "title": "Messestanddesign",
@@ -547,7 +575,9 @@
   "alternates": {
    "en": "/en/portfolio-category/clinic-design/",
    "de": "/de/portfolio-category/klinikdesign/",
-   "tr": "/portfolio-category/klinik-tasarim/"
+   "tr": "/portfolio-category/klinik-tasarim/",
+   "it": "/it/categoria-progetti/progettazione-cliniche/",
+   "fr": "/fr/categorie-projets/conception-cliniques/"
   },
   "seo": {
    "title": "Clinic Design",
@@ -569,7 +599,9 @@
   "alternates": {
    "en": "/en/portfolio-category/clinic-design/",
    "de": "/de/portfolio-category/klinikdesign/",
-   "tr": "/portfolio-category/klinik-tasarim/"
+   "tr": "/portfolio-category/klinik-tasarim/",
+   "it": "/it/categoria-progetti/progettazione-cliniche/",
+   "fr": "/fr/categorie-projets/conception-cliniques/"
   },
   "seo": {
    "title": "Klinikdesign",
@@ -591,7 +623,9 @@
   "alternates": {
    "en": "/en/portfolio-category/residential-villa/",
    "de": "/de/portfolio-category/wohnen-villa/",
-   "tr": "/portfolio-category/konut-villa/"
+   "tr": "/portfolio-category/konut-villa/",
+   "it": "/it/categoria-progetti/abitazioni-ville/",
+   "fr": "/fr/categorie-projets/logement-villa/"
   },
   "seo": {
    "title": "Residential & Villa",
@@ -617,7 +651,9 @@
   "alternates": {
    "en": "/en/portfolio-category/residential-villa/",
    "de": "/de/portfolio-category/wohnen-villa/",
-   "tr": "/portfolio-category/konut-villa/"
+   "tr": "/portfolio-category/konut-villa/",
+   "it": "/it/categoria-progetti/abitazioni-ville/",
+   "fr": "/fr/categorie-projets/logement-villa/"
   },
   "seo": {
    "title": "Wohnen & Villa",
@@ -643,7 +679,9 @@
   "alternates": {
    "en": "/en/portfolio-category/store-design/",
    "de": "/de/portfolio-category/ladendesign/",
-   "tr": "/portfolio-category/magaza-tasarim/"
+   "tr": "/portfolio-category/magaza-tasarim/",
+   "it": "/it/categoria-progetti/progettazione-negozi/",
+   "fr": "/fr/categorie-projets/conception-magasins/"
   },
   "seo": {
    "title": "Store Design",
@@ -665,7 +703,9 @@
   "alternates": {
    "en": "/en/portfolio-category/store-design/",
    "de": "/de/portfolio-category/ladendesign/",
-   "tr": "/portfolio-category/magaza-tasarim/"
+   "tr": "/portfolio-category/magaza-tasarim/",
+   "it": "/it/categoria-progetti/progettazione-negozi/",
+   "fr": "/fr/categorie-projets/conception-magasins/"
   },
   "seo": {
    "title": "Ladendesign",
@@ -687,7 +727,9 @@
   "alternates": {
    "en": "/en/portfolio-category/maxima-stand-en/",
    "de": "/de/portfolio-category/maxima-stand-de/",
-   "tr": "/portfolio-category/maxima-stand/"
+   "tr": "/portfolio-category/maxima-stand/",
+   "it": "/it/categoria-progetti/stand-maxima/",
+   "fr": "/fr/categorie-projets/stand-maxima/"
   },
   "seo": {
    "title": "Maxima Stand",
@@ -712,7 +754,9 @@
   "alternates": {
    "en": "/en/portfolio-category/maxima-stand-en/",
    "de": "/de/portfolio-category/maxima-stand-de/",
-   "tr": "/portfolio-category/maxima-stand/"
+   "tr": "/portfolio-category/maxima-stand/",
+   "it": "/it/categoria-progetti/stand-maxima/",
+   "fr": "/fr/categorie-projets/stand-maxima/"
   },
   "seo": {
    "title": "Maxima-Stand",
@@ -737,7 +781,9 @@
   "alternates": {
    "en": "/en/portfolio-category/office-design/",
    "de": "/de/portfolio-category/buerodesign/",
-   "tr": "/portfolio-category/ofis-tasarimi/"
+   "tr": "/portfolio-category/ofis-tasarimi/",
+   "it": "/it/categoria-progetti/progettazione-uffici/",
+   "fr": "/fr/categorie-projets/conception-bureaux/"
   },
   "seo": {
    "title": "Office Design",
@@ -758,7 +804,9 @@
   "alternates": {
    "en": "/en/portfolio-category/office-design/",
    "de": "/de/portfolio-category/buerodesign/",
-   "tr": "/portfolio-category/ofis-tasarimi/"
+   "tr": "/portfolio-category/ofis-tasarimi/",
+   "it": "/it/categoria-progetti/progettazione-uffici/",
+   "fr": "/fr/categorie-projets/conception-bureaux/"
   },
   "seo": {
    "title": "Bürodesign",
@@ -855,6 +903,418 @@
    "/de/service/klinikdesign-und-umsetzungen/",
    "/de/service/laden-design-und-umsetzungen/",
    "/de/service/wohnungs-villendesign/"
+  ]
+ },
+ {
+  "path": "/it/categoria-progetti/stand-centri-commerciali/",
+  "lang": "it",
+  "alternates": {
+   "en": "/en/portfolio-category/mall-stand/",
+   "de": "/de/portfolio-category/einkaufszentrum-stand/",
+   "tr": "/portfolio-category/avm-standi/",
+   "it": "/it/categoria-progetti/stand-centri-commerciali/",
+   "fr": "/fr/categorie-projets/stand-centre-commercial/"
+  },
+  "seo": {
+   "title": "Stand per centri commerciali",
+   "fullTitle": "Stand per centri commerciali | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "stand-centri-commerciali",
+  "name": "Stand per centri commerciali",
+  "items": [
+   "/it/progetti/gardrops/",
+   "/it/progetti/golden-rose-akbati/",
+   "/it/progetti/golden-rose-bursa/"
+  ]
+ },
+ {
+  "path": "/it/categoria-progetti/progettazione-bar-ristoranti/",
+  "lang": "it",
+  "alternates": {
+   "en": "/en/portfolio-category/cafe-restaurant-design/",
+   "de": "/de/portfolio-category/cafe-restaurantdesign/",
+   "tr": "/portfolio-category/cafe-restoran-tasarim/",
+   "it": "/it/categoria-progetti/progettazione-bar-ristoranti/",
+   "fr": "/fr/categorie-projets/conception-cafe-restaurant/"
+  },
+  "seo": {
+   "title": "Progettazione di caffè e ristoranti",
+   "fullTitle": "Progettazione di caffè e ristoranti | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "progettazione-bar-ristoranti",
+  "name": "Progettazione di caffè e ristoranti",
+  "items": [
+   "/it/progetti/gurme-restoran/",
+   "/it/progetti/otantik-cafe-dekorasyon/"
+  ]
+ },
+ {
+  "path": "/it/categoria-progetti/progettazione-stand-fieristici/",
+  "lang": "it",
+  "alternates": {
+   "en": "/en/portfolio-category/exhibition-stand-design/",
+   "de": "/de/portfolio-category/messestanddesign/",
+   "tr": "/portfolio-category/fuar-stand-tasarimi/",
+   "it": "/it/categoria-progetti/progettazione-stand-fieristici/",
+   "fr": "/fr/categorie-projets/conception-stands-exposition/"
+  },
+  "seo": {
+   "title": "Progettazione di stand fieristici",
+   "fullTitle": "Progettazione di stand fieristici | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "progettazione-stand-fieristici",
+  "name": "Progettazione di stand fieristici",
+  "items": [
+   "/it/progetti/naturel-2025-solarex/",
+   "/it/progetti/koluman-plastik/",
+   "/it/progetti/kelesler-plast/",
+   "/it/progetti/kardemir-metalexpo25/",
+   "/it/progetti/kardemir-eurasia-rail-25/",
+   "/it/progetti/huzur-2025/",
+   "/it/progetti/fortis-energy-2/",
+   "/it/progetti/erdoganlar-aluminyum/",
+   "/it/progetti/elc-aluminium/"
+  ]
+ },
+ {
+  "path": "/it/categoria-progetti/progettazione-cliniche/",
+  "lang": "it",
+  "alternates": {
+   "en": "/en/portfolio-category/clinic-design/",
+   "de": "/de/portfolio-category/klinikdesign/",
+   "tr": "/portfolio-category/klinik-tasarim/",
+   "it": "/it/categoria-progetti/progettazione-cliniche/",
+   "fr": "/fr/categorie-projets/conception-cliniques/"
+  },
+  "seo": {
+   "title": "Progettazione di cliniche",
+   "fullTitle": "Progettazione di cliniche | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "progettazione-cliniche",
+  "name": "Progettazione di cliniche",
+  "items": [
+   "/it/progetti/halide-akinci-klinik-tasarim/",
+   "/it/progetti/fulya-klinik-tasarim/"
+  ]
+ },
+ {
+  "path": "/it/categoria-progetti/abitazioni-ville/",
+  "lang": "it",
+  "alternates": {
+   "en": "/en/portfolio-category/residential-villa/",
+   "de": "/de/portfolio-category/wohnen-villa/",
+   "tr": "/portfolio-category/konut-villa/",
+   "it": "/it/categoria-progetti/abitazioni-ville/",
+   "fr": "/fr/categorie-projets/logement-villa/"
+  },
+  "seo": {
+   "title": "Abitazioni e ville",
+   "fullTitle": "Abitazioni e ville | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "abitazioni-ville",
+  "name": "Abitazioni e ville",
+  "items": [
+   "/it/progetti/resadiye-villa-tasarimi/",
+   "/it/progetti/caddebostan-konut-projesi/",
+   "/it/progetti/almanya-f-h-konut-projesi/",
+   "/it/progetti/acarkent-villa-tasarimi/",
+   "/it/progetti/iran-tabriz-m-m-projesi/",
+   "/it/progetti/m-b-konut-tasarimi/"
+  ]
+ },
+ {
+  "path": "/it/categoria-progetti/progettazione-negozi/",
+  "lang": "it",
+  "alternates": {
+   "en": "/en/portfolio-category/store-design/",
+   "de": "/de/portfolio-category/ladendesign/",
+   "tr": "/portfolio-category/magaza-tasarim/",
+   "it": "/it/categoria-progetti/progettazione-negozi/",
+   "fr": "/fr/categorie-projets/conception-magasins/"
+  },
+  "seo": {
+   "title": "Progettazione di negozi",
+   "fullTitle": "Progettazione di negozi | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "progettazione-negozi",
+  "name": "Progettazione di negozi",
+  "items": [
+   "/it/progetti/leuze/",
+   "/it/progetti/golden-rose-yekta-avm/"
+  ]
+ },
+ {
+  "path": "/it/categoria-progetti/stand-maxima/",
+  "lang": "it",
+  "alternates": {
+   "en": "/en/portfolio-category/maxima-stand-en/",
+   "de": "/de/portfolio-category/maxima-stand-de/",
+   "tr": "/portfolio-category/maxima-stand/",
+   "it": "/it/categoria-progetti/stand-maxima/",
+   "fr": "/fr/categorie-projets/stand-maxima/"
+  },
+  "seo": {
+   "title": "Stand Maxima",
+   "fullTitle": "Stand Maxima | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "stand-maxima",
+  "name": "Stand Maxima",
+  "items": [
+   "/it/progetti/tatko/",
+   "/it/progetti/besenve/",
+   "/it/progetti/handiran/",
+   "/it/progetti/altahuna/",
+   "/it/progetti/daly/"
+  ]
+ },
+ {
+  "path": "/it/categoria-progetti/progettazione-uffici/",
+  "lang": "it",
+  "alternates": {
+   "en": "/en/portfolio-category/office-design/",
+   "de": "/de/portfolio-category/buerodesign/",
+   "tr": "/portfolio-category/ofis-tasarimi/",
+   "it": "/it/categoria-progetti/progettazione-uffici/",
+   "fr": "/fr/categorie-projets/conception-bureaux/"
+  },
+  "seo": {
+   "title": "Progettazione di uffici",
+   "fullTitle": "Progettazione di uffici | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "progettazione-uffici",
+  "name": "Progettazione di uffici",
+  "items": [
+   "/it/progetti/acik-ofis-tasarimlari/"
+  ]
+ },
+ {
+  "path": "/fr/categorie-projets/stand-centre-commercial/",
+  "lang": "fr",
+  "alternates": {
+   "en": "/en/portfolio-category/mall-stand/",
+   "de": "/de/portfolio-category/einkaufszentrum-stand/",
+   "tr": "/portfolio-category/avm-standi/",
+   "it": "/it/categoria-progetti/stand-centri-commerciali/",
+   "fr": "/fr/categorie-projets/stand-centre-commercial/"
+  },
+  "seo": {
+   "title": "Stand de centre commercial",
+   "fullTitle": "Stand de centre commercial | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "stand-centre-commercial",
+  "name": "Stand de centre commercial",
+  "items": [
+   "/fr/nos-projets/gardrops/",
+   "/fr/nos-projets/golden-rose-akbati/",
+   "/fr/nos-projets/golden-rose-bursa/"
+  ]
+ },
+ {
+  "path": "/fr/categorie-projets/conception-cafe-restaurant/",
+  "lang": "fr",
+  "alternates": {
+   "en": "/en/portfolio-category/cafe-restaurant-design/",
+   "de": "/de/portfolio-category/cafe-restaurantdesign/",
+   "tr": "/portfolio-category/cafe-restoran-tasarim/",
+   "it": "/it/categoria-progetti/progettazione-bar-ristoranti/",
+   "fr": "/fr/categorie-projets/conception-cafe-restaurant/"
+  },
+  "seo": {
+   "title": "Conception de cafés & restaurants",
+   "fullTitle": "Conception de cafés & restaurants | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "conception-cafe-restaurant",
+  "name": "Conception de cafés & restaurants",
+  "items": [
+   "/fr/nos-projets/gurme-restoran/",
+   "/fr/nos-projets/otantik-cafe-dekorasyon/"
+  ]
+ },
+ {
+  "path": "/fr/categorie-projets/conception-stands-exposition/",
+  "lang": "fr",
+  "alternates": {
+   "en": "/en/portfolio-category/exhibition-stand-design/",
+   "de": "/de/portfolio-category/messestanddesign/",
+   "tr": "/portfolio-category/fuar-stand-tasarimi/",
+   "it": "/it/categoria-progetti/progettazione-stand-fieristici/",
+   "fr": "/fr/categorie-projets/conception-stands-exposition/"
+  },
+  "seo": {
+   "title": "Conception de stands d'exposition",
+   "fullTitle": "Conception de stands d'exposition | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "conception-stands-exposition",
+  "name": "Conception de stands d'exposition",
+  "items": [
+   "/fr/nos-projets/naturel-2025-solarex/",
+   "/fr/nos-projets/koluman-plastik/",
+   "/fr/nos-projets/kelesler-plast/",
+   "/fr/nos-projets/kardemir-metalexpo25/",
+   "/fr/nos-projets/kardemir-eurasia-rail-25/",
+   "/fr/nos-projets/huzur-2025/",
+   "/fr/nos-projets/fortis-energy-2/",
+   "/fr/nos-projets/erdoganlar-aluminyum/",
+   "/fr/nos-projets/elc-aluminium/"
+  ]
+ },
+ {
+  "path": "/fr/categorie-projets/conception-cliniques/",
+  "lang": "fr",
+  "alternates": {
+   "en": "/en/portfolio-category/clinic-design/",
+   "de": "/de/portfolio-category/klinikdesign/",
+   "tr": "/portfolio-category/klinik-tasarim/",
+   "it": "/it/categoria-progetti/progettazione-cliniche/",
+   "fr": "/fr/categorie-projets/conception-cliniques/"
+  },
+  "seo": {
+   "title": "Conception de cliniques",
+   "fullTitle": "Conception de cliniques | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "conception-cliniques",
+  "name": "Conception de cliniques",
+  "items": [
+   "/fr/nos-projets/halide-akinci-klinik-tasarim/",
+   "/fr/nos-projets/fulya-klinik-tasarim/"
+  ]
+ },
+ {
+  "path": "/fr/categorie-projets/logement-villa/",
+  "lang": "fr",
+  "alternates": {
+   "en": "/en/portfolio-category/residential-villa/",
+   "de": "/de/portfolio-category/wohnen-villa/",
+   "tr": "/portfolio-category/konut-villa/",
+   "it": "/it/categoria-progetti/abitazioni-ville/",
+   "fr": "/fr/categorie-projets/logement-villa/"
+  },
+  "seo": {
+   "title": "Logement & villa",
+   "fullTitle": "Logement & villa | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "logement-villa",
+  "name": "Logement & villa",
+  "items": [
+   "/fr/nos-projets/resadiye-villa-tasarimi/",
+   "/fr/nos-projets/caddebostan-konut-projesi/",
+   "/fr/nos-projets/almanya-f-h-konut-projesi/",
+   "/fr/nos-projets/acarkent-villa-tasarimi/",
+   "/fr/nos-projets/iran-tabriz-m-m-projesi/",
+   "/fr/nos-projets/m-b-konut-tasarimi/"
+  ]
+ },
+ {
+  "path": "/fr/categorie-projets/conception-magasins/",
+  "lang": "fr",
+  "alternates": {
+   "en": "/en/portfolio-category/store-design/",
+   "de": "/de/portfolio-category/ladendesign/",
+   "tr": "/portfolio-category/magaza-tasarim/",
+   "it": "/it/categoria-progetti/progettazione-negozi/",
+   "fr": "/fr/categorie-projets/conception-magasins/"
+  },
+  "seo": {
+   "title": "Conception de magasins",
+   "fullTitle": "Conception de magasins | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "conception-magasins",
+  "name": "Conception de magasins",
+  "items": [
+   "/fr/nos-projets/leuze/",
+   "/fr/nos-projets/golden-rose-yekta-avm/"
+  ]
+ },
+ {
+  "path": "/fr/categorie-projets/stand-maxima/",
+  "lang": "fr",
+  "alternates": {
+   "en": "/en/portfolio-category/maxima-stand-en/",
+   "de": "/de/portfolio-category/maxima-stand-de/",
+   "tr": "/portfolio-category/maxima-stand/",
+   "it": "/it/categoria-progetti/stand-maxima/",
+   "fr": "/fr/categorie-projets/stand-maxima/"
+  },
+  "seo": {
+   "title": "Stand Maxima",
+   "fullTitle": "Stand Maxima | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "stand-maxima",
+  "name": "Stand Maxima",
+  "items": [
+   "/fr/nos-projets/tatko/",
+   "/fr/nos-projets/besenve/",
+   "/fr/nos-projets/handiran/",
+   "/fr/nos-projets/altahuna/",
+   "/fr/nos-projets/daly/"
+  ]
+ },
+ {
+  "path": "/fr/categorie-projets/conception-bureaux/",
+  "lang": "fr",
+  "alternates": {
+   "en": "/en/portfolio-category/office-design/",
+   "de": "/de/portfolio-category/buerodesign/",
+   "tr": "/portfolio-category/ofis-tasarimi/",
+   "it": "/it/categoria-progetti/progettazione-uffici/",
+   "fr": "/fr/categorie-projets/conception-bureaux/"
+  },
+  "seo": {
+   "title": "Conception de bureaux",
+   "fullTitle": "Conception de bureaux | Wawa Interiors",
+   "description": "",
+   "ogImage": null
+  },
+  "kind": "portfolio-category",
+  "slug": "conception-bureaux",
+  "name": "Conception de bureaux",
+  "items": [
+   "/fr/nos-projets/acik-ofis-tasarimlari/"
   ]
  }
 ]

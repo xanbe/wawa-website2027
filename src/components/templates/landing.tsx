@@ -22,18 +22,20 @@ import { FAQJsonLd } from "@/components/seo/JsonLd";
 
 const STONE = "bg-[#F3F2EF]";
 
-const VIEW = { tr: "İnceleyin", en: "View", de: "Ansehen" };
+const VIEW = { tr: "İnceleyin", en: "View", de: "Ansehen", it: "Scoprite", fr: "Découvrir" };
 const VIDEO_T = {
   tr: { title: "Projelerimizden videolar", count: (n: number) => `${n} video` },
   en: { title: "Videos from our projects", count: (n: number) => `${n} videos` },
   de: { title: "Videos aus unseren Projekten", count: (n: number) => `${n} Videos` },
+  it: { title: "Video dei nostri progetti", count: (n: number) => `${n} video` },
+  fr: { title: "Vidéos de nos projets", count: (n: number) => `${n} vidéos` },
 };
 // Rakamlar WAWA'nın önceki sitesinden (hakkımızda sayfasıyla aynı)
 const STATS = [
-  { value: 67, suffix: "+", label: { tr: "Marka ortağı", en: "Brand partners", de: "Markenpartner" } },
-  { value: 248, label: { tr: "Proje", en: "Projects", de: "Projekte" } },
-  { value: 38, label: { tr: "Ülke ve şehir", en: "Countries & cities", de: "Länder & Städte" } },
-  { value: 22680, unit: "m²", label: { tr: "Metrekare", en: "Square metres", de: "Quadratmeter" } },
+  { value: 67, suffix: "+", label: { tr: "Marka ortağı", en: "Brand partners", de: "Markenpartner", it: "Marchi partner", fr: "Marques partenaires" } },
+  { value: 248, label: { tr: "Proje", en: "Projects", de: "Projekte", it: "Progetti", fr: "Projets" } },
+  { value: 38, label: { tr: "Ülke ve şehir", en: "Countries & cities", de: "Länder & Städte", it: "Paesi e città", fr: "Pays et villes" } },
+  { value: 22680, unit: "m²", label: { tr: "Metrekare", en: "Square metres", de: "Quadratmeter", it: "Metri quadrati", fr: "Mètres carrés" } },
 ];
 
 // Eski sayfanın SEO metni: giriş paragrafları + her h2 bir akordeon maddesi. YouTube yer tutucuları
@@ -89,7 +91,7 @@ export function relatedProjects(lang: Lang, categories: string[] = [], paths: st
   return list.slice(0, limit);
 }
 
-const MORE_PROJECTS: Record<string, string> = { tr: "Daha fazla görüntüle", en: "Show more", de: "Mehr anzeigen", it: "Mostra altri", fr: "Afficher plus" };
+const MORE_PROJECTS: Record<Lang, string> = { tr: "Daha fazla görüntüle", en: "Show more", de: "Mehr anzeigen", it: "Mostra altri", fr: "Afficher plus" };
 
 const TEXT = {
   tr: {
@@ -123,18 +125,18 @@ const TEXT = {
     reach: "Im In- und Ausland",
   },
   it: {
-    offer: "Richiedi un preventivo",
-    projects: "Vedi i progetti",
+    offer: "Richiedete un preventivo",
+    projects: "Scoprite i progetti",
     ourProjects: "Dai nostri progetti",
     details: "Nel dettaglio",
     contents: "Indice",
-    formTitle: "Raccontaci il tuo progetto.",
-    formLead: "Condividi i dati della fiera, dello spazio o del progetto; definiamo il perimetro e ti inviamo un preventivo.",
+    formTitle: "Raccontateci il vostro progetto.",
+    formLead: "Condividete i dati della fiera, dello spazio o del progetto: definiremo l'ambito e vi invieremo un preventivo.",
     reach: "In Turchia e all'estero",
   },
   fr: {
-    offer: "Demander un devis",
-    projects: "Voir les projets",
+    offer: "Demandez un devis",
+    projects: "Découvrez les projets",
     ourProjects: "Nos projets",
     details: "En détail",
     contents: "Sommaire",
@@ -290,7 +292,7 @@ export function LandingTemplate(props: LandingProps) {
       {/* 5. Projeler: yatay kayan kartlar */}
       {rail.length > 0 &&
         (hub ? (
-          <ProjectGrid title={T.ourProjects} items={rail} allLabel={D.cta.allProjects} allHref={projectsHref} moreLabel={MORE_PROJECTS[lang] ?? MORE_PROJECTS.en} />
+          <ProjectGrid title={T.ourProjects} items={rail} allLabel={D.cta.allProjects} allHref={projectsHref} moreLabel={MORE_PROJECTS[lang]} />
         ) : (
           <ProjectRail title={T.ourProjects} items={rail} allLabel={D.cta.allProjects} allHref={projectsHref} />
         ))}
@@ -370,7 +372,7 @@ export function LandingTemplate(props: LandingProps) {
       {landing && landing.process.length > 0 && (
         <section className={landing.offerings || landing.scope ? "bg-white" : STONE}>
           <div className="container-wide pt-14 pb-14 lg:pt-16 lg:pb-16">
-            <SectionHeader id={`l-${no()}`} title={landing.processTitle ?? (lang === "tr" ? "Süreç nasıl ilerler?" : lang === "de" ? "So läuft es ab" : "How it works")} />
+            <SectionHeader id={`l-${no()}`} title={landing.processTitle ?? (lang === "tr" ? "Süreç nasıl ilerler?" : lang === "de" ? "So läuft es ab" : lang === "it" ? "Come si svolge il lavoro?" : lang === "fr" ? "Comment se déroule le projet ?" : "How it works")} />
             <ol className={`mt-10 grid border-t sm:grid-cols-2 lg:mt-14 ${landing.process.length > 5 ? "lg:grid-cols-3" : "lg:grid-cols-5"} ${LINE}`}>
               {landing.process.map((s, i) => (
                 <li key={s.title} className={`border-b py-6 pr-6 ${LINE}`}>

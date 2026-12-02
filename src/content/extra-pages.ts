@@ -31,14 +31,18 @@ const ALT = {
   furniture: { tr: "/mobilya-uretim/", en: "/en/furniture-production/", de: "/de/moebelproduktion/" },
 } as const;
 
+// Dil sürümleri: aynı gruptaki (Türkçe sayfanın adresi) kayıtlar. İnşaat ve mobilya sayfalarının TR/EN/DE adresleri
+// sabittir (ALT); IT ve FR sürümleri JSON'da group ile bağlanır. Bir dilin sürümü yoksa İngilizce sayfaya gidilir.
+const isFixed = (k: ExtraPage["key"]): k is "construction" | "furniture" => k === "construction" || k === "furniture";
+// Kaydın grubu: elle verilmişse o; inşaat/mobilyanın TR/EN/DE kayıtlarında Türkçe adres; diğerlerinde kendi adresi
+const groupOf = (x: ExtraPage) => x.group ?? (isFixed(x.key) ? ALT[x.key].tr : x.path);
 export const extraAlternates = (page: ExtraPage): Partial<Record<Lang, string>> => {
-  if (page.key !== "sector" && page.key !== "stand") return { ...ALT[page.key] };
-  const group = page.group ?? page.path;
-  const out: Partial<Record<Lang, string>> = {};
-  for (const x of ALL) if ((x.key === "sector" || x.key === "stand") && (x.group ?? x.path) === group) out[x.lang] = x.path;
+  const group = groupOf(page);
+  const out: Partial<Record<Lang, string>> = isFixed(page.key) ? { ...ALT[page.key] } : {};
+  for (const x of ALL) if (x.key === page.key && groupOf(x) === group) out[x.lang] = x.path;
   if (out.en) {
-    out.it = out.en;
-    out.fr = out.en;
+    out.it ??= out.en;
+    out.fr ??= out.en;
   }
   return out;
 };

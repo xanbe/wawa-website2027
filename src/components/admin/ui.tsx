@@ -8,9 +8,11 @@ export type Img = { src: string; alt: string };
 // token: sunucunun yükleme anında verdiği imza; kayıtta yalnızca imzalı yüklemeler kabul edilir
 export type Blob = { path: string; sha: string; token?: string };
 export type Text = { title: string; description: string; html: string };
-export type Lang = "en" | "de";
-export const LANGS: Lang[] = ["en", "de"];
-export const LANG_NAME: Record<"tr" | Lang, string> = { tr: "Türkçe", en: "İngilizce", de: "Almanca" };
+export type Lang = "en" | "de" | "it" | "fr";
+// Projelerin dil sekmeleri (blog yazıları yalnız EN/DE: her dilde ayrı yazılır)
+export const LANGS: Lang[] = ["en", "de", "it", "fr"];
+export const POST_LANGS: Lang[] = ["en", "de"];
+export const LANG_NAME: Record<"tr" | Lang, string> = { tr: "Türkçe", en: "İngilizce", de: "Almanca", it: "İtalyanca", fr: "Fransızca" };
 
 export const LINE = "border-wawa-charcoal/15";
 export const input = `h-12 w-full border bg-white px-4 text-[15px] text-wawa-charcoal outline-none placeholder:text-wawa-charcoal/40 focus:border-wawa-charcoal ${LINE}`;
@@ -427,6 +429,7 @@ export type LangState = Partial<Record<Lang, (Text & { path?: string }) | null>>
 export function LangTabs({
   tr,
   langs,
+  only = LANGS,
   onLang,
   dirty,
   blobs,
@@ -438,6 +441,7 @@ export function LangTabs({
 }: {
   tr: Text;
   langs: LangState;
+  only?: Lang[];
   onLang: (l: Lang, t: Text) => void;
   dirty: Partial<Record<Lang, boolean>>;
   blobs: Blob[];
@@ -456,7 +460,8 @@ export function LangTabs({
     setError(null);
     try {
       const r = await call<Record<Lang, Text>>({ op: "translate", ...tr });
-      for (const l of LANGS) onLang(l, r[l]);
+      // Otomatik çeviri (açıksa) yalnız EN/DE döner
+      for (const l of only) if (r[l]) onLang(l, r[l]);
       setVer((v) => v + 1);
     } catch (e) {
       setError(errText(e));
@@ -468,7 +473,7 @@ export function LangTabs({
     <div>
       <div className={`flex flex-wrap items-center justify-between gap-3 border-b ${LINE}`}>
         <div className="flex">
-          {(["tr", ...LANGS] as const).map((l) => (
+          {(["tr", ...only] as const).map((l) => (
             <button key={l} type="button" onClick={() => setTab(l)} className={`-mb-px cursor-pointer border-b-2 px-4 py-3 text-[14px] ${tab === l ? "border-wawa-charcoal text-wawa-charcoal" : "border-transparent text-wawa-charcoal/55 hover:text-wawa-charcoal"}`}>
               {LANG_NAME[l]}
               {l !== "tr" && !langs[l] && <span className="ml-1.5 text-[11px] text-wawa-charcoal/45">(yok)</span>}

@@ -58,7 +58,7 @@ export function ContactTemplate({ lang }: { lang: Lang }) {
     tr: { title: "İletişim", lead: "Projenizi konuşmak için bize yazın ya da arayın. Ofisimiz ve atölyemiz İstanbul'da." },
     en: { title: "Contact", lead: "Write or call us to talk about your project. Our office and workshop are in Istanbul." },
     de: { title: "Kontakt", lead: "Schreiben oder rufen Sie uns an. Unser Büro und unsere Werkstatt sind in Istanbul." },
-    it: { title: "Contatti", lead: "Scrivici o chiamaci per parlare del tuo progetto. Il nostro studio e il nostro laboratorio sono a Istanbul." },
+    it: { title: "Contatti", lead: "Scriveteci o chiamateci per parlare del vostro progetto. Il nostro studio e il nostro laboratorio sono a Istanbul." },
     fr: { title: "Contact", lead: "Écrivez-nous ou appelez-nous pour parler de votre projet. Notre bureau et notre atelier sont à Istanbul." },
   }[lang];
   return (
@@ -98,15 +98,15 @@ export function OfferTemplate({ lang }: { lang: Lang }) {
     tr: { title: "Teklif alın", lead: "Projenizin türünü, alanını ve tarihini paylaşın; kapsamı netleştirip size teklifle dönelim." },
     en: { title: "Get an offer", lead: "Share your project type, area and date; we will clarify the scope and come back with an offer." },
     de: { title: "Angebot erhalten", lead: "Teilen Sie Projektart, Fläche und Termin mit; wir klären den Umfang und senden Ihnen ein Angebot." },
-    it: { title: "Richiedi un preventivo", lead: "Indica tipo di progetto, superficie e date; definiamo il perimetro e ti inviamo un preventivo." },
-    fr: { title: "Demander un devis", lead: "Indiquez le type de projet, la surface et les dates ; nous précisons le périmètre et vous envoyons un devis." },
+    it: { title: "Richiedete un preventivo", lead: "Indicate tipo di progetto, superficie e date: definiremo l'ambito e vi invieremo un preventivo." },
+    fr: { title: "Demandez un devis", lead: "Indiquez le type de projet, la surface et les dates ; nous précisons le périmètre et vous envoyons un devis." },
   }[lang];
   const budget = {
     tr: "Önce tasarım bütçenizi görmek ister misiniz?",
     en: "Want to see an estimated design budget first?",
     de: "Möchten Sie zuerst ein geschätztes Planungsbudget sehen?",
-    it: "",
-    fr: "",
+    it: "Volete vedere prima una stima del budget di progettazione?",
+    fr: "Souhaitez-vous d'abord voir une estimation du budget de conception ?",
   }[lang];
   return (
     <>
@@ -131,7 +131,7 @@ export function OfferTemplate({ lang }: { lang: Lang }) {
 
 // ---------------------------------------------------------------- Eski içerik sayfaları (şehir, yapay zeka vb.)
 // Yapay zeka sayfaları: eski adresler korunur; sayfa, ölçüye göre 3D taslak çizen ve görsel üreten stüdyodur
-const AI_PATHS = ["/yapay-zeka/", "/en/design-with-ai/", "/de/messestand-mit-ki/"];
+const AI_PATHS = ["/yapay-zeka/", "/en/design-with-ai/", "/de/messestand-mit-ki/", "/it/progettare-con-ia/", "/fr/concevoir-avec-ia/"];
 const AI_COPY = {
   tr: {
     title: "Yapay zeka ile fuar standı ve iç mekân tasarlayın",
@@ -157,15 +157,30 @@ const AI_COPY = {
       { title: "Realistisches Bild und Angebot", text: "Entwurf und Maße gehen an die KI; das Bild entsteht und unser Team erstellt ein Angebot." },
     ],
   },
+  it: {
+    title: "Progettate stand fieristici e interni con l'IA",
+    steps: [
+      { title: "Inserite le misure", text: "Interni o stand fieristico: scegliete le misure reali del vostro spazio e le vostre esigenze." },
+      { title: "Bozza 3D", text: "Con le misure inserite lo spazio viene disegnato subito in 3D; potete esaminarlo da ogni angolazione." },
+      { title: "Immagine realistica e preventivo", text: "La bozza e le misure vengono passate all'IA; l'immagine viene creata e il nostro team trasforma il vostro progetto in un preventivo." },
+    ],
+  },
+  fr: {
+    title: "Concevez votre stand d'exposition et votre intérieur avec l'IA",
+    steps: [
+      { title: "Saisissez les dimensions", text: "Intérieur ou stand d'exposition : choisissez les dimensions réelles de votre espace et vos besoins." },
+      { title: "Ébauche 3D", text: "À partir des dimensions saisies, l'espace est dessiné instantanément en 3D ; vous pouvez l'examiner sous tous les angles." },
+      { title: "Visuel réaliste et devis", text: "L'ébauche et les dimensions sont transmises à l'IA ; le visuel est créé et notre équipe transforme votre projet en devis." },
+    ],
+  },
 };
 
 function AiTemplate({ page }: { page: LegacyPage }) {
   const lang = page.lang;
-  const studioLang = lang === "tr" || lang === "de" ? lang : "en";
-  const copy = AI_COPY[studioLang];
+  const copy = AI_COPY[lang];
   return (
     <>
-      <AiStudio lang={studioLang} title={copy.title} references={AI_REFERENCES} privacyHref={lang === "tr" ? kvkkPath : privacyPath(lang)} offerHref={ROUTES[lang].offer} />
+      <AiStudio lang={lang} title={copy.title} references={AI_REFERENCES} privacyHref={lang === "tr" ? kvkkPath : privacyPath(lang)} offerHref={ROUTES[lang].offer} />
       <section className="bg-white" lang={lang}>
         <ol className={`container-wide grid border-t pt-4 pb-14 sm:grid-cols-3 sm:gap-8 lg:pb-16 ${LINE}`}>
           {copy.steps.map((s, i) => (
@@ -247,7 +262,7 @@ export function LocalizedHome({ lang }: { lang: Exclude<Lang, "tr"> }) {
     },
   }[lang];
   const D = t(lang);
-  // IT/FR'de içerik İngilizce kaynaktan gelir; hizmet adları çevrilir
+  // Öne çıkan projeler ve hizmetler sayfanın kendi dilinden
   const featured = projectsIn(contentLang(lang)).slice(0, 6);
   const svc = servicesIn(contentLang(lang))
     .filter((s) => serviceInfo(s))

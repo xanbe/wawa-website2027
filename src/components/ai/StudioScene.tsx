@@ -16,7 +16,7 @@ export type Moves = Record<string, Move>;
 
 const WALL = "#F2F0EB";
 const WALL_T = 0.08;
-const fmt = (n: number, lang: string) => `${n.toLocaleString(lang === "tr" ? "tr-TR" : lang === "de" ? "de-DE" : "en-GB", { minimumFractionDigits: 1, maximumFractionDigits: 2 })} m`;
+const fmt = (n: number, lang: string) => `${n.toLocaleString(({ tr: "tr-TR", de: "de-DE", it: "it-IT", fr: "fr-FR" } as Record<string, string>)[lang] ?? "en-GB", { minimumFractionDigits: 1, maximumFractionDigits: 2 })} m`;
 
 function Box({ size, pos, color, rough = 0.85, metal = 0, cast = true }: { size: [number, number, number]; pos: [number, number, number]; color: string; rough?: number; metal?: number; cast?: boolean }) {
   return (

@@ -9,8 +9,8 @@ export function langFromPath(path: string): Lang {
   return "tr";
 }
 
-// IT ve FR'de proje, hizmet ve blog içeriği yok; bu dillerde İngilizce içerik gösterilir
-export const contentLang = (lang: Lang): "tr" | "en" | "de" => (lang === "it" || lang === "fr" ? "en" : lang);
+// Proje, hizmet ve sayfa içeriği her dilde ayrıdır (blog yalnız TR/EN/DE; IT ve FR blog bağlantısı EN bloga gider)
+export const contentLang = (lang: Lang): Lang => lang;
 
 // Her dilde sabit sayfaların adresi
 export const ROUTES: Record<Lang, {
@@ -169,7 +169,7 @@ const DICT = {
   },
   it: {
     nav: { home: "Home", about: "Chi siamo", services: "Cosa facciamo", projects: "Progetti", blog: "Blog", contact: "Contatti" },
-    cta: { start: "Inizia un progetto", talk: "Parliamo del tuo progetto", offer: "Richiedi un preventivo", allProjects: "Tutti i progetti", readMore: "Leggi di più", back: "Indietro" },
+    cta: { start: "Avviate un progetto", talk: "Parliamo del vostro progetto", offer: "Richiedete un preventivo", allProjects: "Tutti i progetti", readMore: "Continua a leggere", back: "Indietro" },
     labels: {
       brand: "Marchio",
       service: "Servizio",
@@ -185,17 +185,17 @@ const DICT = {
       next: "Successiva",
       services: "Servizi",
       company: "Azienda",
-      follow: "Seguici",
+      follow: "Seguiteci",
       contact: "Contatti",
       phone: "Telefono",
       email: "E-mail",
       address: "Indirizzo",
       privacy: "Privacy",
-      cookies: "Cookie",
+      cookies: "Cookie policy",
       published: "Pubblicato",
       minRead: "min di lettura",
     },
-    footer: { headline: "Diamo forma insieme al tuo progetto." },
+    footer: { headline: "Diamo forma insieme al vostro progetto." },
   },
   fr: {
     nav: { home: "Accueil", about: "À propos", services: "Nos services", projects: "Nos projets", blog: "Blog", contact: "Contact" },
@@ -221,7 +221,7 @@ const DICT = {
       email: "E-mail",
       address: "Adresse",
       privacy: "Confidentialité",
-      cookies: "Cookies",
+      cookies: "Politique de cookies",
       published: "Publié",
       minRead: "min de lecture",
     },

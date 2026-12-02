@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { ROUTES, langFromPath, type Lang } from "@/lib/i18n";
 import { useAlternates } from "./alternates";
 
-// Site dilleri. IT ve FR'de ana sayfalar kendi dilinde, detay içerikler İngilizcedir.
+// Site dilleri; hepsi kendi dilinde yayında.
 export const LANGUAGES = [
   { code: "tr", label: "TR", name: "Türkçe", ready: true },
   { code: "en", label: "EN", name: "English", ready: true },
@@ -13,6 +13,8 @@ export const LANGUAGES = [
   { code: "it", label: "IT", name: "Italiano", ready: true },
   { code: "fr", label: "FR", name: "Français", ready: true },
 ] as const;
+
+const PICK: Record<Lang, string> = { tr: "Dil seçimi", en: "Language", de: "Sprache", it: "Lingua", fr: "Langue" };
 
 interface LanguageSwitcherProps {
   /** bar: üst şeritte yazı hâlinde; sheet: mobil menüde kare düğmeler */
@@ -35,7 +37,7 @@ export function LanguageSwitcher({ variant = "bar", className = "", onNavigate }
 
   if (variant === "sheet") {
     return (
-      <div className={`grid grid-cols-5 border border-black/10 ${className}`} role="group" aria-label="Dil seçimi">
+      <div className={`grid grid-cols-5 border border-black/10 ${className}`} role="group" aria-label={PICK[current]}>
         {LANGUAGES.map((l, i) => {
           const active = l.code === current;
           const cls = `grid h-10 place-items-center text-xs font-medium tracking-[0.12em] ${i > 0 ? "border-l border-black/10" : ""} ${
@@ -57,7 +59,7 @@ export function LanguageSwitcher({ variant = "bar", className = "", onNavigate }
 
   // Üst şerit: aralarında ince dikey çizgiler olan kısaltmalar; seçili dilin altında sarı çizgi
   return (
-    <div className={`flex items-center ${className}`} role="group" aria-label="Dil seçimi">
+    <div className={`flex items-center ${className}`} role="group" aria-label={PICK[current]}>
       {LANGUAGES.map((l, i) => {
         const active = l.code === current;
         const cls = `relative px-2.5 py-1 text-[12px] tracking-[0.12em] transition-colors ${

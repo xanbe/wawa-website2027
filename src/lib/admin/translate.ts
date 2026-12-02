@@ -19,7 +19,7 @@ Return only JSON of the form {"en":{"title":"","description":"","html":""},"de":
 const isText = (v: unknown): v is ProjectText =>
   typeof v === "object" && v !== null && ["title", "description", "html"].every((k) => typeof (v as Record<string, unknown>)[k] === "string");
 
-export async function translateProject(src: ProjectText): Promise<Record<SyncLang, ProjectText> | null> {
+export async function translateProject(src: ProjectText): Promise<Record<"en" | "de", ProjectText> | null> {
   if (!TRANSLATE_CONFIGURED) return null;
   try {
     const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(MODEL)}:generateContent`, {
