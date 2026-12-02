@@ -1,4 +1,5 @@
 import { createHmac, hkdfSync, randomInt, timingSafeEqual } from "node:crypto";
+import nodemailer, { type Transporter } from "nodemailer";
 import { allow, hit, once, peek } from "@/lib/rate-limit";
 import { clientIp as ipOf, redact } from "@/lib/request-guard";
 
@@ -185,18 +186,55 @@ export function checkPass(token: string): string | null {
 
 export class LeadError extends Error {}
 
+// E-posta yolu: önce SMTP (Wawa Mobilya ile aynı Gmail hesabı: SMTP_USER + SMTP_PASS uygulama şifresi; isteğe bağlı
+// SMTP_HOST, SMTP_PORT), yoksa Resend (RESEND_API_KEY). Alıcı LEAD_EMAIL_TO (varsayılan info@wawainteriors.com).
+const SMTP_READY = () => Boolean(process.env.SMTP_USER && process.env.SMTP_PASS);
+const leadTo = () => process.env.LEAD_EMAIL_TO || "info@wawainteriors.com";
+let smtp: Transporter | null = null;
+async function sendSmtp(subject: string, text: string, attachments: { filename: string; content: string }[]) {
+  const user = process.env.SMTP_USER!;
+  const port = Number(process.env.SMTP_PORT || 465);
+  smtp ??= nodemailer.createTransport({
+    host: process.env.SMTP_HOST || "smtp.gmail.com",
+    port,
+    secure: port === 465,
+    auth: { user, pass: (process.env.SMTP_PASS || "").replace(/\s+/g, "") }, // uygulama şifresi boşluklu da yazılabilir
+    connectionTimeout: 8000,
+    greetingTimeout: 8000,
+    socketTimeout: 15000,
+  });
+  try {
+    await smtp.sendMail({
+      from: process.env.LEAD_EMAIL_FROM || `WAWA Interiors Web <${user}>`,
+      to: leadTo(),
+      subject,
+      text,
+      attachments: attachments.map((a) => ({ filename: a.filename, content: a.content, encoding: "base64" })),
+    });
+    return true;
+  } catch (e) {
+    console.error("[lead] e-posta gönderilemedi (SMTP)", redact(String((e as Error).message).slice(0, 160)));
+    smtp = null; // yanlış şifre vb. sonrası yeni bağlantı kurulsun
+    return false;
+  }
+}
+
 // Doğrulanan talebi ekibe iletir; e-posta servisi tanımlı değilse günlüğe yalnızca maskeli özet yazılır.
 // E-posta gönderilemezse hata fırlatır (talep sessizce kaybolmasın; çağıran ziyaretçiye telefon/WhatsApp önerir).
 // attachments: e-postaya eklenecek dosyalar (base64 içerik), ör. yapay zekanın ürettiği görsel
 export async function notifyLead(subject: string, text: string, logSummary: string, attachments: { filename: string; content: string }[] = []) {
   const key = process.env.RESEND_API_KEY;
-  const to = process.env.LEAD_EMAIL_TO;
-  if (!key || !to) {
+  const to = leadTo();
+  // Konu tek satır: form alanlarından gelen satır sonları e-posta başlığına taşınmaz
+  const cleanSubject = `[Web formu] ${subject}`.replace(/[\u0000-\u001F\u007F20282029]+/g, " ").slice(0, 200);
+  if (SMTP_READY()) {
+    if (await sendSmtp(cleanSubject, text, attachments)) return;
+    throw new LeadError("mail");
+  }
+  if (!key) {
     console.info(`[lead] ${logSummary}${OTP_TEST_MODE ? `\n${text}` : ""}`);
     return;
   }
-  // Konu tek satır: form alanlarından gelen satır sonları e-posta başlığına taşınmaz
-  const cleanSubject = `[Web formu] ${subject}`.replace(/[\u0000-\u001F\u007F20282029]+/g, " ").slice(0, 200);
   const body = JSON.stringify({ from: process.env.LEAD_EMAIL_FROM ?? "WAWA Site <onboarding@resend.dev>", to, subject: cleanSubject, text, ...(attachments.length ? { attachments } : {}) });
   for (let attempt = 0; attempt < 2; attempt++) {
     const r = await fetch("https://api.resend.com/emails", {
