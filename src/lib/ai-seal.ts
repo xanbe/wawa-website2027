@@ -65,9 +65,9 @@ function wordPath(cx: number, cy: number, h: number) {
     .join("");
 }
 
-// Önizleme: 720 px genişlik, çapraz tekrar eden "WAWA" filigranı
+// Önizleme: 1024 px genişlik, çapraz tekrar eden "WAWA" filigranı
 export async function makePreview(data: Buffer) {
-  const { data: small, info } = await sharp(data).rotate().resize({ width: 720, withoutEnlargement: true }).toBuffer({ resolveWithObject: true });
+  const { data: small, info } = await sharp(data).rotate().resize({ width: 1024, withoutEnlargement: true }).toBuffer({ resolveWithObject: true });
   const { width, height } = info;
   const h = Math.round(width / 22);
   const stepX = h * 8;
@@ -84,7 +84,7 @@ export async function makePreview(data: Buffer) {
       </g>
     </svg>`,
   );
-  return sharp(small).composite([{ input: svg, top: 0, left: 0 }]).jpeg({ quality: 68 }).toBuffer();
+  return sharp(small).composite([{ input: svg, top: 0, left: 0 }]).jpeg({ quality: 80, mozjpeg: true }).toBuffer();
 }
 
 export const dataUrl = (buf: Buffer, mime = "image/jpeg") => `data:${mime};base64,${buf.toString("base64")}`;

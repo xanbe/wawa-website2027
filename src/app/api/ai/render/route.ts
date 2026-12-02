@@ -4,7 +4,7 @@ import { LeadError, OTP_READY, checkCode, checkPass, clientIp, issuePass, maskPh
 import { allow, hit, once, peek } from "@/lib/rate-limit";
 import { tooLarge } from "@/lib/request-guard";
 import { verifyHuman } from "@/lib/turnstile";
-import { AI_CONFIGURED, buildPrompt, parseBrief, renderImage } from "@/lib/ai-render";
+import { AI_CONFIGURED, parseBrief, renderBrief } from "@/lib/ai-render";
 import { AI_REFERENCE_SET } from "@/lib/ai-references";
 import { dataUrl, makePreview, seal, sealContext, toJpeg, unseal } from "@/lib/ai-seal";
 import { COPY, OPEN_SIDES, type StudioBrief } from "@/components/ai/studio-data";
@@ -31,7 +31,7 @@ const fail = (error: string, status: number, extra: Record<string, unknown> = {}
 async function generate(brief: StudioBrief, sketch: { mimeType: string; data: string }): Promise<Buffer | null> {
   if (TEST_MODE) return Buffer.from(sketch.data, "base64");
   if (!AI_CONFIGURED) return null;
-  const url = await renderImage(buildPrompt(brief, Boolean(brief.refSrc)), sketch, brief.refSrc).catch(() => null);
+  const url = await renderBrief(brief, sketch).catch(() => null);
   const m = url?.match(/^data:image\/[a-z]+;base64,(.+)$/);
   return m ? Buffer.from(m[1], "base64") : null;
 }
