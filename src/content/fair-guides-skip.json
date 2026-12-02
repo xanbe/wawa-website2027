@@ -388,5 +388,20 @@
     "slug": "solar-solutions-international",
     "reason": "solarsolutions.nl sustainablesolutionseurope.com'a yönleniyor; hedef sayfada fuar bilgisi yok",
     "date": "2026-12-02"
+  },
+  {
+    "slug": "architectural-building-week",
+    "reason": "resmî sitede (iec.bg takvim sayfası) yalnız tarih ve tek satırlık tanım var; katılımcı süreci ve ziyaretçi bilgisi yok",
+    "date": "2026-12-02"
+  },
+  {
+    "slug": "bodrum-otel-kafe-restoran-ekipmanlari-fuari",
+    "reason": "basakfuar.com'da bu fuarın sayfası yok; yalnız ad ve 2027 yılı geçiyor",
+    "date": "2026-12-02"
+  },
+  {
+    "slug": "cairo-mother-and-la-pyjama-mart",
+    "reason": "resmî sayfada katılımcı süreci ve ziyaretçi bilgisi yok; yalnız tarih, yer ve ürün grubu var",
+    "date": "2026-12-02"
   }
 ]
