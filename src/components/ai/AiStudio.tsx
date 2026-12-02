@@ -5,7 +5,7 @@
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useCallback, useMemo, useRef, useState, type ReactNode } from "react";
-import { ArrowLeft, ArrowRight, Download, Loader2, Minus, Plus, Presentation, RotateCcw, Sofa, Upload, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, Download, Loader2, Lock, Minus, Plus, Presentation, RotateCcw, Sofa, Upload, X } from "lucide-react";
 import {
   COPY,
   DEFAULT_BRIEF,
@@ -26,6 +26,8 @@ import {
 import type { Moves, SceneApi, View } from "./StudioScene";
 import { useTurnstile } from "@/components/ui/useTurnstile";
 import { OptionCombobox } from "@/components/templates/OptionCombobox";
+import { FairCombobox } from "@/components/templates/FairCombobox";
+import type { FairPick } from "@/content/fairs";
 import { estimate, euroRange } from "@/content/stand-prices";
 
 const StudioScene = dynamic(() => import("./StudioScene"), {
@@ -58,7 +60,7 @@ const SECTORS = {
 // 3D sahnedeki sürükleme ve logo yükleme metinleri
 const SCENE_T = {
   tr: {
-    previewLead: "Görseli ücretsiz üretin. Beğenirseniz telefonunuzu doğrulayarak yüksek çözünürlüklü halini alın; tasarımınız ekibimize de ulaşır.",
+    previewLead: "Görseli ücretsiz üretin. Telefonunuzu doğruladığınızda görsel netleşir ve tasarımınız ekibimize de ulaşır.",
     budgetTitle: "Yaklaşık bütçe · Türkiye, KDV hariç",
     budgetNote: "Planlama tahminidir; yurt dışı fuarlarda aralık yükselir.",
     priceGuide: "Fiyat rehberi",
@@ -66,8 +68,8 @@ const SCENE_T = {
     systems: { ahsap: "Ahşap (özel tasarım)", maxima: "Maxima (modüler, kiralık da olur)" },
     previewBadge: "Önizleme",
     unlockCta: "Yüksek çözünürlüklü görseli alın",
-    unlockTitle: "Yüksek çözünürlüklü görsel",
-    unlockLead: "Telefonunuza gelen kodla doğrulayın; filigransız görsel ekranda açılır ve tasarımınız ekibimize iletilir.",
+    unlockTitle: "Görseli açın",
+    unlockLead: "Bilgilerinizi girin ve telefonunuza gelen kodla doğrulayın; görsel netleşir ve tasarımınız ekibimize iletilir.",
     verifyAndGet: "Doğrula ve görseli al",
     toOffer: "Bu tasarımla teklif alın",
     limitPreview: "Bugünkü 2 ücretsiz önizleme hakkınız doldu. Telefonunuzu doğrulayarak üretmeye devam edebilirsiniz.",
@@ -89,9 +91,15 @@ const SCENE_T = {
     logoHint: "PNG, JPG, SVG ya da WebP · en fazla 2 MB",
     logoRemove: "Logoyu kaldır",
     logoError: "Dosya açılamadı. 2 MB'tan küçük bir PNG, JPG, SVG ya da WebP seçin.",
+    brandName: "Marka adı (isteğe bağlı)",
+    brandNamePh: "Örn. ENDEKS",
+    brandNameHint: "Logo yüklemezseniz bu ad standın üzerine yazılır.",
+    fair: "Katılacağınız fuar",
+    fairPh: "Fuar adını yazın ya da listeden seçin",
+    locked: "Görseli açmak için aşağıdaki bilgileri doldurun",
   },
   en: {
-    previewLead: "Generate the image for free. If you like it, verify your phone to get the high-resolution version; your design also reaches our team.",
+    previewLead: "Generate the image for free. Once you verify your phone, the image is revealed and your design also reaches our team.",
     budgetTitle: "Estimated budget · Türkiye, excl. VAT",
     budgetNote: "A planning estimate; ranges are higher for fairs abroad.",
     priceGuide: "Price guide",
@@ -99,8 +107,8 @@ const SCENE_T = {
     systems: { ahsap: "Wooden (custom)", maxima: "Maxima (modular, also for rent)" },
     previewBadge: "Preview",
     unlockCta: "Get the high-resolution image",
-    unlockTitle: "High-resolution image",
-    unlockLead: "Verify with the code sent to your phone; the image opens without watermark and your design is sent to our team.",
+    unlockTitle: "Reveal the image",
+    unlockLead: "Enter your details and verify with the code sent to your phone; the image is revealed and your design reaches our team.",
     verifyAndGet: "Verify and get the image",
     toOffer: "Get an offer for this design",
     limitPreview: "You have used today's 2 free previews. Verify your phone to keep generating.",
@@ -122,9 +130,15 @@ const SCENE_T = {
     logoHint: "PNG, JPG, SVG or WebP · up to 2 MB",
     logoRemove: "Remove logo",
     logoError: "Could not open the file. Choose a PNG, JPG, SVG or WebP under 2 MB.",
+    brandName: "Brand name (optional)",
+    brandNamePh: "e.g. ACME",
+    brandNameHint: "If you don't upload a logo, this name is written on the stand.",
+    fair: "Trade fair you will attend",
+    fairPh: "Type the fair or pick it from the list",
+    locked: "Fill in the details below to reveal the image",
   },
   de: {
-    previewLead: "Erstellen Sie das Bild kostenlos. Gefällt es Ihnen, bestätigen Sie Ihre Telefonnummer und erhalten Sie die hochauflösende Version; Ihr Entwurf geht auch an unser Team.",
+    previewLead: "Erstellen Sie das Bild kostenlos. Sobald Sie Ihre Telefonnummer bestätigen, wird das Bild scharf und Ihr Entwurf geht auch an unser Team.",
     budgetTitle: "Geschätztes Budget · Türkei, zzgl. MwSt.",
     budgetNote: "Planungswert; für Messen im Ausland liegen die Spannen höher.",
     priceGuide: "Preisleitfaden",
@@ -132,8 +146,8 @@ const SCENE_T = {
     systems: { ahsap: "Holz (individuell)", maxima: "Maxima (modular, auch zur Miete)" },
     previewBadge: "Vorschau",
     unlockCta: "Hochauflösendes Bild erhalten",
-    unlockTitle: "Hochauflösendes Bild",
-    unlockLead: "Bestätigen Sie mit dem Code auf Ihrem Telefon; das Bild öffnet sich ohne Wasserzeichen und Ihr Entwurf geht an unser Team.",
+    unlockTitle: "Bild freischalten",
+    unlockLead: "Geben Sie Ihre Daten ein und bestätigen Sie mit dem Code auf Ihrem Telefon; das Bild wird scharf und Ihr Entwurf geht an unser Team.",
     verifyAndGet: "Bestätigen und Bild erhalten",
     toOffer: "Angebot für diesen Entwurf",
     limitPreview: "Die 2 kostenlosen Vorschauen für heute sind aufgebraucht. Bestätigen Sie Ihre Telefonnummer, um weiterzumachen.",
@@ -155,9 +169,15 @@ const SCENE_T = {
     logoHint: "PNG, JPG, SVG oder WebP · max. 2 MB",
     logoRemove: "Logo entfernen",
     logoError: "Datei konnte nicht geöffnet werden. Bitte PNG, JPG, SVG oder WebP unter 2 MB wählen.",
+    brandName: "Markenname (optional)",
+    brandNamePh: "z. B. ACME",
+    brandNameHint: "Ohne Logo wird dieser Name auf den Stand geschrieben.",
+    fair: "Messe, an der Sie teilnehmen",
+    fairPh: "Messe eingeben oder aus der Liste wählen",
+    locked: "Füllen Sie die Angaben unten aus, um das Bild freizuschalten",
   },
   it: {
-    previewLead: "Generate l'immagine gratuitamente. Se vi piace, verificate il vostro telefono per ottenere la versione ad alta risoluzione; il vostro progetto arriva anche al nostro team.",
+    previewLead: "Generate l'immagine gratuitamente. Dopo la verifica del telefono l'immagine diventa nitida e il vostro progetto arriva anche al nostro team.",
     budgetTitle: "Budget indicativo · Turchia, IVA esclusa",
     budgetNote: "È una stima di pianificazione; per le fiere all'estero la forbice è più alta.",
     priceGuide: "Guida ai prezzi",
@@ -165,8 +185,8 @@ const SCENE_T = {
     systems: { ahsap: "Legno (design su misura)", maxima: "Maxima (modulare, disponibile anche a noleggio)" },
     previewBadge: "Anteprima",
     unlockCta: "Ottenete l'immagine ad alta risoluzione",
-    unlockTitle: "Immagine ad alta risoluzione",
-    unlockLead: "Verificate con il codice ricevuto sul telefono; l'immagine senza filigrana si apre sullo schermo e il vostro progetto viene inviato al nostro team.",
+    unlockTitle: "Sbloccate l'immagine",
+    unlockLead: "Inserite i vostri dati e verificate con il codice ricevuto sul telefono; l'immagine diventa nitida e il vostro progetto arriva al nostro team.",
     verifyAndGet: "Verificate e ottenete l'immagine",
     toOffer: "Richiedete un preventivo per questo progetto",
     limitPreview: "Avete esaurito le 2 anteprime gratuite di oggi. Verificate il vostro telefono per continuare a generare immagini.",
@@ -188,9 +208,15 @@ const SCENE_T = {
     logoHint: "PNG, JPG, SVG o WebP · massimo 2 MB",
     logoRemove: "Rimuovi il logo",
     logoError: "Impossibile aprire il file. Scegliete un PNG, JPG, SVG o WebP inferiore a 2 MB.",
+    brandName: "Nome del marchio (facoltativo)",
+    brandNamePh: "Es. ACME",
+    brandNameHint: "Se non caricate un logo, questo nome viene scritto sullo stand.",
+    fair: "Fiera a cui partecipate",
+    fairPh: "Scrivete la fiera o sceglietela dall'elenco",
+    locked: "Compilate i dati qui sotto per vedere l'immagine",
   },
   fr: {
-    previewLead: "Générez l'image gratuitement. Si elle vous plaît, vérifiez votre téléphone pour obtenir la version haute résolution ; votre projet est également transmis à notre équipe.",
+    previewLead: "Générez l'image gratuitement. Une fois votre téléphone vérifié, l'image devient nette et votre projet est également transmis à notre équipe.",
     budgetTitle: "Budget estimé · Turquie, hors TVA",
     budgetNote: "Estimation indicative ; pour les salons à l'étranger, les fourchettes sont plus élevées.",
     priceGuide: "Guide des prix",
@@ -198,8 +224,8 @@ const SCENE_T = {
     systems: { ahsap: "Bois (sur mesure)", maxima: "Maxima (modulaire, également en location)" },
     previewBadge: "Aperçu",
     unlockCta: "Obtenir l'image haute résolution",
-    unlockTitle: "Image haute résolution",
-    unlockLead: "Vérifiez avec le code reçu sur votre téléphone ; l'image sans filigrane s'affiche à l'écran et votre projet est transmis à notre équipe.",
+    unlockTitle: "Afficher l'image",
+    unlockLead: "Saisissez vos coordonnées et validez avec le code reçu sur votre téléphone ; l'image devient nette et votre projet est transmis à notre équipe.",
     verifyAndGet: "Vérifier et obtenir l'image",
     toOffer: "Demander un devis pour ce projet",
     limitPreview: "Vous avez utilisé vos 2 aperçus gratuits du jour. Vérifiez votre téléphone pour continuer à générer des images.",
@@ -221,6 +247,12 @@ const SCENE_T = {
     logoHint: "PNG, JPG, SVG ou WebP · 2 Mo maximum",
     logoRemove: "Supprimer le logo",
     logoError: "Impossible d'ouvrir le fichier. Choisissez un PNG, JPG, SVG ou WebP de moins de 2 Mo.",
+    brandName: "Nom de la marque (facultatif)",
+    brandNamePh: "Ex. ACME",
+    brandNameHint: "Sans logo, ce nom est inscrit sur le stand.",
+    fair: "Salon auquel vous participez",
+    fairPh: "Saisissez le salon ou choisissez-le dans la liste",
+    locked: "Remplissez les informations ci-dessous pour afficher l'image",
   },
 };
 const TONE_SWATCH = { sicak: "#C9AE8A", notr: "#C8C2B8", acik: "#E2DCD1", koyu: "#6E5B48" } as const;
@@ -356,6 +388,25 @@ async function shrink(url: string, max = 1600): Promise<string> {
   return c.toDataURL("image/jpeg", 0.88);
 }
 
+// Logo: SVG dahil her biçim en fazla 1024 px PNG'ye çevrilir (sunucu yalnız PNG kabul eder)
+async function logoPng(url: string): Promise<string | null> {
+  try {
+    const img = new window.Image();
+    img.src = url;
+    await img.decode();
+    const w = img.naturalWidth || 512;
+    const h = img.naturalHeight || 512;
+    const scale = Math.min(1, 1024 / Math.max(w, h));
+    const c = document.createElement("canvas");
+    c.width = Math.max(1, Math.round(w * scale));
+    c.height = Math.max(1, Math.round(h * scale));
+    c.getContext("2d")!.drawImage(img, 0, 0, c.width, c.height);
+    return c.toDataURL("image/png");
+  } catch {
+    return null;
+  }
+}
+
 // Sunucuya giden brif (referans görseli ve ekipman listesi gönderilmez)
 function payloadBriefOf(brief: StudioBrief, logo: boolean) {
   return { ...brief, refSrc: null, stand: { ...brief.stand, elements: [], logo } };
@@ -368,12 +419,14 @@ export function AiStudio({
   references,
   privacyHref,
   offerHref,
+  fairs,
 }: {
   lang: StudioLang;
   title: string;
   references: { interior: ReferenceProject[]; stand: ReferenceProject[] };
   privacyHref: string;
   offerHref: string;
+  fairs: FairPick[];
 }) {
   const C = COPY[lang];
   const [brief, setBrief] = useState<StudioBrief>(DEFAULT_BRIEF);
@@ -384,7 +437,7 @@ export function AiStudio({
     setStage(n);
     top.current?.scrollIntoView({ block: "start", behavior: "smooth" });
   };
-  const [lead, setLead] = useState({ name: "", phone: "", email: "", consent: false, website: "" });
+  const [lead, setLead] = useState({ name: "", phone: "", email: "", fair: "", consent: false, website: "" });
   const [status, setStatus] = useState<"idle" | "loading" | "done" | "error">("idle");
   const [error, setError] = useState<string | null>(null);
   // Sonuç: önizleme (filigranlı) + mühür ya da doğrulama sonrası tam görsel
@@ -439,7 +492,7 @@ export function AiStudio({
     setShow("3d");
   };
 
-  const leadValid = () => Boolean(lead.name.trim()) && lead.phone.replace(/\D/g, "").length >= 10 && lead.consent;
+  const leadValid = () => Boolean(lead.name.trim()) && lead.phone.replace(/\D/g, "").length >= 10 && lead.consent && (brief.mode !== "stand" || Boolean(lead.fair.trim()));
 
   async function sendCode() {
     setError(null);
@@ -478,9 +531,10 @@ export function AiStudio({
     setStatus("loading");
     try {
       const sketch = await captureSketch();
-      const auth = pass ? { pass, name: lead.name, email: lead.email, consent: lead.consent } : { turnstile: await humanToken() };
+      const auth = pass ? { pass, name: lead.name, email: lead.email, fair: lead.fair, consent: lead.consent } : { turnstile: await humanToken() };
       lastBrief.current = payloadBrief();
-      const { ok, json } = await post({ brief: lastBrief.current, sketch, ...auth });
+      const logoFile = brief.mode === "stand" && logo ? await logoPng(logo) : null;
+      const { ok, json } = await post({ brief: lastBrief.current, sketch, logo: logoFile, ...auth });
       if (!ok) {
         setStatus("error");
         setError(errorText(json));
@@ -504,10 +558,10 @@ export function AiStudio({
     setStatus("loading");
     try {
       const auth = pass ? { pass } : { token: otp.token, code: otp.code };
-      const common = { name: lead.name, email: lead.email, consent: lead.consent, ...auth };
+      const common = { name: lead.name, email: lead.email, fair: lead.fair, consent: lead.consent, ...auth };
       const { ok, json } = result?.sealed
         ? await post({ op: "unlock", sealed: result.sealed, sketch: lastSketch.current, brief: lastBrief.current ?? payloadBrief(), ...common })
-        : await post({ sketch: await captureSketch(), brief: payloadBrief(), ...common });
+        : await post({ sketch: await captureSketch(), brief: payloadBrief(), logo: brief.mode === "stand" && logo ? await logoPng(logo) : null, ...common });
       if (!ok) {
         setStatus(result ? "done" : "error");
         setError(errorText(json));
@@ -538,6 +592,117 @@ export function AiStudio({
     window.location.assign(offerHref);
   };
 
+
+  // Görseli açma formu: önizleme bulanık gelir, telefon doğrulanınca net hâli açılır
+  const unlockBlock = (
+                <div className={`mt-8 border-t pt-6 ${LINE}`}>
+                  <h3 className="text-[17px] font-medium tracking-tight text-wawa-charcoal">{S.unlockTitle}</h3>
+                  <p className="mt-1.5 text-[14px] leading-relaxed text-wawa-charcoal/70">{S.unlockLead}</p>
+                    <form
+                      className="mt-5 grid gap-3"
+                      onSubmit={(e) => {
+                        e.preventDefault();
+                        if (pass || otp.sent) unlock();
+                        else sendCode();
+                      }}
+                    >
+                      {(
+                        [
+                          ["name", C.name, "text", "name"],
+                          ["phone", C.phone, "tel", "tel"],
+                          ["email", C.email, "email", "email"],
+                        ] as const
+                      ).map(([k, label, type, ac]) => (
+                        <label key={k} className="block">
+                          <span className="text-[13px] text-wawa-charcoal/60">{label}</span>
+                          <input
+                            type={type}
+                            autoComplete={ac}
+                            value={lead[k]}
+                            onChange={(e) => {
+                              setLead((l) => ({ ...l, [k]: e.target.value }));
+                              // Numara değişince önceki kod ve doğrulama geçersiz olur
+                              if (k === "phone") {
+                                setOtp({ token: "", code: "", sent: false, test: false, busy: false });
+                                setPass(null);
+                              }
+                            }}
+                            className={`mt-1.5 h-12 w-full border px-4 text-[15px] text-wawa-charcoal outline-none focus:border-wawa-charcoal ${LINE}`}
+                          />
+                        </label>
+                      ))}
+                      {brief.mode === "stand" && (
+                        <label className="block">
+                          <span className="text-[13px] text-wawa-charcoal/60">{S.fair}</span>
+                          <FairCombobox
+                            lang={lang}
+                            picks={fairs}
+                            value={lead.fair}
+                            onChange={(fair) => setLead((l) => ({ ...l, fair }))}
+                            placeholder={S.fairPh}
+                            className={`mt-1.5 h-12 w-full border px-4 text-[15px] text-wawa-charcoal outline-none placeholder:text-wawa-charcoal/40 focus:border-wawa-charcoal ${LINE}`}
+                          />
+                        </label>
+                      )}
+                      <input tabIndex={-1} autoComplete="off" aria-hidden className="hidden" value={lead.website} onChange={(e) => setLead((l) => ({ ...l, website: e.target.value }))} />
+                      <label className="mt-1 flex cursor-pointer items-start gap-3 text-[13px] leading-relaxed text-wawa-charcoal/70">
+                        <input type="checkbox" checked={lead.consent} onChange={(e) => setLead((l) => ({ ...l, consent: e.target.checked }))} className="mt-0.5 h-4 w-4 accent-[#1A1A1A]" />
+                        <span>
+                          {C.consent}{" "}
+                          <Link href={privacyHref} target="_blank" className="underline underline-offset-2">
+                            {C.consentLink}
+                          </Link>
+                        </span>
+                      </label>
+                      {pass ? (
+                        <p className="flex items-center gap-2 text-[14px] text-wawa-charcoal/75">
+                          <span aria-hidden className="grid h-5 w-5 place-items-center bg-wawa-accent text-[12px] text-wawa-charcoal">✓</span>
+                          {S.verified}
+                        </p>
+                      ) : (
+                        otp.sent && (
+                          <div className="bg-[#F3F2EF] p-4">
+                            <label className="block">
+                              <span className="text-[13px] text-wawa-charcoal/70">{S.codeLabel}</span>
+                              <input
+                                inputMode="numeric"
+                                autoComplete="one-time-code"
+                                maxLength={6}
+                                autoFocus
+                                value={otp.code}
+                                onChange={(e) => setOtp((o) => ({ ...o, code: e.target.value.replace(/\D/g, "").slice(0, 6) }))}
+                                className={`mt-1.5 h-12 w-40 border bg-white px-4 text-[20px] tracking-[0.4em] tabular-nums text-wawa-charcoal outline-none focus:border-wawa-charcoal ${LINE}`}
+                              />
+                            </label>
+                            <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-[13px] text-wawa-charcoal/65">
+                              {otp.test ? S.testHint : S.codeSent}
+                              <button type="button" disabled={otp.busy} onClick={sendCode} className="cursor-pointer underline underline-offset-4 hover:text-wawa-charcoal disabled:opacity-50">
+                                {S.resend}
+                              </button>
+                            </p>
+                          </div>
+                        )
+                      )}
+                      <button
+                        type="submit"
+                        disabled={status === "loading" || otp.busy}
+                        className="group mt-2 inline-flex h-14 cursor-pointer items-center justify-center gap-3 bg-wawa-accent px-7 text-[15px] font-medium text-wawa-charcoal transition-colors hover:bg-wawa-charcoal hover:text-white disabled:cursor-wait disabled:opacity-70"
+                      >
+                        {status === "loading" ? (
+                          <>
+                            <Loader2 className="h-4 w-4 animate-spin" aria-hidden />
+                            {C.generating}
+                          </>
+                        ) : (
+                          <>
+                            {pass || otp.sent ? S.verifyAndGet : otp.busy ? S.sending : S.sendCode}
+                            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden />
+                          </>
+                        )}
+                      </button>
+                    </form>
+                </div>
+  );
 
   return (
     <section className="bg-white pt-20 lg:pt-[116px]" lang={lang}>
@@ -696,6 +861,16 @@ export function AiStudio({
                       <span className="text-[15px] uppercase tabular-nums text-wawa-charcoal">{s.color}</span>
                     </div>
                   </Field>
+                  <Field label={S.brandName}>
+                    <input
+                      value={s.brand ?? ""}
+                      maxLength={40}
+                      onChange={(e) => updStand({ brand: e.target.value })}
+                      placeholder={S.brandNamePh}
+                      className={`h-12 w-full border px-4 text-[15px] text-wawa-charcoal outline-none placeholder:text-wawa-charcoal/40 focus:border-wawa-charcoal ${LINE}`}
+                    />
+                    {!logo && <p className="mt-1.5 text-[12px] text-wawa-charcoal/55">{S.brandNameHint}</p>}
+                  </Field>
                   <Field label={S.logo}>
                     {logo ? (
                       <div className={`flex h-16 items-center gap-3 border px-3 ${LINE}`}>
@@ -834,27 +1009,29 @@ export function AiStudio({
                       {/* Üretilen görsel (data URL); görünce sayfa ona kayar */}
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img src={(result.image ?? result.preview)!} alt={C.resultTitle} ref={(el) => el?.scrollIntoView({ block: "center", behavior: "smooth" })} className="w-full bg-wawa-charcoal" />
-                      {!result.image && <span className="absolute top-0 left-0 bg-wawa-accent px-2.5 py-1 text-[12px] font-medium text-wawa-charcoal">{S.previewBadge}</span>}
+                      {!result.image && (
+                        <span className="absolute inset-0 grid place-items-center p-4">
+                          <span className="inline-flex max-w-[90%] items-center gap-2.5 bg-white/90 px-4 py-2.5 text-center text-[14px] font-medium text-wawa-charcoal">
+                            <Lock className="h-4 w-4 shrink-0" aria-hidden />
+                            {S.locked}
+                          </span>
+                        </span>
+                      )}
                     </figure>
                   ) : (
                     <p className="bg-[#F3F2EF] p-4 text-[14px] text-wawa-charcoal">{result.configured === false ? S.offNote : S.failNote}</p>
                   )}
                   {result.test && <p className="mt-2 text-[12px] text-wawa-charcoal/55">{S.testNote}</p>}
                   {result.image && <p className="mt-3 text-[14px] leading-relaxed text-wawa-charcoal/70">{C.sentNote}</p>}
+                  {result.preview && !result.image && unlockBlock}
                   <div className="mt-5 grid gap-2 sm:grid-cols-2">
                     {result.image ? (
                       <a href={result.image} download="wawa-tasarim.jpg" className={`inline-flex h-12 cursor-pointer items-center justify-center gap-3 border text-[15px] text-wawa-charcoal hover:border-wawa-charcoal disabled:cursor-wait disabled:opacity-60 ${LINE}`}>
                         <Download className="h-4 w-4" aria-hidden />
                         {C.download}
                       </a>
-                    ) : (
-                      result.preview && (
-                        <button type="button" onClick={() => setUnlockOpen(true)} className="inline-flex h-12 cursor-pointer items-center justify-center gap-3 bg-wawa-accent px-5 text-[15px] font-medium text-wawa-charcoal transition-colors hover:bg-wawa-charcoal hover:text-white">
-                          {S.unlockCta}
-                        </button>
-                      )
-                    )}
-                    <button type="button" onClick={goOffer} className="group inline-flex h-12 cursor-pointer items-center justify-center gap-3 bg-wawa-charcoal px-5 text-[15px] text-white transition-colors hover:bg-black">
+                    ) : null}
+                    <button type="button" onClick={goOffer} className={`group inline-flex h-12 cursor-pointer items-center justify-center gap-3 bg-wawa-charcoal px-5 ${result.image ? "" : "sm:col-span-2"} text-[15px] text-white transition-colors hover:bg-black`}>
                       {S.toOffer}
                       <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden />
                     </button>
@@ -878,102 +1055,7 @@ export function AiStudio({
                 </div>
               )}
 
-              {unlockOpen && !result?.image && (
-                <div className={`mt-8 border-t pt-6 ${LINE}`}>
-                  <h3 className="text-[17px] font-medium tracking-tight text-wawa-charcoal">{S.unlockTitle}</h3>
-                  <p className="mt-1.5 text-[14px] leading-relaxed text-wawa-charcoal/70">{S.unlockLead}</p>
-                    <form
-                      className="mt-5 grid gap-3"
-                      onSubmit={(e) => {
-                        e.preventDefault();
-                        if (pass || otp.sent) unlock();
-                        else sendCode();
-                      }}
-                    >
-                      {(
-                        [
-                          ["name", C.name, "text", "name"],
-                          ["phone", C.phone, "tel", "tel"],
-                          ["email", C.email, "email", "email"],
-                        ] as const
-                      ).map(([k, label, type, ac]) => (
-                        <label key={k} className="block">
-                          <span className="text-[13px] text-wawa-charcoal/60">{label}</span>
-                          <input
-                            type={type}
-                            autoComplete={ac}
-                            value={lead[k]}
-                            onChange={(e) => {
-                              setLead((l) => ({ ...l, [k]: e.target.value }));
-                              // Numara değişince önceki kod ve doğrulama geçersiz olur
-                              if (k === "phone") {
-                                setOtp({ token: "", code: "", sent: false, test: false, busy: false });
-                                setPass(null);
-                              }
-                            }}
-                            className={`mt-1.5 h-12 w-full border px-4 text-[15px] text-wawa-charcoal outline-none focus:border-wawa-charcoal ${LINE}`}
-                          />
-                        </label>
-                      ))}
-                      <input tabIndex={-1} autoComplete="off" aria-hidden className="hidden" value={lead.website} onChange={(e) => setLead((l) => ({ ...l, website: e.target.value }))} />
-                      <label className="mt-1 flex cursor-pointer items-start gap-3 text-[13px] leading-relaxed text-wawa-charcoal/70">
-                        <input type="checkbox" checked={lead.consent} onChange={(e) => setLead((l) => ({ ...l, consent: e.target.checked }))} className="mt-0.5 h-4 w-4 accent-[#1A1A1A]" />
-                        <span>
-                          {C.consent}{" "}
-                          <Link href={privacyHref} target="_blank" className="underline underline-offset-2">
-                            {C.consentLink}
-                          </Link>
-                        </span>
-                      </label>
-                      {pass ? (
-                        <p className="flex items-center gap-2 text-[14px] text-wawa-charcoal/75">
-                          <span aria-hidden className="grid h-5 w-5 place-items-center bg-wawa-accent text-[12px] text-wawa-charcoal">✓</span>
-                          {S.verified}
-                        </p>
-                      ) : (
-                        otp.sent && (
-                          <div className="bg-[#F3F2EF] p-4">
-                            <label className="block">
-                              <span className="text-[13px] text-wawa-charcoal/70">{S.codeLabel}</span>
-                              <input
-                                inputMode="numeric"
-                                autoComplete="one-time-code"
-                                maxLength={6}
-                                autoFocus
-                                value={otp.code}
-                                onChange={(e) => setOtp((o) => ({ ...o, code: e.target.value.replace(/\D/g, "").slice(0, 6) }))}
-                                className={`mt-1.5 h-12 w-40 border bg-white px-4 text-[20px] tracking-[0.4em] tabular-nums text-wawa-charcoal outline-none focus:border-wawa-charcoal ${LINE}`}
-                              />
-                            </label>
-                            <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-[13px] text-wawa-charcoal/65">
-                              {otp.test ? S.testHint : S.codeSent}
-                              <button type="button" disabled={otp.busy} onClick={sendCode} className="cursor-pointer underline underline-offset-4 hover:text-wawa-charcoal disabled:opacity-50">
-                                {S.resend}
-                              </button>
-                            </p>
-                          </div>
-                        )
-                      )}
-                      <button
-                        type="submit"
-                        disabled={status === "loading" || otp.busy}
-                        className="group mt-2 inline-flex h-14 cursor-pointer items-center justify-center gap-3 bg-wawa-accent px-7 text-[15px] font-medium text-wawa-charcoal transition-colors hover:bg-wawa-charcoal hover:text-white disabled:cursor-wait disabled:opacity-70"
-                      >
-                        {status === "loading" ? (
-                          <>
-                            <Loader2 className="h-4 w-4 animate-spin" aria-hidden />
-                            {C.generating}
-                          </>
-                        ) : (
-                          <>
-                            {pass || otp.sent ? S.verifyAndGet : otp.busy ? S.sending : S.sendCode}
-                            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden />
-                          </>
-                        )}
-                      </button>
-                    </form>
-                </div>
-              )}
+              {!result?.preview && unlockOpen && !result?.image && unlockBlock}
               <div ref={humanRef} className="mt-4 empty:hidden" />
               {error && (
                 <p role="alert" className="mt-4 text-[14px] text-[#B42318]">

@@ -28,10 +28,10 @@ const TEST_MODE = !AI_CONFIGURED && process.env.NODE_ENV !== "production";
 const clean = (v: unknown, max: number) => (typeof v === "string" ? v.replace(/[\u0000-\u001F]/g, " ").trim().slice(0, max) : "");
 const fail = (error: string, status: number, extra: Record<string, unknown> = {}) => NextResponse.json({ error, ...extra }, { status });
 
-async function generate(brief: StudioBrief, sketch: { mimeType: string; data: string }): Promise<Buffer | null> {
+async function generate(brief: StudioBrief, sketch: { mimeType: string; data: string }, logo: { mimeType: string; data: string } | null): Promise<Buffer | null> {
   if (TEST_MODE) return Buffer.from(sketch.data, "base64");
   if (!AI_CONFIGURED) return null;
-  const url = await renderBrief(brief, sketch).catch(() => null);
+  const url = await renderBrief(brief, sketch, logo).catch(() => null);
   const m = url?.match(/^data:image\/[a-z]+;base64,(.+)$/);
   return m ? Buffer.from(m[1], "base64") : null;
 }
@@ -42,6 +42,17 @@ async function validSketch(data: string) {
     .metadata()
     .catch(() => null);
   return Boolean(meta?.width && meta.height && meta.width >= 200 && meta.height >= 150 && meta.width <= 2048 && meta.height <= 2048 && (meta.format === "jpeg" || meta.format === "png"));
+}
+
+// Logo dosyası: istemcide en fazla 1024 px PNG'ye çevrilir; burada yeniden doğrulanır
+const MAX_LOGO = 1_400_000;
+async function validLogo(v: unknown) {
+  const m = typeof v === "string" ? v.match(/^data:image\/png;base64,([A-Za-z0-9+/=]+)$/) : null;
+  if (!m || m[1].length > MAX_LOGO) return null;
+  const meta = await sharp(Buffer.from(m[1], "base64"))
+    .metadata()
+    .catch(() => null);
+  return meta?.format === "png" && meta.width && meta.height && meta.width <= 1100 && meta.height <= 1100 ? { mimeType: "image/png", data: m[1] } : null;
 }
 
 // Site geneli bütçe: önce okunur, ücretli çağrıdan hemen önce harcanır (reddedilen istekler bütçeyi tüketmez)
@@ -56,7 +67,7 @@ function summaryOf(brief: StudioBrief) {
 }
 
 // Ekibe bildirim: kim, ne, hangi ölçüde; tam görsel ve gönderilen ölçülü taslak ekli
-async function notifyTeam(o: { lang: string; name: string; phone: string; email: string; brief: StudioBrief; image: Buffer | null; sketch: { mimeType: string; data: string } | null }) {
+async function notifyTeam(o: { lang: string; name: string; phone: string; email: string; fair: string; brief: StudioBrief; image: Buffer | null; sketch: { mimeType: string; data: string } | null }) {
   const C = COPY.tr;
   const { brief } = o;
   const summary = summaryOf(brief);
@@ -66,10 +77,11 @@ async function notifyTeam(o: { lang: string; name: string; phone: string; email:
     `Ad soyad: ${o.name}`,
     `Telefon: ${o.phone} (SMS ile doğrulandı)`,
     o.email ? `E-posta: ${o.email}` : "",
+    o.fair ? `Fuar: ${o.fair}` : "",
     "",
     summary,
     brief.mode === "stand"
-      ? [`Sektör: ${brief.stand.sector || "-"}`, `Marka rengi: ${brief.stand.color}`, `Logo: ${brief.stand.logo ? "yüklendi (taslakta)" : "-"}`].join("\n")
+      ? [`Sektör: ${brief.stand.sector || "-"}`, `Marka rengi: ${brief.stand.color}`, `Logo: ${brief.stand.logo ? "yüklendi" : "-"}`, `Marka adı: ${brief.stand.brand || "-"}`].join("\n")
       : [`Pencere: ${C.walls[brief.room.window]}`, `Kapı: ${C.walls[brief.room.door]}`, `Renk tonu: ${C.tones[brief.room.tone]}`].join("\n"),
     `Stil: ${brief.styles.map((s) => C.styles[s]).join(", ") || "-"}`,
     brief.notes ? `Not: ${brief.notes}` : "",
@@ -120,8 +132,9 @@ export async function POST(req: Request) {
   const contact = () => {
     const name = clean(body.name, 120);
     const email = clean(body.email, 160);
+    const fair = clean(body.fair, 160);
     const ok = Boolean(name) && body.consent === true && (!email || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email));
-    return { ok, name, email };
+    return { ok, name, email, fair };
   };
 
   // ------------------------------------------------ Mührü aç: tam görsel + ekibe bildirim
@@ -138,12 +151,13 @@ export async function POST(req: Request) {
     if (!(await once(`ai:seal:${opened.id}`, opened.exp - Date.now() + 60_000))) return fail("expired", 400);
     // Geçiş belirteci yalnızca tüm kontroller geçtikten sonra verilir
     const pass = issuePass(v.phone);
-    await notifyTeam({ lang, name: c.name, phone: `0${v.phone}`, email: c.email, brief, image: opened.image, sketch });
+    await notifyTeam({ lang, name: c.name, phone: `0${v.phone}`, email: c.email, fair: c.fair, brief, image: opened.image, sketch });
     return NextResponse.json({ ok: true, image: dataUrl(opened.image), pass });
   }
 
   // ------------------------------------------------ Üretim
   if (!sketch) return fail("invalid", 400);
+  const logo = brief.mode === "stand" && brief.stand.logo ? await validLogo(body.logo) : null;
 
   // Doğrulanmış kişi (geçiş ya da SMS kodu): doğrudan tam görsel, ekibe bildirim
   if (typeof body.pass === "string" || clean(body.code, 8)) {
@@ -154,9 +168,9 @@ export async function POST(req: Request) {
     const pass = issuePass(v.phone);
     if (!(await allow(`ai:phone:${v.phone}`, 4, DAY)) || !(await allow(`ai:ip:${ip}`, 6, HOUR))) return fail("too_many", 429, { pass });
     if (!(await budgetLeft()) || !(await spendBudget())) return fail("too_many", 429, { pass });
-    const raw = await generate(brief, sketch);
+    const raw = await generate(brief, sketch, logo);
     const image = raw ? await toJpeg(raw) : null;
-    await notifyTeam({ lang, name: c.name, phone: `0${v.phone}`, email: c.email, brief, image, sketch });
+    await notifyTeam({ lang, name: c.name, phone: `0${v.phone}`, email: c.email, fair: c.fair, brief, image, sketch });
     return NextResponse.json({ ok: true, image: image ? dataUrl(image) : null, configured: AI_CONFIGURED, test: TEST_MODE, pass });
   }
 
@@ -165,7 +179,7 @@ export async function POST(req: Request) {
   if (!(await budgetLeft())) return fail("too_many", 429);
   if (!(await allow(`ai:preview:${ip}`, 2, DAY))) return fail("too_many_preview", 429);
   if (!(await spendBudget())) return fail("too_many", 429);
-  const raw = await generate(brief, sketch);
+  const raw = await generate(brief, sketch, logo);
   if (!raw) return NextResponse.json({ ok: true, preview: null, sealed: null, configured: AI_CONFIGURED });
   const full = await toJpeg(raw);
   const preview = await makePreview(full);

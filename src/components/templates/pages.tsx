@@ -180,7 +180,7 @@ function AiTemplate({ page }: { page: LegacyPage }) {
   const copy = AI_COPY[lang];
   return (
     <>
-      <AiStudio lang={lang} title={copy.title} references={AI_REFERENCES} privacyHref={lang === "tr" ? kvkkPath : privacyPath(lang)} offerHref={ROUTES[lang].offer} />
+      <AiStudio lang={lang} title={copy.title} references={AI_REFERENCES} privacyHref={lang === "tr" ? kvkkPath : privacyPath(lang)} offerHref={ROUTES[lang].offer} fairs={fairPicks(lang)} />
       <section className="bg-white" lang={lang}>
         <ol className={`container-wide grid border-t pt-4 pb-14 sm:grid-cols-3 sm:gap-8 lg:pb-16 ${LINE}`}>
           {copy.steps.map((s, i) => (

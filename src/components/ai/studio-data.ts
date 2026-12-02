@@ -18,7 +18,8 @@ export interface StandBrief {
   elements: StandElement[];
   sector: string;
   color: string;
-  logo?: boolean; // taslakta marka logosu var mı (görselin kendisi taslak görüntüsündedir)
+  logo?: boolean; // marka logosu yüklendi mi (dosyanın kendisi istekte ayrıca gider)
+  brand?: string; // logo yoksa standa yazılacak marka adı
 }
 
 export interface RoomBrief {

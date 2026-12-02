@@ -46,41 +46,10 @@ export async function toJpeg(data: Buffer) {
   return sharp(data).rotate().jpeg({ quality: 90, mozjpeg: true }).toBuffer();
 }
 
-// "WAWA" yazısı çizgilerle çizilir: sunucuda (Vercel) yazı tipi olmadığından SVG <text> kutu (□) olarak basılıyordu
-const LETTERS = {
-  W: { w: 1.3, d: (x: number, y: number, h: number) => `M${x} ${y}L${x + 0.3 * h} ${y + h}L${x + 0.65 * h} ${y + 0.38 * h}L${x + h} ${y + h}L${x + 1.3 * h} ${y}` },
-  A: { w: 1, d: (x: number, y: number, h: number) => `M${x} ${y + h}L${x + 0.5 * h} ${y}L${x + h} ${y + h}M${x + 0.2 * h} ${y + 0.62 * h}L${x + 0.8 * h} ${y + 0.62 * h}` },
-};
-function wordPath(cx: number, cy: number, h: number) {
-  const gap = 0.32 * h;
-  const word = ["W", "A", "W", "A"] as const;
-  const total = word.reduce((t, l) => t + LETTERS[l].w * h, 0) + gap * (word.length - 1);
-  let x = cx - total / 2;
-  return word
-    .map((l) => {
-      const d = LETTERS[l].d(x, cy - h / 2, h);
-      x += LETTERS[l].w * h + gap;
-      return d;
-    })
-    .join("");
-}
-
-// Önizleme: 1024 px genişlik, ortada tek büyük "WAWA" filigranı
+// Önizleme: 1024 px, güçlü bulanıklık. Sunucuda bulanıklaştırılır, net hâli ancak telefon doğrulanınca (mühür açılınca) gelir.
+// Kompozisyon ve renkler seçilir, ayrıntı okunmaz.
 export async function makePreview(data: Buffer) {
-  const { data: small, info } = await sharp(data).rotate().resize({ width: 1024, withoutEnlargement: true }).toBuffer({ resolveWithObject: true });
-  const { width, height } = info;
-  // Yazı genişliği görselin yaklaşık %55'i (WAWA = 4,6 harf yüksekliği + 3 boşluk)
-  const h = Math.round((width * 0.55) / 5.56);
-  const d = wordPath(width / 2, height / 2, h);
-  const svg = Buffer.from(
-    `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">
-      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-        <path d="${d}" stroke="#000000" stroke-opacity="0.18" stroke-width="${(h * 0.13).toFixed(1)}" />
-        <path d="${d}" stroke="#ffffff" stroke-opacity="0.6" stroke-width="${(h * 0.08).toFixed(1)}" />
-      </g>
-    </svg>`,
-  );
-  return sharp(small).composite([{ input: svg, top: 0, left: 0 }]).jpeg({ quality: 80, mozjpeg: true }).toBuffer();
+  return sharp(data).rotate().resize({ width: 1024, withoutEnlargement: true }).blur(16).jpeg({ quality: 72, mozjpeg: true }).toBuffer();
 }
 
 export const dataUrl = (buf: Buffer, mime = "image/jpeg") => `data:${mime};base64,${buf.toString("base64")}`;
