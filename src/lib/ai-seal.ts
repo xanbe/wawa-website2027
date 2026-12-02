@@ -65,22 +65,18 @@ function wordPath(cx: number, cy: number, h: number) {
     .join("");
 }
 
-// Önizleme: 1024 px genişlik, çapraz tekrar eden "WAWA" filigranı
+// Önizleme: 1024 px genişlik, ortada tek büyük "WAWA" filigranı
 export async function makePreview(data: Buffer) {
   const { data: small, info } = await sharp(data).rotate().resize({ width: 1024, withoutEnlargement: true }).toBuffer({ resolveWithObject: true });
   const { width, height } = info;
-  const h = Math.round(width / 22);
-  const stepX = h * 8;
-  const stepY = h * 3.4;
-  const marks: string[] = [];
-  for (let row = -4; row <= 4; row++)
-    for (let col = -3; col <= 3; col++) marks.push(wordPath(width / 2 + col * stepX + (row % 2 ? stepX / 2 : 0), height / 2 + row * stepY, h));
-  const d = marks.join("");
+  // Yazı genişliği görselin yaklaşık %55'i (WAWA = 4,6 harf yüksekliği + 3 boşluk)
+  const h = Math.round((width * 0.55) / 5.56);
+  const d = wordPath(width / 2, height / 2, h);
   const svg = Buffer.from(
     `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">
-      <g transform="rotate(-24 ${width / 2} ${height / 2})" fill="none" stroke-linecap="round" stroke-linejoin="round">
-        <path d="${d}" stroke="#000000" stroke-opacity="0.16" stroke-width="${(h * 0.16).toFixed(1)}" />
-        <path d="${d}" stroke="#ffffff" stroke-opacity="0.5" stroke-width="${(h * 0.1).toFixed(1)}" />
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="${d}" stroke="#000000" stroke-opacity="0.18" stroke-width="${(h * 0.13).toFixed(1)}" />
+        <path d="${d}" stroke="#ffffff" stroke-opacity="0.6" stroke-width="${(h * 0.08).toFixed(1)}" />
       </g>
     </svg>`,
   );
