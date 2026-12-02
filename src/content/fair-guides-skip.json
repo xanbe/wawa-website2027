@@ -413,5 +413,25 @@
     "slug": "professional-beauty-gcc",
     "reason": "professionalbeauty.ae başka alana (professionalbeauty.me) yönleniyor",
     "date": "2026-12-02"
+  },
+  {
+    "slug": "cairo-fashiontex-mart",
+    "reason": "pyramidsfair.com sayfasında yalnız organizatör, tarih, salon ve sektör başlıkları var; katılımcı süreci ve ziyaretçi bilgisi yok",
+    "date": "2026-12-02"
+  },
+  {
+    "slug": "expo-toybir-oyuncak-ve-cocuk-gerecleri-fuari",
+    "reason": "Resmî site (planbmice.com) HTTP 503 verdi",
+    "date": "2026-12-02"
+  },
+  {
+    "slug": "duphat",
+    "reason": "dwtc.com sayfasında yalnız organizatör, tarih ve salon var; ürün grupları ve katılım süreci yok",
+    "date": "2026-12-02"
+  },
+  {
+    "slug": "optic-world-izmir",
+    "reason": "izfas.com.tr sayfasında katılım süreci ve 2027 ayrıntısı yok; resmî fuar sitesi okunamadı, rehber için bilgi yetersiz",
+    "date": "2026-12-02"
   }
 ]
