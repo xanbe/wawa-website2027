@@ -14,8 +14,8 @@ const T: Record<Lang, { upcoming: string; none: string; more: (n: number) => str
   tr: { upcoming: "Yaklaşan fuarlar", none: "Listede bulunamadı; yazdığınız ad kullanılacak.", more: (n) => `${n} sonuç daha, aramayı daraltın` },
   en: { upcoming: "Upcoming fairs", none: "Not in the list; we will use what you typed.", more: (n) => `${n} more, refine your search` },
   de: { upcoming: "Kommende Messen", none: "Nicht in der Liste; Ihre Eingabe wird übernommen.", more: (n) => `${n} weitere, Suche verfeinern` },
-  it: { upcoming: "Prossime fiere", none: "Non è in elenco; useremo il nome che avete scritto.", more: (n) => `Altri ${n} risultati, affinate la ricerca` },
-  fr: { upcoming: "Salons à venir", none: "Absent de la liste ; nous utiliserons le nom saisi.", more: (n) => `${n} résultats de plus, affinez votre recherche` },
+  it: { upcoming: "Prossime fiere", none: "Non è in elenco; useremo il nome che avete scritto.", more: (n) => (n === 1 ? "Ancora 1 risultato, affinate la ricerca" : `Altri ${n} risultati, affinate la ricerca`) },
+  fr: { upcoming: "Salons à venir", none: "Absent de la liste ; nous utiliserons le nom saisi.", more: (n) => `${n} résultat${n > 1 ? "s" : ""} de plus, affinez votre recherche` },
 };
 
 export function FairCombobox({

@@ -195,7 +195,7 @@ export const COPY: Record<StudioLang, Copy> = {
     errors: {
       invalid: "Lütfen ad soyad ve geçerli bir telefon girin, onay kutusunu işaretleyin.",
       too_many: "Kısa sürede çok fazla deneme yapıldı. Biraz sonra tekrar deneyin.",
-      failed: "Görsel şu an üretilemedi. Talebiniz ekibimize iletildi; tekrar deneyebilirsiniz.",
+      failed: "Görsel şu an üretilemedi. Biraz sonra yeniden deneyin ya da ölçülerinizle doğrudan teklif alın.",
     },
     sentNote: "Talebiniz ekibimize iletildi.",
   },
@@ -265,7 +265,7 @@ export const COPY: Record<StudioLang, Copy> = {
     errors: {
       invalid: "Please enter your name and a valid phone number, and tick the consent box.",
       too_many: "Too many attempts in a short time. Please try again later.",
-      failed: "The image could not be created right now. Your request has been sent to our team; you can try again.",
+      failed: "The image could not be created right now. Please try again shortly or request an offer with your dimensions.",
     },
     sentNote: "Your request has been sent to our team.",
   },
@@ -335,7 +335,7 @@ export const COPY: Record<StudioLang, Copy> = {
     errors: {
       invalid: "Bitte Namen und gültige Telefonnummer eingeben und die Einwilligung ankreuzen.",
       too_many: "Zu viele Versuche in kurzer Zeit. Bitte später erneut versuchen.",
-      failed: "Das Bild konnte gerade nicht erstellt werden. Ihre Anfrage ging an unser Team; Sie können es erneut versuchen.",
+      failed: "Das Bild konnte gerade nicht erstellt werden. Bitte versuchen Sie es gleich erneut oder fordern Sie mit Ihren Maßen ein Angebot an.",
     },
     sentNote: "Ihre Anfrage wurde an unser Team gesendet.",
   },
@@ -405,7 +405,7 @@ export const COPY: Record<StudioLang, Copy> = {
     errors: {
       invalid: "Inserite nome e cognome e un numero di telefono valido, poi spuntate la casella del consenso.",
       too_many: "Troppi tentativi in poco tempo. Riprovate più tardi.",
-      failed: "Al momento non è stato possibile generare l'immagine. La vostra richiesta è stata inoltrata al nostro team; potete riprovare.",
+      failed: "Al momento non è stato possibile generare l'immagine. Riprovate tra poco o richiedete direttamente un preventivo con le vostre misure.",
     },
     sentNote: "La vostra richiesta è stata inoltrata al nostro team.",
   },
@@ -475,7 +475,7 @@ export const COPY: Record<StudioLang, Copy> = {
     errors: {
       invalid: "Indiquez vos nom et prénom et un numéro de téléphone valide, puis cochez la case de consentement.",
       too_many: "Trop de tentatives en peu de temps. Veuillez réessayer plus tard.",
-      failed: "L'image n'a pas pu être générée pour le moment. Votre demande a été transmise à notre équipe ; vous pouvez réessayer.",
+      failed: "L'image n'a pas pu être générée pour le moment. Réessayez dans quelques instants ou demandez directement un devis avec vos dimensions.",
     },
     sentNote: "Votre demande a été transmise à notre équipe.",
   },

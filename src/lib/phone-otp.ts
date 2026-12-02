@@ -28,6 +28,8 @@ const VERIMOR_READY = Boolean(process.env.VERIMOR_SMS_USERNAME && process.env.VE
 const NETGSM_READY = Boolean(process.env.NETGSM_USERCODE && process.env.NETGSM_PASSWORD);
 export const SMS_CONFIGURED = VERIMOR_READY || NETGSM_READY;
 export const OTP_TEST_MODE = !IS_PRODUCTION && !SMS_CONFIGURED;
+// Doğrulamalı akışlar (SMS kodu, görsel mührü) için kurulum tamam mı: gizli anahtar ve SMS sağlayıcısı (ya da geliştirme test modu)
+export const OTP_READY = OTP_TEST_MODE || (Boolean(process.env.OTP_SECRET) && SMS_CONFIGURED);
 const TEST_CODE = "123456";
 
 // Ana gizli anahtardan amaca özel anahtarlar türetilir (kod, geçiş belirteci ve görsel mührü birbirinin yerine geçemez)

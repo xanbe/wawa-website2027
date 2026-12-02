@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import sharp from "sharp";
-import { LeadError, checkCode, checkPass, clientIp, issuePass, maskPhone, notifyLead } from "@/lib/phone-otp";
+import { LeadError, OTP_READY, checkCode, checkPass, clientIp, issuePass, maskPhone, notifyLead } from "@/lib/phone-otp";
 import { allow, hit, once, peek } from "@/lib/rate-limit";
 import { tooLarge } from "@/lib/request-guard";
 import { verifyHuman } from "@/lib/turnstile";
@@ -95,6 +95,11 @@ export async function POST(req: Request) {
   if (!body) return fail("invalid", 400);
   if (clean(body.website, 100)) return NextResponse.json({ ok: true, preview: null }); // bot tuzağı
 
+  // Kurulum eksikse (OTP_SECRET ya da SMS sağlayıcısı yok) görsel kilitlenip açılamaz: ücretli üretime hiç başlanmaz
+  if (!OTP_READY) {
+    console.error("ai/render: OTP_SECRET ve SMS sağlayıcısı (VERIMOR_* ya da NETGSM_*) tanımlı olmalı");
+    return NextResponse.json({ ok: true, preview: null, sealed: null, image: null, configured: false });
+  }
   const lang = typeof body.lang === "string" && ["en", "de", "it", "fr"].includes(body.lang) ? body.lang : "tr";
   const brief = parseBrief(body.brief, AI_REFERENCE_SET);
   if (!brief) return fail("invalid", 400);
