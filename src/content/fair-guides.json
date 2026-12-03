@@ -16332,5 +16332,224 @@
         }
       ]
     }
+  },
+  {
+    "name": "in-cosmetics Global",
+    "slugs": [
+      "in-cosmetics-global"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.in-cosmetics.com/global/en-gb.html"
+    ],
+    "tr": {
+      "intro": "in-cosmetics Global, kişisel bakım hammaddelerine ayrılmış, serinin amiral gemisi olan ticaret fuarıdır. Organizatörü Reed Exhibitions (RX); 2027 baskısı 6–8 Nisan 2027'de Barselona'da Fira de Barcelona Gran Via alanında yapılacak.",
+      "sections": [
+        {
+          "h": "in-cosmetics Global'da neler sergileniyor?",
+          "p": "Fuar kişisel bakım hammaddelerine odaklanıyor: dokular, malzemeler ve aktif bileşenler ile sürdürülebilirlik, saç bakımı ve alg uygulamaları öne çıkarılıyor. Organizatör, dünyanın ilk on bileşen tedarikçisinin yanı sıra girişimlerin ve niş katılımcıların da fuarda yer aldığını belirtiyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 6–8 Nisan 2027, salı–perşembe günleri Fira de Barcelona'nın Gran Via alanında yapılacak. Salı ve çarşamba 09.00–18.00, perşembe 09.00–17.00 saatlerinde açık."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Ziyaretçiler ticari ziyaretçi olarak kayıt oluyor; 22 Şubat'a kadar yapılan kayıt ücretsiz ve organizatöre göre 80 euro tasarruf sağlıyor. Sitedeki görüşler Ar-Ge, satın alma ve tedarik zinciri profesyonellerine ait. Seri; Bangkok, Songdo, Latin Amerika ve Çin'deki kardeş fuarlarla devam ediyor."
+        },
+        {
+          "h": "in-cosmetics Global'da stand açmak",
+          "p": "Sitede Prepare to exhibit sayfası, katılımcı soru formu ve katılımcı girişi var. Hammadde fuarında stand, ürünün kendisinden çok içeriğini anlatmalı: numune sunumu, bileşen dokusunu gösteren küçük bir laboratuvar masası ve teknik ekiple uzun görüşmeler için sakin bir alan."
+        }
+      ]
+    },
+    "en": {
+      "intro": "in-cosmetics Global is the flagship trade show of the series, dedicated to personal care ingredients. Organised by Reed Exhibitions (RX), the 2027 edition takes place on 6–8 April 2027 at the Fira de Barcelona Gran Via venue.",
+      "sections": [
+        {
+          "h": "What is on show at in-cosmetics Global?",
+          "p": "The show focuses on personal care ingredients, with textures, materials and active ingredients, and highlights sustainability, haircare and algae applications. The organiser says the world's top 10 ingredient suppliers exhibit alongside start-ups and niche exhibitors."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show runs Tuesday to Thursday, 6–8 April 2027, at the Gran Via venue of Fira de Barcelona. Opening hours are 09:00–18:00 on Tuesday and Wednesday and 09:00–17:00 on Thursday."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "Visitors register as trade visitors; registration is free until 22 February, which the organiser says saves €80. Testimonials on the site come from R&D, procurement and supply chain professionals. The series continues with sister shows in Bangkok, Songdo, Latin America and China."
+        },
+        {
+          "h": "Exhibiting at in-cosmetics Global",
+          "p": "The site offers a Prepare to exhibit page, an exhibitor enquiry form and an exhibitor login. At an ingredients show the stand should explain what is inside the product: sample presentation, a small lab-style table showing ingredient texture, and a calm area for long conversations with technical teams."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die in-cosmetics Global ist die Leitmesse der Reihe für Rohstoffe der Körperpflege. Veranstalter ist Reed Exhibitions (RX); die Ausgabe 2027 findet vom 6. bis 8. April 2027 auf dem Gelände Gran Via der Fira de Barcelona statt.",
+      "sections": [
+        {
+          "h": "Was wird auf der in-cosmetics Global gezeigt?",
+          "p": "Im Mittelpunkt stehen Rohstoffe für die Körperpflege mit Texturen, Materialien und Wirkstoffen; hervorgehoben werden Nachhaltigkeit, Haarpflege und Algenanwendungen. Laut Veranstalter stellen die zehn größten Rohstofflieferanten der Welt gemeinsam mit Start-ups und Nischenanbietern aus."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Die Messe läuft von Dienstag bis Donnerstag, 6.–8. April 2027, auf dem Gelände Gran Via der Fira de Barcelona. Geöffnet ist dienstags und mittwochs von 09:00 bis 18:00 Uhr und donnerstags von 09:00 bis 17:00 Uhr."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Besucher registrieren sich als Fachbesucher; die Anmeldung ist bis 22. Februar kostenlos und spart laut Veranstalter 80 Euro. Die Stimmen auf der Website stammen von Fachleuten aus F&E, Einkauf und Lieferkette. Die Reihe setzt sich mit Schwestermessen in Bangkok, Songdo, Lateinamerika und China fort."
+        },
+        {
+          "h": "Als Aussteller auf der in-cosmetics Global",
+          "p": "Die Website bietet die Seite Prepare to exhibit, ein Ausstelleranfrageformular und einen Ausstellerlogin. Auf einer Rohstoffmesse sollte der Stand erklären, was im Produkt steckt: Musterpräsentation, ein kleiner Labortisch für die Textur der Inhaltsstoffe und ein ruhiger Bereich für lange Gespräche mit technischen Teams."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Konya Tarım Fuarı",
+    "slugs": [
+      "konya-tarim-fuari"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.tuyap.com.tr/fuarlar/konya-tarim-fuari"
+    ],
+    "tr": {
+      "intro": "Konya Tarım Fuarı, tarım, tarımsal mekanizasyon ve tarla teknolojilerine ayrılmış bir fuardır. Tüyap Konya Fuarcılık A.Ş. tarafından düzenlenen 23. baskı, 6–10 Nisan 2027 tarihlerinde Konya'da yapılacak.",
+      "sections": [
+        {
+          "h": "Konya Tarım Fuarı'nda hangi ürünler sergileniyor?",
+          "p": "Fuar tarım ve tarımsal mekanizasyon alanını kapsıyor; tarla teknolojileri de adı altında yer alıyor. Tüyap'ın sayfasında aynı alandaki diğer fuarlar da listeleniyor: Eskişehir Tarım, Hayvancılık ve Teknolojileri Fuarı (7–11 Eylül 2027) ve AgroShow Eurasia (29 Eylül–2 Ekim 2027)."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 6–10 Nisan 2027 tarihlerinde, her gün 10.00–18.00 saatleri arasında Konya Ticaret Odası – TÜYAP Konya Uluslararası Fuar Merkezi'nde düzenlenecek."
+        },
+        {
+          "h": "Ziyaretçi seçenekleri",
+          "p": "Fuar sayfasında ziyaretçiler için e-bilet, katılımcılar için katılım formu bulunuyor. Resmî adresler konyatarimfuari.com ve tuyap.com.tr."
+        },
+        {
+          "h": "Konya Tarım Fuarı'nda stand açmak",
+          "p": "Katılım, sayfadaki katılım formu üzerinden başlıyor; kayıtlı katılımcılar için Katılımcı Portalı var. Tarım makinesi standında ürün çoğu zaman büyük ve ağırdır: zemin taşıma kapasitesi, araç girişi ve makinenin çevresinde dolaşılabilecek açık bir alan tasarımın ilk kararı olmalı; görüşme alanı makineden ayrı, sakin bir köşede kurulmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Konya Agriculture Fair is a show dedicated to agriculture, agricultural mechanisation and field technologies. Its 23rd edition, organised by Tüyap Konya Fuarcılık A.Ş., takes place in Konya, Turkey on 6–10 April 2027.",
+      "sections": [
+        {
+          "h": "What is on show at Konya Agriculture Fair?",
+          "p": "The fair covers agriculture and agricultural mechanisation, with field technologies in its title. Tüyap's page also lists related fairs: the Eskişehir Agriculture, Livestock and Technologies Fair (7–11 September 2027) and AgroShow Eurasia (29 September–2 October 2027)."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair takes place on 6–10 April 2027, open 10:00–18:00, at the Konya Chamber of Commerce – TÜYAP Konya International Fair Center."
+        },
+        {
+          "h": "Visitor options",
+          "p": "The fair page offers e-tickets for visitors and a participation form for exhibitors. The official sites are konyatarimfuari.com and tuyap.com.tr."
+        },
+        {
+          "h": "Exhibiting at Konya Agriculture Fair",
+          "p": "Participation starts with the form on the fair page, and registered exhibitors have an Exhibitor Portal. Agricultural machinery is often large and heavy, so floor load, vehicle access and open space around the machine should be the first design decisions, with the meeting area set apart in a calm corner."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Konya Landwirtschaftsmesse widmet sich Landwirtschaft, Landtechnik und Feldtechnologien. Die 23. Ausgabe, veranstaltet von Tüyap Konya Fuarcılık A.Ş., findet vom 6. bis 10. April 2027 in Konya, Türkei, statt.",
+      "sections": [
+        {
+          "h": "Was wird auf der Konya Landwirtschaftsmesse gezeigt?",
+          "p": "Die Messe deckt Landwirtschaft und Landtechnik ab, Feldtechnologien stehen im Titel. Auf der Tüyap-Seite sind verwandte Messen aufgeführt: die Eskişehir Messe für Landwirtschaft, Viehzucht und Technologien (7.–11. September 2027) und AgroShow Eurasia (29. September–2. Oktober 2027)."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Die Messe findet vom 6. bis 10. April 2027 täglich von 10:00 bis 18:00 Uhr im Konya Handelskammer – TÜYAP Konya Internationalen Messezentrum statt."
+        },
+        {
+          "h": "Angebote für Besucher",
+          "p": "Die Messeseite bietet E-Tickets für Besucher und ein Teilnahmeformular für Aussteller. Die offiziellen Seiten sind konyatarimfuari.com und tuyap.com.tr."
+        },
+        {
+          "h": "Als Aussteller auf der Konya Landwirtschaftsmesse",
+          "p": "Die Teilnahme beginnt mit dem Formular auf der Messeseite; registrierte Aussteller erhalten ein Ausstellerportal. Landmaschinen sind oft groß und schwer, daher sollten Bodentragfähigkeit, Fahrzeugzugang und freie Fläche um die Maschine die ersten Gestaltungsentscheidungen sein; der Besprechungsbereich liegt abgesetzt in einer ruhigen Ecke."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Passenger Terminal Expo (PTE World)",
+    "slugs": [
+      "passenger-terminal-expo-pte-world"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.pte-world.com/"
+    ],
+    "tr": {
+      "intro": "PTE World, kendini dünyanın önde gelen uluslararası havalimanı fuarı ve konferansı olarak tanıtıyor. Sitede UKi Media & Events ve Passenger Terminal Today dergisine bağlantılar yer alıyor; 2027 baskısı 6–8 Nisan 2027'de Amsterdam'daki RAI'de yapılacak.",
+      "sections": [
+        {
+          "h": "PTE World'de neler sergileniyor?",
+          "p": "Fuar, havalimanı işletmesine yönelik teknolojileri kapsıyor: terminal ve apron tarafındaki gelişmeler. Organizatöre göre 2027'de 450'den fazla katılımcı yer alıyor. Fuarla aynı üç gün PTE World Konferansı da yapılıyor; oturumlar havalimanı tasarımı ve geliştirmesinden günlük işletmeye uzanıyor ve 400'den fazla uzman 160 saatten fazla içerik sunuyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 6–8 Nisan 2027 tarihlerinde, üç gün boyunca RAI Amsterdam'da yapılacak. Sitede yerleşim planı, katılımcı listesi, seyahat ve konaklama bilgileri bulunuyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Hedef kitle havalimanı, havayolu, havacılık otoritesi ve hükümet yöneticileri ile ilgili sektör yöneticileri. Organizatör sonraki konferansta 2.000'den fazla sektör profesyoneli bekliyor. Ziyaretçiler giriş kartını site üzerinden kaydolarak alıyor."
+        },
+        {
+          "h": "PTE World'de stand açmak",
+          "p": "Stand talepleri sitedeki stand ihtiyaçları sayfasından iletiliyor; katılımcı indirmeleri ve sponsorluk seçenekleri de aynı sitede. Karar vericilerle yapılan bir fuarda stand, teknolojiyi kısa sürede anlatan bir ürün gösterimi ile yöneticilerle uzun görüşmeye uygun, kapalı ve sakin bir toplantı alanını birlikte taşımalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "PTE World presents itself as the world's leading international airport exhibition and conference. The site links to UKi Media & Events and Passenger Terminal Today magazine, and the 2027 edition takes place on 6–8 April 2027 at RAI Amsterdam.",
+      "sections": [
+        {
+          "h": "What is on show at PTE World?",
+          "p": "The exhibition covers technologies for airport operations, from terminal to airside advancements. According to the organiser, more than 450 exhibitors take part in 2027. The PTE World Conference runs alongside the exhibition over the same three days, with sessions from airport design and development to day-to-day operations and more than 160 hours of content from over 400 experts."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The exhibition runs over three days, 6–8 April 2027, at RAI Amsterdam in the Netherlands. The site offers a show layout, an exhibitor list, and travel and accommodation information."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "The audience is senior airport, airline, aviation authority and government executives, plus related business executives. The organiser expects more than 2,000 industry peers at the next conference. Visitors register for a pass through the site."
+        },
+        {
+          "h": "Exhibiting at PTE World",
+          "p": "Booth requests go through the booth requirements page on the site, where exhibitor downloads and sponsorship opportunities are also listed. At a show of decision makers a stand should combine a quick product demonstration with an enclosed, quiet meeting area suited to long conversations with executives."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die PTE World versteht sich als weltweit führende internationale Flughafenmesse mit Konferenz. Die Website verlinkt auf UKi Media & Events und das Magazin Passenger Terminal Today; die Ausgabe 2027 findet vom 6. bis 8. April 2027 in der RAI Amsterdam statt.",
+      "sections": [
+        {
+          "h": "Was wird auf der PTE World gezeigt?",
+          "p": "Die Ausstellung deckt Technologien für den Flughafenbetrieb ab, von Terminal bis Vorfeld. Laut Veranstalter nehmen 2027 mehr als 450 Aussteller teil. Parallel läuft an denselben drei Tagen die PTE World Conference mit Sitzungen von Flughafenplanung und -entwicklung bis zum Tagesbetrieb und mehr als 160 Stunden Inhalt von über 400 Experten."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Die Ausstellung läuft drei Tage lang, vom 6. bis 8. April 2027, in der RAI Amsterdam in den Niederlanden. Die Website bietet Hallenplan, Ausstellerliste sowie Reise- und Unterkunftsinformationen."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Zielgruppe sind leitende Führungskräfte von Flughäfen, Fluggesellschaften, Luftfahrtbehörden und Regierungen sowie verwandter Unternehmen. Der Veranstalter erwartet bei der nächsten Konferenz mehr als 2.000 Branchenvertreter. Besucher registrieren sich über die Website für einen Pass."
+        },
+        {
+          "h": "Als Aussteller auf der PTE World",
+          "p": "Standanfragen laufen über die Seite zu den Standanforderungen; dort finden sich auch Ausstellerdownloads und Sponsoringmöglichkeiten. Auf einer Messe der Entscheider sollte ein Stand eine kurze Produktdemonstration mit einem geschlossenen, ruhigen Besprechungsbereich für lange Gespräche mit Führungskräften verbinden."
+        }
+      ]
+    }
   }
 ]
