@@ -448,5 +448,20 @@
     "slug": "fespa-global-print-expo-and-european-sign-expo",
     "reason": "Resmî site 403 döndürdü; bilgi okunamadı",
     "date": "2026-12-03"
+  },
+  {
+    "slug": "technomebel-and-expomebel",
+    "reason": "Resmî takvim ve technomebel.bg yalnız tarih ve kategori veriyor; alan, ziyaretçi ve katılımcı süreci yok, yetersiz bilgi.",
+    "date": "2026-12-03"
+  },
+  {
+    "slug": "fibo",
+    "reason": "Koelnmesse takvim kaydı yalnız tarih ve şehir veriyor; fuar açıklaması yok, yetersiz bilgi.",
+    "date": "2026-12-03"
+  },
+  {
+    "slug": "auto-world-expo-antalya",
+    "reason": "Resmî sayfada ziyaretçi profili ve katılımcı süreci yok, yetersiz bilgi.",
+    "date": "2026-12-03"
   }
 ]
