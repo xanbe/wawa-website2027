@@ -17050,5 +17050,445 @@
         }
       ]
     }
+  },
+  {
+    "name": "Food & Drink Expo",
+    "slugs": [
+      "food-and-drink-expo"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.foodanddrinkexpo.co.uk/"
+    ],
+    "tr": {
+      "intro": "Food & Drink Expo, İngiltere'nin Birmingham kentindeki NEC'de düzenlenen gıda ve içecek ticaret fuarıdır. Organizatörü William Reed. Fuar yalnızca sektöre açıktır; 18 yaş altı ziyaretçi kabul edilmez.",
+      "sections": [
+        {
+          "h": "Food & Drink Expo'da hangi sektörler var?",
+          "p": "Organizatör fuarı perakende, toptan satış, yiyecek-içecek hizmetleri, üretim ve konaklama sektörlerine yönelik tanıtıyor. Fuar aynı anda düzenlenen beş fuardan biridir: Farm Shop & Deli Show, National Convenience Show, Forecourt Show ve Foodex Manufacturing Solutions ile aynı çatı altında yapılır."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "2027 fuarı 12–14 Nisan 2027 tarihlerinde, Birmingham'daki National Exhibition Centre'da (NEC, B40 1NT) yapılacak. Ziyaret saatleri 12 ve 13 Nisan'da 10.00–17.00, 14 Nisan'da 10.00–16.00."
+        },
+        {
+          "h": "Ziyaretçi ve katılımcı sayıları",
+          "p": "Organizatör 2027 fuarı için 30.000'den fazla ziyaretçi ve 1.500'den fazla katılımcı belirtiyor; beş fuar üç gün boyunca tek mekânda toplanıyor."
+        },
+        {
+          "h": "Food & Drink Expo'da stand açmak",
+          "p": "Stand başvurusu organizatörün stand talep formu üzerinden yapılıyor; form gönderildikten sonra ticari ekip katılımcıyla iletişime geçiyor. Gıda fuarlarında stand, ürünün tadılıp görüşmenin yapıldığı bir ortam olmalı: numune alanı, net ürün grupları ve alıcıyla konuşulacak sakin bir köşe planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Food & Drink Expo is a food and drink trade show held at the NEC in Birmingham, UK, organised by William Reed. It is a trade event: visitors under 18 are not admitted.",
+      "sections": [
+        {
+          "h": "Which sectors does Food & Drink Expo serve?",
+          "p": "The organiser presents the show for retail, wholesale, foodservice, manufacturing and hospitality. It is one of five shows run together: the Farm Shop & Deli Show, National Convenience Show, Forecourt Show and Foodex Manufacturing Solutions share the same venue and dates."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The 2027 edition runs 12–14 April 2027 at the National Exhibition Centre (NEC, B40 1NT), Birmingham. Opening hours are 10:00–17:00 on 12 and 13 April and 10:00–16:00 on 14 April."
+        },
+        {
+          "h": "Visitor and exhibitor numbers",
+          "p": "For 2027 the organiser lists more than 30,000 visitors and more than 1,500 exhibitors across the five shows, held over three days at one venue."
+        },
+        {
+          "h": "Exhibiting at Food & Drink Expo",
+          "p": "Companies apply through the organiser's stand enquiry form, after which the commercial team gets in touch. At a food show the stand has to work as a place to taste and talk: plan a sampling area, clear product groups and a quiet corner for buyer meetings."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Food & Drink Expo ist eine Fachmesse für Lebensmittel und Getränke im NEC Birmingham (Großbritannien); Veranstalter ist William Reed. Es handelt sich um eine reine Fachveranstaltung, Besucher unter 18 Jahren werden nicht zugelassen.",
+      "sections": [
+        {
+          "h": "Welche Branchen deckt die Food & Drink Expo ab?",
+          "p": "Der Veranstalter richtet die Messe an Einzelhandel, Großhandel, Foodservice, Herstellung und Gastgewerbe. Sie ist eine von fünf Messen unter einem Dach: Farm Shop & Deli Show, National Convenience Show, Forecourt Show und Foodex Manufacturing Solutions finden am selben Ort und zur selben Zeit statt."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Ausgabe 2027 findet vom 12. bis 14. April 2027 im National Exhibition Centre (NEC, B40 1NT) in Birmingham statt. Geöffnet ist am 12. und 13. April von 10.00 bis 17.00 Uhr, am 14. April von 10.00 bis 16.00 Uhr."
+        },
+        {
+          "h": "Besucher- und Ausstellerzahlen",
+          "p": "Für 2027 nennt der Veranstalter mehr als 30.000 Besucher und über 1.500 Aussteller; die fünf Messen laufen drei Tage an einem Standort."
+        },
+        {
+          "h": "Als Aussteller auf der Food & Drink Expo",
+          "p": "Die Standanfrage läuft über das Anfrageformular des Veranstalters; danach meldet sich das Verkaufsteam. Auf einer Lebensmittelmesse muss der Stand zum Verkosten und Sprechen taugen: ein Probierbereich, klare Produktgruppen und eine ruhige Ecke für Einkäufergespräche."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Foodex Manufacturing Solutions",
+    "slugs": [
+      "foodex-manufacturing-solutions"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.foodex.co.uk/"
+    ],
+    "tr": {
+      "intro": "Foodex Manufacturing Solutions, Birmingham NEC'de yapılan, gıda ve içecek işleme, ambalajlama ve üretim operasyonlarına yönelik ticaret fuarıdır. Organizatör William Reed'dir; organizatör fuarı kendi ülkesinin önde gelen fuarı olarak tanıtıyor.",
+      "sections": [
+        {
+          "h": "Foodex'te hangi konular var?",
+          "p": "Fuar otomasyon, verimlilik, gıda güvenliği, ambalaj, mevzuata uyum ve gelecek yatırımları üzerine kurulu. Gıda ve içecek üretim tesislerinde çalışanlara yöneliktir."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "12–14 Nisan 2027, National Exhibition Centre (NEC, B40 1NT), Birmingham. Saatler ilk iki gün 10.00–17.00, son gün 10.00–16.00. Fuar bir ticaret etkinliğidir; 18 yaş altı kabul edilmez."
+        },
+        {
+          "h": "Aynı anda yapılan fuarlar",
+          "p": "Foodex, Food & Drink Expo, Farm Shop & Deli Show, National Convenience Show ve Forecourt Show ile üç günlük tek bir etkinlik olarak düzenleniyor. Organizatör bu beş fuar için 30.000'den fazla ziyaretçi ve 1.500'den fazla katılımcı yazıyor."
+        },
+        {
+          "h": "Foodex'te stand açmak",
+          "p": "Başvuru organizatörün stand talep formuyla yapılıyor ve ticari ekip dönüş yapıyor. Üretim teknolojisi fuarında makine ve çözümler anlatılan teknik görüşmeler uzun sürer: ürün veya demo alanı, bilgi ekranı ve oturarak konuşulacak bir görüşme bölümü stand planına girmeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Foodex Manufacturing Solutions is a trade event at the NEC in Birmingham for food and drink processing, packaging and manufacturing operations. It is organised by William Reed, which calls it the UK's leading event in this field.",
+      "sections": [
+        {
+          "h": "What does Foodex cover?",
+          "p": "The show is built around automation, productivity, food safety, packaging, compliance and future investment, aimed at people working in food and drink manufacturing."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "12–14 April 2027 at the National Exhibition Centre (NEC, B40 1NT), Birmingham. Hours are 10:00–17:00 on the first two days and 10:00–16:00 on the last. It is a trade event and under-18s are not admitted."
+        },
+        {
+          "h": "Co-located shows",
+          "p": "Foodex runs as one three-day event with Food & Drink Expo, the Farm Shop & Deli Show, the National Convenience Show and the Forecourt Show. For these five shows the organiser lists more than 30,000 visitors and more than 1,500 exhibitors."
+        },
+        {
+          "h": "Exhibiting at Foodex",
+          "p": "Companies apply through the organiser's stand enquiry form and the commercial team follows up. Technical conversations about machinery and solutions run long, so the stand plan should include a product or demo area, a screen for technical information and a seated meeting area."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Foodex Manufacturing Solutions ist eine Fachveranstaltung im NEC Birmingham für die Verarbeitung, Verpackung und Herstellung von Lebensmitteln und Getränken. Veranstalter ist William Reed, der sie als führende Veranstaltung ihres Bereichs in Großbritannien bezeichnet.",
+      "sections": [
+        {
+          "h": "Was deckt die Foodex ab?",
+          "p": "Im Mittelpunkt stehen Automatisierung, Produktivität, Lebensmittelsicherheit, Verpackung, Compliance und künftige Investitionen; angesprochen sind Beschäftigte der Lebensmittel- und Getränkeproduktion."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "12. bis 14. April 2027 im National Exhibition Centre (NEC, B40 1NT), Birmingham. Geöffnet ist an den ersten beiden Tagen von 10.00 bis 17.00 Uhr, am letzten Tag bis 16.00 Uhr. Es ist eine Fachveranstaltung; unter 18 Jahren ist kein Zutritt."
+        },
+        {
+          "h": "Parallele Messen",
+          "p": "Die Foodex läuft als eine dreitägige Veranstaltung gemeinsam mit der Food & Drink Expo, der Farm Shop & Deli Show, der National Convenience Show und der Forecourt Show. Für diese fünf Messen nennt der Veranstalter über 30.000 Besucher und über 1.500 Aussteller."
+        },
+        {
+          "h": "Als Aussteller auf der Foodex",
+          "p": "Die Anfrage läuft über das Standanfrageformular des Veranstalters; das Verkaufsteam meldet sich. Technische Gespräche über Maschinen und Lösungen dauern lange, deshalb gehören eine Produkt- oder Demofläche, ein Bildschirm für technische Angaben und ein Sitzbereich in den Standplan."
+        }
+      ]
+    }
+  },
+  {
+    "name": "PACK EXPO Southeast",
+    "slugs": [
+      "pack-expo-southeast"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.packexposoutheast.com/"
+    ],
+    "tr": {
+      "intro": "PACK EXPO Southeast, ABD'nin Atlanta kentinde düzenlenen ambalaj ve işleme teknolojileri fuarıdır. Organizatörü, ambalaj ve işleme teknolojileri derneği PMMI'dır.",
+      "sections": [
+        {
+          "h": "PACK EXPO Southeast'te neler sergileniyor?",
+          "p": "Organizatöre göre fuar 500 katılımcıdan ambalaj ve işleme yeniliklerini bir araya getiriyor; teknolojiler, ekipman, malzemeler, ambalaj kapları ve tedarikçi hizmetleri sergileniyor. Programda Reusable Packaging Pavilion, Innovation Stage, Industry Speaks oturumları ve ücretsiz eğitim oturumları yer alıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "12–14 Nisan 2027, Georgia World Congress Center, Atlanta. Saatler: 12 ve 13 Nisan 09.00–16.00, 14 Nisan 09.00–15.00."
+        },
+        {
+          "h": "Aynı organizatörün diğer fuarları",
+          "p": "PMMI aynı markayla başka fuarlar da yapıyor: PACK EXPO Guadalajara (8–10 Haziran 2027), PACK EXPO Las Vegas (27–29 Eylül 2027), PACK EXPO East (21–23 Mart 2028), EXPO PACK Mexico (6–9 Haziran 2028) ve PACK EXPO International (5–8 Kasım 2028)."
+        },
+        {
+          "h": "PACK EXPO Southeast'te stand açmak",
+          "p": "Organizatörün sitesinde alan başvurusu, stand rezervasyonu, kurallar ve yönetmelikler ile kurulum ve sökümü gösteren program yer alıyor; stand tasarımı bu kurallara göre yapılmalı. Makine ve ambalaj çözümü sergileyen standlarda ürünün çalışır halde veya yakın plan gösterilebilmesi için ağır ekipmanı taşıyacak zemin, elektrik ve görüşme alanı en baştan planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "PACK EXPO Southeast is a packaging and processing technology trade show held in Atlanta, USA. It is organised by PMMI, the Association for Packaging and Processing Technologies.",
+      "sections": [
+        {
+          "h": "What is on show at PACK EXPO Southeast?",
+          "p": "According to the organiser the show brings packaging and processing innovations from 500 exhibitors, covering technologies, equipment, materials, containers and supplier services. The programme includes a Reusable Packaging Pavilion, an Innovation Stage, Industry Speaks sessions and free educational sessions."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "12–14 April 2027 at the Georgia World Congress Center, Atlanta. Hours are 9:00 am–4:00 pm on 12 and 13 April and 9:00 am–3:00 pm on 14 April."
+        },
+        {
+          "h": "Other shows by the organiser",
+          "p": "PMMI runs further shows under the PACK EXPO name: PACK EXPO Guadalajara (8–10 June 2027), PACK EXPO Las Vegas (27–29 September 2027), PACK EXPO East (21–23 March 2028), EXPO PACK Mexico (6–9 June 2028) and PACK EXPO International (5–8 November 2028)."
+        },
+        {
+          "h": "Exhibiting at PACK EXPO Southeast",
+          "p": "The organiser's site covers space applications, booth reservation, rules and regulations and the move-in and move-out schedule, and the stand should be designed within those rules. For machinery and packaging solutions, plan floor loading, power and a meeting area from the start so equipment can be shown running or up close."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die PACK EXPO Southeast ist eine Fachmesse für Verpackungs- und Verarbeitungstechnik in Atlanta (USA). Veranstalter ist PMMI, der Verband für Verpackungs- und Verarbeitungstechnologien.",
+      "sections": [
+        {
+          "h": "Was zeigt die PACK EXPO Southeast?",
+          "p": "Laut Veranstalter zeigen 500 Aussteller Neuheiten der Verpackungs- und Verarbeitungstechnik: Technologien, Ausrüstung, Materialien, Behälter und Dienstleistungen von Zulieferern. Das Programm umfasst einen Reusable Packaging Pavilion, eine Innovation Stage, Industry-Speaks-Sitzungen und kostenlose Fortbildungen."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "12. bis 14. April 2027 im Georgia World Congress Center in Atlanta. Geöffnet ist am 12. und 13. April von 9.00 bis 16.00 Uhr und am 14. April von 9.00 bis 15.00 Uhr."
+        },
+        {
+          "h": "Weitere Messen des Veranstalters",
+          "p": "PMMI veranstaltet weitere Messen unter dem Namen PACK EXPO: Guadalajara (8.–10. Juni 2027), Las Vegas (27.–29. September 2027), PACK EXPO East (21.–23. März 2028), EXPO PACK Mexico (6.–9. Juni 2028) und PACK EXPO International (5.–8. November 2028)."
+        },
+        {
+          "h": "Als Aussteller auf der PACK EXPO Southeast",
+          "p": "Die Website des Veranstalters führt Flächenanmeldung, Standreservierung, Regeln und Vorschriften sowie den Auf- und Abbauplan auf; der Stand wird innerhalb dieser Regeln geplant. Für Maschinen und Verpackungslösungen sollten Bodentraglast, Strom und ein Gesprächsbereich von Anfang an eingeplant werden, damit Geräte laufend oder aus der Nähe gezeigt werden können."
+        }
+      ]
+    }
+  },
+  {
+    "name": "World of Coffee New Orleans",
+    "slugs": [
+      "world-of-coffee-new-orleans"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.worldofcoffee.org/",
+      "https://usa.worldofcoffee.org/"
+    ],
+    "tr": {
+      "intro": "World of Coffee New Orleans, ABD'nin New Orleans kentinde yapılan kahve sektörü etkinliğidir. Organizatörü, kâr amacı gütmeyen Specialty Coffee Association'dır (SCA). Etkinlikte sergi alanı, konferanslar, atölyeler ve yarışmalar bir arada yer alıyor.",
+      "sections": [
+        {
+          "h": "Programda neler var?",
+          "p": "Organizatörün sayfası konferanslar, bilimsel poster oturumu, atölyeler, Industry Exchange LIVE, Coffee Business Lounge, kupping odaları, Roaster Village, Producer Village, Green Coffee Connect, World Coffee Roasting Championship, Coffee Design Awards ve Best New Product Awards başlıklarını sıralıyor. Hedef kitle kahve alıcıları, kavurmacılar ve sektör profesyonelleri."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "9–11 Nisan 2027, New Orleans Ernest N. Morial Convention Center (900 Convention Center Blvd). Ziyaretçi kaydının Ocak 2027'de açılacağı belirtiliyor."
+        },
+        {
+          "h": "Katılımcı sayıları",
+          "p": "Organizatör '650'den fazla katılımcı, 60'tan fazla konferans, 30'dan fazla uzman atölyesi' ifadesini kullanıyor; bu sayıların hangi yıla ait olduğunu belirtmediği için güncel rakamlar resmî siteden teyit edilmeli."
+        },
+        {
+          "h": "World of Coffee New Orleans'ta stand açmak",
+          "p": "Katılımcılar çevrim içi kat planından boş alanlara bakıp Exhibitor Interest Form'u dolduruyor; Roaster Village ve Producer Village için ayrı katılım seçenekleri var, ilk kez katılanlar için kaynaklar sunuluyor. Kahve standında koku, tadım ve sohbet öne çıkar: demleme istasyonu, rahat bir oturma alanı ve markayı anlatan net bir arka duvar plana girmeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "World of Coffee New Orleans is a coffee industry event held in New Orleans, USA, organised by the Specialty Coffee Association (SCA), a non-profit. It combines an exhibition floor, lectures, workshops and competitions.",
+      "sections": [
+        {
+          "h": "What is on the programme?",
+          "p": "The organiser lists lectures, a scientific poster session, workshops, Industry Exchange LIVE, the Coffee Business Lounge, cupping rooms, Roaster Village, Producer Village, Green Coffee Connect, the World Coffee Roasting Championship, the Coffee Design Awards and the Best New Product Awards. It is aimed at coffee buyers, roasters and industry professionals."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "9–11 April 2027 at the Ernest N. Morial Convention Center, 900 Convention Center Blvd, New Orleans. Attendee registration is stated to open in January 2027."
+        },
+        {
+          "h": "Exhibitor numbers",
+          "p": "The organiser uses the wording '650+ exhibitors, 60+ lectures, 30+ expert-led workshops' without naming a year, so current figures should be confirmed on the official site."
+        },
+        {
+          "h": "Exhibiting at World of Coffee New Orleans",
+          "p": "Exhibitors look at available space on the online floor map and submit the Exhibitor Interest Form; there are separate options for Roaster Village and Producer Village, and resources for first-time exhibitors. A coffee stand is about aroma, tasting and conversation: plan a brewing station, comfortable seating and a clear back wall that explains the brand."
+        }
+      ]
+    },
+    "de": {
+      "intro": "World of Coffee New Orleans ist ein Branchenevent der Kaffeeindustrie in New Orleans (USA). Veranstalter ist die gemeinnützige Specialty Coffee Association (SCA). Es verbindet Ausstellungsfläche, Vorträge, Workshops und Wettbewerbe.",
+      "sections": [
+        {
+          "h": "Was steht auf dem Programm?",
+          "p": "Der Veranstalter nennt Vorträge, eine wissenschaftliche Postersession, Workshops, Industry Exchange LIVE, die Coffee Business Lounge, Cupping-Räume, Roaster Village, Producer Village, Green Coffee Connect, die World Coffee Roasting Championship, die Coffee Design Awards und die Best New Product Awards. Angesprochen sind Kaffeeeinkäufer, Röster und Branchenprofis."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "9. bis 11. April 2027 im Ernest N. Morial Convention Center, 900 Convention Center Blvd, New Orleans. Die Besucheranmeldung soll im Januar 2027 öffnen."
+        },
+        {
+          "h": "Ausstellerzahlen",
+          "p": "Der Veranstalter nennt '650+ Aussteller, 60+ Vorträge, 30+ Workshops' ohne Jahresangabe; aktuelle Zahlen sollten auf der offiziellen Website geprüft werden."
+        },
+        {
+          "h": "Als Aussteller auf der World of Coffee New Orleans",
+          "p": "Aussteller prüfen freie Flächen im Online-Hallenplan und senden das Exhibitor Interest Form; für Roaster Village und Producer Village gibt es eigene Optionen, für Erstaussteller Hilfen. Ein Kaffeestand lebt von Duft, Verkostung und Gespräch: eine Brühstation, bequeme Sitzgelegenheiten und eine klare Rückwand mit der Markenbotschaft gehören in den Plan."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Vinitaly",
+    "slugs": [
+      "vinitaly"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.vinitaly.com/en/"
+    ],
+    "tr": {
+      "intro": "Vinitaly, İtalya'nın Verona kentinde düzenlenen uluslararası şarap ve alkollü içki fuarıdır. 2027'de 59. kez yapılacak; Verona'da 59 yıldır düzenleniyor. Sayfadaki telif bilgisine göre fuarı Veronafiere S.p.A. işletiyor.",
+      "sections": [
+        {
+          "h": "Vinitaly'de neler var?",
+          "p": "Fuar şarap ve alkollü içkilere odaklanıyor; küresel şarap sektörü için iş, ağ kurma ve bilgi paylaşımı alanı olarak tanıtılıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "11–14 Nisan 2027, Verona. Dört gün süren fuar Veronafiere fuar merkezinde yapılıyor."
+        },
+        {
+          "h": "Eş zamanlı ve ilişkili etkinlikler",
+          "p": "Programda Vinitaly and the City (Verona'nın tarihi merkezinde İtalyan şaraplarının tadıldığı etkinlik), Vinitaly's Gourmet Experience, OperaWine, wine2wine Vinitaly Business Forum, Vinitaly International Academy ile Vinitaly Design Award ve 5StarWines gibi yarışmalar ve ödüller sayılıyor. Yurt dışında Vinitaly India Roadshow (16–20 Ocak 2027) ve Vinitaly China Chengdu (21–24 Mart 2027) düzenleniyor."
+        },
+        {
+          "h": "Vinitaly'de stand açmak",
+          "p": "Organizatörün sitesinde 'Exhibit at Vinitaly' bölümü, yabancı heyetler için ayrı bir sayfa, katılımcıya özel alan ve katılımcı listesi bulunuyor; adımlar ve son tarihler için bu bölüme bakılmalı. Şarap standında tadım ve ağırlama öne çıkar: şişelerin sergilendiği temiz bir vitrin, tadım tezgâhı ve alıcıyla oturulacak ayrı bir görüşme alanı planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Vinitaly is the international wine and spirits exhibition held in Verona, Italy. The 2027 edition is the 59th, and Verona has hosted it for 59 years. According to the site's copyright line the fair is run by Veronafiere S.p.A.",
+      "sections": [
+        {
+          "h": "What is at Vinitaly?",
+          "p": "The fair focuses on wine and spirits and is presented as a place for business, networking and knowledge-sharing for the global wine industry."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "11–14 April 2027 in Verona. The four-day fair takes place at the Veronafiere exhibition centre."
+        },
+        {
+          "h": "Concurrent and related events",
+          "p": "The programme lists Vinitaly and the City, which turns the historic centre of Verona into a venue for tasting Italian wines, Vinitaly's Gourmet Experience, OperaWine, the wine2wine Vinitaly Business Forum, the Vinitaly International Academy, and competitions such as the Vinitaly Design Award and 5StarWines. Abroad there are the Vinitaly India Roadshow (16–20 January 2027) and Vinitaly China Chengdu (21–24 March 2027)."
+        },
+        {
+          "h": "Exhibiting at Vinitaly",
+          "p": "The organiser's site has an Exhibit at Vinitaly section, a page for foreign delegates, a reserved area for exhibitors and an exhibitor list; check it for steps and deadlines. A wine stand is about tasting and hospitality: plan a clean display for the bottles, a tasting counter and a separate seated area for buyer meetings."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Vinitaly ist die internationale Messe für Wein und Spirituosen in Verona (Italien). 2027 findet sie zum 59. Mal statt; Verona richtet sie seit 59 Jahren aus. Laut Copyright-Zeile der Website betreibt die Veronafiere S.p.A. die Messe.",
+      "sections": [
+        {
+          "h": "Was gibt es auf der Vinitaly?",
+          "p": "Die Messe konzentriert sich auf Wein und Spirituosen und wird als Ort für Geschäft, Vernetzung und Wissensaustausch der weltweiten Weinbranche vorgestellt."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "11. bis 14. April 2027 in Verona. Die viertägige Messe findet auf dem Messegelände der Veronafiere statt."
+        },
+        {
+          "h": "Parallele und verwandte Veranstaltungen",
+          "p": "Im Programm stehen Vinitaly and the City (italienische Weine in der historischen Altstadt Veronas), Vinitaly's Gourmet Experience, OperaWine, das wine2wine Vinitaly Business Forum, die Vinitaly International Academy sowie Wettbewerbe wie der Vinitaly Design Award und 5StarWines. Im Ausland gibt es die Vinitaly India Roadshow (16.–20. Januar 2027) und Vinitaly China Chengdu (21.–24. März 2027)."
+        },
+        {
+          "h": "Als Aussteller auf der Vinitaly",
+          "p": "Die Website des Veranstalters bietet den Bereich Exhibit at Vinitaly, eine Seite für ausländische Delegationen, einen Ausstellerbereich und eine Ausstellerliste; Schritte und Fristen stehen dort. Ein Weinstand lebt von Verkostung und Gastlichkeit: eine saubere Präsentation der Flaschen, eine Verkostungstheke und ein separater Sitzbereich für Einkäufergespräche."
+        }
+      ]
+    }
+  },
+  {
+    "name": "BEAUTY DÜSSELDORF",
+    "slugs": [
+      "beauty-dusseldorf"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.beauty-duesseldorf.com/",
+      "https://www.messe-duesseldorf.com/en/Trade_Fairs_Events/Trade_fairs_national_international"
+    ],
+    "tr": {
+      "intro": "BEAUTY DÜSSELDORF, Messe Düsseldorf'un yıllık düzenlediği kozmetik, tırnak, ayak bakımı, wellness ve spa fuarıdır. Organizatör fuarı bu alanın profesyonelleri için önde gelen etkinlik olarak tanıtıyor.",
+      "sections": [
+        {
+          "h": "Hangi ürün grupları var?",
+          "p": "Oje, ayak bakımı ürünleri, kremler ve losyonlar, ampuller, doğal kozmetik, kalıcı makyaj, dekoratif kozmetik, erkek kozmetiği, vücut bakımı, serum, maske, yağ ve bakım ürünleri, temizleme ve teknik cihazlar listeleniyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "9–11 Nisan 2027, Düsseldorf Messe fuar alanı; saatler her gün 10.00–18.00. Bilet satışı açıldığında çevrim içi bilet mağazasından yapılacak, ziyaretçiler önceden kayıt olabilecek."
+        },
+        {
+          "h": "Kimler katılıyor?",
+          "p": "Hedef kitle stüdyolar, salonlar, üreticiler, perakendeciler ve dağıtımcılar. Organizatörün yayımladığı son rakamlara göre ziyaretçiler 70, katılımcılar 38 ülkeden geliyor. Düsseldorf Messe'nin takvim sayfasında 2025 verisi olarak 1.200 katılımcı ve 45.000 ziyaretçi yazıyor."
+        },
+        {
+          "h": "BEAUTY DÜSSELDORF'ta stand açmak",
+          "p": "Organizatör çevrim içi başvuru, stand alanı maliyet hesaplayıcısı, çevrim içi sipariş sistemi, katılımcı paneli ve stand inşaatı portalı sunuyor. Aynı günlerde TOP HAIR Düsseldorf ve tüketicilere yönelik The Art of Beauty and Health de yapılıyor. Güzellik standında ışık, ürün sunumu ve uygulama alanı belirleyicidir: cildi ve rengi doğru gösteren aydınlatma, test edilebilen ürün tezgâhı ve demo bölümü planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "BEAUTY DÜSSELDORF is an annual trade fair by Messe Düsseldorf for cosmetics, nails, foot care, wellness and spa. The organiser presents it as the leading event for professionals in these fields.",
+      "sections": [
+        {
+          "h": "Which product groups are shown?",
+          "p": "The listed groups include nail polish, foot care products, creams and lotions, ampoules, natural cosmetics, permanent make-up, decorative cosmetics, men's cosmetics, body care, serums, masks, oils and treatments, cleansing and technical devices."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "9–11 April 2027 at the Düsseldorf exhibition centre, open daily 10:00–18:00. Tickets will be sold through the online ticket shop once sales open, and visitors can register in advance."
+        },
+        {
+          "h": "Who attends",
+          "p": "The audience is studios, salons, manufacturers, retailers and distributors. The organiser states visitors from 70 countries and exhibitors from 38 countries, and the Messe Düsseldorf calendar lists 1,200 exhibitors and 45,000 visitors as 2025 figures."
+        },
+        {
+          "h": "Exhibiting at BEAUTY DÜSSELDORF",
+          "p": "The organiser offers an online application, a stand space cost calculator, an online order system, an exhibitor dashboard and a stand construction portal. TOP HAIR Düsseldorf and the consumer event The Art of Beauty and Health run alongside. In beauty, lighting, product display and a treatment area decide the stand: plan light that shows skin and colour accurately, a counter where products can be tried and a demo zone."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die BEAUTY DÜSSELDORF ist die jährliche Fachmesse der Messe Düsseldorf für Kosmetik, Nails, Fuß, Wellness und Spa. Der Veranstalter stellt sie als Leitveranstaltung für Fachleute dieser Bereiche vor.",
+      "sections": [
+        {
+          "h": "Welche Produktgruppen gibt es?",
+          "p": "Genannt werden Nagellack, Fußpflegeprodukte, Cremes und Lotionen, Ampullen, Naturkosmetik, Permanent Make-up, dekorative Kosmetik, Männerkosmetik, Körperpflege, Seren, Masken, Öle und Treatments, Reinigung sowie technische Geräte."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "9. bis 11. April 2027 auf dem Düsseldorfer Messegelände, täglich 10.00 bis 18.00 Uhr. Tickets werden nach Verkaufsstart im Online-Ticketshop verkauft; Besucher können sich vorab registrieren."
+        },
+        {
+          "h": "Wer kommt?",
+          "p": "Angesprochen sind Studios, Salons, Hersteller, Händler und Distributoren. Der Veranstalter nennt Besucher aus 70 und Aussteller aus 38 Ländern; der Kalender der Messe Düsseldorf führt für 2025 1.200 Aussteller und 45.000 Besucher auf."
+        },
+        {
+          "h": "Als Aussteller auf der BEAUTY DÜSSELDORF",
+          "p": "Der Veranstalter bietet Online-Anmeldung, einen Standflächen-Kostenrechner, ein Online-Bestellsystem, ein Ausstellerdashboard und ein Standbauportal. Parallel laufen TOP HAIR Düsseldorf und die Verbraucherveranstaltung The Art of Beauty and Health. In der Beauty-Branche entscheiden Licht, Produktpräsentation und Behandlungsbereich: Licht, das Haut und Farben korrekt zeigt, eine Theke zum Ausprobieren und eine Demozone."
+        }
+      ]
+    }
   }
 ]

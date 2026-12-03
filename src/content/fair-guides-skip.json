@@ -463,5 +463,25 @@
     "slug": "auto-world-expo-antalya",
     "reason": "Resmî sayfada ziyaretçi profili ve katılımcı süreci yok, yetersiz bilgi.",
     "date": "2026-12-03"
+  },
+  {
+    "slug": "iraq-expo-ogep-basra-oil-and-gas",
+    "reason": "basraoilgas.com adresi iraqoilgas.com alanına yönleniyor.",
+    "date": "2026-12-03"
+  },
+  {
+    "slug": "djazagro",
+    "reason": "Resmî site HTTP 403 verdi, içerik okunamadı.",
+    "date": "2026-12-03"
+  },
+  {
+    "slug": "leap",
+    "reason": "Resmî site HTTP 403/503 verdi, içerik okunamadı.",
+    "date": "2026-12-03"
+  },
+  {
+    "slug": "high-point-market-spring",
+    "reason": "Resmî sayfada ürün kategorisi, katılımcı ve ziyaretçi bilgisi yok, yetersiz bilgi.",
+    "date": "2026-12-03"
   }
 ]
