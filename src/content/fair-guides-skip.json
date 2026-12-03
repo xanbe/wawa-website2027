@@ -438,5 +438,15 @@
     "slug": "watches-and-wonders-geneva",
     "reason": "Resmî sayfada fuar alanı, ziyaretçi erişimi ve katılımcı süreci yok; yeterli doğrulanmış bilgi yok",
     "date": "2026-12-03"
+  },
+  {
+    "slug": "fastener-fair-stuttgart",
+    "reason": "Resmî sayfa yalnızca genel etkinlik listesi; fuar tarihi, alanı ve katılımcı süreci yok",
+    "date": "2026-12-03"
+  },
+  {
+    "slug": "fespa-global-print-expo-and-european-sign-expo",
+    "reason": "Resmî site 403 döndürdü; bilgi okunamadı",
+    "date": "2026-12-03"
   }
 ]
