@@ -15307,5 +15307,665 @@
         }
       ]
     }
+  },
+  {
+    "name": "HRC – Hotel, Restaurant & Catering",
+    "slugs": [
+      "hrc-hotel-restaurant-and-catering"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.hrc.co.uk/"
+    ],
+    "tr": {
+      "intro": "HRC, İngiltere'nin otelcilik, yeme-içme ve catering sektörüne yönelik B2B fuarıdır. Organizatörü Montgomery Group'tur; Nisan 2027'de Londra'daki Excel'de, Food, Drink & Hospitality Week'in ana fuarı olarak yapılacak.",
+      "sections": [
+        {
+          "h": "HRC'de hangi ürünler sergileniyor?",
+          "p": "Organizatöre göre fuarda yiyecek, içecek, ambalaj ve mutfak teknolojisi sergileniyor. 2026 katılımcı listesinde foodservice, teknoloji, mutfak ekipmanı ve tasarım firmaları yer alıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 5–7 Nisan 2027 tarihlerinde Londra Excel'de açık. Pazartesi ve salı 10:00–17:00, çarşamba 10:00–16:00 saatleri arasında ziyaret edilebiliyor; çarşamba günü yerinde kayıt 14:00'te kapanıyor, son giriş 15:00."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Fuar gıda ve içecek üretimi, tedarik ve dağıtım, foodservice, catering ve otelcilik profesyonellerine ve alıcılarına yönelik. Organizatör 25.000'den fazla doğrulanmış ticari ziyaretçi ve yedi eş zamanlı etkinlik bildiriyor; HRC ile birlikte IFE, IFE Manufacturing, The Pub Show, Hospitality Tech360, Speciality & Fine Food Fair ve International Salon Culinaire aynı hafta içinde yapılıyor."
+        },
+        {
+          "h": "HRC'de stand açmak",
+          "p": "Katılım için organizatörün 'Enquire to Exhibit' sayfasından başvuru yapılıyor; sitede ayrıca 'Why Exhibit?', katılımcı SSS'si ve 2027 sponsorluk seçenekleri yer alıyor. Mevcut katılımcılar Exhibitor Hub üzerinden giriş yapıyor. Otelcilik ve catering fuarında stand, ürünün tadına ya da kullanımına bakılan bir görüşme alanı gibi çalışır: ikram ve demo noktası ile oturma düzeni birlikte planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "HRC is the UK's B2B hospitality event, showing food, drink, packaging and kitchen technology to industry professionals. Organised by Montgomery Group, it is the centrepiece of Food, Drink & Hospitality Week and takes place at Excel London in April 2027.",
+      "sections": [
+        {
+          "h": "What is shown at HRC?",
+          "p": "According to the organiser, exhibitors present food, drink, packaging and kitchen technology. The 2026 exhibitor list included foodservice, tech, kitchen equipment and design companies."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "HRC runs 5–7 April 2027 at Excel London. Opening hours are 10:00–17:00 on Monday and Tuesday and 10:00–16:00 on Wednesday; on Wednesday onsite registration closes at 14:00 and last entry is 15:00."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "The event is aimed at professionals and buyers in food and drink manufacturing, supply and distribution, foodservice, catering and hospitality. The organiser reports 25,000+ verified trade visitors and seven co-located events, including IFE, IFE Manufacturing, The Pub Show, Hospitality Tech360, Speciality & Fine Food Fair and International Salon Culinaire."
+        },
+        {
+          "h": "Exhibiting at HRC",
+          "p": "Companies start with the organiser's Enquire to Exhibit page; the site also offers Why Exhibit, exhibitor FAQs and 2027 sponsorship options, and existing exhibitors log in through the Exhibitor Hub. A stand at a hospitality show works as a meeting space around a product: tasting or demo points and seating need to be planned together."
+        }
+      ]
+    },
+    "de": {
+      "intro": "HRC ist die B2B-Veranstaltung für Hotellerie, Gastronomie und Catering in Großbritannien. Veranstalter ist die Montgomery Group; im April 2027 findet sie als Kernstück der Food, Drink & Hospitality Week im Excel London statt.",
+      "sections": [
+        {
+          "h": "Was wird auf der HRC gezeigt?",
+          "p": "Laut Veranstalter präsentieren Aussteller Lebensmittel, Getränke, Verpackungen und Küchentechnik. In der Ausstellerliste 2026 standen Unternehmen aus Foodservice, Technik, Küchenausstattung und Design."
+        },
+        {
+          "h": "Termin und Veranstaltungsort",
+          "p": "Die HRC läuft vom 5. bis 7. April 2027 im Excel London. Geöffnet ist montags und dienstags von 10:00 bis 17:00 Uhr, mittwochs von 10:00 bis 16:00 Uhr; am Mittwoch schließt die Vor-Ort-Registrierung um 14:00 Uhr, letzter Einlass ist 15:00 Uhr."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Die Messe richtet sich an Fachleute und Einkäufer aus Lebensmittel- und Getränkeherstellung, Zulieferung und Vertrieb, Foodservice, Catering und Hotellerie. Der Veranstalter nennt über 25.000 verifizierte Fachbesucher und sieben parallele Veranstaltungen, darunter IFE, IFE Manufacturing, The Pub Show, Hospitality Tech360, Speciality & Fine Food Fair und International Salon Culinaire."
+        },
+        {
+          "h": "Als Aussteller auf der HRC",
+          "p": "Der Einstieg läuft über die Seite Enquire to Exhibit des Veranstalters; dort gibt es außerdem Why Exhibit, Aussteller-FAQ und Sponsoring-Optionen für 2027, bestehende Aussteller melden sich im Exhibitor Hub an. Ein Stand auf einer Hospitality-Messe ist ein Gesprächsraum rund um das Produkt: Verkostungs- oder Demo-Punkt und Sitzbereich werden gemeinsam geplant."
+        }
+      ]
+    }
+  },
+  {
+    "name": "IFE – International Food & Drink Event",
+    "slugs": [
+      "ife-international-food-and-drink-event"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.ife.co.uk/"
+    ],
+    "tr": {
+      "intro": "IFE, İngiltere'de gıda ve içecek ürünlerinin keşfedildiği ticari fuardır; sitesinde 'UK's Largest Food & Drink Trade Event' olarak tanıtılıyor. 5–7 Nisan 2027'de Londra Excel'de, Food, Drink & Hospitality Week kapsamında yapılacak.",
+      "sections": [
+        {
+          "h": "Kimler katılıyor?",
+          "p": "Fuar doğrulanmış ticari ziyaretçilere yönelik: perakende alıcıları, toptancılar, distribütörler ve ithalatçılar. Katılımcılar perakende, toptan, ithalat-ihracat ve otelcilik alıcılarıyla yüz yüze görüşmek için orada."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "IFE 5–7 Nisan 2027 tarihlerinde Londra Excel'de. Aynı hafta HRC, IFE Manufacturing, The Pub Show, Hospitality Tech360, Speciality & Fine Food Fair ve International Salon Culinaire de yapılıyor."
+        },
+        {
+          "h": "Rakamlar",
+          "p": "Organizatörün sitesinde 25.000'den fazla doğrulanmış ticari ziyaretçi, 1.500'den fazla katılımcı ve üç günlük yüz yüze görüşme süresi yazıyor; bu rakamlar belirli bir yıla bağlanmıyor."
+        },
+        {
+          "h": "IFE'de stand açmak",
+          "p": "Katılım 'Enquire to Exhibit' bağlantısıyla başlıyor; sitede sponsorluk fırsatları, katılımcı ödülleri ve alıcı eşleştirme programı da yer alıyor. Yeni ürün lansmanları için ayrı bir sayfa bulunuyor. Gıda fuarında stand, alıcının ürünü görüp tadabileceği ve sipariş konuşabileceği şekilde kurgulanır: ürün sergisi ile görüşme alanı birbirinden ayrılmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "IFE is the UK business event for food and drink product discovery, presented on its site as the UK's largest food and drink trade event. It runs 5–7 April 2027 at Excel London as part of Food, Drink & Hospitality Week.",
+      "sections": [
+        {
+          "h": "Who attends?",
+          "p": "The show is aimed at verified trade visitors: retail buyers, wholesalers, distributors and importers. Exhibitors meet buyers from retail, wholesale, import/export and the wider hospitality sector face to face."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "IFE takes place 5–7 April 2027 at Excel London. HRC, IFE Manufacturing, The Pub Show, Hospitality Tech360, Speciality & Fine Food Fair and International Salon Culinaire run in the same week."
+        },
+        {
+          "h": "Figures",
+          "p": "The organiser's site lists 25,000+ verified trade visitors, 1,500+ exhibitors and three days of face-to-face networking; the figures are not tied to a specific year."
+        },
+        {
+          "h": "Exhibiting at IFE",
+          "p": "Participation starts with the Enquire to Exhibit link; the site also covers sponsorship, exhibitor awards, a buyer meeting programme and a page for new product launches. A food show stand is built so that buyers can see, taste and talk orders: the product display and the meeting area should be kept apart."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die IFE ist die britische Fachveranstaltung zur Entdeckung von Lebensmitteln und Getränken und wird auf ihrer Website als größte Fachmesse dieser Art im Vereinigten Königreich bezeichnet. Sie findet vom 5. bis 7. April 2027 im Excel London innerhalb der Food, Drink & Hospitality Week statt.",
+      "sections": [
+        {
+          "h": "Wer besucht die Messe?",
+          "p": "Die Messe richtet sich an verifizierte Fachbesucher: Einkäufer des Einzelhandels, Großhändler, Distributoren und Importeure. Aussteller treffen Einkäufer aus Handel, Import/Export und Gastronomie persönlich."
+        },
+        {
+          "h": "Termin und Veranstaltungsort",
+          "p": "Die IFE läuft vom 5. bis 7. April 2027 im Excel London. In derselben Woche finden HRC, IFE Manufacturing, The Pub Show, Hospitality Tech360, Speciality & Fine Food Fair und International Salon Culinaire statt."
+        },
+        {
+          "h": "Kennzahlen",
+          "p": "Auf der Website des Veranstalters stehen über 25.000 verifizierte Fachbesucher, über 1.500 Aussteller und drei Tage persönlicher Austausch; die Zahlen sind keinem bestimmten Jahr zugeordnet."
+        },
+        {
+          "h": "Als Aussteller auf der IFE",
+          "p": "Der Einstieg erfolgt über den Link Enquire to Exhibit; die Seite informiert außerdem über Sponsoring, Ausstellerpreise, ein Buyer-Meeting-Programm und Produktneuheiten. Ein Stand auf einer Lebensmittelmesse ist so angelegt, dass Einkäufer Produkte sehen, probieren und Bestellungen besprechen können: Produktpräsentation und Gesprächsbereich sollten getrennt sein."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Speciality & Fine Food Fair",
+    "slugs": [
+      "speciality-and-fine-food-fair"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.specialityandfinefoodfairs.co.uk/"
+    ],
+    "tr": {
+      "intro": "Speciality & Fine Food Fair, İngiltere'de zanaatkâr yiyecek ve içecek ürünlerine yönelik ticari fuardır. Organizatörü Montgomery Group; sitesine göre 26 yılı aşkın süredir yapılıyor. 2027 baskısı Food, Drink & Hospitality Week'in parçası olarak Londra Excel'de.",
+      "sections": [
+        {
+          "h": "Kapsam",
+          "p": "Fuar zanaatkâr ve özel gıda ile içecek üreticilerini bir araya getiriyor. Üreticiler fuarda bağımsız perakendeciler, otelcilik profesyonelleri ve toptancılarla buluşuyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 5–7 Nisan 2027 tarihlerinde Londra Excel'de. Pazartesi ve salı 10:00–17:00, çarşamba 10:00–16:00 açık; çarşamba günü yerinde kayıt 14:00'te kapanıyor, son giriş 15:00."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Alıcılar perakende, otelcilik, foodservice, üretim, ithalat-ihracat ve toptan sektörlerinden geliyor. Sitede 25.000'den fazla doğrulanmış ticari ziyaretçi, 1.500'den fazla katılımcı ve yedi eş zamanlı etkinlik yazıyor; bu rakamlara yıl verilmemiş."
+        },
+        {
+          "h": "Speciality & Fine Food Fair'de stand açmak",
+          "p": "Katılım isteyen markalar 'Enquire to Exhibit' ve 'Book your stand' bağlantılarından organizatöre ulaşıyor; 'Why Exhibit' sayfası da var. Küçük üreticilerin fuarında stand, ürünün hikâyesini ve ambalajını öne çıkaran sade bir sergi ile birkaç kişilik görüşme köşesi gerektirir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "The Speciality & Fine Food Fair is the UK's trade event for artisan food and drink, organised by Montgomery Group and running for more than 26 years according to its site. The 2027 edition is part of Food, Drink & Hospitality Week at Excel London.",
+      "sections": [
+        {
+          "h": "Scope",
+          "p": "The fair brings together makers of artisan and speciality food and drink, who meet independent retailers, hospitality professionals and wholesalers."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair runs 5–7 April 2027 at Excel London, 10:00–17:00 on Monday and Tuesday and 10:00–16:00 on Wednesday; on Wednesday onsite registration closes at 14:00 and last entry is 15:00."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "Buyers come from retail, hospitality, foodservice, manufacturing, import/export and wholesale. The site lists 25,000+ verified trade visitors, 1,500+ exhibitors and seven co-located events, without a year attached."
+        },
+        {
+          "h": "Exhibiting at the fair",
+          "p": "Brands reach the organiser through the Enquire to Exhibit and Book your stand links, and there is a Why Exhibit page. At a show of small producers, a stand needs a plain display that puts the product story and packaging forward, plus a small meeting corner."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Speciality & Fine Food Fair ist die britische Fachveranstaltung für handwerkliche Lebensmittel und Getränke. Veranstalter ist die Montgomery Group; laut Website findet sie seit mehr als 26 Jahren statt. Die Ausgabe 2027 ist Teil der Food, Drink & Hospitality Week im Excel London.",
+      "sections": [
+        {
+          "h": "Umfang",
+          "p": "Die Messe versammelt Hersteller handwerklicher und besonderer Lebensmittel und Getränke, die dort unabhängige Händler, Gastronomen und Großhändler treffen."
+        },
+        {
+          "h": "Termin und Veranstaltungsort",
+          "p": "Die Messe läuft vom 5. bis 7. April 2027 im Excel London, montags und dienstags von 10:00 bis 17:00 Uhr, mittwochs von 10:00 bis 16:00 Uhr; am Mittwoch schließt die Vor-Ort-Registrierung um 14:00 Uhr, letzter Einlass ist 15:00 Uhr."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Einkäufer kommen aus Einzelhandel, Gastronomie, Foodservice, Herstellung, Import/Export und Großhandel. Die Website nennt über 25.000 verifizierte Fachbesucher, über 1.500 Aussteller und sieben parallele Veranstaltungen, ohne Jahresangabe."
+        },
+        {
+          "h": "Als Aussteller auf der Messe",
+          "p": "Marken erreichen den Veranstalter über Enquire to Exhibit und Book your stand; außerdem gibt es die Seite Why Exhibit. Auf einer Messe kleiner Hersteller braucht ein Stand eine klare Präsentation, die Produktgeschichte und Verpackung in den Vordergrund stellt, sowie eine kleine Gesprächsecke."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Aircraft Interiors Expo",
+    "slugs": [
+      "aircraft-interiors-expo"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.aircraftinteriorsexpo.com/"
+    ],
+    "tr": {
+      "intro": "Aircraft Interiors Expo (AIX), havayolları ile kabin tedarik zincirini bir araya getiren fuardır. Organizatörü Reed Exhibitions (RX); 6–8 Nisan 2027'de Hamburg Messe'de yapılacak.",
+      "sections": [
+        {
+          "h": "Ürünler ve alanlar",
+          "p": "Fuar kabin ürünleri ve hizmetleri ile uçuş içi eğlenceyi kapsıyor. IFEC Zone'da 60'tan fazla katılımcı donanım, yazılım, dijital araçlar, bağlantı ve içerik hizmetleri sunuyor; BizJet & VVIP Interiors Zone iş jeti koltukları, malzemeler, aydınlatma ve bağlantıyı içeriyor. CabinSpace Live Theatre'da panel ve sunumlar yer alıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 6–8 Nisan 2027 (salı–perşembe) günlerinde 09:00–17:00 saatleri arasında, Hamburg Messe'de (Messeplatz 1, 20357 Hamburg). Bir sonraki fuar 4–6 Nisan 2028."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör 470'ten fazla katılımcı, 185'ten fazla havayolu ve 12.000'den fazla ziyaretçi bildiriyor. Havayolu, kiralama şirketi veya iş jeti operatörü çalışanları VIP programına katılabiliyor. Aynı rozetle World Travel Catering & Onboard Services Expo da gezilebiliyor; ayrıca bir günlük Passenger Experience Conference var."
+        },
+        {
+          "h": "AIX'te stand açmak",
+          "p": "Sitede 'Prepare to exhibit', katılımcı rozetleri ve katılımcı başvuru formu bölümleri bulunuyor. Kabin ürünü sergileyen bir standda malzeme, ışık ve dokunma deneyimi öne çıkar: numune, mock-up ve görüşme alanı birlikte düşünülmeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Aircraft Interiors Expo (AIX) is where airlines and the cabin supply chain meet. Organised by Reed Exhibitions (RX), it takes place at Hamburg Messe on 6–8 April 2027.",
+      "sections": [
+        {
+          "h": "Products and zones",
+          "p": "The show covers cabin products and services and inflight entertainment. The IFEC Zone has 60+ exhibitors offering hardware, software, digital tools, connectivity and content services; the BizJet & VVIP Interiors Zone covers business jet seating, materials, lighting and connectivity. The CabinSpace Live Theatre hosts panels and presentations."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "AIX runs Tuesday to Thursday, 6–8 April 2027, 09:00–17:00 CEST, at Hamburg Messe, Messeplatz 1, 20357 Hamburg. The next show is 4–6 April 2028."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "The organiser reports 470+ exhibitors, 185+ airlines and 12,000+ attendees. Employees of airlines, leasing companies or BizJet operators can join the VIP Programme. One badge also gives access to the World Travel Catering & Onboard Services Expo, and a one-day Passenger Experience Conference runs alongside."
+        },
+        {
+          "h": "Exhibiting at AIX",
+          "p": "The site has Prepare to exhibit, exhibitor badging and an exhibitor enquiry form. At a stand showing cabin products, materials, light and touch matter: samples, mock-ups and the meeting area are planned together."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Aircraft Interiors Expo (AIX) bringt Fluggesellschaften und die Zulieferkette für Kabinen zusammen. Veranstalter ist Reed Exhibitions (RX); sie findet vom 6. bis 8. April 2027 auf dem Hamburg Messe statt.",
+      "sections": [
+        {
+          "h": "Produkte und Bereiche",
+          "p": "Die Messe umfasst Kabinenprodukte und -dienstleistungen sowie Inflight-Entertainment. In der IFEC Zone zeigen über 60 Aussteller Hardware, Software, digitale Werkzeuge, Konnektivität und Content-Dienste; die BizJet & VVIP Interiors Zone deckt Sitze, Materialien, Beleuchtung und Konnektivität für Businessjets ab. Im CabinSpace Live Theatre gibt es Panels und Präsentationen."
+        },
+        {
+          "h": "Termin und Veranstaltungsort",
+          "p": "Die AIX läuft dienstags bis donnerstags, 6. bis 8. April 2027, jeweils 09:00 bis 17:00 Uhr, auf dem Hamburg Messe (Messeplatz 1, 20357 Hamburg). Die nächste Messe findet vom 4. bis 6. April 2028 statt."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Der Veranstalter nennt über 470 Aussteller, über 185 Airlines und über 12.000 Besucher. Mitarbeitende von Airlines, Leasinggesellschaften oder BizJet-Betreibern können am VIP-Programm teilnehmen. Mit demselben Badge ist die World Travel Catering & Onboard Services Expo zugänglich; zusätzlich gibt es die eintägige Passenger Experience Conference."
+        },
+        {
+          "h": "Als Aussteller auf der AIX",
+          "p": "Die Website bietet Prepare to exhibit, Aussteller-Badges und ein Ausstelleranfrageformular. Bei einem Stand für Kabinenprodukte zählen Material, Licht und Haptik: Muster, Mock-ups und Gesprächsbereich werden gemeinsam geplant."
+        }
+      ]
+    }
+  },
+  {
+    "name": "ISC West",
+    "slugs": [
+      "isc-west"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.iscwest.com/",
+      "https://www.iscevents.com/isc/en-us.html"
+    ],
+    "tr": {
+      "intro": "ISC West, fiziksel ve dijital güvenliğin kesiştiği ticari fuardır. Sitesi RX tarafından hazırlanıyor; 2027 baskısı 5–9 Nisan'da Las Vegas'taki The Venetian Expo'da yapılacak.",
+      "sections": [
+        {
+          "h": "Ürün grupları",
+          "p": "Organizatör şu başlıkları sıralıyor: fiziksel güvenlik, siber güvenlik, dijital güven ve kimlik, BT ve IoT güvenliği, yapay zekâ, kamu güvenliği, erişim kontrolü ile tespit ve müdahale. Fuar alanında ISC StartUps bölümü de var."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 5–9 Nisan 2027, The Venetian Expo, 201 Sands Ave, Las Vegas. Sergi salonu 7 ve 8 Nisan'da 10:00–17:00, 9 Nisan'da 10:00–15:00 açık; SIA Education@ISC oturumları 5–8 Nisan'da yapılıyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatöre göre 2026'da 29.000'den fazla güvenlik profesyoneli katıldı; 750'den fazla marka sergilendi ve 80'den fazla ülke temsil edildi."
+        },
+        {
+          "h": "ISC West'te stand açmak",
+          "p": "Sitede 'Interested in Exhibiting', katılımcı kaynakları, sponsorluk ve katılımcı dizini sayfaları var. Güvenlik teknolojisi fuarında stand, cihazın canlı çalıştığı demo alanları ve randevulu görüşmeler için kurgulanır; kablolama ve ekran yerleşimi tasarımın başında çizilmeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "ISC West is the trade show where physical and digital security converge. Its site is built by RX, and the 2027 edition takes place 5–9 April at The Venetian Expo in Las Vegas.",
+      "sections": [
+        {
+          "h": "Product groups",
+          "p": "The organiser lists physical security, cybersecurity, digital trust and identity, IT and IoT security, artificial intelligence, public security and safety, access control, and detection and response. An ISC StartUps feature is on the show floor."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "ISC West runs 5–9 April 2027 at The Venetian Expo, 201 Sands Ave, Las Vegas. The exhibit hall is open 10:00–17:00 on 7 and 8 April and 10:00–15:00 on 9 April; SIA Education@ISC sessions run 5–8 April."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "According to the organiser, 29,000+ security professionals attended in 2026, with 750+ exhibiting brands and 80+ countries represented."
+        },
+        {
+          "h": "Exhibiting at ISC West",
+          "p": "The site has Interested in Exhibiting, exhibitor resources, sponsorship and an exhibitor directory. At a security technology show, a stand is organised around live product demos and scheduled meetings; cabling and screen layout belong at the start of the design."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die ISC West ist die Fachmesse, auf der physische und digitale Sicherheit zusammentreffen. Die Website wird von RX betrieben; die Ausgabe 2027 findet vom 5. bis 9. April im The Venetian Expo in Las Vegas statt.",
+      "sections": [
+        {
+          "h": "Produktgruppen",
+          "p": "Der Veranstalter nennt physische Sicherheit, Cybersicherheit, digitales Vertrauen und Identität, IT- und IoT-Sicherheit, künstliche Intelligenz, öffentliche Sicherheit, Zutrittskontrolle sowie Erkennung und Reaktion. Auf der Ausstellungsfläche gibt es außerdem den Bereich ISC StartUps."
+        },
+        {
+          "h": "Termin und Veranstaltungsort",
+          "p": "Die ISC West läuft vom 5. bis 9. April 2027 im The Venetian Expo, 201 Sands Ave, Las Vegas. Die Ausstellungshalle ist am 7. und 8. April von 10:00 bis 17:00 Uhr und am 9. April von 10:00 bis 15:00 Uhr geöffnet; die Sessions von SIA Education@ISC finden vom 5. bis 8. April statt."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Laut Veranstalter kamen 2026 über 29.000 Sicherheitsfachleute, es stellten über 750 Marken aus und über 80 Länder waren vertreten."
+        },
+        {
+          "h": "Als Aussteller auf der ISC West",
+          "p": "Die Website bietet Interested in Exhibiting, Ausstellerressourcen, Sponsoring und ein Ausstellerverzeichnis. Auf einer Messe für Sicherheitstechnik ist ein Stand auf Live-Demos und vereinbarte Gespräche ausgelegt; Verkabelung und Bildschirmanordnung gehören an den Anfang der Planung."
+        }
+      ]
+    }
+  },
+  {
+    "name": "HANNOVER MESSE",
+    "slugs": [
+      "hannover-messe"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.hannovermesse.de/en/",
+      "https://www.hannovermesse.de/en/for-visitors/opening-hours/"
+    ],
+    "tr": {
+      "intro": "HANNOVER MESSE, sitesinde imalat sanayinin dünya çapındaki önde gelen ticaret fuarı olarak tanıtılıyor. Organizatörü Deutsche Messe AG; 2027 baskısı 5–8 Nisan'da Hannover'de yapılacak.",
+      "sections": [
+        {
+          "h": "Konular ve sergi alanları",
+          "p": "Fuar teknoloji sağlayıcılarını, sanayi kullanıcılarını ve karar vericileri bir araya getiriyor. Sergi alanları akıllı otomasyon, endüstriyel yapay zekâ, bileşenler, sistemler, enerji temini ve uygulamalı araştırmayı kapsıyor. 2027'nin ana konusu endüstriyel yapay zekâ; ortak ülke İspanya ('Passion for Industry')."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 5–8 Nisan 2027 tarihlerinde, pazartesiden perşembeye 09:00–18:00 arasında Hannover Messegelände'de (30521 Hannover). HANNOVER MESSE biletiyle NexGeM (metal işleme) ve Europe Energy Week de gezilebiliyor."
+        },
+        {
+          "h": "Program",
+          "p": "Center Stage'de iş dünyası, siyaset ve bilimden isimler rekabet gücü ve strateji konularını tartışıyor; Solution Labs'ta masterclass, yuvarlak masa ve uzman sahneleri bulunuyor."
+        },
+        {
+          "h": "HANNOVER MESSE'de stand açmak",
+          "p": "Organizatörün sitesinde katılımcı mağazası (Exhibitor Shop) ve dünya çapında satış ortakları dizini yer alıyor. Sanayi fuarında stand, makine ve sistemlerin çalışır hâlde gösterildiği, ağır yük ve enerji bağlantısı gerektiren bir düzenle kurulur; bu yüzden zemin, yük ve bağlantı noktaları tasarımın ilk kararları arasındadır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "HANNOVER MESSE is presented on its site as the world's leading trade fair for the manufacturing industry. Organised by Deutsche Messe AG, the 2027 edition takes place in Hannover on 5–8 April.",
+      "sections": [
+        {
+          "h": "Topics and exhibition areas",
+          "p": "The fair brings together technology providers, industrial users and decision-makers. Exhibition areas cover smart automation, industrial AI, components, systems, energy supply and applied research. Industrial AI is the key topic for 2027, and Spain is partner country under the motto Passion for Industry."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "HANNOVER MESSE runs Monday to Thursday, 5–8 April 2027, 9:00–18:00, at the Hannover exhibition grounds (30521 Hannover). A ticket also covers NexGeM (metalworking) and Europe Energy Week."
+        },
+        {
+          "h": "Programme",
+          "p": "On Center Stage, leaders from business, politics and science discuss strategy and competitiveness; the Solution Labs offer masterclasses, round tables and expert stages."
+        },
+        {
+          "h": "Exhibiting at HANNOVER MESSE",
+          "p": "The organiser's site has an Exhibitor Shop and a directory of worldwide sales partners. At an industrial show, a stand is laid out around machines and systems shown in operation, with heavy loads and power connections: floor, load and connection points are among the first design decisions."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die HANNOVER MESSE wird auf ihrer Website als weltweit führende Industriemesse für die Fertigungsindustrie beschrieben. Veranstalter ist die Deutsche Messe AG; die Ausgabe 2027 findet vom 5. bis 8. April in Hannover statt.",
+      "sections": [
+        {
+          "h": "Themen und Ausstellungsbereiche",
+          "p": "Die Messe bringt Technologieanbieter, industrielle Anwender und Entscheider zusammen. Die Ausstellungsbereiche umfassen Smart Automation, Industrial AI, Komponenten, Systeme, Energieversorgung und angewandte Forschung. Leitthema 2027 ist Industrial AI, Partnerland ist Spanien mit dem Motto Passion for Industry."
+        },
+        {
+          "h": "Termin und Veranstaltungsort",
+          "p": "Die HANNOVER MESSE läuft von Montag bis Donnerstag, 5. bis 8. April 2027, jeweils 9:00 bis 18:00 Uhr, auf dem Messegelände Hannover (30521 Hannover). Das Ticket gilt auch für NexGeM (Metallbearbeitung) und die Europe Energy Week."
+        },
+        {
+          "h": "Programm",
+          "p": "Auf der Center Stage diskutieren Vertreter aus Wirtschaft, Politik und Wissenschaft über Strategie und Wettbewerbsfähigkeit; die Solution Labs bieten Masterclasses, Round Tables und Expertenbühnen."
+        },
+        {
+          "h": "Als Aussteller auf der HANNOVER MESSE",
+          "p": "Die Website des Veranstalters bietet einen Exhibitor Shop und ein Verzeichnis weltweiter Vertriebspartner. Auf einer Industriemesse ist ein Stand um laufende Maschinen und Systeme mit hohen Lasten und Stromanschlüssen herum angelegt: Boden, Lasten und Anschlusspunkte gehören zu den ersten Planungsentscheidungen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "h+h cologne",
+    "slugs": [
+      "h-h-cologne"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.koelnmesse.com/current-dates/all-trade-fairs/",
+      "https://www.hh-cologne.com"
+    ],
+    "tr": {
+      "intro": "h+h cologne, el sanatları ve hobi malzemeleri için uluslararası ticaret fuarıdır. Organizatörü Koelnmesse; 2–4 Nisan 2027'de Köln'de yapılacak.",
+      "sections": [
+        {
+          "h": "Kapsam",
+          "p": "Koelnmesse fuarı 'Leisure time and Family' grubunda listeliyor. Organizatör fuarı el sanatları ve hobi sektörünün önde gelen uluslararası fuarı olarak tanıtıyor; konular arasında el sanatları ve nakış yer alıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 2–4 Nisan 2027 tarihlerinde Köln'de yapılıyor."
+        },
+        {
+          "h": "Rakamlar",
+          "p": "Organizatöre göre önceki baskıda (2026) 40 ülkeden 300 katılımcı, 33.500 m² brüt sergi alanı ve 72 ülkeden yaklaşık 11.500 ziyaretçi vardı. En çok katılımcı gelen beş ülke Türkiye, Hollanda, İtalya, Çin ve Danimarka."
+        },
+        {
+          "h": "h+h cologne'da stand açmak",
+          "p": "2027 için katılım başvurusu çevrim içi yapılıyor; sitede stand maliyet hesaplaması ve Easy Entry paketleri bulunuyor. El sanatı ve hobi ürünlerinde alıcı malzemeye dokunmak, renk ve dokuyu görmek ister: ürün gruplarını raf düzeninde, numuneleri ise dokunulabilir yükseklikte sergilemek stand tasarımının temelidir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "h+h cologne is the international trade fair for creative handicraft and hobby supplies. Organised by Koelnmesse, it takes place in Cologne on 2–4 April 2027.",
+      "sections": [
+        {
+          "h": "Scope",
+          "p": "Koelnmesse lists the fair in its Leisure time and Family cluster. The organiser presents it as the leading international fair for handicrafts and hobbies, with needlework among the topics."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "h+h cologne runs 2–4 April 2027 in Cologne."
+        },
+        {
+          "h": "Figures",
+          "p": "According to the organiser, the previous edition (2026) had 300 exhibitors from 40 countries, 33,500 sqm of gross exhibition space and around 11,500 visitors from 72 countries. The top five exhibitor countries were Turkey, the Netherlands, Italy, China and Denmark."
+        },
+        {
+          "h": "Exhibiting at h+h cologne",
+          "p": "Exhibitors apply online for 2027; the site offers a stand cost calculation and Easy Entry packages. Buyers of craft and hobby goods want to touch materials and see colour and texture, so product groups on shelves and samples at hand height are the basis of the stand design."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die h+h cologne ist die internationale Fachmesse für kreatives Handarbeiten und Hobbybedarf. Veranstalter ist die Koelnmesse; die Messe findet vom 2. bis 4. April 2027 in Köln statt.",
+      "sections": [
+        {
+          "h": "Umfang",
+          "p": "Die Koelnmesse ordnet die Messe dem Cluster Leisure time and Family zu. Der Veranstalter beschreibt sie als führende internationale Messe für Handarbeit und Hobby; zu den Themen gehört unter anderem Handarbeiten."
+        },
+        {
+          "h": "Termin und Veranstaltungsort",
+          "p": "Die h+h cologne findet vom 2. bis 4. April 2027 in Köln statt."
+        },
+        {
+          "h": "Kennzahlen",
+          "p": "Laut Veranstalter kamen zur vorigen Ausgabe (2026) 300 Aussteller aus 40 Ländern auf 33.500 m² Brutto-Ausstellungsfläche, dazu rund 11.500 Besucher aus 72 Ländern. Die fünf stärksten Ausstellerländer waren die Türkei, die Niederlande, Italien, China und Dänemark."
+        },
+        {
+          "h": "Als Aussteller auf der h+h cologne",
+          "p": "Die Anmeldung für 2027 erfolgt online; die Website bietet eine Standkostenberechnung und Easy-Entry-Pakete. Einkäufer von Bastel- und Hobbywaren wollen Materialien anfassen sowie Farbe und Struktur sehen; Produktgruppen im Regal und Muster in Griffhöhe sind daher die Grundlage der Standgestaltung."
+        }
+      ]
+    }
+  },
+  {
+    "name": "NAB Show",
+    "slugs": [
+      "nab-show"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.nabshow.com/"
+    ],
+    "tr": {
+      "intro": "NAB Show, medya, eğlence ve teknoloji sektörlerinin küresel pazar yeridir. Organizatörü National Association of Broadcasters (NAB); 2027 baskısı 4–7 Nisan'da Las Vegas Convention Center'da yapılacak.",
+      "sections": [
+        {
+          "h": "Konular",
+          "p": "Sitede yapay zekâ, bulut sanallaştırma, içerik üreticisi ekonomisi, spor ve yayıncılık öne çıkan başlıklar. Ziyaretçiler teknolojiyi yerinde deneyip çözümleri karşılaştırabiliyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Konferans ve atölyeler 3–7 Nisan 2027, sergi alanı 4–7 Nisan 2027 tarihlerinde Las Vegas Convention Center'da. Fuarın New York'ta ayrı bir baskısı var: NAB Show New York, 29–30 Eylül 2027, Javits Center."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör yayıncıları, markaları, içerik üreticilerini, spor takımlarını ve finans kuruluşlarını sayıyor; kayıt 2027 için açık. 2027 NAB Technology Awards için adaylıklar da açık."
+        },
+        {
+          "h": "NAB Show'da stand açmak",
+          "p": "Katılım 'Apply to Exhibit' bağlantısıyla NAB satış ekibine ulaşıyor; Las Vegas ve New York için ayrı katılımcı sayfaları var. Yayıncılık ve medya teknolojisi fuarında stand, canlı yayın ve ekran demolarının çalıştığı, ışık ve ses kontrolü olan bir görüşme düzeni gerektirir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "NAB Show is the global marketplace for the media, entertainment and technology industries. Organised by the National Association of Broadcasters (NAB), the 2027 edition takes place 4–7 April at the Las Vegas Convention Center.",
+      "sections": [
+        {
+          "h": "Topics",
+          "p": "The site highlights artificial intelligence, cloud virtualization, the creator economy, sports and streaming. Attendees can try technology first-hand and compare solutions."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "Conferences and workshops run 3–7 April 2027 and the show floor 4–7 April 2027 at the Las Vegas Convention Center. A separate edition, NAB Show New York, takes place 29–30 September 2027 at the Javits Center."
+        },
+        {
+          "h": "Visitor profile",
+          "p": "The organiser lists broadcasters, brands, creators, sports teams and financial firms among attendees; registration for 2027 is open, as are nominations for the 2027 NAB Technology Awards."
+        },
+        {
+          "h": "Exhibiting at NAB Show",
+          "p": "Companies reach the NAB sales team through Apply to Exhibit, and there are separate exhibitor pages for Las Vegas and New York. At a broadcast and media technology show, a stand needs live demos and screens, controlled light and sound, and a meeting layout built around them."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die NAB Show ist der globale Marktplatz der Medien-, Unterhaltungs- und Technologiebranche. Veranstalter ist die National Association of Broadcasters (NAB); die Ausgabe 2027 findet vom 4. bis 7. April im Las Vegas Convention Center statt.",
+      "sections": [
+        {
+          "h": "Themen",
+          "p": "Auf der Website stehen künstliche Intelligenz, Cloud-Virtualisierung, Creator Economy, Sport und Streaming im Vordergrund. Besucher können Technik vor Ort ausprobieren und Lösungen vergleichen."
+        },
+        {
+          "h": "Termin und Veranstaltungsort",
+          "p": "Konferenzen und Workshops laufen vom 3. bis 7. April 2027, die Ausstellungsfläche vom 4. bis 7. April 2027 im Las Vegas Convention Center. Eine eigene Ausgabe, die NAB Show New York, findet am 29. und 30. September 2027 im Javits Center statt."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Der Veranstalter nennt Rundfunkanstalten, Marken, Creator, Sportteams und Finanzunternehmen als Teilnehmer; die Anmeldung für 2027 ist geöffnet, ebenso die Nominierungen für die NAB Technology Awards 2027."
+        },
+        {
+          "h": "Als Aussteller auf der NAB Show",
+          "p": "Unternehmen erreichen das NAB-Vertriebsteam über Apply to Exhibit; für Las Vegas und New York gibt es eigene Ausstellerseiten. Auf einer Messe für Broadcast- und Medientechnik braucht ein Stand Live-Demos und Bildschirme, kontrolliertes Licht und Ton sowie eine darauf abgestimmte Gesprächsanordnung."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Erbil Autoshow",
+    "slugs": [
+      "erbil-autoshow"
+    ],
+    "updated": "2026-12-03",
+    "sources": [
+      "https://www.erbilautoshow.net/"
+    ],
+    "tr": {
+      "intro": "Erbil Autoshow, Irak'ın Erbil kentinde yapılan uluslararası otomotiv, yedek parça ve araç aksesuarları fuarıdır; 12. baskısı 1–4 Nisan 2027'de. Organizatörü Pyramids Group, fuar alanı olarak Erbil International Fair Ground kullanılıyor.",
+      "sections": [
+        {
+          "h": "Kapsam",
+          "p": "Fuar otomotiv, yedek parça ve araç aksesuarlarını kapsıyor. Sitesi fuarı Irak'ın tek otomobil fuarı olarak tanıtıyor ve 11 yıldır düzenlendiğini yazıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "12. baskı 1–4 Nisan 2027 tarihlerinde, her gün 11:00–19:00 saatleri arasında Erbil International Fair Ground'da. Fuar Kürdistan Bölgesel Yönetimi Başbakanlığı'nın desteğiyle yapılıyor."
+        },
+        {
+          "h": "Rakamlar",
+          "p": "Organizatörün sitesinde 330 katılımcı, 45.000 ziyaretçi, 16 katılımcı ülke ve 10 ziyaretçi ülkesi yazıyor; bu rakamlar belirli bir yıla bağlanmıyor."
+        },
+        {
+          "h": "Erbil Autoshow'da stand açmak",
+          "p": "Stand başvurusu sitedeki 'Book Your Stand' sayfasından yapılıyor. Uluslararası satış için info@pyramidsfair.com, yerel satış için exhibit@erbilfair.com adreslerine ulaşılabiliyor. Otomotiv fuarında araç ve parça farklı sergi mantığı ister: araçlar için geniş ve düz zemin ile dönüş mesafesi, parça ve aksesuarlar için raf ve vitrin düzeni planlanır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Erbil Autoshow is the international exhibition of automotive, spare parts and car accessories held in Erbil, Iraq; its 12th edition takes place 1–4 April 2027. It is organised by Pyramids Group at the Erbil International Fair Ground.",
+      "sections": [
+        {
+          "h": "Scope",
+          "p": "The fair covers automotive, spare parts and car accessories. Its site presents it as the unique autoshow in Iraq and says it has been organised for 11 years."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The 12th edition runs 1–4 April 2027, 11:00–19:00 daily, at the Erbil International Fair Ground, with the support of the Prime Ministry of the Kurdistan Regional Government."
+        },
+        {
+          "h": "Figures",
+          "p": "The organiser's site lists 330 exhibitors, 45,000 visitors, 16 exhibitor countries and 10 visitor countries; the figures are not tied to a specific year."
+        },
+        {
+          "h": "Exhibiting at Erbil Autoshow",
+          "p": "Stand applications go through the Book Your Stand page. International sales can be reached at info@pyramidsfair.com and local sales at exhibit@erbilfair.com. Vehicles and parts call for different display logic at an auto show: vehicles need wide, level floor space and turning room, while parts and accessories need shelving and showcase layouts."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Erbil Autoshow ist die internationale Messe für Automobile, Ersatzteile und Autozubehör in Erbil, Irak; die 12. Ausgabe findet vom 1. bis 4. April 2027 statt. Veranstalter ist die Pyramids Group, Messegelände ist der Erbil International Fair Ground.",
+      "sections": [
+        {
+          "h": "Umfang",
+          "p": "Die Messe deckt Automobile, Ersatzteile und Autozubehör ab. Die Website bezeichnet sie als einzige Automesse des Irak und gibt an, dass sie seit 11 Jahren veranstaltet wird."
+        },
+        {
+          "h": "Termin und Veranstaltungsort",
+          "p": "Die 12. Ausgabe läuft vom 1. bis 4. April 2027, täglich von 11:00 bis 19:00 Uhr, auf dem Erbil International Fair Ground, unterstützt vom Premierministerium der Kurdistan Regionalregierung."
+        },
+        {
+          "h": "Kennzahlen",
+          "p": "Auf der Website des Veranstalters stehen 330 Aussteller, 45.000 Besucher, 16 Ausstellerländer und 10 Besucherländer; die Zahlen sind keinem bestimmten Jahr zugeordnet."
+        },
+        {
+          "h": "Als Aussteller auf der Erbil Autoshow",
+          "p": "Die Standanmeldung läuft über die Seite Book Your Stand. Der internationale Vertrieb ist unter info@pyramidsfair.com erreichbar, der lokale Vertrieb unter exhibit@erbilfair.com. Auf einer Automesse folgen Fahrzeuge und Teile unterschiedlicher Präsentationslogik: Fahrzeuge brauchen große, ebene Fläche und Wendebereich, Teile und Zubehör Regale und Vitrinen."
+        }
+      ]
+    }
   }
 ]
