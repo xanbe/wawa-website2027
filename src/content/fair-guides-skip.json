@@ -503,5 +503,20 @@
     "slug": "yenikapi-boat-show-nisan",
     "reason": "Resmî site artifuar.com iki denemede HTTP 503 verdi",
     "date": "2026-12-04"
+  },
+  {
+    "slug": "promat",
+    "reason": "Resmî sitede şehir ve salon adı ile fuar tarihleri yazmıyor, bilgi yetersiz",
+    "date": "2026-12-04"
+  },
+  {
+    "slug": "commercial-vehicle-show",
+    "reason": "Resmî sayfada ürün grupları ve ziyaretçi profili yok, bilgi yetersiz",
+    "date": "2026-12-04"
+  },
+  {
+    "slug": "fieravicola",
+    "reason": "Resmî site iki denemede HTTP 500 verdi",
+    "date": "2026-12-04"
   }
 ]

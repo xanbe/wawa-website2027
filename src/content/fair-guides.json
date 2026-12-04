@@ -18601,5 +18601,509 @@
         }
       ]
     }
+  },
+  {
+    "name": "Expomin",
+    "slugs": [
+      "expomin"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.expomin.cl/en/",
+      "https://www.expomin.cl/en/about-us/",
+      "https://www.expomin.cl/en/booth-options/",
+      "https://www.expomin.cl/en/visitor-profile/"
+    ],
+    "tr": {
+      "intro": "Expomin, Şili'nin Santiago kentinde düzenlenen, Latin Amerika'nın önde gelen madencilik fuarı olarak tanıtılan bir ticaret fuarıdır. Madencilik değer zincirine odaklanıyor; organizatörleri FISA ve GL events.",
+      "sections": [
+        {
+          "h": "Expomin'de hangi ürünler sergileniyor?",
+          "p": "Fuarda makine ve ekipman, madencilik yazılımları, mühendislik ve uzman hizmetler, otomasyon ve teknoloji ile verimlilik, üretkenlik ve güvenlik çözümleri yer alıyor. Girişimler ve uygulamalı inovasyon şirketleri de katılıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "2027 fuarı 20–24 Nisan tarihlerinde, Santiago'daki Espacio Riesco'da (Avenida el Salto 5000, Huechuraba) yapılacak."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Ziyaretçiler arasında maden işletmelerinin yöneticileri, operasyon ve satın alma müdürleri, inovasyon ve dijital dönüşüm liderleri, tedarikçiler, teknoloji sağlayıcıları, yetkililer ve uluslararası heyetler var. Organizatöre göre 2025 fuarını 14.330'u yurt dışından olmak üzere 83.498 kişi ziyaret etti."
+        },
+        {
+          "h": "Expomin'de stand açmak",
+          "p": "Katılım seçenekleri, stand tipleri ve broşür organizatörün sayfalarında yer alıyor; katılımcılar için ayrı bir katılımcı portalı var. Fuarla birlikte kongre programı ve iş görüşmesi eşleştirmeleri yürütülüyor. Madencilik standında makine ve teknoloji ürünleri için yük taşıma kapasitesi, ekran ve demo alanı ile görüşme masasının birlikte planlanması gerekiyor."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Expomin is a trade show in Santiago, Chile, presented as Latin America's leading mining exhibition. It focuses on the mining value chain and is organised by FISA and GL events.",
+      "sections": [
+        {
+          "h": "What is on show at Expomin?",
+          "p": "The show covers machinery and equipment, mining software, engineering and specialised services, automation and technology, and solutions for efficiency, productivity and safety. Start-ups and applied-innovation companies exhibit as well."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The 2027 show runs 20–24 April at Espacio Riesco in Santiago (Avenida el Salto 5000, Huechuraba)."
+        },
+        {
+          "h": "Who attends",
+          "p": "Visitors include mining executives, operations and procurement managers, innovation and digital-transformation leaders, suppliers, technology providers, authorities and international delegations. According to the organiser, Expomin 2025 drew 83,498 visitors, 14,330 of them from abroad."
+        },
+        {
+          "h": "Exhibiting at Expomin",
+          "p": "Participation options, booth types and a brochure are published on the organiser's site, and exhibitors have their own portal. A congress programme and business matchmaking run alongside the show. A mining stand has to combine load capacity for machinery, screens and a demo zone with a meeting table."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Expomin ist eine Fachmesse im chilenischen Santiago, die sich als führende Bergbaumesse Lateinamerikas präsentiert. Sie konzentriert sich auf die Wertschöpfungskette des Bergbaus; Veranstalter sind FISA und GL events.",
+      "sections": [
+        {
+          "h": "Was wird auf der Expomin gezeigt?",
+          "p": "Die Messe umfasst Maschinen und Ausrüstung, Bergbausoftware, Engineering und Spezialdienstleistungen, Automatisierung und Technologie sowie Lösungen für Effizienz, Produktivität und Sicherheit. Auch Start-ups und Unternehmen für angewandte Innovation stellen aus."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Messe 2027 findet vom 20. bis 24. April im Espacio Riesco in Santiago (Avenida el Salto 5000, Huechuraba) statt."
+        },
+        {
+          "h": "Besucher",
+          "p": "Zu den Besuchern zählen Führungskräfte von Bergbauunternehmen, Betriebs- und Einkaufsleiter, Verantwortliche für Innovation und Digitalisierung, Zulieferer, Technologieanbieter, Behörden und internationale Delegationen. Laut Veranstalter kamen 2025 insgesamt 83.498 Besucher, davon 14.330 aus dem Ausland."
+        },
+        {
+          "h": "Als Aussteller auf der Expomin",
+          "p": "Teilnahmeoptionen, Standtypen und eine Broschüre stehen auf der Website des Veranstalters; Aussteller haben ein eigenes Portal. Begleitend laufen ein Kongressprogramm und Business-Matchmaking. Ein Bergbaustand muss Tragfähigkeit für Maschinen, Bildschirme und eine Demozone mit einem Besprechungstisch verbinden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "INTERALPIN",
+    "slugs": [
+      "interalpin"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.interalpin.at/"
+    ],
+    "tr": {
+      "intro": "INTERALPIN, Avusturya'nın Innsbruck kentinde düzenlenen, kendini alpin teknolojilerin dünya çapındaki öncü fuarı olarak tanıtan bir ticaret fuarıdır. Organizatörü Congress Messe Innsbruck.",
+      "sections": [
+        {
+          "h": "INTERALPIN'de hangi ürünler sergileniyor?",
+          "p": "Kapsamda yolcu taşıma sistemleri, kış hizmetleri ekipmanı, alpin inşaat, tesis ve boş zaman donanımı, kentsel teleferik ulaşımı, kasa, bilgisayar ve giriş kontrol sistemleri, kar üretimi, dağda güvenlik ve kurtarma, telsiz ve gözetim sistemleri ile teknik tesisatlar var."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 20–23 Nisan 2027 tarihlerinde Messe Innsbruck'ta yapılacak; alan eski şehir merkezine yaklaşık 10 dakikalık yürüme mesafesinde."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Alpin turizm ve kentsel ulaşım sektörlerinden profesyoneller ziyaret ediyor. Organizatöre göre 2025'teki 25. fuarı 36.800 sektör ziyaretçisi gezdi. Fuara eşlik eden program arasında INTERALPIN Inspiration Days ve Snow Crystal Gala yer alıyor."
+        },
+        {
+          "h": "INTERALPIN'de stand açmak",
+          "p": "Başvuru, organizatörün stand talep formu üzerinden yapılıyor; organizatör kişiye özel teklif hazırlıyor. Tarihler, süreler ve katılım koşulları sitede ayrı sayfalarda duruyor. Teleferik, kar ve alpin teknoloji standlarında büyük ekipman ve model sergileniyor; yük ve yükseklik ölçüleri salon kurallarına göre baştan planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "INTERALPIN is a trade fair held in Innsbruck, Austria, which presents itself as the world's leading fair for alpine technologies. It is organised by Congress Messe Innsbruck.",
+      "sections": [
+        {
+          "h": "What is on show at INTERALPIN?",
+          "p": "The scope includes passenger transport systems, winter service equipment, alpine construction, leisure facilities, urban cable-car mobility, cash, computer and access-control systems, snow production, safety and rescue in alpine areas, radio and surveillance systems, and technical installations."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The 2027 fair runs 20–23 April at Messe Innsbruck, about a 10-minute walk from the old town."
+        },
+        {
+          "h": "Who attends",
+          "p": "The audience is professionals from alpine tourism and urban transport. According to the organiser, the 25th edition in 2025 drew 36,800 trade visitors. The accompanying programme includes the INTERALPIN Inspiration Days and the Snow Crystal Gala."
+        },
+        {
+          "h": "Exhibiting at INTERALPIN",
+          "p": "Companies apply through the organiser's stand request form and receive a tailored offer. Deadlines and participation terms are listed on separate pages. Cable-car, snow and alpine technology stands often show large equipment and models, so load and height limits need to be planned against the hall rules from the start."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die INTERALPIN ist eine Fachmesse in Innsbruck, Österreich, die sich als Weltleitmesse für alpine Technologien versteht. Veranstalter ist die Congress Messe Innsbruck.",
+      "sections": [
+        {
+          "h": "Was wird auf der INTERALPIN gezeigt?",
+          "p": "Das Spektrum reicht von Personenbeförderungssystemen über Winterdienstgeräte, alpinen Bau, Freizeitanlagen und urbane Seilbahnmobilität bis zu Kassen-, Computer- und Zutrittssystemen, Beschneiung, Sicherheit und Rettung im alpinen Raum, Funk- und Überwachungssystemen sowie technischen Installationen."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Messe findet vom 20. bis 23. April 2027 auf dem Messe Innsbruck statt, rund 10 Gehminuten von der Altstadt entfernt."
+        },
+        {
+          "h": "Besucher",
+          "p": "Das Fachpublikum kommt aus dem alpinen Tourismus und dem urbanen Verkehr. Laut Veranstalter besuchten 2025, zur 25. Ausgabe, 36.800 Fachbesucher die Messe. Zum Rahmenprogramm gehören die INTERALPIN Inspiration Days und die Snow Crystal Gala."
+        },
+        {
+          "h": "Als Aussteller auf der INTERALPIN",
+          "p": "Die Anmeldung läuft über die Standanfrage des Veranstalters, der ein individuelles Angebot erstellt. Fristen und Teilnahmebedingungen stehen auf eigenen Seiten. Stände für Seilbahn-, Schnee- und Alpintechnik zeigen oft große Geräte und Modelle; Lasten und Höhen sollten von Anfang an nach den Hallenvorgaben geplant werden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Cityscape Kuwait",
+    "slugs": [
+      "cityscape-kuwait"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.cityscape-events.com/kuwait/"
+    ],
+    "tr": {
+      "intro": "Cityscape Kuwait, Kuveyt'te düzenlenen bir gayrimenkul fuarıdır; geliştiricileri, doğrulanmış projeleri ve yatırım görüşmelerini bir araya getiriyor. Organizatörü Informa Markets.",
+      "sections": [
+        {
+          "h": "Fuarda kimler yer alıyor?",
+          "p": "Organizatör; ana geliştiriciler, gayrimenkul danışmanları, mimar ve tasarımcılar, PropTech girişimleri, inşaat uzmanları, finans kuruluşları, kamu kurumları, mülk yöneticileri ile otel ve perakende şirketlerinin buluştuğunu belirtiyor. Sahada doğrudan satış yapılmıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 20–22 Nisan 2027 tarihlerinde Kuwait International Fairground'da yapılacak. Saatler: 20 Nisan 11.00–20.00, 21 Nisan 14.00–22.00, 22 Nisan 11.00–22.00."
+        },
+        {
+          "h": "Rakamlar",
+          "p": "Organizatörün 2027 hedefi 10.000 ziyaretçi, 70'ten fazla nitelikli katılımcı, 40'tan fazla konuşmacı ve 7.000 metrekarelik sergi alanı."
+        },
+        {
+          "h": "Cityscape Kuwait'te stand açmak",
+          "p": "Yabancı ve Kuveytli katılımcılar için ayrı sayfalar, satış broşürü, sponsorluk seçenekleri ve katılım talep formu organizatörün sitesinde bulunuyor. Gayrimenkul fuarlarında stand, proje maketi ve görsellerin sunulduğu bir vitrin ile yatırımcıyla baş başa görüşülecek bir alandan oluşur."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Cityscape Kuwait is a real estate show held in Kuwait that brings together developers, verified projects and investment discussions. It is organised by Informa Markets.",
+      "sections": [
+        {
+          "h": "Who takes part",
+          "p": "The organiser lists master developers, property consultants, architects and designers, PropTech innovators, construction experts, financial institutions, public entities, property managers, and hospitality and retail firms. Direct sales are not conducted on site."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show runs 20–22 April 2027 at the Kuwait International Fairground. Hours: 20 April 11:00–20:00, 21 April 14:00–22:00, 22 April 11:00–22:00."
+        },
+        {
+          "h": "Figures",
+          "p": "The organiser's 2027 targets are 10,000 visitors, more than 70 qualified exhibitors, over 40 speakers and 7,000 sqm of exhibition space."
+        },
+        {
+          "h": "Exhibiting at Cityscape Kuwait",
+          "p": "Separate pages for international and Kuwaiti exhibitors, a sales brochure, sponsorship options and an enquiry form are on the organiser's site. At a real estate show a stand is usually a showcase for models and project visuals plus a space for one-to-one conversations with investors."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Cityscape Kuwait ist eine Immobilienmesse in Kuwait, die Entwickler, geprüfte Projekte und Investitionsgespräche zusammenbringt. Veranstalter ist Informa Markets.",
+      "sections": [
+        {
+          "h": "Wer teilnimmt",
+          "p": "Der Veranstalter nennt Projektentwickler, Immobilienberater, Architekten und Designer, PropTech-Unternehmen, Bauexperten, Finanzinstitute, öffentliche Einrichtungen, Immobilienverwalter sowie Hotel- und Handelsunternehmen. Direkte Verkäufe vor Ort finden nicht statt."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Messe findet vom 20. bis 22. April 2027 auf dem Kuwait International Fairground statt. Zeiten: 20. April 11–20 Uhr, 21. April 14–22 Uhr, 22. April 11–22 Uhr."
+        },
+        {
+          "h": "Zahlen",
+          "p": "Die Ziele des Veranstalters für 2027 sind 10.000 Besucher, mehr als 70 qualifizierte Aussteller, über 40 Redner und 7.000 m² Ausstellungsfläche."
+        },
+        {
+          "h": "Als Aussteller auf der Cityscape Kuwait",
+          "p": "Eigene Seiten für internationale und kuwaitische Aussteller, eine Verkaufsbroschüre, Sponsoring-Optionen und ein Anfrageformular stehen auf der Website des Veranstalters. Ein Immobilienstand ist meist Schaufenster für Modelle und Projektvisualisierungen und zugleich ein Raum für Einzelgespräche mit Investoren."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Oman Design & Build Week",
+    "slugs": [
+      "oman-design-and-build-week"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://omandesignandbuildweek.com/newfront"
+    ],
+    "tr": {
+      "intro": "Oman Design & Build Week (ODBW), kendini Umman'ın tasarım, inşaat ve gayrimenkul alanındaki en büyük buluşması olarak tanıtan bir fuardır. Maskat'ta düzenleniyor.",
+      "sections": [
+        {
+          "h": "ODBW'de hangi alanlar var?",
+          "p": "Fuar tasarım, inşaat ve gayrimenkulü kapsıyor: yapı çözümleri, ürünler ve teknolojiler, büyük gayrimenkul projeleri ve yatırım fırsatları."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "2027 fuarı 18–21 Nisan tarihlerinde her gün 11.00–21.00 arasında Oman Convention & Exhibition Centre'da, Maskat'ta yapılacak. Organizatör sayfasında ayrıca ev sahibi bakanlıklar ve sponsorlar listeleniyor; ziyaretçi kaydı ve seyahat bilgileri sitenin ilgili sayfalarında bulunuyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Hedef kitle geliştiriciler, mimarlar, müteahhitler, danışmanlar, tedarikçiler, yatırımcılar ve mülk alıcıları. Sitede 2026 için 34.000 ziyaretçi ve 160 katılımcı yazıyor."
+        },
+        {
+          "h": "ODBW'de stand açmak",
+          "p": "Katılım ilgisi sitedeki katılımcı talep formuyla iletiliyor; broşür ve katılım ya da sponsorluk nedenlerini anlatan sayfa da mevcut. Tasarım ve inşaat fuarında stand, malzeme ve ürün örneklerinin dokunularak incelendiği bir alan olarak kurgulanır; numune duvarı ve görüşme köşesi birlikte planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Oman Design & Build Week (ODBW) presents itself as Oman's largest gathering for design, construction and real estate. It takes place in Muscat.",
+      "sections": [
+        {
+          "h": "What does ODBW cover?",
+          "p": "The show spans design, construction and real estate: building solutions, products and technologies, major real estate developments and investment opportunities."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The 2027 edition runs 18–21 April, daily from 11:00 to 21:00, at the Oman Convention & Exhibition Centre in Muscat."
+        },
+        {
+          "h": "Who attends",
+          "p": "The audience is developers, architects, contractors, consultants, suppliers, investors and property buyers. The site gives 34,000 attendees and 160 exhibitors for 2026."
+        },
+        {
+          "h": "Exhibiting at ODBW",
+          "p": "Interested exhibitors submit the enquiry form on the site, and a brochure and a page on the reasons to exhibit or sponsor are available. At a design and construction show a stand works as a place to handle materials and product samples, so a sample wall and a meeting corner are planned together."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Oman Design & Build Week (ODBW) versteht sich als Omans größtes Treffen für Design, Bau und Immobilien. Sie findet in Maskat statt.",
+      "sections": [
+        {
+          "h": "Was deckt die ODBW ab?",
+          "p": "Die Messe umfasst Design, Bau und Immobilien: Baulösungen, Produkte und Technologien, große Immobilienprojekte und Anlagemöglichkeiten."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Ausgabe 2027 läuft vom 18. bis 21. April täglich von 11 bis 21 Uhr im Oman Convention & Exhibition Centre in Maskat."
+        },
+        {
+          "h": "Besucher",
+          "p": "Zielgruppe sind Projektentwickler, Architekten, Bauunternehmen, Berater, Zulieferer, Investoren und Immobilienkäufer. Auf der Website stehen für 2026 insgesamt 34.000 Besucher und 160 Aussteller."
+        },
+        {
+          "h": "Als Aussteller auf der ODBW",
+          "p": "Interessierte Aussteller senden das Anfrageformular der Website; eine Broschüre und eine Seite zu den Gründen für Ausstellung oder Sponsoring sind verfügbar. Auf einer Design- und Baumesse dient der Stand dem Anfassen von Materialien und Mustern; Musterwand und Gesprächsecke werden gemeinsam geplant."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Automec",
+    "slugs": [
+      "automec"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.automecfeira.com.br/en-us/O-Evento.html"
+    ],
+    "tr": {
+      "intro": "Automec, Brezilya'nın São Paulo kentinde düzenlenen uluslararası otomotiv yedek parça, ekipman ve hizmet ticaret fuarıdır. 2027'de 17. kez yapılacak.",
+      "sections": [
+        {
+          "h": "Automec'te hangi ürünler sergileniyor?",
+          "p": "Fuar altı alana ayrılıyor: parça ve bileşenler, onarım ve bakım, hizmet ve teknoloji, aksesuar ve kişiselleştirme, elektronik ve sistemler, oto yıkama ve yenileme."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 20–24 Nisan 2027 tarihlerinde São Paulo Expo'da (Rodovia dos Imigrantes, Km 1,5, Água Funda) yapılacak. Fuar 17. kez düzenleniyor ve organizatör fuarı ilişki kurmanın ana buluşma noktası olarak tanıtıyor; ziyaretçi bilgileri sitenin ziyaret sayfasında."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Satın alma kararında söz sahibi profesyoneller hedefleniyor: dağıtıcılar, yedek parça perakendecileri, oto servisler ile yerli ve yabancı tedarikçiler."
+        },
+        {
+          "h": "Automec'te stand açmak",
+          "p": "Katılımcılar sitedeki talep formu ve katılımcı portalı üzerinden ilerliyor; katılımcı sıkça sorulan sorular sayfasında kılavuz ve kurallar ile katılım şartları yer alıyor. Yedek parça standında ürünlerin raf düzeninde görünür olması ve distribütörle sipariş görüşmesine uygun bir masa gerekiyor."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Automec is the international trade show for auto parts, equipment and services held in São Paulo, Brazil. The 2027 show is the 17th edition.",
+      "sections": [
+        {
+          "h": "What is on show at Automec?",
+          "p": "The show is divided into six areas: parts and components, repair and maintenance, services and technology, accessories and customisation, electronics and systems, and car wash and refurbishment."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show runs 20–24 April 2027 at São Paulo Expo (Rodovia dos Imigrantes, Km 1.5, Água Funda)."
+        },
+        {
+          "h": "Who attends",
+          "p": "The fair targets professionals with purchasing authority: distributors, auto parts retailers, repair shops, and national and international suppliers."
+        },
+        {
+          "h": "Exhibiting at Automec",
+          "p": "Exhibitors go through the enquiry form and the exhibitor portal on the site; the exhibitor FAQ page holds the manual, rules and participation terms. A parts stand needs products displayed in shelf order and a table suited to order talks with distributors."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Automec ist die internationale Fachmesse für Autoteile, Ausrüstung und Dienstleistungen in São Paulo, Brasilien. 2027 findet sie zum 17. Mal statt.",
+      "sections": [
+        {
+          "h": "Was wird auf der Automec gezeigt?",
+          "p": "Die Messe gliedert sich in sechs Bereiche: Teile und Komponenten, Reparatur und Wartung, Services und Technologie, Zubehör und Customizing, Elektronik und Systeme sowie Autowäsche und Aufbereitung."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Messe findet vom 20. bis 24. April 2027 im São Paulo Expo (Rodovia dos Imigrantes, Km 1,5, Água Funda) statt."
+        },
+        {
+          "h": "Besucher",
+          "p": "Angesprochen werden Fachleute mit Einkaufsentscheidung: Händler, Teile-Einzelhändler, Werkstätten sowie nationale und internationale Zulieferer."
+        },
+        {
+          "h": "Als Aussteller auf der Automec",
+          "p": "Aussteller nutzen das Anfrageformular und das Ausstellerportal der Website; auf der FAQ-Seite für Aussteller stehen Handbuch, Regeln und Teilnahmebedingungen. Ein Teilestand braucht eine Warenpräsentation im Regalaufbau und einen Tisch für Bestellgespräche mit Händlern."
+        }
+      ]
+    }
+  },
+  {
+    "name": "ALUMINIUM Arabia",
+    "slugs": [
+      "aluminium-arabia"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.aluminium-exhibition.com/arabia/en-gb.html"
+    ],
+    "tr": {
+      "intro": "ALUMINIUM Arabia, Suudi Arabistan'ın Riyad kentinde düzenlenen alüminyum fuarıdır; alüminyum değer zincirinin tamamını kapsıyor. Organizatörü RX (Reed Exhibitions).",
+      "sections": [
+        {
+          "h": "ALUMINIUM Arabia'da hangi sektörler var?",
+          "p": "Fuar otomotiv, ulaşım, havacılık, inşaat, ambalaj, enerji ve kaynaklar ile teknoloji ve imalat sektörlerini kapsıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 19–21 Nisan 2027 tarihlerinde, pazartesiden çarşambaya, Arena Riyadh'da yapılacak. Organizatörün aynı markayla düzenlediği başka fuarlar da var; Almanya'daki ALUMINIUM Düsseldorf'ta yapılıyor. Sitede alüminyum projelerine 12 milyar dolar yatırım yapıldığı ve pazarın 2030'a kadar 3,53 milyar dolara ulaşmasının beklendiği yazıyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör alıcıları, karar vericileri, yenilikçileri ve değer zinciri ortaklarını hedefliyor; ziyaretçiler yeni ürün ve teknolojileri inceleyip malzeme tedarik edebiliyor. Giriş kuralları sitedeki kabul politikası sayfasında."
+        },
+        {
+          "h": "ALUMINIUM Arabia'da stand açmak",
+          "p": "Şirketler katılımcı talep formunu dolduruyor; sitede katılıma hazırlık sayfası da bulunuyor. Alüminyum standında profil, levha ve bitmiş ürün örneklerinin ışık altında görünür olması ve teknik görüşme için kapalı bir alan öne çıkıyor."
+        }
+      ]
+    },
+    "en": {
+      "intro": "ALUMINIUM Arabia is the aluminium trade show held in Riyadh, Saudi Arabia, covering the whole aluminium value chain. It is organised by RX (Reed Exhibitions).",
+      "sections": [
+        {
+          "h": "Which sectors are covered?",
+          "p": "The show covers automotive, transport, aerospace, construction, packaging, energy and resources, and technology and manufacturing."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show runs Monday 19 to Wednesday 21 April 2027 at Arena Riyadh."
+        },
+        {
+          "h": "Who attends",
+          "p": "The organiser targets buyers, decision-makers, innovators and value-chain partners; visitors can see new products and technologies and source materials. Entry rules are on the admissions policy page of the site."
+        },
+        {
+          "h": "Exhibiting at ALUMINIUM Arabia",
+          "p": "Companies submit the exhibitor enquiry form, and the site has a page on preparing to exhibit. On an aluminium stand, profile, sheet and finished-part samples need good lighting, and a closed area for technical talks stands out."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die ALUMINIUM Arabia ist die Aluminiummesse in Riad, Saudi-Arabien, und deckt die gesamte Wertschöpfungskette von Aluminium ab. Veranstalter ist RX (Reed Exhibitions).",
+      "sections": [
+        {
+          "h": "Welche Branchen sind vertreten?",
+          "p": "Die Messe umfasst Automobil, Transport, Luft- und Raumfahrt, Bau, Verpackung, Energie und Ressourcen sowie Technologie und Fertigung."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Messe findet von Montag, 19., bis Mittwoch, 21. April 2027 in der Arena Riyadh statt."
+        },
+        {
+          "h": "Besucher",
+          "p": "Der Veranstalter spricht Einkäufer, Entscheider, Innovatoren und Partner der Wertschöpfungskette an; Besucher können neue Produkte und Technologien sehen und Material beschaffen. Die Zutrittsregeln stehen auf der Seite zur Zulassungspolitik."
+        },
+        {
+          "h": "Als Aussteller auf der ALUMINIUM Arabia",
+          "p": "Unternehmen senden das Ausstelleranfrageformular; die Website bietet zudem eine Seite zur Vorbereitung der Teilnahme. Auf einem Aluminiumstand brauchen Profil-, Blech- und Fertigteilmuster gutes Licht, und ein geschlossener Bereich für technische Gespräche hebt sich ab."
+        }
+      ]
+    }
+  },
+  {
+    "name": "IQDEX",
+    "slugs": [
+      "iqdex"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://iqdex.iq/",
+      "https://iqdex.iq/about-iqdex/",
+      "https://iqdex.iq/why-exhibit/"
+    ],
+    "tr": {
+      "intro": "IQDEX, Irak'ın Bağdat kentinde düzenlenen uluslararası savunma fuarıdır; 2027'de 14. kez yapılacak. Organizatörü United Events. Sitede ziyaretçiler sektör profesyonelleri, resmî yetkililer ve savunma uzmanları olarak anılıyor.",
+      "sections": [
+        {
+          "h": "IQDEX'te hangi alanlar var?",
+          "p": "Fuar beş bölüme ayrılıyor: havacılık (uçak, İHA, hava savunma, aviyonik), kara (askerî araçlar, zırhlı sistemler), deniz (savaş gemileri, deniz güvenliği, sualtı savunması), güvenlik (siber güvenlik, istihbarat, gözetim, terörle mücadele) ve ortak operasyonlar."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 17–20 Nisan 2027 tarihlerinde Baghdad International Fairground'da yapılacak. Alan planı sitede indirilebiliyor. Sitede destekçiler arasında Irak bakanlıkları, Baghdad Fairground ve medya ortağı Global Defense Insight anılıyor; uzman konuşmacılı konferans ve strateji oturumları da duyuruluyor."
+        },
+        {
+          "h": "IQDEX'te stand açmak",
+          "p": "Başvuru sitedeki stand rezervasyon formuyla yapılıyor. Katılımcı kaynakları arasında katılım seçenekleri, kat planı, özel tasarım kılavuzu, resmî stand müteahhidi, resmî nakliyeci, resmî otel ve katılımcı vize bilgisi var; katılımcı kılavuzu İngilizce ve Arapça. Özel tasarım standlar için kılavuzun ölçü ve yapı kuralları baştan okunmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "IQDEX is the international defence exhibition held in Baghdad, Iraq; the 2027 show is the 14th edition. It is organised by United Events, and the site describes visitors as industry professionals, government officials and defence experts.",
+      "sections": [
+        {
+          "h": "What does IQDEX cover?",
+          "p": "The show has five zones: aerospace (aircraft, UAVs, air defence, avionics), land (military vehicles, armoured systems), naval (warships, maritime security, underwater defence), security (cybersecurity, intelligence, surveillance, counter-terrorism) and joint operations."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show runs 17–20 April 2027 at the Baghdad International Fairground. A floor plan can be downloaded from the site."
+        },
+        {
+          "h": "Exhibiting at IQDEX",
+          "p": "Exhibitors apply through the stand booking form on the site. Resources include participation options, the floor plan, the special design manual, the official stand contractor, the official freight forwarder, the official hotel and exhibitor visa information; the exhibitor guide is available in English and Arabic. Custom-designed stands should be drawn against the manual's size and build rules from the start."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die IQDEX ist die internationale Verteidigungsmesse in Bagdad, Irak; 2027 findet sie zum 14. Mal statt. Veranstalter ist United Events; die Website beschreibt die Besucher als Branchenfachleute, Regierungsvertreter und Verteidigungsexperten.",
+      "sections": [
+        {
+          "h": "Was deckt die IQDEX ab?",
+          "p": "Die Messe hat fünf Bereiche: Luftfahrt (Flugzeuge, Drohnen, Luftverteidigung, Avionik), Land (Militärfahrzeuge, Panzersysteme), See (Kriegsschiffe, maritime Sicherheit, Unterwasserverteidigung), Sicherheit (Cybersicherheit, Aufklärung, Überwachung, Terrorabwehr) und gemeinsame Operationen."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Messe findet vom 17. bis 20. April 2027 auf dem Baghdad International Fairground statt. Ein Geländeplan steht auf der Website zum Download bereit."
+        },
+        {
+          "h": "Als Aussteller auf der IQDEX",
+          "p": "Die Anmeldung läuft über das Standbuchungsformular der Website. Zu den Ausstellerressourcen zählen Teilnahmeoptionen, Hallenplan, Handbuch für Sonderbauten, offizieller Standbauer, offizieller Spediteur, offizielles Hotel und Visainformationen; der Ausstellerleitfaden liegt auf Englisch und Arabisch vor. Individuell gestaltete Stände sollten von Beginn an nach den Maß- und Aufbauregeln des Handbuchs geplant werden."
+        }
+      ]
+    }
   }
 ]
