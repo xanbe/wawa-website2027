@@ -19105,5 +19105,432 @@
         }
       ]
     }
+  },
+  {
+    "name": "LOUPE Mexico",
+    "slugs": [
+      "loupe-mexico-eski-labelexpo-mexico"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.loupe-mexico.com/"
+    ],
+    "tr": {
+      "intro": "LOUPE Mexico, eski adıyla Labelexpo Mexico, etiket ve ambalaj baskısı alanında bölgenin en büyük özel fuarı olarak tanıtılıyor. Fuar 20–22 Nisan 2027 tarihlerinde Mexico City'deki Centro Banamex'te yapılacak; organizatör Informa Markets.",
+      "sections": [
+        {
+          "h": "LOUPE Mexico'da hangi ürünler sergileniyor?",
+          "p": "Fuar etiket, esnek ambalaj ve katlanır karton baskıcılarına ve dönüştürücülerine yöneliyor. Dijital ve geleneksel baskı makineleri, etiket ve ambalaj malzemeleri, baskı öncesi ve klişe hazırlama, bitirme ve dönüştürme sistemleri, denetim ve uygulama ekipmanları, bıçak ve kesiciler, mürekkep ve kaplamalar, RFID ve güvenlik çözümleri ile yazılımlar sergileniyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 20 ve 21 Nisan'da 11:00–18:00, 22 Nisan'da 11:00–16:00 arasında açık. Son giriş kapanıştan 30 dakika önce. Etkinlik Mexico City'deki Centro Banamex'te düzenleniyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatöre göre 2025 baskısına 6.655 ziyaretçi ve 207 katılımcı geldi; fuarda 52 ülke temsil edildi ve 6.900 metrekare alan kullanıldı. Hedef kitle etiket ve ambalaj baskıcıları, marka sahipleri, tasarımcılar ve sektör tedarikçileri."
+        },
+        {
+          "h": "LOUPE Mexico'da stand açmak",
+          "p": "Katılım ilgisi organizatörün 'Why Exhibit?' sayfası ve iletişim formu üzerinden iletiliyor; kat planı da aynı sitede indirilebiliyor. Makine ağırlıklı bir fuarda stand planı önce makinelerin giriş ölçüsüne, zemin yüküne ve elektrik-hava bağlantısına göre kurulur; görüşme alanı makinelerin gürültüsünden ayrı bir köşede tutulur."
+        }
+      ]
+    },
+    "en": {
+      "intro": "LOUPE Mexico, formerly Labelexpo Mexico, is presented as the region's largest dedicated event for label and package printing. It runs on 20–22 April 2027 at Centro Banamex in Mexico City and is organised by Informa Markets.",
+      "sections": [
+        {
+          "h": "What is on show at LOUPE Mexico?",
+          "p": "The show is aimed at printers and converters of labels, flexible packaging and folding cartons. Exhibits include digital and conventional presses, label and packaging materials, prepress and platemaking, finishing and converting systems, inspection and application equipment, dies and cutters, inks and coatings, RFID and security solutions, and software."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "Opening hours are 11:00–18:00 on 20 and 21 April and 11:00–16:00 on 22 April, with last entry 30 minutes before closing. The venue is Centro Banamex, Mexico City."
+        },
+        {
+          "h": "Who attends",
+          "p": "According to the organiser, the 2025 edition drew 6,655 visitors and 207 exhibitors from 52 countries across 6,900 square metres. The audience is label and packaging printers, brand owners, designers and industry suppliers."
+        },
+        {
+          "h": "Exhibiting at LOUPE Mexico",
+          "p": "Interest in exhibiting is routed through the organiser's 'Why Exhibit?' page and contact form, and a floor plan can be downloaded from the same site. At a machinery-led show the stand plan starts from machine dimensions, floor loading and power and air connections, with the meeting area set apart from press noise."
+        }
+      ]
+    },
+    "de": {
+      "intro": "LOUPE Mexico, früher Labelexpo Mexico, wird als größte spezialisierte Veranstaltung der Region für Etiketten- und Verpackungsdruck vorgestellt. Sie findet vom 20. bis 22. April 2027 im Centro Banamex in Mexiko-Stadt statt; Veranstalter ist Informa Markets.",
+      "sections": [
+        {
+          "h": "Was wird auf der LOUPE Mexico gezeigt?",
+          "p": "Die Messe richtet sich an Drucker und Veredler von Etiketten, flexiblen Verpackungen und Faltschachteln. Gezeigt werden digitale und konventionelle Druckmaschinen, Etiketten- und Verpackungsmaterialien, Druckvorstufe und Plattenherstellung, Veredelungs- und Konvertierungssysteme, Inspektions- und Applikationstechnik, Stanzwerkzeuge, Farben und Lacke, RFID- und Sicherheitslösungen sowie Software."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Geöffnet ist am 20. und 21. April von 11:00 bis 18:00 Uhr und am 22. April von 11:00 bis 16:00 Uhr; letzter Einlass 30 Minuten vor Schluss. Veranstaltungsort ist das Centro Banamex in Mexiko-Stadt."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Laut Veranstalter kamen 2025 insgesamt 6.655 Besucher und 207 Aussteller aus 52 Ländern auf 6.900 Quadratmetern zusammen. Zielgruppe sind Etiketten- und Verpackungsdrucker, Markeninhaber, Designer und Zulieferer."
+        },
+        {
+          "h": "Als Aussteller auf der LOUPE Mexico",
+          "p": "Das Ausstellerinteresse läuft über die Seite 'Why Exhibit?' und das Kontaktformular des Veranstalters; ein Hallenplan steht dort zum Download bereit. Auf einer maschinenorientierten Messe beginnt die Standplanung bei Maschinenmaßen, Bodenlast sowie Strom- und Druckluftanschlüssen; der Gesprächsbereich liegt abseits des Maschinenlärms."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Macfrut",
+    "slugs": [
+      "macfrut"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.macfrut.com/en/"
+    ],
+    "tr": {
+      "intro": "Macfrut, taze meyve ve sebze tedarik zincirinin uluslararası ticaret fuarı olarak tanıtılıyor. Fuar 20–22 Nisan 2027 tarihlerinde İtalya'nın Rimini kentindeki Rimini Expo Centre'da yapılacak; organizatör Cesena Fiera.",
+      "sections": [
+        {
+          "h": "Macfrut'ta hangi ürünler sergileniyor?",
+          "p": "Hasat öncesi alanda biyoçözümler ve dijital teknolojiler, sulama, fidanlık, biyoteknoloji, tarımsal güneş enerjisi ile yapay zekâ ve robotik yer alıyor. Hasat sonrası alanda üretim ve ticaret, berry alanı, ambalaj, hasat sonrası teknolojiler, soğutma sistemleri ile lojistik ve hizmetler bulunuyor. 2027'nin odak ürünü kivi; ayrıca uluslararası odak ve ortak bölge ile girişim alanı var."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar Salı'dan Perşembe'ye, 20–22 Nisan 2027 tarihleri arasında Rimini Expo Centre'da düzenleniyor. Organizatör etkinliği üreticileri, teknoloji sağlayıcılarını ve uluslararası alıcıları buluşturan bir B2B fuarı olarak anlatıyor; Growtech ortak olarak anılıyor."
+        },
+        {
+          "h": "Macfrut'ta stand açmak",
+          "p": "Organizatörün sitesinde katılımcı olma, özel stand, iş eşleştirme hizmeti ile logo ve belge gereksinimleri başlıkları yer alıyor; ayrıntılar katılımcı sayfalarında. Taze ürün fuarında stand tasarımı ürünün ışık altında görünümünü, numune sunumunu ve alıcıyla masa başı görüşmeyi birlikte düşünmeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Macfrut is presented as the international trade show for the whole fresh produce supply chain. It takes place on 20–22 April 2027 at the Rimini Expo Centre in Rimini, Italy, and is organised by Cesena Fiera.",
+      "sections": [
+        {
+          "h": "What is on show at Macfrut?",
+          "p": "The pre-harvest area covers biosolutions and digital technologies, irrigation, plant nursery, biotechnologies, agrisolar, and AI and robotics. The post-harvest area covers production and trade, the berry area, packaging, post-harvest technologies, refrigeration systems, and logistics and services. Kiwifruit is the focus product for 2027, alongside an international focus and partner region and a start-up area."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show runs from Tuesday to Thursday, 20–22 April 2027, at the Rimini Expo Centre. The organiser describes it as a B2B event bringing together producers, technology providers and international buyers, with Growtech named as a partner."
+        },
+        {
+          "h": "Exhibiting at Macfrut",
+          "p": "The organiser's site has sections on becoming an exhibitor, customised stands, a business matching service, and logo and document requirements; details sit on the exhibitor pages. At a fresh produce show the stand design should account for how the product looks under light, how samples are presented and where buyer meetings take place."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Macfrut wird als internationale Fachmesse für die gesamte Lieferkette von Obst und Gemüse vorgestellt. Sie findet vom 20. bis 22. April 2027 im Rimini Expo Centre in Rimini, Italien, statt; Veranstalter ist Cesena Fiera.",
+      "sections": [
+        {
+          "h": "Was wird auf der Macfrut gezeigt?",
+          "p": "Der Bereich vor der Ernte umfasst Biolösungen und digitale Technologien, Bewässerung, Jungpflanzen, Biotechnologie, Agri-Solar sowie KI und Robotik. Der Bereich nach der Ernte deckt Produktion und Handel, den Berry-Bereich, Verpackung, Nacherntetechnologien, Kühlsysteme sowie Logistik und Services ab. Fokusprodukt 2027 ist die Kiwi; hinzu kommen ein internationaler Fokus mit Partnerregion und ein Start-up-Bereich."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Die Messe findet von Dienstag bis Donnerstag, 20. bis 22. April 2027, im Rimini Expo Centre statt. Der Veranstalter beschreibt sie als B2B-Treffpunkt für Erzeuger, Technologieanbieter und internationale Einkäufer; Growtech wird als Partner genannt."
+        },
+        {
+          "h": "Als Aussteller auf der Macfrut",
+          "p": "Auf der Website des Veranstalters gibt es Rubriken zur Ausstellerteilnahme, zu individuellen Ständen, zum Business-Matching-Service sowie zu Logo- und Dokumentanforderungen; Details stehen auf den Ausstellerseiten. Bei einer Frischemesse muss das Standdesign die Wirkung des Produkts im Licht, die Mustersituation und den Ort für Einkäufergespräche berücksichtigen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "MT TSL",
+    "slugs": [
+      "mt-tsl"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://mttsl.pl/en/"
+    ],
+    "tr": {
+      "intro": "MT TSL, nakliye, spedisyon ve lojistik sektörünün uluslararası ticaret fuarıdır. Sekizinci baskı 20–22 Nisan 2027 tarihlerinde Varşova yakınlarındaki Nadarzyn'de, Ptak Warsaw Expo'nun D Salonu'nda yapılacak; organizatör Ptak Warsaw Expo.",
+      "sections": [
+        {
+          "h": "MT TSL'de hangi ürünler sergileniyor?",
+          "p": "Organizatörün sektör listesinde çekiciler, römorklar ve yarı römorklar, aksesuar ve ekipman, kasa üstü yapılar, akaryakıt istasyonları, atölye ekipmanları, lojistik operatörleri, forkliftler, hava, su ve demiryolu taşımacılığı ile depo ekipmanları yer alıyor. Katılımcılar arasında depo yönetimi ve rota planlama yazılımı, takip çözümleri, araç ve konteyner üreticileri, depo otomasyonu ile finans, leasing ve yakıt yönetimi sağlayıcıları var."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 20–22 Nisan 2027'de 10:00–17:00 saatleri arasında, Al. Katowicka 62, Nadarzyn adresindeki D Salonu'nda. Otopark ücretsiz. Aynı günlerde Warsaw Bus Expo ile organizatörün raylı sistem, madencilik, havacılık bakımı ve havalimanı teknolojileri fuarları da düzenleniyor; ayrıca Transport & Logistics Summit konferansı var."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Fuar nakliye, spedisyon ve lojistik profesyonellerine yönelik; bilet kaydı ücretsiz. Ziyaretçiler arasında nakliye ve lojistik şirketlerinin yöneticileri, spedisyon uzmanları, filo, depo ve dağıtım çalışanları ile satın alma ve tedarik zinciri uzmanları sayılıyor."
+        },
+        {
+          "h": "MT TSL'de stand açmak",
+          "p": "Organizatör sitesinde katılımcı olma, katılımcılar için organizasyon bilgileri, hazır tasarım stantlar ve indirilebilir belgeler bölümleri bulunuyor. Araç ve ekipman ağırlıklı bir fuarda stand, ürünün sahaya giriş ölçüsüne ve görüşme alanına göre planlanır; aynı salonda birden çok fuar olduğundan yönlendirme ve tabela okunurluğu önem taşır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "MT TSL is the international trade fair for transport, forwarding and logistics. Its eighth edition runs on 20–22 April 2027 in Hall D of Ptak Warsaw Expo in Nadarzyn near Warsaw, organised by Ptak Warsaw Expo.",
+      "sections": [
+        {
+          "h": "What is on show at MT TSL?",
+          "p": "The organiser's sector list includes semi-trucks, trailers and semi-trailers, accessories and equipment, truck bodies, fuel stations, workshop equipment, logistics operators, forklifts, air, water and rail transport, and warehouse equipment. Exhibitors include warehouse management and route-planning software providers, tracking solutions, truck, trailer and container manufacturers, warehouse automation, and finance, leasing and fuel management providers."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair is open 10:00–17:00 on 20–22 April 2027 in Hall D, Al. Katowicka 62, Nadarzyn, with free parking. Warsaw Bus Expo and the organiser's fairs for rail transport, mining, aviation maintenance and airport technology run at the same time, along with the Transport & Logistics Summit conference."
+        },
+        {
+          "h": "Who attends",
+          "p": "The fair is aimed at transport, forwarding and logistics professionals, and ticket registration is free. Visitors include managers and directors of transport and logistics companies, freight forwarding specialists, fleet, warehouse and distribution staff, and procurement and supply chain specialists."
+        },
+        {
+          "h": "Exhibiting at MT TSL",
+          "p": "The organiser's site has sections for becoming an exhibitor, organisational information for exhibitors, designed exhibition stands and downloadable documents. At a vehicle- and equipment-heavy show the stand is planned around how products get onto the floor and where meetings take place; with several fairs sharing the hall, signage legibility matters."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die MT TSL ist die internationale Fachmesse für Transport, Spedition und Logistik. Die achte Ausgabe findet vom 20. bis 22. April 2027 in Halle D des Ptak Warsaw Expo in Nadarzyn bei Warschau statt; Veranstalter ist Ptak Warsaw Expo.",
+      "sections": [
+        {
+          "h": "Was wird auf der MT TSL gezeigt?",
+          "p": "Die Branchenliste des Veranstalters nennt Sattelzugmaschinen, Anhänger und Auflieger, Zubehör und Ausrüstung, Aufbauten, Tankstellen, Werkstattausrüstung, Logistikdienstleister, Gabelstapler, Luft-, Wasser- und Schienenverkehr sowie Lagerausrüstung. Aussteller sind unter anderem Anbieter von Lagerverwaltungs- und Routenplanungssoftware, Tracking-Lösungen, Hersteller von Lkw, Anhängern und Containern, Lagerautomation sowie Finanz-, Leasing- und Kraftstoffmanagement-Anbieter."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Die Messe ist vom 20. bis 22. April 2027 täglich von 10:00 bis 17:00 Uhr in Halle D, Al. Katowicka 62, Nadarzyn, geöffnet; Parkplätze sind kostenlos. Zeitgleich finden die Warsaw Bus Expo und die Messen des Veranstalters zu Schienenverkehr, Bergbau, Flugzeugwartung und Flughafentechnik statt, dazu der Kongress Transport & Logistics Summit."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Die Messe richtet sich an Fachleute aus Transport, Spedition und Logistik; die Ticketregistrierung ist kostenlos. Zu den Besuchern zählen Führungskräfte von Transport- und Logistikunternehmen, Speditionsfachleute, Mitarbeiter aus Fuhrpark, Lager und Distribution sowie Einkaufs- und Supply-Chain-Spezialisten."
+        },
+        {
+          "h": "Als Aussteller auf der MT TSL",
+          "p": "Die Website des Veranstalters bietet Bereiche zur Ausstellerteilnahme, zu organisatorischen Informationen, zu fertig gestalteten Messeständen und zu Dokumenten zum Download. Bei einer fahrzeug- und geräteintensiven Messe wird der Stand nach Anlieferung der Exponate und dem Ort für Gespräche geplant; da sich mehrere Messen die Halle teilen, zählt gut lesbare Beschilderung."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Seafood Expo Global",
+    "slugs": [
+      "seafood-expo-global"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.seafoodexpo.com/global/exhibitor-faqs/"
+    ],
+    "tr": {
+      "intro": "Seafood Expo Global, deniz ürünleri sektörünün ticari fuarıdır ve Seafood Processing Global ile birlikte düzenleniyor. 20–22 Nisan 2027 tarihlerinde Barselona'daki Fira Barcelona Gran Via'da yapılacak; organizatör Diversified Communications. Fuar yalnızca nitelikli sektör profesyonellerine açık, halka kapalıdır.",
+      "sections": [
+        {
+          "h": "Seafood Expo Global'de neler var?",
+          "p": "Fuar deniz ürünleri ve su ürünleri yetiştiriciliği alanında B2B bir buluşma. Program içinde Seafood Processing Global, davetle katılınan Marine Money Seafood Finance Forum, Aquaculture Innovation Zone, Seafood Excellence Global Awards ve istiridye açma yarışması yer alıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 20 ve 21 Nisan'da 10:00–18:00, 22 Nisan'da 10:00–16:00 arasında açık. Yaka kartı olan katılımcılar salonlara 07:30'dan itibaren girebiliyor. Mekân Fira Barcelona Gran Via."
+        },
+        {
+          "h": "Ziyaret kuralları",
+          "p": "16 yaşın altındakiler bebekler dahil salonlara alınmıyor ve çocuk bakımı sağlanmıyor. Ürün numuneleri salon içinde tüketilmeli; dışarı çıkarılan numunelere çıkışlarda el konuyor ve hayır kurumlarına bağışlanıyor."
+        },
+        {
+          "h": "Seafood Expo Global'de stand açmak",
+          "p": "Dijital platform 2026 bitmeden kayıtlı 2027 katılımcılarına açılacak. AB ve Norveç'ten gelen katılımcılar fazla gıdayı Barselona Gıda Bankası'na bağışlayabiliyor; etiketler 20 Nisan'dan itibaren dağıtılıyor ve gönüllüler 22 Nisan'da 17:00'den itibaren bağışları topluyor. Numune ağırlıklı bir fuarda stand, soğutma ve servis düzenini, kuru ve ıslak çalışma alanlarını ve görüşme alanını birlikte çözmeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Seafood Expo Global is the seafood industry's trade event, held together with Seafood Processing Global. It runs on 20–22 April 2027 at Fira Barcelona Gran Via in Barcelona and is organised by Diversified Communications. Only qualified seafood industry professionals may attend; it is not open to the public.",
+      "sections": [
+        {
+          "h": "What is at Seafood Expo Global?",
+          "p": "The show is a business-to-business meeting for seafood and aquaculture. The programme includes Seafood Processing Global, the invitation-only Marine Money Seafood Finance Forum, an Aquaculture Innovation Zone, the Seafood Excellence Global Awards and an oyster shucking competition."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "Opening hours are 10:00–18:00 on 20 and 21 April and 10:00–16:00 on 22 April. Badged exhibitors can enter the halls from 07:30. The venue is Fira Barcelona Gran Via."
+        },
+        {
+          "h": "Visiting rules",
+          "p": "No one under 16, including infants, is admitted to the exhibit halls, and child care is not provided. Product samples must be consumed on the floor; samples taken out are confiscated at the exits and donated to charity."
+        },
+        {
+          "h": "Exhibiting at Seafood Expo Global",
+          "p": "The digital platform opens to registered 2027 exhibitors before the end of 2026. Exhibitors from the EU and Norway may donate surplus food to the Food Bank of Barcelona; stickers are handed out from 20 April and volunteers collect donations from 17:00 on 22 April. At a sample-led show the stand has to solve chilling and service, clean and prep zones, and the meeting area together."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Seafood Expo Global ist die Fachmesse der Fisch- und Meeresfrüchtebranche und findet gemeinsam mit der Seafood Processing Global statt. Sie läuft vom 20. bis 22. April 2027 in der Fira Barcelona Gran Via in Barcelona; Veranstalter ist Diversified Communications. Zutritt haben nur qualifizierte Fachleute der Branche, die Messe ist nicht öffentlich.",
+      "sections": [
+        {
+          "h": "Was bietet die Seafood Expo Global?",
+          "p": "Die Messe ist ein B2B-Treffpunkt für Meeresfrüchte und Aquakultur. Im Programm sind die Seafood Processing Global, das nur auf Einladung zugängliche Marine Money Seafood Finance Forum, eine Aquaculture Innovation Zone, die Seafood Excellence Global Awards und ein Austernöffnungswettbewerb."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Geöffnet ist am 20. und 21. April von 10:00 bis 18:00 Uhr und am 22. April von 10:00 bis 16:00 Uhr. Aussteller mit Badge haben ab 07:30 Uhr Zutritt zu den Hallen. Veranstaltungsort ist die Fira Barcelona Gran Via."
+        },
+        {
+          "h": "Besucherregeln",
+          "p": "Personen unter 16 Jahren, auch Säuglinge, haben keinen Zutritt zu den Hallen; eine Kinderbetreuung gibt es nicht. Produktproben müssen auf dem Gelände verzehrt werden; mitgenommene Proben werden an den Ausgängen eingezogen und karitativ gespendet."
+        },
+        {
+          "h": "Als Aussteller auf der Seafood Expo Global",
+          "p": "Die digitale Plattform öffnet vor Ende 2026 für registrierte Aussteller 2027. Aussteller aus der EU und Norwegen können überschüssige Lebensmittel an die Lebensmittelbank Barcelona spenden; Aufkleber gibt es ab dem 20. April, Freiwillige holen die Spenden am 22. April ab 17:00 Uhr ab. Auf einer probenorientierten Messe muss der Stand Kühlung und Service, Zubereitungsbereiche und Gesprächszone gemeinsam lösen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Warsaw Bus Expo",
+    "slugs": [
+      "warsaw-bus-expo"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://warsawbusexpo.eu/en/"
+    ],
+    "tr": {
+      "intro": "Warsaw Bus Expo, toplu taşıma için uluslararası ticaret fuarıdır. 20–22 Nisan 2027 tarihlerinde, 10:00–17:00 saatleri arasında, Varşova yakınlarındaki Nadarzyn'de Ptak Warsaw Expo'nun D Salonu'nda yapılacak; organizatör Ptak Warsaw Expo.",
+      "sections": [
+        {
+          "h": "Warsaw Bus Expo'da neler sergileniyor?",
+          "p": "Katılımcılar arasında otobüs ve midibüs üreticileri, filo yönetimi sağlayıcıları, bilet ve ödeme şirketleri, durak ve şarj altyapısı üreticileri, elektrikli ve hibrit araç üreticileri, yolcu bilgilendirme ve trafik yönetimi sağlayıcıları, izleme ve güvenlik firmaları, bakım ve modernizasyon hizmetleri, akıllı ulaşım çözümleri ve araştırma enstitüleri sayılıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar Al. Katowicka 62, Nadarzyn adresindeki D Salonu'nda, otopark ücretsiz. Aynı günlerde MT TSL ile organizatörün raylı sistem, madencilik, havacılık bakımı ve havalimanı teknolojileri fuarları ve bir Means of Transport Forum konferansı düzenleniyor. Organizatör bir madalya töreniyle dört kategoride katılımcıları ödüllendiriyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Ücretsiz bilet kaydı sektör ziyaretçilerine açık. Organizatör ziyaretçiler arasında ithalatçı ve ihracatçıları, ulaşım ve üretim şirketlerinin yöneticilerini, yerel yönetim temsilcilerini, yatırımcıları, öğrencileri ve toplu taşıma meraklılarını sayıyor."
+        },
+        {
+          "h": "Warsaw Bus Expo'da stand açmak",
+          "p": "Organizatör sitesinde katılımcı olma, katılımcılar için organizasyon bilgileri, hazır tasarım stantlar ve indirilebilir belgeler bölümleri var. Araç sergilenen bir fuarda stand alanı aracın salona giriş ölçüsüne, çevresindeki dolaşıma ve araç içi gösterim sırasına göre planlanır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Warsaw Bus Expo is the international trade fair for public transport. It runs on 20–22 April 2027, 10:00–17:00, in Hall D of Ptak Warsaw Expo in Nadarzyn near Warsaw, organised by Ptak Warsaw Expo.",
+      "sections": [
+        {
+          "h": "What is on show at Warsaw Bus Expo?",
+          "p": "Exhibitors include bus and coach manufacturers, fleet management providers, ticketing and payment companies, bus stop and charging infrastructure makers, electric and hybrid vehicle manufacturers, passenger information and traffic management providers, monitoring and safety companies, maintenance and modernisation services, smart transport solution providers and research institutes."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair is in Hall D, Al. Katowicka 62, Nadarzyn, with free parking. MT TSL and the organiser's fairs for rail transport, mining, aviation maintenance and airport technology take place at the same time, along with a Means of Transport Forum conference. A medal ceremony honours exhibitors in four categories."
+        },
+        {
+          "h": "Who attends",
+          "p": "Free ticket registration is open to industry visitors. The organiser lists importers and exporters, leaders of transport and manufacturing companies, local government representatives, investors, students and public transport enthusiasts among the audience."
+        },
+        {
+          "h": "Exhibiting at Warsaw Bus Expo",
+          "p": "The organiser's site has sections for becoming an exhibitor, organisational information for exhibitors, designed exhibition stands and downloadable documents. When vehicles are on show, the stand area is planned around the vehicle's entry dimensions, circulation around it and the order of walk-through demonstrations."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Warsaw Bus Expo ist die internationale Fachmesse für den öffentlichen Nahverkehr. Sie findet vom 20. bis 22. April 2027 täglich von 10:00 bis 17:00 Uhr in Halle D des Ptak Warsaw Expo in Nadarzyn bei Warschau statt; Veranstalter ist Ptak Warsaw Expo.",
+      "sections": [
+        {
+          "h": "Was wird auf der Warsaw Bus Expo gezeigt?",
+          "p": "Zu den Ausstellern zählen Bus- und Reisebushersteller, Anbieter von Flottenmanagement, Ticketing- und Zahlungsunternehmen, Hersteller von Haltestellen- und Ladeinfrastruktur, Hersteller von Elektro- und Hybridfahrzeugen, Anbieter von Fahrgastinformation und Verkehrsmanagement, Überwachungs- und Sicherheitsfirmen, Wartung und Modernisierung, Smart-Transport-Lösungen und Forschungsinstitute."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Die Messe findet in Halle D, Al. Katowicka 62, Nadarzyn, statt; Parkplätze sind kostenlos. Zeitgleich laufen die MT TSL und die Messen des Veranstalters zu Schienenverkehr, Bergbau, Flugzeugwartung und Flughafentechnik sowie das Konferenzprogramm Means of Transport Forum. Eine Medaillenverleihung zeichnet Aussteller in vier Kategorien aus."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Die kostenlose Ticketregistrierung steht Fachbesuchern offen. Der Veranstalter nennt Importeure und Exporteure, Führungskräfte aus Transport und Fertigung, Vertreter lokaler Verwaltungen, Investoren, Studierende und Nahverkehrsinteressierte."
+        },
+        {
+          "h": "Als Aussteller auf der Warsaw Bus Expo",
+          "p": "Die Website des Veranstalters bietet Bereiche zur Ausstellerteilnahme, zu organisatorischen Informationen, zu fertig gestalteten Messeständen und zu Dokumenten zum Download. Werden Fahrzeuge gezeigt, richtet sich die Standfläche nach den Einfahrmaßen, den Wegen um das Fahrzeug und der Abfolge der Vorführungen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Urban Steel Expo",
+    "slugs": [
+      "urban-steel-expo"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.use-expo.com",
+      "https://www.messe-duesseldorf.com/en/Trade_Fairs_Events/Trade_fairs_national_international"
+    ],
+    "tr": {
+      "intro": "Urban Steel Expo, kesme ve kaynak sektörü için Messe Düsseldorf'un geliştirdiği bir fuar konseptidir; teknolojiyi, iş dünyasını ve etkinlik kültürünü bir araya getiriyor. Fuar 20–23 Nisan 2027 tarihlerinde Düsseldorf'ta yapılacak ve dört yılda bir düzenleniyor.",
+      "sections": [
+        {
+          "h": "Urban Steel Expo'da hangi ürünler sergileniyor?",
+          "p": "Ürün grupları kesme, metal kaynağı ve kaynak teknolojisi, mekanik birleştirme, yüzey teknolojisi ve ısıl işlem, gazlar, sarf ve ilave malzemeler, kalite güvencesi, ekipman, güvenlik ve sağlık ile fason hizmetler ve dijitalleşme. Organizatör 2027 için dijitalleşme ve Endüstri 4.0, otomasyon ve robotik, yapay zekâ, eklemeli imalat, sürdürülebilirlik ve enerji verimliliği ile yüksek performanslı lazer kesimi başlıklarını öne çıkarıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Açılış saatleri Salı–Perşembe 10:00–18:00, Cuma 10:00–16:00. Organizatör 2027 için 15.000'den fazla ticari ziyaretçi ve 130'dan fazla ülkeden katılım bekliyor; ziyaretçilerin yüzde 70'inin ticari ziyaretçi olması, bunların yarısının karar vericilerden oluşması öngörülüyor."
+        },
+        {
+          "h": "Eş zamanlı program",
+          "p": "Kaynak ve çelik sektörüne yönelik yıllık etkinlik Urban Steel Rockstars, MingleMakers UG ve Messe Düsseldorf işbirliğiyle fuara dahil ve masterclass oturumları içeriyor."
+        },
+        {
+          "h": "Urban Steel Expo'da stand açmak",
+          "p": "Organizatörün sayfalarında çevrimiçi kayıt, stand maliyet hesaplayıcısı, katılımcı kartları, stand yüklenicisi portalı ve çevrimiçi sipariş sistemi bulunuyor. Kesme ve kaynak ekipmanı sergilenen bir fuarda stand, canlı gösterim alanının havalandırmasını, gürültüsünü ve izleyici akışını görüşme alanından ayırarak planlamalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Urban Steel Expo is a trade fair concept for the cutting and welding industry developed by Messe Düsseldorf, combining technology, business and event culture. It takes place on 20–23 April 2027 in Düsseldorf and is held every four years.",
+      "sections": [
+        {
+          "h": "What is on show at Urban Steel Expo?",
+          "p": "Product groups are cutting, welding of metals and welding technology, mechanical joining, surface technology and heat treatment, gases, supplies and filler materials, quality assurance, equipment, safety and health, and subcontracting and digitisation. For 2027 the organiser highlights digitalisation and Industry 4.0, automation and robotics, AI and machine learning, additive manufacturing, sustainability and energy efficiency, and high-performance laser cutting."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "Opening hours are Tuesday to Thursday 10:00–18:00 and Friday 10:00–16:00. For 2027 the organiser expects more than 15,000 trade visitors from more than 130 countries, with a projected 70 percent trade visitor share, half of them in decision-making positions."
+        },
+        {
+          "h": "Accompanying programme",
+          "p": "Urban Steel Rockstars, an annual event for the welding and steel industry, is integrated into the fair through a cooperation between MingleMakers UG and Messe Düsseldorf and includes masterclasses."
+        },
+        {
+          "h": "Exhibiting at Urban Steel Expo",
+          "p": "The organiser's pages offer online registration, a stand cost calculator, exhibitor passes, a stand constructor portal and an online order system. At a cutting and welding show the stand should separate the live demonstration area, with its ventilation, noise and audience flow, from the meeting area."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Urban Steel Expo ist ein von der Messe Düsseldorf entwickeltes Messekonzept für die Schneid- und Schweißbranche, das Technologie, Business und Eventkultur verbindet. Sie findet vom 20. bis 23. April 2027 in Düsseldorf statt und wird alle vier Jahre veranstaltet.",
+      "sections": [
+        {
+          "h": "Was wird auf der Urban Steel Expo gezeigt?",
+          "p": "Die Produktgruppen sind Schneiden, Metallschweißen und Schweißtechnik, mechanisches Fügen, Oberflächentechnik und Wärmebehandlung, Gase, Hilfs- und Zusatzstoffe, Qualitätssicherung, Ausrüstung, Sicherheit und Gesundheit sowie Lohnfertigung und Digitalisierung. Für 2027 hebt der Veranstalter Digitalisierung und Industrie 4.0, Automatisierung und Robotik, KI und maschinelles Lernen, additive Fertigung, Nachhaltigkeit und Energieeffizienz sowie Hochleistungs-Laserschneiden hervor."
+        },
+        {
+          "h": "Termin und Messegelände",
+          "p": "Geöffnet ist Dienstag bis Donnerstag von 10:00 bis 18:00 Uhr und Freitag von 10:00 bis 16:00 Uhr. Für 2027 erwartet der Veranstalter mehr als 15.000 Fachbesucher aus über 130 Ländern; der Fachbesucheranteil soll bei 70 Prozent liegen, die Hälfte davon in entscheidungsbefugten Positionen."
+        },
+        {
+          "h": "Begleitprogramm",
+          "p": "Urban Steel Rockstars, eine jährliche Veranstaltung der Schweiß- und Stahlbranche, ist durch eine Kooperation von MingleMakers UG und Messe Düsseldorf in die Messe integriert und umfasst Masterclasses."
+        },
+        {
+          "h": "Als Aussteller auf der Urban Steel Expo",
+          "p": "Die Seiten des Veranstalters bieten Online-Anmeldung, einen Standkostenrechner, Ausstellerausweise, ein Standbauer-Portal und ein Online-Bestellsystem. Auf einer Schneid- und Schweißmesse trennt der Stand die Live-Vorführzone mit Lüftung, Lärm und Publikumsstrom vom Gesprächsbereich."
+        }
+      ]
+    }
   }
 ]

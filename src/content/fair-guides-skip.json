@@ -518,5 +518,25 @@
     "slug": "fieravicola",
     "reason": "Resmî site iki denemede HTTP 500 verdi",
     "date": "2026-12-04"
+  },
+  {
+    "slug": "rda-group-travel-expo",
+    "reason": "Koelnmesse listesi yalnız tarih ve tek satırlık tanım veriyor; organizatör, hedef kitle ve katılımcı bilgisi resmî sayfada yok, rda.de okunmadı.",
+    "date": "2026-12-04"
+  },
+  {
+    "slug": "intermat-paris",
+    "reason": "intermatconstruction.com 403 döndürüyor; içerik okunamadı.",
+    "date": "2026-12-04"
+  },
+  {
+    "slug": "expocam",
+    "reason": "Ana sayfada katılımcı/ziyaretçi sayaçları boş, ürün grupları ve katılımcı süreci yazmıyor; bilgi yetersiz.",
+    "date": "2026-12-04"
+  },
+  {
+    "slug": "sanliurfa-enerji-insaat-yapi-ve-dekorasyon-fuari",
+    "reason": "usfuar.com 2027 değil 16–19 Nisan 2026 3. baskıyı gösteriyor, mekân ve ürün grupları yok; bilgi yetersiz.",
+    "date": "2026-12-04"
   }
 ]
