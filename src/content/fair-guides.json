@@ -18004,5 +18004,602 @@
         }
       ]
     }
+  },
+  {
+    "name": "Salone del Mobile.Milano",
+    "slugs": [
+      "salone-del-mobile-milano"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.salonemilano.it/en"
+    ],
+    "tr": {
+      "intro": "Salone del Mobile.Milano, mobilya ve ev tekstili sektörünün İtalya'da düzenlenen uluslararası tasarım fuarıdır. 1961'de İtalyan mobilya ve dekorasyon ihracatını desteklemek için kurulan fuar, 13–18 Nisan 2027 tarihlerinde Fiera Milano Rho'da yapılacak.",
+      "sections": [
+        {
+          "h": "Salone'de hangi ürünler sergileniyor?",
+          "p": "Fuar mutfak mobilyası, dolap ve saklama çözümleri, kanepe ve koltuklar, yataklar, banyo mobilyası, çalışma masaları ve istasyonları, oturma grupları, masalar ve sehpalar ile aksesuarları kapsıyor. Resmî site Salone Internazionale del Mobile'nin yanında Uluslararası Aksesuar Fuarı, Workplace 3.0, S.Project, EuroCucina / FTK (mutfak teknolojileri), Uluslararası Banyo Fuarı, Salone Raritas, Euroluce ve SaloneSatellite bölümlerini listeliyor."
+        },
+        {
+          "h": "Tarih ve fuar alanı",
+          "p": "Fuar 13–18 Nisan 2027 tarihleri arasında Fiera Milano, Rho'da düzenleniyor. 2027 programında Euroluce ve Salone Raritas öne çıkıyor; Salone Contract 2027 için ayrı bir ana plan yayımlanmış durumda."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör sitesinde profesyoneller, basın ve halk (tasarım meraklıları, öğrenciler) için ayrı kayıt profilleri bulunuyor. Bazı içerikler yalnızca davetli konuklara, katılımcılara veya kayıtlı ziyaretçilere açık; bilet ve giriş koşulları ayrı bir sayfada yer alıyor."
+        },
+        {
+          "h": "Salone'de stand açmak",
+          "p": "Katılmak isteyen firmalar resmî sitedeki 'How to participate' sayfası üzerinden başvuruyor. Katılımcılara özel bölümde katalog, marka sayfaları ve showroom haritası yer alıyor; her katılımcı için ürün sayısı sınırı bulunuyor. Mobilya ve tasarım fuarında stand, ürünün ölçeğini ve malzemesini ışık altında gösterecek kurgudan oluşur: sergilenen parça sayısı kısıtlı olduğu için her birinin çevresinde dolaşılabilecek boşluk bırakmak stand planının ilk kararıdır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Salone del Mobile.Milano is Italy's international design fair for furniture and furnishings. Founded in 1961 to promote Italian furniture and furnishings exports, the 2027 edition takes place from 13 to 18 April 2027 at Fiera Milano, Rho.",
+      "sections": [
+        {
+          "h": "What is on show at the Salone?",
+          "p": "The fair covers kitchen furniture, cabinets and storage, sofas and armchairs, beds, bathroom furniture, desks and workstations, seating, tables and coffee tables, and accessories. The official site lists the Salone Internazionale del Mobile alongside the International Furnishing Accessories Exhibition, Workplace 3.0, S.Project, EuroCucina / FTK (kitchen technology), the International Bathroom Exhibition, Salone Raritas, Euroluce and SaloneSatellite."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair runs from 13 to 18 April 2027 at Fiera Milano, Rho. Euroluce and Salone Raritas are featured in the 2027 programme, and a separate masterplan has been published for Salone Contract 2027."
+        },
+        {
+          "h": "Who attends",
+          "p": "The organiser's site has separate registration profiles for industry professionals, press and the general public, including design enthusiasts and students. Some content is limited to invited guests, exhibitors or registered visitors; ticket and admission details sit on a separate page."
+        },
+        {
+          "h": "Exhibiting at the Salone",
+          "p": "Companies apply through the 'How to participate' page of the official site. An exhibitors' area offers the catalogue, brand pages and a showroom map, and each exhibitor is limited to a maximum number of products. With few pieces on show, the first stand decision is leaving enough space around each one to walk around it and see material and scale under light."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Der Salone del Mobile.Milano ist die internationale Designmesse der italienischen Möbel- und Einrichtungsbranche. Sie wurde 1961 gegründet, um den Export italienischer Möbel zu fördern, und findet 2027 vom 13. bis 18. April auf dem Fiera Milano in Rho statt.",
+      "sections": [
+        {
+          "h": "Was wird auf dem Salone gezeigt?",
+          "p": "Die Messe deckt Küchenmöbel, Schränke und Stauraumlösungen, Sofas und Sessel, Betten, Badmöbel, Schreibtische und Arbeitsplätze, Sitzmöbel, Tische und Couchtische sowie Accessoires ab. Die offizielle Website nennt neben dem Salone Internazionale del Mobile die Internationale Einrichtungsaccessoires-Ausstellung, Workplace 3.0, S.Project, EuroCucina / FTK (Küchentechnik), die Internationale Badausstellung, Salone Raritas, Euroluce und SaloneSatellite."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe läuft vom 13. bis 18. April 2027 auf dem Fiera Milano in Rho. Im Programm 2027 stehen Euroluce und Salone Raritas im Vordergrund; für Salone Contract 2027 wurde ein eigener Masterplan veröffentlicht."
+        },
+        {
+          "h": "Besucher",
+          "p": "Auf der Website des Veranstalters gibt es getrennte Registrierungsprofile für Fachbesucher, Presse und Öffentlichkeit, darunter Designinteressierte und Studierende. Einige Inhalte sind eingeladenen Gästen, Ausstellern oder registrierten Besuchern vorbehalten; Ticket- und Zutrittsinformationen stehen auf einer eigenen Seite."
+        },
+        {
+          "h": "Als Aussteller auf dem Salone",
+          "p": "Unternehmen bewerben sich über die Seite 'How to participate' der offiziellen Website. Ein Ausstellerbereich bietet Katalog, Markenseiten und einen Showroom-Plan; pro Aussteller gilt eine Höchstzahl an Produkten. Bei wenigen gezeigten Stücken ist die erste Standentscheidung, um jedes Stück genug Raum zu lassen, damit Material und Größe im Licht erlebbar sind."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Warsaw Pack",
+    "slugs": [
+      "warsaw-pack"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://warsawpack.pl/en/"
+    ],
+    "tr": {
+      "intro": "Warsaw Pack, ambalaj teknolojisi ve ambalaj makineleri alanında düzenlenen uluslararası ticaret fuarıdır. 12. baskısı 13–15 Nisan 2027 tarihlerinde, organizatör Ptak Warsaw Expo'nun Nadarzyn'deki fuar merkezinde yapılacak.",
+      "sections": [
+        {
+          "h": "Warsaw Pack'te hangi ürünler sergileniyor?",
+          "p": "Resmî site on iki ürün grubu sayıyor: ambalaj makineleri ve üretim hatları, ambalaj filmleri ve malzemeleri, etiketleme, kodlama ve ambalaj baskısı, robotik, otomasyon ve Endüstri 4.0, kalite kontrol, tartım ve muayene, lojistik ve depolama, üretim yazılımları, sürdürülebilir ambalaj ve geri dönüşüm, endüstriyel bileşenler, gıda ve ilaç sektörü ambalajı, ambalaj tasarımı ve markalama ile sektör dernekleri."
+        },
+        {
+          "h": "Tarih ve fuar alanı",
+          "p": "Fuar 13–15 Nisan 2027 günlerinde 10:00–17:00 arasında, Al. Katowicka 62, Nadarzyn adresindeki Ptak Warsaw Expo'nun E ve F salonlarında yapılıyor. Organizatör mekânı Polonya'nın en büyük fuar alanı olarak tanıtıyor ve otopark ücretsiz."
+        },
+        {
+          "h": "Eş zamanlı etkinlikler",
+          "p": "Fuarla aynı günlerde Warsaw PACKTECH Konferansı (konuşmalar, atölyeler, panel tartışmaları), Uluslararası Yapay Zekâ, Teknolojik Yenilik ve Akıllı Robotik Haftası, teknoloji girişimleri fuarı, yapay zekâ uygulamaları ve iş süreçleri otomasyonu fuarı ile yapay zekâlı tüketici elektroniği fuarı listeleniyor."
+        },
+        {
+          "h": "Warsaw Pack'te stand açmak",
+          "p": "Katılımcı bölümünde 2027 fuar teklifi, organizasyon bilgileri, stand tasarım seçenekleri ve indirilebilir belgeler yer alıyor; ziyaretçi kaydı ücretsiz. Makine ve hat sergileyen bir standda planın ana ölçütü, makinenin çalışırken gösterilebileceği açık alan ve ziyaretçinin çevresinde durabileceği yürüme genişliğidir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Warsaw Pack is the international trade fair for packaging technology and packaging equipment. Its 12th edition runs from 13 to 15 April 2027 at the Ptak Warsaw Expo exhibition centre in Nadarzyn, near Warsaw.",
+      "sections": [
+        {
+          "h": "What is on show at Warsaw Pack?",
+          "p": "The official site lists twelve sectors: packaging machinery and production lines; films and packaging materials; labelling, coding and package printing; robotics, automation and Industry 4.0; quality control, weighing and inspection; logistics, warehousing and transport; production software; sustainable packaging and recycling; industrial components, pneumatics and engineering; packaging for the food and pharmaceutical industries; packaging design, branding and finishing; and industry associations."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair is open on 13–15 April 2027, 10:00–17:00, in Halls E and F of Ptak Warsaw Expo, Al. Katowicka 62, 05-830 Nadarzyn. The organiser describes the venue as the largest exhibition space in Poland, and parking is free."
+        },
+        {
+          "h": "Co-located events",
+          "p": "The programme lists the Warsaw PACKTECH Conference with lectures, workshops and panel discussions, an International Week of Artificial Intelligence, Technological Innovation and Intelligent Robotics, a technology start-up fair, a fair for AI applications and business process automation, and a fair for AI-powered consumer electronics."
+        },
+        {
+          "h": "Exhibiting at Warsaw Pack",
+          "p": "The exhibitor section offers the 2027 trade fair offer, organisational information, stand design options and downloadable documents; visitor registration is free. For a stand showing machinery and lines, the plan starts from open floor where a machine can run, with enough walking width for visitors to stand around it."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Warsaw Pack ist die internationale Fachmesse für Verpackungstechnik und Verpackungsmaschinen. Ihre 12. Ausgabe findet vom 13. bis 15. April 2027 im Messezentrum Ptak Warsaw Expo in Nadarzyn bei Warschau statt.",
+      "sections": [
+        {
+          "h": "Was wird auf der Warsaw Pack gezeigt?",
+          "p": "Die offizielle Website nennt zwölf Bereiche: Verpackungsmaschinen und Produktionslinien; Folien und Verpackungsmaterialien; Etikettierung, Kennzeichnung und Verpackungsdruck; Robotik, Automatisierung und Industrie 4.0; Qualitätskontrolle, Wiegen und Prüfen; Logistik, Lagerung und Transport; Produktionssoftware; nachhaltige Verpackung und Recycling; Industriekomponenten, Pneumatik und Maschinenbau; Verpackungen für Lebensmittel und Pharmazie; Verpackungsdesign, Branding und Veredelung; Branchenverbände."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe ist am 13.–15. April 2027 von 10:00 bis 17:00 Uhr in den Hallen E und F von Ptak Warsaw Expo, Al. Katowicka 62, 05-830 Nadarzyn geöffnet. Der Veranstalter bezeichnet das Gelände als größte Ausstellungsfläche Polens; das Parken ist kostenlos."
+        },
+        {
+          "h": "Parallelveranstaltungen",
+          "p": "Im Programm stehen die Warsaw PACKTECH Konferenz mit Vorträgen, Workshops und Podiumsdiskussionen, eine internationale Woche für Künstliche Intelligenz, technologische Innovation und intelligente Robotik, eine Messe für Technologie-Start-ups, eine Messe für KI-Anwendungen und Prozessautomatisierung sowie eine Messe für KI-gestützte Unterhaltungselektronik."
+        },
+        {
+          "h": "Als Aussteller auf der Warsaw Pack",
+          "p": "Der Ausstellerbereich bietet das Messeangebot 2027, organisatorische Informationen, Standdesign-Optionen und Dokumente zum Download; die Besucherregistrierung ist kostenlos. Bei einem Stand mit Maschinen und Linien beginnt die Planung mit freier Fläche, auf der eine Maschine laufen kann, und genug Gangbreite, damit Besucher darum herum stehen können."
+        }
+      ]
+    }
+  },
+  {
+    "name": "WorldFood Poland",
+    "slugs": [
+      "worldfood-poland"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.worldfood.pl/en/"
+    ],
+    "tr": {
+      "intro": "WorldFood Poland, gıda sektörüne yönelik uluslararası bir B2B fuarıdır; organizatör Polonya'nın en büyük gıda B2B fuarı olarak tanıtıyor. 13. baskısı 13–15 Nisan 2027 tarihlerinde Varşova'daki EXPO XXI'de yapılacak.",
+      "sections": [
+        {
+          "h": "Hangi ürünler sergileniyor?",
+          "p": "Fuar alkollü ve alkolsüz yiyecek-içecek ürünlerini, organik, fonksiyonel ve takviye edici ürünleri, gıda hammaddeleri ve katkı maddelerini, ayrıca gıda sektörüne yönelik teknoloji, ambalaj ve hizmetleri kapsıyor. Üretim, işleme ve perakende satış zincirinin tamamı hedefleniyor."
+        },
+        {
+          "h": "Tarih ve fuar alanı",
+          "p": "Fuar 13–15 Nisan 2027 günlerinde 10:00–15:00 saatleri arasında, I. Prądzyńskiego Caddesi 12/14 adresindeki EXPO XXI Warszawa'da yapılıyor. Bu baskı SMAKKi Gastro Fuarı ile birlikte düzenleniyor."
+        },
+        {
+          "h": "Program ve ziyaretçi profili",
+          "p": "Resmî site üreticileri perakende zinciri alıcıları, HoReCa temsilcileri, distribütörler ve ithalatçılarla buluşturan bir fuar olarak tanımlıyor. Programda panel tartışmaları, konferanslar, ücretsiz uzman danışmanlığı, barista ve şef yarışmaları, canlı yemek gösterileri, ulusal pavyonlar, Yeni Ürünler ve Altın Madalya ödülü ile bitki bazlı beslenme bölümü yer alıyor."
+        },
+        {
+          "h": "WorldFood Poland'da stand açmak",
+          "p": "Başvuru, sitedeki stand talep formu veya iletişim sayfası üzerinden başlıyor; katılım avantajları, sponsorluk paketleri ve stand yapım seçenekleri sitede anlatılıyor. İsteyen firmalar alıcılarla önceden görüşme ayarlayan iş eşleştirme hizmetinden yararlanabiliyor. Gıda standında ürün tadımı ve alıcı görüşmesi aynı alanda yapıldığından, sergi reyonu ile oturma düzeni birbirinden ayrı planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "WorldFood Poland is an international B2B food fair that its organiser presents as the largest B2B fair in Poland devoted to the food industry. Its 13th edition takes place on 13–15 April 2027 at EXPO XXI in Warsaw.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "The fair covers food and drink products including alcohol; organic, functional and dietary supplement products; food raw materials and additives; and technologies, packaging and services for the food industry, spanning production, processing and retail."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair is open on 13–15 April 2027, 10:00–15:00, at EXPO XXI Warszawa, 12/14 I. Prądzyńskiego Street. This edition is held together with the SMAKKi Gastro Fair."
+        },
+        {
+          "h": "Programme and visitors",
+          "p": "The official site says the fair connects producers with retail chain buyers, HoReCa representatives, distributors and importers. The programme includes discussion panels, conferences, free expert consultations, barista and chef competitions, live cooking shows, National Pavilions, New Products, the Gold Medal Award and a plant-based section."
+        },
+        {
+          "h": "Exhibiting at WorldFood Poland",
+          "p": "Participation starts with the stand inquiry form or the contact page; the site describes participation benefits, sponsorship packages and stand construction options. Exhibitors can also use the business matchmaking service to arrange meetings with buyers before the fair. Because tasting and buyer meetings happen in the same space, the display counter and the seating area should be planned separately."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die WorldFood Poland ist eine internationale B2B-Lebensmittelmesse, die der Veranstalter als größte B2B-Messe Polens für die Lebensmittelbranche bezeichnet. Die 13. Ausgabe findet vom 13. bis 15. April 2027 im EXPO XXI in Warschau statt.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Die Messe umfasst Lebensmittel und Getränke einschließlich Alkohol, Bio-, funktionelle und Nahrungsergänzungsprodukte, Rohstoffe und Zusatzstoffe sowie Technologien, Verpackung und Dienstleistungen für die Lebensmittelindustrie, von der Produktion über die Verarbeitung bis zum Einzelhandel."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe ist am 13.–15. April 2027 von 10:00 bis 15:00 Uhr im EXPO XXI Warszawa, I. Prądzyńskiego Straße 12/14, geöffnet. Diese Ausgabe findet gemeinsam mit der SMAKKi Gastro Messe statt."
+        },
+        {
+          "h": "Programm und Besucher",
+          "p": "Laut offizieller Website bringt die Messe Hersteller mit Einkäufern von Handelsketten, HoReCa-Vertretern, Distributoren und Importeuren zusammen. Im Programm stehen Podiumsdiskussionen, Konferenzen, kostenlose Expertenberatung, Barista- und Kochwettbewerbe, Live-Kochshows, Nationenpavillons, Neuheiten, der Goldmedaillen-Preis und ein Bereich für pflanzliche Ernährung."
+        },
+        {
+          "h": "Als Aussteller auf der WorldFood Poland",
+          "p": "Die Teilnahme beginnt über das Standanfrage-Formular oder die Kontaktseite; die Website beschreibt Teilnahmevorteile, Sponsoringpakete und Standbau-Optionen. Aussteller können außerdem den Business-Matchmaking-Service nutzen, um vor der Messe Treffen mit Einkäufern zu vereinbaren. Da Verkostung und Einkäufergespräche im selben Raum stattfinden, sollten Präsentationstheke und Sitzbereich getrennt geplant werden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "AERO Friedrichshafen",
+    "slugs": [
+      "aero"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.aero-expo.com/"
+    ],
+    "tr": {
+      "intro": "AERO Friedrichshafen, genel havacılık için düzenlenen fuardır; resmî site kendini genel havacılığın önde gelen fuarı olarak tanıtıyor. 2027 baskısı 14–17 Nisan 2027 tarihlerinde Almanya'da, Bodensee kıyısındaki Friedrichshafen'de yapılacak.",
+      "sections": [
+        {
+          "h": "AERO'da neler sergileniyor?",
+          "p": "Sergi kapsamında planörler, ultralight uçaklar, piston motorlu uçaklar, helikopterler ve iş havacılığı yer alıyor. Fuar alanı on iki salondan ve bir statik sergi alanından oluşuyor. Program alanları arasında Business Aviation Show Hub, Sürdürülebilir Havacılık, AERO Hidrojen ve Batarya Zirvesi, AERO Sürdürülebilirlik Zirvesi, AERO GA Akademi, AERO İnovasyon Sahnesi ve WAI Connect & Brunch sayılıyor."
+        },
+        {
+          "h": "Tarih ve yer",
+          "p": "Fuar 14–17 Nisan 2027 tarihlerinde Friedrichshafen'de yapılıyor. Aynı markanın 2027 takviminde AERO South Africa (9–11 Haziran, Lanseria), AERO ASIA (11–14 Kasım, Zhuhai) ve AERO Middle East x Sand & Fun (7–11 Aralık, Al Thumamah) etkinlikleri de bulunuyor."
+        },
+        {
+          "h": "AERO'da stand açmak",
+          "p": "Katılımcılar AERO 2027 için çevrim içi kayıt sayfası üzerinden başvuruyor; sitede katılımcı SSS'si, sponsorluk seçenekleri, fuar hazırlıkları, katılım yönergeleri ve teknik bilgiler yer alıyor. Havacılık standında uçak veya büyük bir parça sergileniyorsa, stand mimarisi parçanın etrafındaki dolaşım alanını ve görüşme bölümünü ona göre kurmalıdır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "AERO Friedrichshafen is the trade fair for general aviation, which the official site presents as the leading show for the sector. The 2027 edition runs from 14 to 17 April 2027 in Friedrichshafen on Lake Constance, Germany.",
+      "sections": [
+        {
+          "h": "What is on show at AERO?",
+          "p": "The exhibition covers gliders, ultralights, piston aircraft, helicopters and business aviation. The site mentions twelve exhibition halls and a static display. Programme areas include the Business Aviation Show Hub, Sustainable Aviation, the AERO Hydrogen & Battery Summit, the AERO Sustainability Summit, the AERO GA Academy, the AERO Innovation Stage and WAI Connect & Brunch."
+        },
+        {
+          "h": "Dates and place",
+          "p": "The fair takes place from 14 to 17 April 2027 in Friedrichshafen. The same brand's 2027 calendar also lists AERO South Africa (9–11 June, Lanseria), AERO ASIA (11–14 November, Zhuhai) and AERO Middle East x Sand & Fun (7–11 December, Al Thumamah)."
+        },
+        {
+          "h": "Exhibiting at AERO",
+          "p": "Exhibitors register for AERO 2027 through an online registration page; the site also provides exhibitor FAQs, sponsorship options, trade fair preparation, exhibiting guidelines and technical information. When an aircraft or a large item is on show, the stand architecture has to build circulation space and the meeting area around it."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die AERO Friedrichshafen ist die Fachmesse für die Allgemeine Luftfahrt, die die offizielle Website als führende Show der Branche bezeichnet. Die Ausgabe 2027 findet vom 14. bis 17. April 2027 in Friedrichshafen am Bodensee statt.",
+      "sections": [
+        {
+          "h": "Was wird auf der AERO gezeigt?",
+          "p": "Die Ausstellung umfasst Segelflugzeuge, Ultraleichtflugzeuge, Kolbenmotorflugzeuge, Hubschrauber und Business Aviation. Die Website nennt zwölf Messehallen und eine Static Display. Zu den Programmbereichen gehören der Business Aviation Show Hub, Sustainable Aviation, der AERO Hydrogen & Battery Summit, der AERO Sustainability Summit, die AERO GA Academy, die AERO Innovation Stage und WAI Connect & Brunch."
+        },
+        {
+          "h": "Termin und Ort",
+          "p": "Die Messe findet vom 14. bis 17. April 2027 in Friedrichshafen statt. Im Kalender 2027 derselben Marke stehen außerdem AERO South Africa (9.–11. Juni, Lanseria), AERO ASIA (11.–14. November, Zhuhai) und AERO Middle East x Sand & Fun (7.–11. Dezember, Al Thumamah)."
+        },
+        {
+          "h": "Als Aussteller auf der AERO",
+          "p": "Aussteller registrieren sich für die AERO 2027 über eine Online-Anmeldeseite; die Website bietet außerdem Aussteller-FAQ, Sponsoringoptionen, Messevorbereitung, Ausstellerrichtlinien und technische Informationen. Wird ein Flugzeug oder ein großes Exponat gezeigt, muss die Standarchitektur Bewegungsfläche und Besprechungsbereich darum herum aufbauen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Exposanità",
+    "slugs": [
+      "exposanita"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.exposanita.it/en/"
+    ],
+    "tr": {
+      "intro": "Exposanità, sağlık ve sosyal sağlık sektörüne yönelik ürün ve hizmetlerin sergilendiği fuardır; organizatörü Bolonya merkezli BOS S.r.l. Fuar artık tek yıllara kaydırıldı ve 2027 baskısı 14–16 Nisan 2027 tarihlerinde BolognaFiere'de yapılacak.",
+      "sections": [
+        {
+          "h": "Fuar neleri kapsıyor?",
+          "p": "Organizatöre göre fuar sağlık ve sosyal sağlık alanındaki ürün ve hizmetleri bir araya getiriyor. 2027 baskısı yenilenmiş bir format, yeni içerikler ve yeni deneyimler vadediyor; tematik alanlar ve özel girişimler sitede başlıklar halinde duyuruluyor."
+        },
+        {
+          "h": "Tarih ve fuar alanı",
+          "p": "Fuar 14–16 Nisan 2027 tarihlerinde BolognaFiere'de yapılıyor. Organizatör 2026 baskısı için 345 firma, 194 konferans ve atölye, 832 konuşmacı ve 19.127 ziyaretçi bildiriyor."
+        },
+        {
+          "h": "Exposanità'da stand açmak",
+          "p": "Katılmak isteyen firmalar organizatörün katılımcı ofisiyle iletişime geçiyor; ofis bilgi veriyor ve firmaya özel katılım planı hazırlıyor. Sitede 'neden katılmalı' bölümü ve katılımcı belgeleri bulunuyor. Sağlık fuarında stand, ürün demosu ile kısa görüşmeyi ayırabilen, hijyenik ve kolay silinen yüzeylerden kurulan bir plan gerektirir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Exposanità is the exhibition of products and services for the healthcare and social-healthcare sector, organised by BOS S.r.l. of Bologna. The fair is moving to odd years, and the 2027 edition takes place on 14–16 April 2027 at BolognaFiere.",
+      "sections": [
+        {
+          "h": "What does the fair cover?",
+          "p": "According to the organiser, the fair brings together products and services for healthcare and social healthcare. The 2027 edition promises a renewed format, new content and new experiences, with thematic areas and special initiatives announced on the site."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair takes place on 14–16 April 2027 at BolognaFiere. For the 2026 edition the organiser reports 345 companies, 194 conferences and workshops, 832 speakers and 19,127 visitors."
+        },
+        {
+          "h": "Exhibiting at Exposanità",
+          "p": "Interested companies contact the organiser's exhibitor office, which provides information and develops a customised participation plan. The site has a 'Why exhibit' section and exhibitor documents. At a healthcare fair the stand needs a plan that separates product demonstration from short meetings, built from hygienic, easy-to-wipe surfaces."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Exposanità ist die Ausstellung für Produkte und Dienstleistungen des Gesundheits- und Sozialwesens, veranstaltet von BOS S.r.l. aus Bologna. Die Messe wechselt in ungerade Jahre; die Ausgabe 2027 findet vom 14. bis 16. April 2027 auf dem BolognaFiere statt.",
+      "sections": [
+        {
+          "h": "Was deckt die Messe ab?",
+          "p": "Laut Veranstalter vereint die Messe Produkte und Dienstleistungen aus dem Gesundheits- und Sozialwesen. Die Ausgabe 2027 verspricht ein erneuertes Format, neue Inhalte und neue Erlebnisse; Themenbereiche und Sonderinitiativen werden auf der Website angekündigt."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet am 14.–16. April 2027 auf dem BolognaFiere statt. Für die Ausgabe 2026 nennt der Veranstalter 345 Unternehmen, 194 Konferenzen und Workshops, 832 Referenten und 19.127 Besucher."
+        },
+        {
+          "h": "Als Aussteller auf der Exposanità",
+          "p": "Interessierte Unternehmen wenden sich an das Ausstellerbüro des Veranstalters, das informiert und einen individuellen Teilnahmeplan erarbeitet. Die Website enthält einen Bereich 'Warum ausstellen' und Ausstellerdokumente. Auf einer Gesundheitsmesse braucht der Stand einen Plan, der Produktvorführung und kurze Gespräche trennt und aus hygienischen, leicht abwischbaren Oberflächen besteht."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Cosmofarma",
+    "slugs": [
+      "cosmofarma"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.cosmofarma.com/"
+    ],
+    "tr": {
+      "intro": "Cosmofarma, İtalya eczacılık sektörünün önde gelen etkinliği olarak tanıtılan fuardır; organizatörü Bolonya'daki BOS S.r.l. 2027 baskısı 15–17 Nisan 2027 tarihlerinde BolognaFiere'de yapılacak.",
+      "sections": [
+        {
+          "h": "Cosmofarma nedir?",
+          "p": "Resmî site fuarı yıl boyu süren bir etkinlik olarak anlatıyor: markaları oluşturmak veya güçlendirmek, işi desteklemek, sektörü bir araya getirmek, eğilimleri göstermek ve eğitim vermek hedefleniyor. Teknik ortaklar arasında Henoto, Cosmetica Italia ve IQVIA, destekçiler arasında Federfarma, Fondazione Francesco Cannavò ve UTIFAR yer alıyor; FOFI, ENPAF ve FENAGIFAR himaye veriyor."
+        },
+        {
+          "h": "Tarih ve yol haritası",
+          "p": "Fuar 15–17 Nisan 2027 tarihlerinde BolognaFiere'de yapılıyor. 2027 öncesinde üç duraklı bir Roadshow düzenlendi; ikinci durak 15 Kasım'da Lucca'da, üçüncü ve son durak Torino'da gerçekleşti."
+        },
+        {
+          "h": "Cosmofarma'da stand açmak",
+          "p": "Firmalar katılımcı sekreteryasından bilgi veya kişiye özel katılım teklifi isteyebiliyor; sitede 'neden katılmalı' ve katılımcı belgeleri sayfaları bulunuyor. Eczacılık sektörüne yönelik bir standda ürün raf düzeni ile eczacıyla yapılacak görüşme alanı aynı planda çözülmeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Cosmofarma is presented as the leading event of the pharmacy world in Italy, organised by BOS S.r.l. of Bologna. The 2027 edition takes place on 15–17 April 2027 at BolognaFiere.",
+      "sections": [
+        {
+          "h": "What is Cosmofarma?",
+          "p": "The official site describes an event that is active all year: building or strengthening brands, supporting business, bringing the community together, showing trends and offering training. Technical partners include Henoto, Cosmetica Italia and IQVIA, supporters include Federfarma, Fondazione Francesco Cannavò and UTIFAR, and FOFI, ENPAF and FENAGIFAR give patronage."
+        },
+        {
+          "h": "Dates and roadmap",
+          "p": "The fair runs on 15–17 April 2027 at BolognaFiere. Ahead of 2027 a three-stop Roadshow was held; the second stop was in Lucca on 15 November and the third and final stop was in Turin."
+        },
+        {
+          "h": "Exhibiting at Cosmofarma",
+          "p": "Companies can ask the exhibitor secretariat for information or a personalised participation proposal; the site has 'Why exhibit' and exhibitor documents pages. At a stand aimed at pharmacists, the product shelf layout and the area for talking with a pharmacist have to be solved in the same plan."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Cosmofarma wird als führende Veranstaltung der italienischen Apothekenwelt präsentiert und von BOS S.r.l. aus Bologna organisiert. Die Ausgabe 2027 findet am 15.–17. April 2027 auf dem BolognaFiere statt.",
+      "sections": [
+        {
+          "h": "Was ist die Cosmofarma?",
+          "p": "Die offizielle Website beschreibt eine Veranstaltung, die das ganze Jahr aktiv ist: Marken aufbauen oder stärken, das Geschäft unterstützen, die Gemeinschaft zusammenbringen, Trends zeigen und Weiterbildung anbieten. Zu den technischen Partnern zählen Henoto, Cosmetica Italia und IQVIA, zu den Unterstützern Federfarma, Fondazione Francesco Cannavò und UTIFAR; FOFI, ENPAF und FENAGIFAR übernehmen die Schirmherrschaft."
+        },
+        {
+          "h": "Termin und Roadshow",
+          "p": "Die Messe läuft vom 15. bis 17. April 2027 auf dem BolognaFiere. Vor 2027 gab es eine Roadshow mit drei Stationen; die zweite Station war am 15. November in Lucca, die dritte und letzte in Turin."
+        },
+        {
+          "h": "Als Aussteller auf der Cosmofarma",
+          "p": "Unternehmen können beim Ausstellersekretariat Informationen oder ein individuelles Teilnahmeangebot anfordern; die Website hat Seiten 'Warum ausstellen' und Ausstellerdokumente. Bei einem Stand für Apotheker müssen Produktregal und Gesprächsbereich im selben Plan gelöst werden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Expomed Eurasia",
+    "slugs": [
+      "expomed-eurasia"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.expomedistanbul.com"
+    ],
+    "tr": {
+      "intro": "Expomed Eurasia, İstanbul'da düzenlenen tıbbi ürünler ve sağlık teknolojileri fuarıdır. 15–18 Nisan 2027 tarihlerinde Tüyap Fuar ve Kongre Merkezi'nde yapılacak; sitede fuar sağlık sektörünün tek çatı altında buluştuğu bir nokta olarak anlatılıyor.",
+      "sections": [
+        {
+          "h": "Expomed'de hangi ürünler sergileniyor?",
+          "p": "Ürün grupları elektro-medikal cihazlar ile tıbbi ve laboratuvar teknolojileri, ortopedi, fizyoterapi ve rehabilitasyon, tıbbi sarf ve tek kullanımlık ürünler, hastane inşaatı ve sağlık tesisi yönetimi ile OTC (reçetesiz) ürünlerden oluşuyor. Yeni bölüm Expovet hayvan sağlığı, klinik teknolojiler, teşhis ve profesyonel çözümleri kapsıyor ve aynı tarihlerde yapılıyor. Fuarda ayrıca bir İnovasyon Alanı ve etkinlik programı bulunuyor."
+        },
+        {
+          "h": "Tarih, saat ve rakamlar",
+          "p": "Ziyaret saatleri 15–17 Nisan'da 10:00–18:00, 18 Nisan'da 10:00–17:00. Organizatöre göre 2026 baskısında 25 ülkeden 527 katılımcı firma yer aldı, 134 ülkeden toplam 19.308 ziyaretçi geldi."
+        },
+        {
+          "h": "Expomed'de stand açmak",
+          "p": "Stand alanı katılım formuyla kiralanıyor; sitede 'neden katılmalı', sunulan hizmetler ve katılımcı SSS'si yer alıyor. Tıbbi cihaz standında cihaz demosu ile doktor görüşmesi farklı hızlarda ilerler: gösterim bölümünü giriş yönüne, görüşme bölümünü arkaya almak ziyaretçi akışını rahatlatır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Expomed Eurasia is the medical products and health technology fair held in Istanbul. It takes place on 15–18 April 2027 at the Tüyap Fair and Congress Center; the site presents it as a meeting point where the health sector comes together under one roof.",
+      "sections": [
+        {
+          "h": "What is on show at Expomed?",
+          "p": "Product groups are electro-medical equipment and medical and laboratory technologies, orthopaedics, physiotherapy and rehabilitation, medical consumables and single-use products, hospital construction and medical facility management, and OTC products. A new section, Expovet, covers animal health, clinical technologies, diagnostics and professional solutions and runs on the same dates. The fair also has an Innovation Area and an event programme."
+        },
+        {
+          "h": "Dates, hours and figures",
+          "p": "Visiting hours are 10:00–18:00 on 15–17 April and 10:00–17:00 on 18 April. For the 2026 edition the organiser reports 527 exhibiting companies from 25 countries and 19,308 visitors from 134 countries."
+        },
+        {
+          "h": "Exhibiting at Expomed",
+          "p": "Stand space is rented through a participation form; the site covers why to exhibit, available services and an exhibitor FAQ. At a medical device stand, demonstrations and doctor conversations move at different paces: putting the demonstration area toward the entrance and the meeting area behind it eases visitor flow."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Expomed Eurasia ist die Messe für Medizinprodukte und Gesundheitstechnologie in Istanbul. Sie findet vom 15. bis 18. April 2027 im Tüyap Messe- und Kongresszentrum statt; die Website beschreibt sie als Treffpunkt, an dem die Gesundheitsbranche unter einem Dach zusammenkommt.",
+      "sections": [
+        {
+          "h": "Was wird auf der Expomed gezeigt?",
+          "p": "Die Produktgruppen sind Elektromedizin sowie medizinische und Labortechnik, Orthopädie, Physiotherapie und Rehabilitation, medizinische Verbrauchs- und Einwegprodukte, Krankenhausbau und Gesundheitseinrichtungsmanagement sowie OTC-Produkte. Der neue Bereich Expovet umfasst Tiergesundheit, klinische Technologien, Diagnostik und professionelle Lösungen und findet zeitgleich statt. Die Messe hat außerdem einen Innovation Area und ein Veranstaltungsprogramm."
+        },
+        {
+          "h": "Termin, Zeiten und Zahlen",
+          "p": "Die Besuchszeiten sind am 15.–17. April 10:00–18:00 Uhr und am 18. April 10:00–17:00 Uhr. Für die Ausgabe 2026 nennt der Veranstalter 527 ausstellende Unternehmen aus 25 Ländern und 19.308 Besucher aus 134 Ländern."
+        },
+        {
+          "h": "Als Aussteller auf der Expomed",
+          "p": "Standfläche wird über ein Teilnahmeformular gemietet; die Website erklärt, warum man ausstellen sollte, nennt verfügbare Services und bietet eine Aussteller-FAQ. An einem Stand für Medizintechnik laufen Vorführungen und Arztgespräche unterschiedlich schnell: Vorführbereich zum Eingang, Gesprächsbereich nach hinten entlastet den Besucherfluss."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Mobila Expo",
+    "slugs": [
+      "mobila-expo"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "http://mobila-expo.ro/info-vizitatori/"
+    ],
+    "tr": {
+      "intro": "Mobila Expo, mobilya, aksesuar ve iç tasarım fuarıdır; Bükreş'te Romexpo'da düzenleniyor ve #TotulPentruCasaTa2027 konseptinin parçası. Fuar koleksiyonların özel fiyatlarla satışına odaklanıyor; 2027 baskısı 15–18 Nisan tarihlerinde yapılacak.",
+      "sections": [
+        {
+          "h": "Hangi ürünler sergileniyor?",
+          "p": "Oturma odası, yatak odası, mutfak, yemek odası, ofis ve ticari alan mobilyaları, özel üretim mobilya, saklama çözümleri, aksesuarlar, dekor, tekstil, aydınlatma ve tasarım objeleri."
+        },
+        {
+          "h": "Tarih, saat ve ziyaretçi bilgileri",
+          "p": "Fuar 15–17 Nisan 2027'de (Perşembe–Cumartesi) 10:00–18:00, 18 Nisan'da (Pazar) 10:00–16:00 açık. Adres Romexpo, Bd. Mărăști 65-67, Bükreş; yaya girişleri A, B ve C kapıları. Giriş bileti günlük 20 lei ve 15–18 Nisan'daki tüm etkinlikler için geçerli; otopark B, C ve E alanlarında saati 5 lei."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Fuar iç mimarlar, mimarlar, gayrimenkul geliştiriciler, otelciler ve perakendecilerden oluşan sektör profesyonellerine ve genel halka açık. Sektör ziyaretçileri ROMEXPO uygulaması üzerinden kayıt yaptırıyor."
+        },
+        {
+          "h": "Mobila Expo'da stand açmak",
+          "p": "Katılımcı bölümünde 2027 kayıt formları ve koşulları, ticari sunum ile genel teknik ve katılım koşulları bulunuyor. Hem halkın hem sektörün geldiği bir mobilya fuarında stand, ürünün yanı sıra özel fiyatlı koleksiyonun okunabilir bir şekilde sergilenmesini ve ölçü almak isteyen ziyaretçi için kısa bir görüşme köşesini gerektirir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Mobila Expo is a furniture, accessories and interior design fair held at Romexpo in Bucharest, part of the #TotulPentruCasaTa2027 concept and focused on selling collections at special prices. The 2027 edition runs on 15–18 April.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "Living room, bedroom, kitchen, dining, office and commercial-space furniture, custom furniture, storage solutions, accessories, decor, textiles, lighting and design objects."
+        },
+        {
+          "h": "Dates, hours and visitor information",
+          "p": "The fair is open on 15–17 April 2027 (Thursday to Saturday), 10:00–18:00, and on 18 April (Sunday), 10:00–16:00. The address is Romexpo, Bd. Mărăști 65-67, Bucharest, with pedestrian access through gates A, B and C. An entry ticket costs 20 lei per day and is valid for all events from 15 to 18 April; parking in areas B, C and E costs 5 lei per hour."
+        },
+        {
+          "h": "Who attends",
+          "p": "The fair is open to trade professionals, including interior designers, architects, real estate developers, hoteliers and retailers, and to the general public. Trade visitors register in the ROMEXPO app."
+        },
+        {
+          "h": "Exhibiting at Mobila Expo",
+          "p": "The exhibitor section has the 2027 registration forms and conditions, a commercial presentation and the general technical and participation conditions. At a furniture fair that draws both the public and the trade, the stand has to show the products and the special-price collection in a readable way, and offer a short meeting corner for visitors who want to take measurements."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Mobila Expo ist eine Messe für Möbel, Accessoires und Innenarchitektur im Romexpo in Bukarest, Teil des Konzepts #TotulPentruCasaTa2027, mit Schwerpunkt auf dem Verkauf von Kollektionen zu Sonderpreisen. Die Ausgabe 2027 findet vom 15. bis 18. April statt.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Wohnzimmer-, Schlafzimmer-, Küchen-, Esszimmer-, Büro- und Gewerbemöbel, Möbel nach Maß, Stauraumlösungen, Accessoires, Dekor, Textilien, Beleuchtung und Designobjekte."
+        },
+        {
+          "h": "Termin, Zeiten und Besucherinformationen",
+          "p": "Die Messe ist am 15.–17. April 2027 (Donnerstag bis Samstag) von 10:00 bis 18:00 Uhr und am 18. April (Sonntag) von 10:00 bis 16:00 Uhr geöffnet. Adresse ist Romexpo, Bd. Mărăști 65-67, Bukarest; Fußgängerzugang über die Tore A, B und C. Die Eintrittskarte kostet 20 Lei pro Tag und gilt für alle Veranstaltungen vom 15. bis 18. April; das Parken in den Bereichen B, C und E kostet 5 Lei pro Stunde."
+        },
+        {
+          "h": "Besucher",
+          "p": "Die Messe steht Fachleuten, darunter Innenarchitekten, Architekten, Immobilienentwicklern, Hoteliers und Einzelhändlern, sowie der breiten Öffentlichkeit offen. Fachbesucher registrieren sich in der ROMEXPO-App."
+        },
+        {
+          "h": "Als Aussteller auf der Mobila Expo",
+          "p": "Der Ausstellerbereich enthält die Anmeldeformulare und Bedingungen 2027, eine kommerzielle Präsentation sowie die allgemeinen technischen und Teilnahmebedingungen. Auf einer Möbelmesse, die Publikum und Fachbesucher anzieht, muss der Stand die Produkte und die Sonderpreis-Kollektion lesbar zeigen und eine kurze Gesprächsecke für Besucher bieten, die Maß nehmen möchten."
+        }
+      ]
+    }
+  },
+  {
+    "name": "World of Mobility (WOM)",
+    "slugs": [
+      "world-of-mobility-wom"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.tuyap.com.tr/fuarlar/world-of-mobility"
+    ],
+    "tr": {
+      "intro": "World of Mobility (WOM), akaryakıt ve akaryakıt dışı ürün ve hizmetleri, oto yıkama sistemlerini, elektrikli araçları, şarj teknolojilerini, yeni nesil yakıtları, enerji depolamayı ve mobilite teknolojilerini kapsayan bir fuardır. 18. baskı 15–17 Nisan 2027 tarihlerinde İstanbul'da yapılacak.",
+      "sections": [
+        {
+          "h": "Fuarın geçmişi",
+          "p": "WOM, uzun yıllardır düzenlenen Uluslararası Petrol İstanbul Fuarı'nın devamıdır; kapsam genişleyince adı WOM 2027 – World of Mobility olarak değiştirildi. Organizatör Enerji Fuarcılık Organizasyon; fuar sayfası Tüyap sitesinde yer alıyor."
+        },
+        {
+          "h": "Tarih ve fuar alanı",
+          "p": "Fuar 15–17 Nisan 2027 tarihlerinde, 10:00–18:00 saatleri arasında Tüyap Fuar ve Kongre Merkezi'nde düzenleniyor. Hedef, enerji ve mobilite sektörünün ulusal ve uluslararası paydaşlarını bir araya getirmek."
+        },
+        {
+          "h": "WOM'da stand açmak",
+          "p": "Fuar sayfasındaki 'Katılımcı olmak istiyorum' bağlantısı fuarın internet sitesindeki katılım talep formuna gidiyor; ziyaretçiler için de 'Ziyaretçi olmak istiyorum' bağlantısı bulunuyor. Akaryakıt, şarj ve mobilite alanında bir standda, ürün veya şarj ünitesi gibi büyük parçalar ile görüşme alanı arasında net bir yürüme akışı kurmak planın ilk kararıdır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "World of Mobility (WOM) is a fair covering fuel and non-fuel products and services, car wash systems, electric vehicles, charging technologies, next-generation fuels, energy storage and mobility technologies. The 18th edition takes place on 15–17 April 2027 in Istanbul.",
+      "sections": [
+        {
+          "h": "Background",
+          "p": "WOM continues the International Petroleum Istanbul Fair, held for many years; as its scope expanded it was renamed WOM 2027 – World of Mobility. The organiser is Enerji Fuarcılık Organizasyon, and the fair's page is hosted on the Tüyap website."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair is held on 15–17 April 2027, 10:00–18:00, at the Tüyap Fair and Congress Center. Its aim is to bring together national and international stakeholders from the energy and mobility sectors."
+        },
+        {
+          "h": "Exhibiting at WOM",
+          "p": "The 'I want to participate' link on the fair page leads to the participation request form on the fair's website, and a matching 'I want to visit' link serves visitors. At a stand for fuel, charging or mobility, the first planning decision is a clear walking route between large items such as a charging unit and the meeting area."
+        }
+      ]
+    },
+    "de": {
+      "intro": "World of Mobility (WOM) ist eine Messe für Kraftstoff- und Nicht-Kraftstoff-Produkte und -Dienstleistungen, Autowaschanlagen, Elektrofahrzeuge, Ladetechnologien, Kraftstoffe der nächsten Generation, Energiespeicherung und Mobilitätstechnologien. Die 18. Ausgabe findet vom 15. bis 17. April 2027 in Istanbul statt.",
+      "sections": [
+        {
+          "h": "Hintergrund",
+          "p": "WOM setzt die seit vielen Jahren veranstaltete Internationale Petroleum Istanbul Messe fort; mit dem erweiterten Umfang wurde sie in WOM 2027 – World of Mobility umbenannt. Veranstalter ist Enerji Fuarcılık Organizasyon; die Messeseite liegt auf der Tüyap-Website."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet am 15.–17. April 2027 von 10:00 bis 18:00 Uhr im Tüyap Messe- und Kongresszentrum statt. Ziel ist es, nationale und internationale Akteure der Energie- und Mobilitätsbranche zusammenzubringen."
+        },
+        {
+          "h": "Als Aussteller auf der WOM",
+          "p": "Der Link 'Ich möchte teilnehmen' auf der Messeseite führt zum Teilnahmeformular auf der Website der Messe; für Besucher gibt es einen entsprechenden Link 'Ich möchte besuchen'. An einem Stand für Kraftstoff, Laden oder Mobilität ist die erste Planungsentscheidung ein klarer Laufweg zwischen großen Exponaten wie einer Ladeeinheit und dem Gesprächsbereich."
+        }
+      ]
+    }
   }
 ]

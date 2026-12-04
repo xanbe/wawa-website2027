@@ -498,5 +498,10 @@
     "slug": "lubricant-expo-middle-east",
     "reason": "DWTC sayfasında yalnız tarih, salon ve 'Trade Only' var; ürün grupları, katılımcı süreci ve sayı yok, bilgi yetersiz",
     "date": "2026-12-04"
+  },
+  {
+    "slug": "yenikapi-boat-show-nisan",
+    "reason": "Resmî site artifuar.com iki denemede HTTP 503 verdi",
+    "date": "2026-12-04"
   }
 ]
