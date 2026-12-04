@@ -483,5 +483,20 @@
     "slug": "high-point-market-spring",
     "reason": "Resmî sayfada ürün kategorisi, katılımcı ve ziyaretçi bilgisi yok, yetersiz bilgi.",
     "date": "2026-12-03"
+  },
+  {
+    "slug": "isaf-exclusive",
+    "reason": "Resmî site marmarafuar.com.tr'de ISAF Exclusive Ankara sayfası yok; isaffuari.com yalnız ISAF International (İstanbul, 29 Eyl–2 Eki 2027) anlatıyor, Ankara baskısı için bilgi yok",
+    "date": "2026-12-04"
+  },
+  {
+    "slug": "interfresh-interfood-eurasia-spring-antalya",
+    "reason": "Resmî site (euroasiainterfresh.com) iki denemede HTTP 503 verdi",
+    "date": "2026-12-04"
+  },
+  {
+    "slug": "lubricant-expo-middle-east",
+    "reason": "DWTC sayfasında yalnız tarih, salon ve 'Trade Only' var; ürün grupları, katılımcı süreci ve sayı yok, bilgi yetersiz",
+    "date": "2026-12-04"
   }
 ]

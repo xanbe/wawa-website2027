@@ -17490,5 +17490,519 @@
         }
       ]
     }
+  },
+  {
+    "name": "RAPID + TCT",
+    "slugs": [
+      "rapid-tct"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.rapid3devent.com/"
+    ],
+    "tr": {
+      "intro": "RAPID + TCT, Kuzey Amerika'nın ileri üretim ve endüstriyel 3B baskı etkinliği olarak tanıtılan, konferans, sergi ve networking programını bir araya getiren bir fuardır. Organizatörü SME'dir. 2027 baskısı ABD'nin Detroit kentinde yapılacak.",
+      "sections": [
+        {
+          "h": "Fuarda hangi ürünler sergileniyor?",
+          "p": "Sergi alanı endüstriyel 3B baskı teknolojilerinin yanı sıra otomasyon, muayene, yazılım ve son işlem çözümlerini kapsıyor. Organizatör, 450'den fazla teknoloji sağlayıcısının sergi alanında yer aldığını ve konferansta 160'tan fazla teknik sunum bulunduğunu belirtiyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Konferans 12–15 Nisan 2027, sergi ise 13–15 Nisan 2027 tarihlerinde Detroit'teki Huntington Place'te yapılacak."
+        },
+        {
+          "h": "Eş zamanlı etkinlik",
+          "p": "Aynı organizatörün yürüttüğü AeroDef | Michigan, havacılık ve savunma üretim teknolojilerini kompozit, otomasyon, eklemeli üretim ve dijital araçlarla birlikte ele alıyor."
+        },
+        {
+          "h": "RAPID + TCT'de stand açmak",
+          "p": "Organizatörün sitesinde stand başvurusu için 'Neden sergilemeli', sponsorluk fırsatları ve bilgi talebi sayfaları ile bir katılımcı portalı bulunuyor. Teknoloji fuarlarında stand, makinelerin çalışırken görülebileceği ve görüşme alanının ayrı tutulduğu bir düzen gerektirir; ağır ekipman için zemin yükü ve elektrik düzenini kurulumdan önce katılımcı kılavuzundan teyit etmek gerekir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "RAPID + TCT is presented as North America's leading advanced manufacturing and industrial 3D printing event, combining a conference, exhibits and networking. SME produces the show, and the 2027 edition takes place in Detroit, USA.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "The exhibit floor covers industrial 3D printing technology together with automation, inspection, software and post-processing solutions. The organiser cites more than 450 technology providers on the show floor and more than 160 technical presentations in the conference."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The conference runs 12–15 April 2027 and the exhibits 13–15 April 2027 at Huntington Place, Detroit, Michigan."
+        },
+        {
+          "h": "Co-located event",
+          "p": "AeroDef | Michigan, also produced by SME, covers aerospace and defence manufacturing technologies including composites, automation, additive and digital tools."
+        },
+        {
+          "h": "Exhibiting at RAPID + TCT",
+          "p": "The organiser's site links to Why Exhibit, sponsorship opportunities, an information request and an event portal for exhibitors. Technology booths work best when machines can be seen running and the meeting area is kept apart; for heavy equipment, check floor load and power requirements in the exhibitor manual before build-up."
+        }
+      ]
+    },
+    "de": {
+      "intro": "RAPID + TCT ist nach eigener Darstellung Nordamerikas führende Veranstaltung für moderne Fertigung und industriellen 3D-Druck und verbindet Konferenz, Ausstellung und Networking. Veranstalter ist SME; die Ausgabe 2027 findet in Detroit in den USA statt.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Die Ausstellung umfasst industrielle 3D-Drucktechnologien sowie Automatisierung, Prüfung, Software und Nachbearbeitung. Laut Veranstalter sind mehr als 450 Technologieanbieter auf der Ausstellungsfläche vertreten, und die Konferenz bietet über 160 Fachvorträge."
+        },
+        {
+          "h": "Termine und Veranstaltungsort",
+          "p": "Die Konferenz läuft vom 12. bis 15. April 2027, die Ausstellung vom 13. bis 15. April 2027 im Huntington Place in Detroit, Michigan."
+        },
+        {
+          "h": "Parallele Veranstaltung",
+          "p": "AeroDef | Michigan, ebenfalls von SME veranstaltet, behandelt Fertigungstechnologien der Luft- und Raumfahrt und Verteidigung, darunter Verbundwerkstoffe, Automatisierung, additive Verfahren und digitale Werkzeuge."
+        },
+        {
+          "h": "Ausstellen auf der RAPID + TCT",
+          "p": "Die Website des Veranstalters verweist auf Seiten zu Ausstellerargumenten, Sponsoring, Informationsanfragen und ein Ausstellerportal. Technologiestände funktionieren am besten, wenn Maschinen im Betrieb zu sehen sind und der Gesprächsbereich getrennt liegt; bei schwerem Gerät sollten Bodenlast und Stromanschluss vor dem Aufbau im Ausstellerhandbuch geprüft werden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "DMEA",
+    "slugs": [
+      "dmea"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://messe-muenchen.de/en/events/dmea-2027.html",
+      "https://www.dmea.de/en/"
+    ],
+    "tr": {
+      "intro": "DMEA, Avrupa'nın dijital sağlık alanındaki önde gelen etkinliği olarak tanıtılıyor; sağlık hizmetlerinde dijitalleşmeyi uygulama, BT, siyaset ve bilim açısından bir araya getiriyor. Sitede bvitg organizatör olarak anılıyor, telif satırında Messe München GmbH yer alıyor. 2027 baskısı fuarın Münih'teki yeni konumundaki ilk baskısı.",
+      "sections": [
+        {
+          "h": "Konular ve program",
+          "p": "2027 kongresinin başlıkları arasında sağlıkta yapay zekâ, veri, altyapı ve dijital egemenlik, sektörler arası iş birliği, kullanıcı bakışı, hasta odaklılık, yatırım ve uluslararası bakış açıları var. Programda kongre oturumları, usta sınıfları, rehberli turlar, Solutions Hub, girişim ve kariyer alanları ile DMEA Awards bulunuyor."
+        },
+        {
+          "h": "Tarihler ve ziyaretçi profili",
+          "p": "Fuar 13–15 Nisan 2027 tarihlerinde Münih'te yapılacak. Bilet satışı çevrimiçi; ziyaretçiler sektör profesyonelleri, gazeteciler ise akreditasyonla giriyor. Organizatöre göre DMEA 2026'ya yaklaşık 22.000 katılımcı geldi, 900 katılımcı firma yaklaşık 30 ülkeden katıldı, 550 konuşmacı ve 200 oturum yer aldı."
+        },
+        {
+          "h": "Fuar neden sektör için önemli?",
+          "p": "BT, klinik uygulama ve politika temsilcilerini aynı çatı altında topladığı için sağlık BT'si tedarikçileri için ana buluşma noktalarından biri olarak sunuluyor."
+        },
+        {
+          "h": "DMEA'da stand açmak",
+          "p": "Organizatörün sitesinde başvuru ve fiyatlar, tarihler ve süreler, katılımcı mağazası ve stand yapımı, pazarlama hizmetleri, lojistik ve danışmanlık bölümleri yer alıyor; fiyat ve süre bilgisi için resmî siteden teyit edilmelidir. Dijital sağlık standında yazılım gösterimleri için sessiz demo noktaları ve randevulu görüşme alanı planlanır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "DMEA is presented as Europe's leading event for digital health, bringing together practice, IT, politics and science around digitalisation in healthcare. The site lists bvitg as organiser, and the copyright line names Messe München GmbH. The 2027 edition is the first at the fair's new location in Munich.",
+      "sections": [
+        {
+          "h": "Topics and programme",
+          "p": "The 2027 congress themes include AI in healthcare, data, infrastructure and digital sovereignty, cross-sector collaboration, the user perspective, patient first, investment and translation, and international perspectives. The programme has congress sessions, master classes, guided tours, a Solutions Hub, start-up and career areas, and the DMEA Awards."
+        },
+        {
+          "h": "Dates and visitors",
+          "p": "The show runs 13–15 April 2027 in Munich. Tickets are sold online for trade visitors, and journalists need accreditation. According to the organiser, DMEA 2026 had about 22,000 attendees, 900 exhibitors from almost 30 countries, 550 speakers and 200 sessions."
+        },
+        {
+          "h": "Why it matters for the sector",
+          "p": "By putting clinical practice, IT and policy under one roof, the event is positioned as a main meeting point for health IT suppliers."
+        },
+        {
+          "h": "Exhibiting at DMEA",
+          "p": "The organiser's site has sections on application and prices, dates and deadlines, the exhibitor shop and stand construction, marketing services, logistics and advice; confirm prices and deadlines on the official site. For a digital health booth, quiet demo points for software and a separate area for scheduled meetings are the usual planning priorities."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die DMEA wird als Europas führende Veranstaltung für Digital Health vorgestellt und verbindet Praxis, IT, Politik und Wissenschaft rund um die Digitalisierung im Gesundheitswesen. Auf der Website erscheint der bvitg als Veranstalter, im Copyright steht die Messe München GmbH. Die Ausgabe 2027 ist die erste am neuen Standort in München.",
+      "sections": [
+        {
+          "h": "Themen und Programm",
+          "p": "Zu den Kongressthemen 2027 zählen KI im Gesundheitswesen, Daten, Infrastruktur und digitale Souveränität, sektorübergreifende Zusammenarbeit, Anwenderperspektive, Patient First, Investition und Transfer sowie internationale Perspektiven. Das Programm umfasst Kongresssessions, Masterclasses, geführte Touren, einen Solutions Hub, Start-up- und Karrierebereiche und die DMEA Awards."
+        },
+        {
+          "h": "Termine und Besucher",
+          "p": "Die Messe findet vom 13. bis 15. April 2027 in München statt. Tickets für Fachbesucher werden online verkauft, Journalisten benötigen eine Akkreditierung. Laut Veranstalter kamen zur DMEA 2026 rund 22.000 Teilnehmende, 900 Aussteller aus fast 30 Ländern, 550 Referierende und 200 Sessions."
+        },
+        {
+          "h": "Bedeutung für die Branche",
+          "p": "Weil Praxis, IT und Politik unter einem Dach zusammenkommen, gilt die Veranstaltung als zentraler Treffpunkt für Anbieter von Gesundheits-IT."
+        },
+        {
+          "h": "Ausstellen auf der DMEA",
+          "p": "Die Website des Veranstalters enthält Bereiche zu Anmeldung und Preisen, Terminen und Fristen, Ausstellershop und Standbau, Marketing, Logistik und Beratung; Preise und Fristen sind auf der offiziellen Seite zu prüfen. Auf einem Digital-Health-Stand stehen ruhige Demopunkte für Software und ein getrennter Bereich für vereinbarte Gespräche meist an erster Stelle."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Emitex",
+    "slugs": [
+      "emitex"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.emitex.com.ar/",
+      "https://emitex.ar.messefrankfurt.com/"
+    ],
+    "tr": {
+      "intro": "Emitex, konfeksiyon sanayisine yönelik uluslararası bir tedarikçi fuarıdır. Organizatörleri Mundo Textil ve Messe Frankfurt Argentina; fuar Arjantin'in Buenos Aires kentinde yapılıyor ve konfeksiyon üreticileri ile tekstil profesyonelleri için bir referans olarak tanıtılıyor.",
+      "sections": [
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Sıradaki baskı 13–15 Nisan 2027 tarihlerinde, 14.00–20.00 saatleri arasında BA Ferial'de (eski adıyla Costa Salguero Trade Center) yapılacak."
+        },
+        {
+          "h": "Ziyaretçi kuralları",
+          "p": "Fuar sektör profesyonellerine özeldir. Giriş ücretsizdir; akreditasyon için kimlik ya da pasaport gerekir. 16 yaşın altındaki çocuklar yanlarında yetişkin olsa bile alınmıyor, bebek arabası da kabul edilmiyor. Giriş hakkı organizatöre aittir."
+        },
+        {
+          "h": "Program",
+          "p": "Fuar boyunca konferanslar, atölyeler ve özel alanlar yürütülüyor; etkinlik bölümünde Denim Station adlı trend alanı ve Perspectivas yer alıyor. Organizatörün sitesinde 2025 baskısı son baskı olarak anılıyor."
+        },
+        {
+          "h": "Emitex'te stand açmak",
+          "p": "Katılımcılar için organizatörün sitesinde katılım bilgisi, çevrimiçi katalog yöneticisi, tanıtım materyalleri ve katılımcı hizmetleri sunuluyor; stand için siteden başvuru yapılıyor. Kumaş ve konfeksiyon tedarikçisi standında numune dokunuşu belirleyici olduğu için numune askılıkları ve ışık düzeni öne çıkar."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Emitex is an international trade fair of suppliers for the garment industry. Organised by Mundo Textil and Messe Frankfurt Argentina in Buenos Aires, it is described as a reference for clothing manufacturers and textile professionals.",
+      "sections": [
+        {
+          "h": "Dates and venue",
+          "p": "The next edition takes place 13–15 April 2027, 2:00 pm to 8:00 pm, at BA Ferial (formerly Costa Salguero Trade Center) in Buenos Aires."
+        },
+        {
+          "h": "Visitor rules",
+          "p": "The fair is exclusive to sector business professionals. Entry is free, and attendees present an ID or passport for accreditation. Children under 16 are not admitted even with an adult, strollers are not allowed, and the organisers reserve the right of admission."
+        },
+        {
+          "h": "Programme",
+          "p": "Conferences, workshops and special spaces run alongside the exhibition; the events section names a trend hub called Denim Station and Perspectivas. The organiser's site refers to the 2025 edition as the last one."
+        },
+        {
+          "h": "Exhibiting at Emitex",
+          "p": "The organiser's site offers participation information, an online catalogue manager, promotional material and exhibitor services, and companies book a booth through it. Because touching a sample decides a fabric sale, sample rails and lighting deserve the most attention in a supplier booth."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Emitex ist eine internationale Zuliefermesse für die Bekleidungsindustrie. Veranstalter sind Mundo Textil und Messe Frankfurt Argentina; sie findet in Buenos Aires statt und gilt als Referenz für Bekleidungshersteller und Textilfachleute.",
+      "sections": [
+        {
+          "h": "Termine und Veranstaltungsort",
+          "p": "Die nächste Ausgabe findet vom 13. bis 15. April 2027 von 14 bis 20 Uhr im BA Ferial (ehemals Costa Salguero Trade Center) in Buenos Aires statt."
+        },
+        {
+          "h": "Regeln für Besucher",
+          "p": "Die Messe ist ausschließlich Fachleuten der Branche vorbehalten. Der Eintritt ist frei; zur Akkreditierung sind Ausweis oder Reisepass vorzulegen. Kinder unter 16 Jahren werden auch in Begleitung Erwachsener nicht eingelassen, Kinderwagen sind nicht erlaubt, und der Veranstalter behält sich das Zutrittsrecht vor."
+        },
+        {
+          "h": "Programm",
+          "p": "Neben der Ausstellung laufen Konferenzen, Workshops und Sonderflächen; im Veranstaltungsbereich werden der Trendbereich Denim Station und Perspectivas genannt. Die Ausgabe 2025 bezeichnet der Veranstalter als die letzte."
+        },
+        {
+          "h": "Ausstellen auf der Emitex",
+          "p": "Die Website des Veranstalters bietet Teilnahmeinformationen, einen Online-Katalogmanager, Werbematerial und Ausstellerservices; Standflächen werden darüber gebucht. Da die Berührung der Muster über einen Stoffverkauf entscheidet, verdienen Musterständer und Beleuchtung am Zulieferstand die meiste Aufmerksamkeit."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Fast Textile",
+    "slugs": [
+      "fast-textile"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://fasttextile.com/en"
+    ],
+    "tr": {
+      "intro": "Fast Textile, kumaş, örme, iplik ve dikiş aksesuarlarına yönelik uluslararası bir ticaret fuarıdır; konfeksiyon üreticilerini, dikim tesislerini ve markaları tedarikçilerle buluşturuyor. Organizatörü PTAK S.A. (Ptak Expo Łódź).",
+      "sections": [
+        {
+          "h": "Hangi ürünler sergileniyor?",
+          "p": "Katılımcılar kumaş, örme, iplik, tekstil makineleri, dikiş malzemeleri ve aksesuarları, tekstil baskısı, nakış ile tekstil sektörüne yönelik teknoloji ve yazılımları sergiliyor. Ziyaretçiler teklifleri karşılaştırıyor, malzeme numunelerini görüyor, sipariş hacmi, fiyat ve teslim sürelerini görüşüyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Bahar 2027 baskısı 13–15 Nisan 2027 tarihlerinde, Łódź yakınındaki Rzgów'da Ptak Wholesale Center'da (Tuszyńska 72/74) yapılacak. Sitede fuar ayrıca 16–18 Kasım 2027 için de görünüyor; katılım öncesi tarihleri organizatörden teyit etmek gerekir. Aynı günlerde Global Textile Congress ve Workwear Poland Expo da düzenleniyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Konfeksiyon üreticileri, markalar, satın alma ve tedarik uzmanları ile tasarımcılar hedef kitle. Organizatöre göre iş ziyaretçileri için giriş kayıt sonrası ücretsiz ve bilet QR kodla veriliyor. Sitede 300'den fazla katılımcı, 25'ten fazla ülke ve 10.000'den fazla ziyaretçi anılıyor."
+        },
+        {
+          "h": "Fast Textile'de stand açmak",
+          "p": "Katılımcı sayfasından teklif istenebiliyor; müsait stantlar ve katılım koşulları ile indirilebilir belgeler orada yer alıyor. Kumaş standında numune duvarı, ışığa göre renk kontrolü ve sipariş görüşmesi için oturma alanı planlanır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Fast Textile is an international trade fair for fabrics, knitwear, yarns and sewing accessories, where clothing manufacturers, sewing plants and brands meet suppliers. It is organised by PTAK S.A. (Ptak Expo Łódź).",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "Exhibitors present fabrics, knitwear, yarns, textile machinery, sewing supplies and accessories, textile printing, embroidery, and technologies and software for the textile industry. Visitors compare offers, see material samples and discuss order volumes, prices and delivery times."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The spring 2027 edition runs 13–15 April 2027 at Ptak Wholesale Center, 72/74 Tuszyńska St., Rzgów near Łódź. The site also lists Fast Textile for 16–18 November 2027, so confirm dates with the organiser before travelling. The Global Textile Congress and Workwear Poland Expo run on the same days."
+        },
+        {
+          "h": "Who attends",
+          "p": "The audience is clothing manufacturers and brands, purchasing and sourcing staff, and designers. According to the organiser, admission is free for businesses after registration, with a QR-code ticket. The site mentions over 300 exhibitors, over 25 countries and 10,000+ visitors."
+        },
+        {
+          "h": "Exhibiting at Fast Textile",
+          "p": "Companies can request a quote on the exhibitor page, which also shows available booths, participation terms and downloadable documents. A fabric booth is usually planned around a sample wall, colour checking under suitable light and a seating area for order talks."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Fast Textile ist eine internationale Fachmesse für Stoffe, Strickwaren, Garne und Nähzubehör, auf der Bekleidungshersteller, Nähbetriebe und Marken auf Lieferanten treffen. Veranstalter ist PTAK S.A. (Ptak Expo Łódź).",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Aussteller zeigen Stoffe, Strickwaren, Garne, Textilmaschinen, Nähbedarf und Zubehör, Textildruck, Stickerei sowie Technologien und Software für die Textilbranche. Besucher vergleichen Angebote, sehen Materialmuster und besprechen Bestellmengen, Preise und Lieferzeiten."
+        },
+        {
+          "h": "Termine und Veranstaltungsort",
+          "p": "Die Frühjahrsausgabe 2027 findet vom 13. bis 15. April 2027 im Ptak Wholesale Center, Tuszyńska 72/74, in Rzgów bei Łódź statt. Die Website nennt die Fast Textile auch für den 16. bis 18. November 2027; Termine sollten daher vor der Anreise beim Veranstalter geprüft werden. Am selben Termin laufen der Global Textile Congress und die Workwear Poland Expo."
+        },
+        {
+          "h": "Wer kommt",
+          "p": "Zielgruppe sind Bekleidungshersteller und Marken, Einkaufs- und Sourcing-Verantwortliche sowie Designer. Laut Veranstalter ist der Eintritt für Unternehmen nach Registrierung kostenlos, das Ticket kommt als QR-Code. Genannt werden über 300 Aussteller, über 25 Länder und mehr als 10.000 Besucher."
+        },
+        {
+          "h": "Ausstellen auf der Fast Textile",
+          "p": "Auf der Ausstellerseite kann ein Angebot angefragt werden; dort finden sich auch freie Stände, Teilnahmebedingungen und Dokumente zum Download. Ein Stoffstand wird meist um eine Musterwand, Farbprüfung bei geeignetem Licht und eine Sitzecke für Bestellgespräche geplant."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Intermodal South America",
+    "slugs": [
+      "intermodal-south-america"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.intermodal.com.br/",
+      "https://www.intermodal.com.br/en/"
+    ],
+    "tr": {
+      "intro": "Intermodal South America, Latin Amerika'da lojistik, iç lojistik, teknoloji, kargo taşımacılığı ve dış ticaret alanlarına yönelik yıllık bir fuardır. Organizatörü Informa Markets; fuar tüm ulaşım türlerini ve tedarik zincirinin tamamını kapsıyor. Sitede 2027 baskısı 30. baskı olarak anılıyor.",
+      "sections": [
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 13–15 Nisan 2027 tarihlerinde, her gün 13.00–21.00 arasında São Paulo'daki Distrito Anhembi'de (Av. Olavo Fontoura 1.209, Kapı 38) yapılacak."
+        },
+        {
+          "h": "Ziyaretçi profili ve ölçek",
+          "p": "Hedef kitle lojistik profesyonelleri, işletme sahipleri, yöneticiler, öğrenciler ve araştırmacılar. Organizatör 2027 için 55.000 m² sergi alanı, 700'den fazla marka, 90 ülkeden 50.000 ziyaretçi, 100 konuşmacı ve 500 kongre katılımcısı bekliyor. Sitede TI Innovations, Arena Intermodal ve Smart Intralogistics öne çıkan alanlar olarak geçiyor."
+        },
+        {
+          "h": "Eş zamanlı kongre",
+          "p": "INTERLOG SUMMIT kongresi, CNL (ABRALOG ile yapılan Ulusal Lojistik Konferansı) ile Intermodal South America kongresinin birleşimi. Kongre içeriği yalnızca Brezilya Portekizcesi sunuluyor."
+        },
+        {
+          "h": "Intermodal South America'da stand açmak",
+          "p": "Katılım için sitedeki 'Quero expor em 2027' formu doldurulabiliyor ya da teklif istenebiliyor; katılımcı portalı da var. Lojistik standında canlı veri ekranları ve ekipman gösterimi için açık bir ziyaretçi akışı ile görüşme masaları ayrı planlanır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Intermodal South America is an annual trade fair for logistics, intralogistics, technology, cargo transport and foreign trade in Latin America. Informa Markets organises it, and it covers all transport modes and the full supply chain. The site calls the 2027 show its 30th edition.",
+      "sections": [
+        {
+          "h": "Dates and venue",
+          "p": "The fair runs 13–15 April 2027, 1 pm to 9 pm daily, at Distrito Anhembi (Av. Olavo Fontoura 1,209, Gate 38) in São Paulo, Brazil."
+        },
+        {
+          "h": "Visitors and scale",
+          "p": "The audience is logistics professionals, business owners, executives, students and researchers. For 2027 the organiser expects 55,000 m² of exhibition area, more than 700 brands, 50,000 visitors from 90 countries, 100 speakers and 500 congress attendees. TI Innovations, Arena Intermodal and Smart Intralogistics are named attractions."
+        },
+        {
+          "h": "Co-located congress",
+          "p": "The INTERLOG SUMMIT congress combines the CNL (National Logistics Conference, held with ABRALOG) and the Intermodal South America congress. Congress content is presented in Brazilian Portuguese only."
+        },
+        {
+          "h": "Exhibiting at Intermodal South America",
+          "p": "Companies can fill in the 'Quero expor em 2027' form or request a proposal, and an exhibitor portal is available. For a logistics booth, live data screens and equipment demonstrations call for an open visitor flow with separate meeting tables."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Intermodal South America ist eine jährliche Fachmesse für Logistik, Intralogistik, Technologie, Gütertransport und Außenhandel in Lateinamerika. Veranstalter ist Informa Markets; die Messe deckt alle Verkehrsträger und die gesamte Lieferkette ab. Die Website bezeichnet die Ausgabe 2027 als 30. Ausgabe.",
+      "sections": [
+        {
+          "h": "Termine und Veranstaltungsort",
+          "p": "Die Messe findet vom 13. bis 15. April 2027 täglich von 13 bis 21 Uhr im Distrito Anhembi (Av. Olavo Fontoura 1.209, Tor 38) in São Paulo, Brasilien, statt."
+        },
+        {
+          "h": "Besucher und Umfang",
+          "p": "Zielgruppe sind Logistikfachleute, Unternehmer, Führungskräfte, Studierende und Forschende. Für 2027 erwartet der Veranstalter 55.000 m² Ausstellungsfläche, über 700 Marken, 50.000 Besucher aus 90 Ländern, 100 Referierende und 500 Kongressteilnehmende. TI Innovations, Arena Intermodal und Smart Intralogistics werden als Schwerpunkte genannt."
+        },
+        {
+          "h": "Parallel laufender Kongress",
+          "p": "Der INTERLOG SUMMIT verbindet die CNL (Nationale Logistikkonferenz, gemeinsam mit ABRALOG) und den Kongress der Intermodal South America. Die Kongressinhalte werden nur auf brasilianischem Portugiesisch angeboten."
+        },
+        {
+          "h": "Ausstellen auf der Intermodal South America",
+          "p": "Unternehmen können das Formular 'Quero expor em 2027' ausfüllen oder ein Angebot anfordern; ein Ausstellerportal ist vorhanden. Für Logistikstände brauchen Live-Datenbildschirme und Gerätevorführungen einen offenen Besucherfluss mit getrennten Gesprächstischen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "MEICA Expo",
+    "slugs": [
+      "meica-expo"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.meicaexpo.com/"
+    ],
+    "tr": {
+      "intro": "MEICA Expo, Orta Doğu'da enstrümantasyon, siber güvenlik ve otomasyona ayrılmış ilk sergi olarak tanıtılıyor; sergiyi konferans ve teknik sunumlarla birleştiriyor. 2027, yedinci baskı. Organizatörü danışmanlık ve etkinlik şirketi Aldrich Energy.",
+      "sections": [
+        {
+          "h": "Konular",
+          "p": "Kapsam enstrümantasyon, otomasyon, elektrik sistemleri, telekomünikasyon ve siber güvenlik; akıllı sistemler de açık bir odak alanı. İki teknik konferans hattı var: Enstrümantasyon, Elektrik ve Telekomünikasyon ile Proses Otomasyonu ve Endüstriyel Siber Güvenlik."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 13–14 Nisan 2027 tarihlerinde Kuveyt'teki Millennium Hotel and Convention Centre'da yapılacak. Teknik oturumlar iki gün sürüyor; delege geçişleri iki güne ve 10'dan fazla networking oturumuna erişim sağlıyor."
+        },
+        {
+          "h": "Kimler katılıyor?",
+          "p": "Enstrümantasyon, otomasyon ve siber güvenlikte çalışan profesyoneller, teknoloji sağlayıcıları ve karar vericiler. Kayıt türleri katılımcı, delege, ziyaretçi ve medya ortağı olarak ayrılıyor."
+        },
+        {
+          "h": "MEICA Expo'da stand açmak",
+          "p": "Stand rezervasyonu, 'Stand Booking Enquiry' konulu bir e-postayla register@meicaexpo.com adresine yapılıyor. Organizatör özel sergi alanı, marka görünürlüğü ve ücretsiz kayıt gibi katılımcı olanaklarını sayıyor. Otel içi bir salonda stand ölçüleri genelde dar olur; ürün ve demo alanı bu ölçüye göre sadeleştirilmelidir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "MEICA Expo is presented as the first dedicated instrumentation, cybersecurity and automation exhibition in the Middle East, combining exhibits with conferences and technical presentations. 2027 is the seventh edition, organised by the consulting and events firm Aldrich Energy.",
+      "sections": [
+        {
+          "h": "Topics",
+          "p": "The scope covers instrumentation, automation, electrical systems, telecommunications and cybersecurity, with smart systems as a stated focus. Two technical conference tracks run: Instrumentation, Electrical and Telecommunication, and Process Automation and Industrial Cybersecurity."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The expo takes place 13–14 April 2027 at the Millennium Hotel and Convention Centre in Kuwait. Technical sessions run for two days, and delegate passes give access to both days and more than 10 networking sessions."
+        },
+        {
+          "h": "Who attends",
+          "p": "Professionals, technology providers and decision-makers in instrumentation, automation and cybersecurity. Registration types are exhibitor, delegate, visitor and media partner."
+        },
+        {
+          "h": "Exhibiting at MEICA Expo",
+          "p": "Stands are booked by emailing register@meicaexpo.com with the subject Stand Booking Enquiry. The organiser lists dedicated exhibition space, branding exposure and complimentary registrations as exhibitor benefits. Hotel ballroom space tends to be tight, so the product and demo area should be kept simple to fit the stand size."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die MEICA Expo wird als erste spezialisierte Ausstellung für Messtechnik, Cybersicherheit und Automatisierung im Nahen Osten vorgestellt und verbindet Ausstellung mit Konferenzen und Fachvorträgen. 2027 ist die siebte Ausgabe; Veranstalter ist die Beratungs- und Eventfirma Aldrich Energy.",
+      "sections": [
+        {
+          "h": "Themen",
+          "p": "Der Umfang reicht von Messtechnik und Automatisierung über Elektrosysteme und Telekommunikation bis zur Cybersicherheit, mit smarten Systemen als erklärtem Schwerpunkt. Es gibt zwei Fachkonferenzstränge: Messtechnik, Elektro und Telekommunikation sowie Prozessautomatisierung und industrielle Cybersicherheit."
+        },
+        {
+          "h": "Termine und Veranstaltungsort",
+          "p": "Die Expo findet am 13. und 14. April 2027 im Millennium Hotel and Convention Centre in Kuwait statt. Die Fachsitzungen dauern zwei Tage; Delegiertenpässe gelten für beide Tage und über 10 Networking-Sessions."
+        },
+        {
+          "h": "Wer nimmt teil",
+          "p": "Fachleute, Technologieanbieter und Entscheider aus Messtechnik, Automatisierung und Cybersicherheit. Die Registrierung unterscheidet Aussteller, Delegierte, Besucher und Medienpartner."
+        },
+        {
+          "h": "Ausstellen auf der MEICA Expo",
+          "p": "Standbuchungen laufen per E-Mail an register@meicaexpo.com mit dem Betreff Stand Booking Enquiry. Als Ausstellervorteile nennt der Veranstalter eigene Ausstellungsfläche, Markenpräsenz und kostenlose Registrierungen. In Hotelsälen sind Standflächen oft knapp; Produkt- und Demobereich sollten daher schlicht auf die Standgröße abgestimmt werden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "OMC Med Energy",
+    "slugs": [
+      "omc-med-energy"
+    ],
+    "updated": "2026-12-04",
+    "sources": [
+      "https://www.omc.it/en"
+    ],
+    "tr": {
+      "intro": "OMC Med Energy Conference & Exhibition, enerjinin geleceğini şekillendiren bir buluşma alanı olarak tanıtılıyor ve iki yılda bir yapılıyor. Kurucuları Assorisorse, Ferrara ve Ravenna Ticaret Odası ile Ravenna Energy Contractors Associations olarak sitede sayılıyor.",
+      "sections": [
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "2027 baskısı 13–15 Nisan 2027 (Salı–Perşembe) tarihlerinde İtalya'nın Ravenna kentinde, Pala De André'de (Viale Europa 1) yapılacak."
+        },
+        {
+          "h": "Program",
+          "p": "Etkinlik uluslararası paydaşları, kurumları ve akademisyenleri bir araya getiriyor. Konferansta panel, genel kurul ve teknik oturumlar var; sergi yatırımcılarla, karar vericilerle ve sektör uzmanlarıyla bağlantı kurmak için kurgulanmış ve B2B görüşmeleri ile bir sunum alanı içeriyor. Gençlere yönelik Innovation Room da programda."
+        },
+        {
+          "h": "Ziyaretçiler",
+          "p": "Sitede ziyaretçi kayıt sayfası bulunuyor. Organizatör 2025 baskısına ait katılım raporu yayımlıyor; 2027 için rakam verilmiyor."
+        },
+        {
+          "h": "OMC Med Energy'de stand açmak",
+          "p": "Sitede stand rezervasyonu, katılımcı listesi ve sergi planı, katılımcıya özel alan ve B2B görüşmeleri için bölümler var. Enerji sektöründe stand, teknik doküman ve görüşme için ayrı bölmelere ayrılır; kongre merkezi olduğu için tavan ve elektrik koşulları katılımcı bilgisinden teyit edilmelidir."
+        }
+      ]
+    },
+    "en": {
+      "intro": "OMC Med Energy Conference & Exhibition is presented as an arena for shaping the future of energy and is held every two years. The site lists Assorisorse, the Ferrara and Ravenna Chamber of Commerce and the Ravenna Energy Contractors Associations as founders.",
+      "sections": [
+        {
+          "h": "Dates and venue",
+          "p": "The 2027 edition runs 13–15 April 2027, Tuesday to Thursday, at Pala De André, Viale Europa 1, in Ravenna, Italy."
+        },
+        {
+          "h": "Programme",
+          "p": "The event brings together international stakeholders, institutions and academics. The conference has panels, plenaries and technical sessions; the exhibition is built to connect with investors, decision-makers and industry specialists, with B2B meetings and a presentation hub. An Innovation Room for young people is also part of the programme."
+        },
+        {
+          "h": "Visitors",
+          "p": "The site has a visitor registration page. The organiser publishes a post-show report for the 2025 edition; no figures are given for 2027."
+        },
+        {
+          "h": "Exhibiting at OMC Med Energy",
+          "p": "The site has sections for stand booking, the exhibitor list and floorplan, an exhibitor reserved area and B2B meetings. In the energy sector, a stand is usually divided into separate zones for technical documents and meetings; since the venue is a convention hall, confirm ceiling and power conditions in the exhibitor information."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die OMC Med Energy Conference & Exhibition wird als Plattform zur Gestaltung der Zukunft der Energie vorgestellt und findet alle zwei Jahre statt. Als Gründer nennt die Website Assorisorse, die Handelskammer Ferrara und Ravenna sowie die Ravenna Energy Contractors Associations.",
+      "sections": [
+        {
+          "h": "Termine und Veranstaltungsort",
+          "p": "Die Ausgabe 2027 läuft von Dienstag bis Donnerstag, 13. bis 15. April 2027, im Pala De André, Viale Europa 1, in Ravenna, Italien."
+        },
+        {
+          "h": "Programm",
+          "p": "Die Veranstaltung bringt internationale Akteure, Institutionen und Wissenschaftler zusammen. Die Konferenz bietet Panels, Plenarsitzungen und technische Sessions; die Ausstellung soll den Kontakt zu Investoren, Entscheidern und Fachleuten herstellen und umfasst B2B-Meetings und einen Präsentationsbereich. Ein Innovation Room für junge Menschen gehört ebenfalls zum Programm."
+        },
+        {
+          "h": "Besucher",
+          "p": "Die Website enthält eine Seite zur Besucherregistrierung. Für die Ausgabe 2025 veröffentlicht der Veranstalter einen Nachbericht; für 2027 werden keine Zahlen genannt."
+        },
+        {
+          "h": "Ausstellen auf der OMC Med Energy",
+          "p": "Die Website bietet Bereiche zu Standbuchung, Ausstellerliste und Hallenplan, Ausstellerbereich und B2B-Meetings. In der Energiebranche wird ein Stand meist in getrennte Zonen für Fachunterlagen und Gespräche geteilt; da der Veranstaltungsort ein Kongresszentrum ist, sollten Deckenhöhe und Strom in den Ausstellerinformationen geprüft werden."
+        }
+      ]
+    }
   }
 ]
