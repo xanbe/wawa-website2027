@@ -20436,5 +20436,444 @@
         }
       ]
     }
+  },
+  {
+    "name": "The Fire Safety Event",
+    "slugs": [
+      "the-fire-safety-event"
+    ],
+    "sources": [
+      "https://www.firesafetyevent.com/"
+    ],
+    "tr": {
+      "intro": "The Fire Safety Event, aktif ve pasif yangın güvenliğine odaklanan ticari fuardır. 27–29 Nisan 2027 tarihlerinde İngiltere'de, Birmingham'daki National Exhibition Centre'da (NEC) yapılacak; organizatörü Nineteen Group.",
+      "sections": [
+        {
+          "h": "The Fire Safety Event'te hangi ürünler sergileniyor?",
+          "p": "Fuar pasif yangın koruma, yangın önleme, yangın algılama, söndürme sistemleri, yangın söndürücüler, sprinkler sistemleri, acil aydınlatma, PA/VA sistemleri, test ve onay hizmetleri, eğitim sağlayıcıları ile akıllı bina ve ev otomasyonu çözümlerini bir araya getiriyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar NEC Birmingham'da Hall 4'te açılıyor. Organizatöre göre kapılar 27 ve 28 Nisan'da 10:00–16:30, 29 Nisan'da 10:00–15:30 arasında açık. Aynı dönemde Hall 5'te düzenlenen güvenlik etkinliğinde LPCB Live Testing laboratuvarına erişim sunuluyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör fuarı yangın güvenliği uzmanlarına, montajcılara, entegratörlere, danışmanlara ve son kullanıcılara yönelik olarak tanıtıyor; yangın mühendisleri, risk değerlendiriciler, yükleniciler ve sigortacılar da hedef kitle arasında. Ziyaretçi kaydı ücretsiz; programda CPD akreditasyonlu seminerler ve canlı gösterimler yer alıyor."
+        },
+        {
+          "h": "The Fire Safety Event'te stand açmak",
+          "p": "Organizatörün sayfasından stand rezervasyonu yapılabiliyor, kat planı istenebiliyor ve satış broşürü indirilebiliyor. Fuarda canlı demolar ve ürün gösterimleri öne çıktığı için stand planında gösterim alanı, ürün numunesi ve görüşme noktası ayrı düşünülmeli; yangın sınıfı ve onay belgeleri gibi teknik bilgiler stand grafiğinde okunur olmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "The Fire Safety Event is a trade show focused on active and passive fire safety. It takes place on 27–29 April 2027 at the National Exhibition Centre (NEC) in Birmingham, UK, and is organised by Nineteen Group.",
+      "sections": [
+        {
+          "h": "What is on show at The Fire Safety Event?",
+          "p": "The show brings together passive fire protection, fire prevention, fire detection, suppression systems, fire extinguishers, sprinkler systems, emergency lighting, PA/VA systems, testing and approval services, training providers, and smart building and home automation."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The event is held in Hall 4 at the NEC Birmingham. According to the organiser, doors are open 10:00–16:30 on 27 and 28 April and 10:00–15:30 on 29 April. Visitors also get access to the LPCB Live Testing lab at the security event held in Hall 5 at the same time."
+        },
+        {
+          "h": "Who attends",
+          "p": "The organiser presents the show to fire safety professionals, installers, integrators, consultants and end users, with fire engineers, risk assessors, contractors and insurers also named. Visitor registration is free, and the programme includes CPD-accredited seminars and live demonstrations."
+        },
+        {
+          "h": "Exhibiting at The Fire Safety Event",
+          "p": "Stands are booked through the organiser's site, where exhibitors can also request a floorplan and download the sales brochure. Because live demonstrations and product showings are a feature of the show, plan the stand with a demo area, product samples and a separate meeting point, and keep technical details such as fire ratings and approvals readable on the stand graphics."
+        }
+      ]
+    },
+    "de": {
+      "intro": "The Fire Safety Event ist eine Fachmesse für aktiven und passiven Brandschutz. Sie findet vom 27. bis 29. April 2027 im National Exhibition Centre (NEC) in Birmingham, Großbritannien, statt; Veranstalter ist die Nineteen Group.",
+      "sections": [
+        {
+          "h": "Was wird auf The Fire Safety Event gezeigt?",
+          "p": "Die Messe vereint passiven Brandschutz, Brandverhütung, Branderkennung, Löschsysteme, Feuerlöscher, Sprinkleranlagen, Notbeleuchtung, PA/VA-Systeme, Prüf- und Zulassungsdienste, Schulungsanbieter sowie Smart-Building- und Hausautomatisierungslösungen."
+        },
+        {
+          "h": "Termine und Messegelände",
+          "p": "Die Messe belegt Halle 4 des NEC Birmingham. Laut Veranstalter ist am 27. und 28. April von 10:00 bis 16:30 Uhr und am 29. April von 10:00 bis 15:30 Uhr geöffnet. Besucher haben zudem Zugang zum LPCB Live Testing Lab der parallel in Halle 5 stattfindenden Sicherheitsmesse."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Der Veranstalter richtet die Messe an Brandschutzfachleute, Errichter, Integratoren, Berater und Endanwender; genannt werden auch Brandschutzingenieure, Risikobewerter, Auftragnehmer und Versicherer. Die Besucherregistrierung ist kostenlos, im Programm stehen CPD-akkreditierte Seminare und Live-Vorführungen."
+        },
+        {
+          "h": "Ausstellen auf The Fire Safety Event",
+          "p": "Standflächen werden über die Website des Veranstalters gebucht; dort lassen sich auch ein Hallenplan anfordern und die Verkaufsbroschüre herunterladen. Da Live-Demos und Produktvorführungen zur Messe gehören, sollte der Stand eine Vorführzone, Produktmuster und einen separaten Gesprächsbereich vorsehen; technische Angaben wie Feuerwiderstandsklassen und Zulassungen müssen auf der Standgrafik gut lesbar sein."
+        }
+      ]
+    },
+    "updated": "2026-12-05"
+  },
+  {
+    "name": "Yapı Fuarı - Turkeybuild İstanbul",
+    "slugs": [
+      "yapi-fuari-turkeybuild-istanbul"
+    ],
+    "sources": [
+      "https://www.yapifuari.com.tr"
+    ],
+    "tr": {
+      "intro": "Yapı Fuarı - Turkeybuild İstanbul, Türkiye'nin inşaat sektörüne yönelik yapı malzemeleri ve teknolojileri fuarıdır. 2027'deki 49. edisyon 27–30 Nisan tarihlerinde TÜYAP Fuar ve Kongre Merkezi'nde yapılacak; organizatörü ICA Events.",
+      "sections": [
+        {
+          "h": "Yapı Fuarı'nda hangi ürünler sergileniyor?",
+          "p": "Fuar yapı malzemelerini, makineleri ve inşaat teknolojilerini kapsıyor. Perakende zincirleri, inşaat firmaları ve taşeronlar katılımcı ve alıcı grupları arasında sayılıyor; organizatör Orta Doğu, Orta Asya, Kuzey Afrika ve Türkiye'den alıcıları çektiğini belirtiyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 27–30 Nisan 2027 tarihlerinde İstanbul'da TÜYAP Fuar ve Kongre Merkezi'nde düzenleniyor. Salon dağılımı için organizatörün kat planı ve katılımcı portalına bakılması gerekiyor. Fuar TOBB denetiminde ve 5174 sayılı kanuna uygun olarak yapılıyor."
+        },
+        {
+          "h": "Etkinlikler ve katılımcı sayıları",
+          "p": "Organizatörün programında Golden Magnet Stand Tasarım Ödülleri ve Yapı Tech Garage ürün deneyim alanı yer alıyor. Organizatöre göre 2025 edisyonunda 437 katılımcı ve 62 ülkeden 408 VIP davetli alıcı vardı; ana sayfadaki toplamlar bundan farklı olduğu için güncel rakamları resmî siteden teyit edin."
+        },
+        {
+          "h": "Yapı Fuarı'nda stand açmak",
+          "p": "Stand ayırtma ve katılımcı araçları organizatörün sitesindeki katılımcı portalı üzerinden yürüyor; iletişim için info.turkey@icaevents.com.tr adresi verilmiş. Fuarda stand tasarım ödülü verildiği için malzeme ve uygulama kalitesi öne çıkıyor; yapı malzemesi standında ürünün dokusu ve uygulama örneği yakından görülebilmeli, alıcı görüşmeleri için kapalı bir alan ayrılmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Yapı Fuarı - Turkeybuild Istanbul is Türkiye's building materials and technologies trade fair for the construction sector. The 49th edition runs on 27–30 April 2027 at the TÜYAP Fair and Congress Centre and is organised by ICA Events.",
+      "sections": [
+        {
+          "h": "What is on show at Yapı Fuarı?",
+          "p": "The fair covers building materials, machinery and construction technologies. Retail chains, construction companies and subcontractors are named among the participants, and the organiser says it draws buyers from the Middle East, Central Asia, North Africa and Türkiye."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair is held on 27–30 April 2027 at the TÜYAP Fair and Congress Centre in Istanbul. For the hall layout, check the organiser's floor plan and exhibitor portal. The fair is run under TOBB supervision and in line with Law No. 5174."
+        },
+        {
+          "h": "Programme and figures",
+          "p": "The organiser's programme includes the Golden Magnet Stand Design Awards and the Yapı Tech Garage product experience area. According to the organiser, the 2025 edition had 437 exhibitors and 408 VIP hosted buyers from 62 countries; the totals on the home page differ, so confirm current figures on the official site."
+        },
+        {
+          "h": "Exhibiting at Yapı Fuarı",
+          "p": "Stand booking and exhibitor tools run through the exhibitor portal on the organiser's site, with info.turkey@icaevents.com.tr given as the contact. With a stand design award in the programme, material and build quality stand out: a building-materials stand should let visitors see texture and application samples up close and keep an enclosed area for buyer meetings."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Yapı Fuarı - Turkeybuild Istanbul ist die türkische Fachmesse für Baumaterialien und Bautechnologien. Die 49. Ausgabe findet vom 27. bis 30. April 2027 im TÜYAP Messe- und Kongresszentrum statt; Veranstalter ist ICA Events.",
+      "sections": [
+        {
+          "h": "Was wird auf der Yapı Fuarı gezeigt?",
+          "p": "Die Messe deckt Baumaterialien, Maschinen und Bautechnologien ab. Handelsketten, Bauunternehmen und Subunternehmer zählen zu den Teilnehmern; laut Veranstalter kommen Einkäufer aus dem Nahen Osten, Zentralasien, Nordafrika und der Türkei."
+        },
+        {
+          "h": "Termine und Messegelände",
+          "p": "Die Messe findet vom 27. bis 30. April 2027 im TÜYAP Messe- und Kongresszentrum in Istanbul statt. Die Hallenaufteilung ist dem Hallenplan und dem Ausstellerportal des Veranstalters zu entnehmen. Die Messe wird unter Aufsicht der TOBB und nach dem Gesetz Nr. 5174 durchgeführt."
+        },
+        {
+          "h": "Programm und Zahlen",
+          "p": "Im Programm des Veranstalters stehen die Golden Magnet Stand Design Awards und die Produkterlebnisfläche Yapı Tech Garage. Laut Veranstalter zählte die Ausgabe 2025 437 Aussteller und 408 VIP-Einkäufer aus 62 Ländern; die Summen auf der Startseite weichen davon ab, aktuelle Zahlen sollten auf der offiziellen Website geprüft werden."
+        },
+        {
+          "h": "Ausstellen auf der Yapı Fuarı",
+          "p": "Standbuchung und Ausstellerwerkzeuge laufen über das Ausstellerportal auf der Website des Veranstalters; als Kontakt ist info.turkey@icaevents.com.tr angegeben. Da ein Standdesign-Preis vergeben wird, fallen Material- und Ausführungsqualität auf: Ein Baustoffstand sollte Oberflächen und Anwendungsbeispiele aus der Nähe zeigen und einen abgeschlossenen Bereich für Einkäufergespräche bieten."
+        }
+      ]
+    },
+    "updated": "2026-12-05"
+  },
+  {
+    "name": "RePlast Eurasia",
+    "slugs": [
+      "replast-eurasia"
+    ],
+    "sources": [
+      "https://www.tuyap.com.tr/fuarlar/replast-eurasia-plastik-geri-donusum-teknolojileri-ve-hammaddeleri-fuari"
+    ],
+    "tr": {
+      "intro": "RePlast Eurasia, plastik ve elyaf geri dönüşüm teknolojileri ile hammaddelerine ayrılmış fuardır. Organizatör Tüyap'a göre bu alanda Türkiye'nin ilk ve tek fuarı; 2027'de dördüncü kez, 28–30 Nisan tarihlerinde İstanbul'da yapılacak.",
+      "sections": [
+        {
+          "h": "RePlast Eurasia'da hangi ürünler sergileniyor?",
+          "p": "Fuarın konusu geri dönüşüm teknolojileri, makineler ve hammadde çözümleri. Plastik ve elyaf atığını işleyen tesisler, ekipman üreticileri ve geri dönüştürülmüş hammadde tedarikçileri aynı salonda buluşuyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 28–30 Nisan 2027 tarihlerinde Tüyap Fuar ve Kongre Merkezi'nde yapılıyor. İlk gün 10:00'da açılıyor, son gün 30 Nisan'da 18:00'de kapanıyor. Organizatör Tüyap Tüm Fuarcılık Yapım A.Ş."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Fuar sektör profesyonellerine yönelik; organizatörün sayfasında ziyaretçi ve katılımcı için ayrı kayıt seçenekleri bulunuyor."
+        },
+        {
+          "h": "RePlast Eurasia'da stand açmak",
+          "p": "Katılımcı olmak isteyen firmalar replasteurasia.com üzerindeki katılım formunu dolduruyor. Makine ve hammadde gösterilen bir fuarda stand planı ürün ağırlığına, numune sergilemeye ve alıcıyla teknik görüşme masasına göre kurgulanmalı; geri dönüşüm hikâyesini anlatan hammadde numuneleri standın görünür noktasında durmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "RePlast Eurasia is the fair for plastic and fibre recycling technologies and raw materials. According to the organiser, Tüyap, it is Türkiye's first and only fair on the subject; the fourth edition takes place in Istanbul on 28–30 April 2027.",
+      "sections": [
+        {
+          "h": "What is on show at RePlast Eurasia?",
+          "p": "The fair centres on recycling technology, machinery and raw material solutions, bringing plants that process plastic and fibre waste, equipment makers and recycled raw material suppliers into one hall."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair runs on 28–30 April 2027 at the Tüyap Fair and Congress Centre. It opens at 10:00 on the first day and closes at 18:00 on 30 April. The organiser is Tüyap Tüm Fuarcılık Yapım A.Ş."
+        },
+        {
+          "h": "Who attends",
+          "p": "The fair is aimed at industry professionals; the organiser's page offers separate registration options for visitors and exhibitors."
+        },
+        {
+          "h": "Exhibiting at RePlast Eurasia",
+          "p": "Companies apply through the participation form on replasteurasia.com. For a fair showing machinery and raw materials, the stand plan should follow equipment weight, sample display and a technical meeting table for buyers; recycled raw material samples that tell the recycling story belong in a visible spot on the stand."
+        }
+      ]
+    },
+    "de": {
+      "intro": "RePlast Eurasia ist die Messe für Recyclingtechnologien und Rohstoffe aus Kunststoff und Fasern. Laut Veranstalter Tüyap ist sie die erste und einzige Messe dieser Art in der Türkei; die vierte Ausgabe findet vom 28. bis 30. April 2027 in Istanbul statt.",
+      "sections": [
+        {
+          "h": "Was wird auf der RePlast Eurasia gezeigt?",
+          "p": "Im Mittelpunkt stehen Recyclingtechnologien, Maschinen und Rohstofflösungen. Anlagen zur Verarbeitung von Kunststoff- und Faserabfällen, Maschinenbauer und Anbieter von Rezyklat-Rohstoffen treffen in einer Halle aufeinander."
+        },
+        {
+          "h": "Termine und Messegelände",
+          "p": "Die Messe findet vom 28. bis 30. April 2027 im Tüyap Messe- und Kongresszentrum statt. Am ersten Tag öffnet sie um 10:00 Uhr, am 30. April schließt sie um 18:00 Uhr. Veranstalter ist Tüyap Tüm Fuarcılık Yapım A.Ş."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Die Messe richtet sich an Fachleute der Branche; auf der Seite des Veranstalters gibt es getrennte Anmeldeoptionen für Besucher und Aussteller."
+        },
+        {
+          "h": "Ausstellen auf der RePlast Eurasia",
+          "p": "Unternehmen bewerben sich über das Teilnahmeformular auf replasteurasia.com. Bei einer Messe mit Maschinen und Rohstoffen sollte der Standplan Maschinengewicht, Musterpräsentation und einen technischen Besprechungstisch berücksichtigen; Rezyklat-Muster, die die Recyclinggeschichte erzählen, gehören an eine gut sichtbare Stelle."
+        }
+      ]
+    },
+    "updated": "2026-12-05"
+  },
+  {
+    "name": "Watch & Jewellery Middle East Show",
+    "slugs": [
+      "watch-and-jewellery-middle-east-show-nisan"
+    ],
+    "sources": [
+      "https://expo-centre.ae/event/59th-watch-jewellery-middle-east-show/"
+    ],
+    "tr": {
+      "intro": "Watch & Jewellery Middle East Show, saat ve mücevher sektörünün yılda iki kez düzenlenen fuarıdır. Organizatör Expo Centre Sharjah, fuarı 1993'ten beri yapıyor; 59. edisyon 28 Nisan – 2 Mayıs 2027 tarihlerinde Sharjah'ta.",
+      "sections": [
+        {
+          "h": "Fuarda hangi ürünler sergileniyor?",
+          "p": "Saatler, mücevher, altın, değerli taşlar ve elmas fuarın ürün grupları. Organizatör tasarım ve trendlerin de sergilendiğini belirtiyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "59. edisyon 28 Nisan 2027 saat 13:00'te açılıyor ve 2 Mayıs 2027 saat 22:00'ye kadar sürüyor. Fuar Birleşik Arap Emirlikleri'ndeki Expo Centre Sharjah'ta yapılıyor; merkez Sharjah Chamber of Commerce and Industry'nin fuar kolu."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör fuarı ticari alıcılara ve dünyanın dört bir yanından gelen ziyaretçilere yönelik tanıtıyor ve Orta Doğu'nun saygın saat ve mücevher platformu olarak konumluyor. Ziyaretçi kaydı için etkinlik sayfasında kayıt bölümü bulunuyor."
+        },
+        {
+          "h": "Watch & Jewellery Middle East Show'da stand açmak",
+          "p": "Katılımcılar için etkinlik sayfasındaki Book A Stand bağlantısı mideastjewellery.com üzerindeki katılımcı formuna yönlendiriyor. Mücevher ve saat standında ışık ve güvenlik belirleyici: vitrinlerin aydınlatması, kilitli sergi birimleri ve alıcıyla ürünü yakından inceleyebileceği kapalı görüşme alanı stand planının ilk kararları arasında olmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "The Watch & Jewellery Middle East Show is the twice-yearly watch and jewellery trade fair run by Expo Centre Sharjah, which has held it since 1993. The 59th edition takes place in Sharjah on 28 April – 2 May 2027.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "Watches, jewellery, gold, precious stones and diamonds are the product groups. The organiser adds that design and trends are also on display."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The 59th edition opens at 13:00 on 28 April 2027 and runs until 22:00 on 2 May 2027. It is held at Expo Centre Sharjah in the United Arab Emirates, the exhibition arm of the Sharjah Chamber of Commerce and Industry."
+        },
+        {
+          "h": "Who attends",
+          "p": "The organiser presents the show to trade buyers and visitors from around the world and positions it as a respected watch and jewellery platform in the Middle East. The event page includes a registration section for visitors."
+        },
+        {
+          "h": "Exhibiting at the Watch & Jewellery Middle East Show",
+          "p": "Exhibitors use the Book A Stand link on the event page, which leads to the exhibitor form on mideastjewellery.com. On a jewellery and watch stand, lighting and security drive the layout: display case lighting, lockable showcases and an enclosed meeting area where buyers can examine pieces closely should be among the first decisions in the stand plan."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Watch & Jewellery Middle East Show ist die zweimal jährlich stattfindende Fachmesse für Uhren und Schmuck des Veranstalters Expo Centre Sharjah, der sie seit 1993 ausrichtet. Die 59. Ausgabe findet vom 28. April bis 2. Mai 2027 in Sharjah statt.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Die Produktgruppen sind Uhren, Schmuck, Gold, Edelsteine und Diamanten. Laut Veranstalter werden auch Design und Trends gezeigt."
+        },
+        {
+          "h": "Termine und Messegelände",
+          "p": "Die 59. Ausgabe öffnet am 28. April 2027 um 13:00 Uhr und läuft bis 2. Mai 2027, 22:00 Uhr. Sie findet im Expo Centre Sharjah in den Vereinigten Arabischen Emiraten statt, dem Messearm der Sharjah Chamber of Commerce and Industry."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Der Veranstalter richtet die Messe an Handelseinkäufer und Besucher aus aller Welt und positioniert sie als renommierte Uhren- und Schmuckplattform im Nahen Osten. Auf der Veranstaltungsseite gibt es einen Registrierungsbereich für Besucher."
+        },
+        {
+          "h": "Ausstellen auf der Watch & Jewellery Middle East Show",
+          "p": "Aussteller nutzen den Link Book A Stand auf der Veranstaltungsseite, der zum Ausstellerformular auf mideastjewellery.com führt. Bei einem Schmuck- und Uhrenstand bestimmen Licht und Sicherheit den Grundriss: Vitrinenbeleuchtung, abschließbare Vitrinen und ein geschlossener Besprechungsbereich, in dem Einkäufer Stücke aus der Nähe prüfen können, gehören zu den ersten Entscheidungen."
+        }
+      ]
+    },
+    "updated": "2026-12-05"
+  },
+  {
+    "name": "Arabian Travel Market",
+    "slugs": [
+      "arabian-travel-market"
+    ],
+    "sources": [
+      "https://www.wtm.com/atm/en-gb.html",
+      "https://www.wtm.com/atm/en-gb/exhibit.html"
+    ],
+    "tr": {
+      "intro": "Arabian Travel Market (ATM), Dubai'de düzenlenen seyahat ve turizm ticaret fuarıdır. Organizatörü Reed Exhibitions (RX); 2027 edisyonu 3–6 Mayıs tarihlerinde Dubai World Trade Centre'da yapılacak.",
+      "sections": [
+        {
+          "h": "ATM'de hangi konular var?",
+          "p": "Fuar lüks ve eğlence seyahati, iş seyahati, MICE (toplantı, teşvik, konferans ve sergi) ve seyahat teknolojisini kapsıyor. ATM Travel Tech fuar içinde ayrı bir alan olarak yer alıyor; konferans programı da var."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 3–6 Mayıs 2027 tarihlerinde Dubai World Trade Centre'da (Sheikh Zayed Road, Trade Centre 2) yapılıyor. Organizatöre göre 3 Mayıs Pazartesi 11:00–18:00, 4 ve 5 Mayıs 10:00–18:00, 6 Mayıs Perşembe 10:00–17:00 arasında açık."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör Orta Doğu, Afrika, Doğu Avrupa, Asya-Pasifik ve diğer bölgelerden girişimcileri, yenilikçileri ve seyahat sektörü liderlerini hedefliyor; alıcılar ve davetli alıcılar da katılımcı gruplar arasında."
+        },
+        {
+          "h": "ATM'de stand açmak",
+          "p": "Katılım, organizatörün sitesindeki katılımcı talep formuyla başlıyor; ilk kez katılanlar ve fuara hazırlık için ayrı sayfalar bulunuyor. Seyahat fuarında standın görevi randevuya dayalı görüşme: ülke ve destinasyon standlarında karşılama noktası, ekran ve çok sayıda eş zamanlı görüşmeye yetecek masa düzeni planın temelini oluşturuyor."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Arabian Travel Market (ATM) is the travel and tourism trade show held in Dubai. It is organised by Reed Exhibitions (RX), and the 2027 edition runs on 3–6 May at the Dubai World Trade Centre.",
+      "sections": [
+        {
+          "h": "What does ATM cover?",
+          "p": "The show covers leisure and luxury travel, business travel, MICE (meetings, incentives, conferences and exhibitions) and travel technology. ATM Travel Tech is a dedicated area within the show, and a conference programme runs alongside."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "ATM takes place on 3–6 May 2027 at the Dubai World Trade Centre (Sheikh Zayed Road, Trade Centre 2). According to the organiser, it is open 11:00–18:00 on Monday 3 May, 10:00–18:00 on 4 and 5 May, and 10:00–17:00 on Thursday 6 May."
+        },
+        {
+          "h": "Who attends",
+          "p": "The organiser targets entrepreneurs, innovators and travel leaders from the Middle East, Africa, Eastern Europe, Asia-Pacific and beyond; buyers and hosted buyers are among the participant groups."
+        },
+        {
+          "h": "Exhibiting at ATM",
+          "p": "Participation starts with the exhibitor enquiry form on the organiser's site, which also has pages for first-time exhibitors and show preparation. At a travel show the stand exists for scheduled meetings: country and destination stands are built around a welcome point, screens and a table layout that can handle many meetings at once."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Arabian Travel Market (ATM) ist die Reise- und Tourismusmesse in Dubai. Veranstalter ist Reed Exhibitions (RX); die Ausgabe 2027 findet vom 3. bis 6. Mai im Dubai World Trade Centre statt.",
+      "sections": [
+        {
+          "h": "Welche Themen deckt die ATM ab?",
+          "p": "Die Messe umfasst Freizeit- und Luxusreisen, Geschäftsreisen, MICE (Meetings, Incentives, Konferenzen und Ausstellungen) und Reisetechnologie. ATM Travel Tech ist ein eigener Bereich der Messe; ein Konferenzprogramm läuft begleitend."
+        },
+        {
+          "h": "Termine und Messegelände",
+          "p": "Die ATM findet vom 3. bis 6. Mai 2027 im Dubai World Trade Centre (Sheikh Zayed Road, Trade Centre 2) statt. Laut Veranstalter ist am Montag, 3. Mai von 11:00 bis 18:00 Uhr, am 4. und 5. Mai von 10:00 bis 18:00 Uhr und am Donnerstag, 6. Mai von 10:00 bis 17:00 Uhr geöffnet."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Der Veranstalter spricht Unternehmer, Innovatoren und Führungskräfte der Reisebranche aus dem Nahen Osten, Afrika, Osteuropa, dem Asien-Pazifik-Raum und darüber hinaus an; Einkäufer und Hosted Buyer gehören zu den Teilnehmergruppen."
+        },
+        {
+          "h": "Ausstellen auf der ATM",
+          "p": "Die Teilnahme beginnt mit dem Ausstelleranfrageformular auf der Website des Veranstalters, dort gibt es auch Seiten für Erstaussteller und die Messevorbereitung. Auf einer Reisemesse dient der Stand terminierten Gesprächen: Länder- und Destinationsstände werden um einen Empfangspunkt, Bildschirme und eine Tischanordnung für viele parallele Gespräche geplant."
+        }
+      ]
+    },
+    "updated": "2026-12-05"
+  },
+  {
+    "name": "NPE2027 - The Plastics Show",
+    "slugs": [
+      "npe2027-the-plastics-show"
+    ],
+    "sources": [
+      "https://npe.org/show-info/"
+    ],
+    "tr": {
+      "intro": "NPE: The Plastics Show, organizatörüne göre Amerika kıtasının en büyük plastik ticaret fuarıdır. 2027 edisyonu 3–7 Mayıs tarihlerinde Orlando'da, Orange County Convention Center'da yapılacak; fuarın sahibi ve yapımcısı Plastics Industry Association (PLASTICS).",
+      "sections": [
+        {
+          "h": "NPE'de hangi konular var?",
+          "p": "Fuar plastik inovasyonunu farklı sektörlerde dünya çapında öne çıkarmak için düzenleniyor. Sayfada polimerleri eritip ekstrüde eden ve granül hâline getiren ekipman sağlayıcıları da tanıtılıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Sergi salonu 3–6 Mayıs'ta (Pazartesi–Perşembe) 09:00–17:00, 7 Mayıs Cuma günü 09:00–15:00 arasında açık. Adres: Orange County Convention Center, 9800 International Drive, Orlando, FL 32819. Sonraki edisyonlar NPE2030 (6–10 Mayıs 2030) ve NPE2033 (2–6 Mayıs 2033) olarak Orlando'da planlanmış."
+        },
+        {
+          "h": "Ulaşım",
+          "p": "Orlando Uluslararası Havalimanı'ndan taksi ücretleri organizatöre göre 50–75 dolar; OCCC ile belirli oteller arasında ücretsiz servis çalışıyor. Servise binmek için NPE yaka kartı gerekiyor, kart alınana kadar basılı ya da dijital kayıt onayı kabul ediliyor. OCCC'de otopark var."
+        },
+        {
+          "h": "NPE'de stand açmak",
+          "p": "Organizatörün sitesinde Apply to Exhibit bağlantısı katılımcı bilgi sayfasına çıkıyor. Ekipman ağırlığı olan bir fuarda zemin yükü, elektrik ve sıkıştırılmış hava gibi teknik talepler stand tasarımından önce kurulum kılavuzuyla netleştirilmeli; makine, numune ve görüşme alanı birbirinden ayrı kurgulanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "NPE: The Plastics Show is, according to the organiser, the largest plastics trade show in the Americas. The 2027 edition takes place on 3–7 May at the Orange County Convention Center in Orlando; the show is produced and owned by the Plastics Industry Association (PLASTICS).",
+      "sections": [
+        {
+          "h": "What does NPE cover?",
+          "p": "The show exists to promote plastics innovation across industries worldwide. The organiser's page also features equipment providers for melting, extruding and pelletising polymers."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The exhibit hall is open 9:00 AM to 5:00 PM Monday to Thursday, 3–6 May, and 9:00 AM to 3:00 PM on Friday, 7 May. The venue is the Orange County Convention Center, 9800 International Drive, Orlando, FL 32819. The next editions are scheduled as NPE2030 (6–10 May 2030) and NPE2033 (2–6 May 2033), both in Orlando."
+        },
+        {
+          "h": "Getting there",
+          "p": "According to the organiser, taxis from Orlando International Airport cost $50–$75, and complimentary shuttles run between the OCCC and select hotels. An NPE badge is needed to board, though a printed or digital registration confirmation is accepted until badge pickup. Parking is available at the OCCC."
+        },
+        {
+          "h": "Exhibiting at NPE",
+          "p": "The Apply to Exhibit link on the organiser's site leads to the exhibitor information page. At a show built around heavy equipment, technical requirements such as floor loading, power and compressed air should be settled against the exhibitor manual before stand design starts, and machines, samples and the meeting area should be planned as separate zones."
+        }
+      ]
+    },
+    "de": {
+      "intro": "NPE: The Plastics Show ist laut Veranstalter die größte Kunststoffmesse Amerikas. Die Ausgabe 2027 findet vom 3. bis 7. Mai im Orange County Convention Center in Orlando statt; die Messe wird von der Plastics Industry Association (PLASTICS) produziert und gehört ihr.",
+      "sections": [
+        {
+          "h": "Was deckt die NPE ab?",
+          "p": "Die Messe soll Kunststoffinnovationen in verschiedenen Branchen weltweit voranbringen. Auf der Seite des Veranstalters werden auch Anbieter von Anlagen zum Schmelzen, Extrudieren und Granulieren von Polymeren vorgestellt."
+        },
+        {
+          "h": "Termine und Messegelände",
+          "p": "Die Ausstellungshalle ist von Montag bis Donnerstag, 3.–6. Mai, von 9:00 bis 17:00 Uhr und am Freitag, 7. Mai, von 9:00 bis 15:00 Uhr geöffnet. Veranstaltungsort ist das Orange County Convention Center, 9800 International Drive, Orlando, FL 32819. Die nächsten Ausgaben sind als NPE2030 (6.–10. Mai 2030) und NPE2033 (2.–6. Mai 2033) ebenfalls in Orlando geplant."
+        },
+        {
+          "h": "Anreise",
+          "p": "Laut Veranstalter kosten Taxis vom Orlando International Airport 50 bis 75 US-Dollar; kostenlose Shuttles verbinden das OCCC mit ausgewählten Hotels. Zum Einsteigen ist ein NPE-Badge nötig, bis zur Abholung wird eine gedruckte oder digitale Anmeldebestätigung akzeptiert. Am OCCC gibt es Parkplätze."
+        },
+        {
+          "h": "Ausstellen auf der NPE",
+          "p": "Der Link Apply to Exhibit auf der Website des Veranstalters führt zur Ausstellerinformation. Bei einer Messe mit schwerem Gerät sollten technische Anforderungen wie Bodenbelastung, Strom und Druckluft vor dem Standdesign anhand des Ausstellerhandbuchs geklärt werden; Maschinen, Muster und Besprechungsbereich werden als getrennte Zonen geplant."
+        }
+      ]
+    },
+    "updated": "2026-12-05"
   }
 ]

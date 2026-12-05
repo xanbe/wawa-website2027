@@ -573,5 +573,25 @@
     "slug": "sial-canada",
     "reason": "sialcanada.com kayıt sayfası boş yükleniyor, ana sayfa 2027 tarihi, yeri ve katılımcı sürecini vermiyor ve eski yıl tarihi gösteriyor; bilgi yetersiz.",
     "date": "2026-12-05"
+  },
+  {
+    "slug": "idef",
+    "reason": "idef.com.tr 503 hatası veriyor, resmî sayfa okunamadı.",
+    "date": "2026-12-05"
+  },
+  {
+    "slug": "antalya-exclusive-jewellery-show",
+    "reason": "Resmî sayfa mekân, ziyaretçi ve katılımcı süreci vermiyor; bilgi yetersiz.",
+    "date": "2026-12-05"
+  },
+  {
+    "slug": "make-it-in-the-emirates",
+    "reason": "Verilen adres 2026 edisyonunun bakanlık haberi; 2027 mekânı ve katılımcı süreci yok, bilgi yetersiz.",
+    "date": "2026-12-05"
+  },
+  {
+    "slug": "otc-offshore-technology-conference",
+    "reason": "otcnet.org ana sayfası mekân, ziyaretçi ve katılımcı sürecini vermiyor, alt sayfa 404; bilgi yetersiz.",
+    "date": "2026-12-05"
   }
 ]
