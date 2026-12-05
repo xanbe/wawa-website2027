@@ -538,5 +538,20 @@
     "slug": "sanliurfa-enerji-insaat-yapi-ve-dekorasyon-fuari",
     "reason": "usfuar.com 2027 değil 16–19 Nisan 2026 3. baskıyı gösteriyor, mekân ve ürün grupları yok; bilgi yetersiz.",
     "date": "2026-12-04"
+  },
+  {
+    "slug": "visionplus-expo",
+    "reason": "dwtc.com sayfası yalnız tarih, mekân ve organizatörü veriyor; ürün grupları, katılımcı süreci ve rakam yok; bilgi yetersiz.",
+    "date": "2026-12-05"
+  },
+  {
+    "slug": "agrishow",
+    "reason": "Resmî sayfada ürün grupları ve katılımcı süreci yazmıyor, rakamlar yıl belirtmiyor; bilgi yetersiz.",
+    "date": "2026-12-05"
+  },
+  {
+    "slug": "oman-petroleum-and-energy-show",
+    "reason": "ocec.om yalnız tarihi listeliyor; organizatör, ürün grupları ve katılımcı süreci yok; bilgi yetersiz.",
+    "date": "2026-12-05"
   }
 ]

@@ -19532,5 +19532,517 @@
         }
       ]
     }
+  },
+  {
+    "name": "Tektónica",
+    "slugs": [
+      "tektonica"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://tektonica.fil.pt/"
+    ],
+    "tr": {
+      "intro": "Tektónica, Lizbon'da FIL'de (Feira Internacional de Lisboa) düzenlenen uluslararası inşaat fuarıdır. Organizatör FIL'dir. Fuar hem sektör profesyonellerine hem halka açıktır.",
+      "sections": [
+        {
+          "h": "Tektónica'da hangi ürünler sergileniyor?",
+          "p": "Fuar banyo ve mutfak, zemin ve kaplamalar, enerji verimliliği, akıllı bina, yeni inşaat süreç ve malzemeleri, inşaat malzemesi, makine ve ekipmanları, dış mekân ekipmanları ve hizmetleri kapsıyor. Aynı günlerde Portekiz Gayrimenkul Fuarı SIL yapılıyor ve tek giriş iki fuar için geçerli."
+        },
+        {
+          "h": "Tarihler ve alan",
+          "p": "Sıradaki fuar 22–24 Nisan 2027'de, 10:00–19:00 saatleri arasında, Lizbon Parque das Nações'taki FIL'de (Rua do Bojador) yapılacak."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Mimarlar, mühendisler, müteahhitler, uygulamacılar, distribütörler ve kamu kurumları ile bilet alan halk fuara girebiliyor; ilgili okulların öğrencileri organize çalışma ziyaretleriyle geliyor. Organizatöre göre 2026 fuarında 15 ülkeden 400 katılımcı firma, 35.000 m² alan ve Tektónica ile SIL için toplam 39.000'den fazla ziyaretçi vardı."
+        },
+        {
+          "h": "Tektónica'da stand açmak",
+          "p": "Firmalar çevrimiçi katılım formuyla ya da organizatörün ticari ekibiyle başvuruyor; katılım resmîleştikten sonra stand ve hizmet bilgileri veriliyor. Kendi standını kuran firmaların projeyi onaya sunması gerekiyor. İnşaat ve yapı malzemesi standında ürünün dokunulup incelenebildiği örnek alanı, teknik bilgi için oturma düzeni ve halkla profesyonelin ayrı karşılanabildiği bir plan öne çıkar."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Tektónica is the international construction fair held at FIL (Feira Internacional de Lisboa) in Lisbon, organised by FIL. It is open to both trade professionals and the general public.",
+      "sections": [
+        {
+          "h": "What is on show at Tektónica?",
+          "p": "The fair covers bathroom and kitchen, flooring and coverings, energy efficiency, smart building, new construction processes and materials, construction materials, machinery and equipment, outdoor equipment and services. SIL, the Portuguese real estate show, runs at the same time and one ticket is valid for both."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The next edition takes place on 22–24 April 2027, 10:00–19:00, at FIL in Parque das Nações, Lisbon (Rua do Bojador)."
+        },
+        {
+          "h": "Who attends",
+          "p": "Architects, engineers, contractors, installers, distributors and public bodies attend, along with members of the public who buy a ticket; students of relevant courses come on organised study visits. According to the organiser, the 2026 edition had 400 exhibiting companies from 15 countries, 35,000 m² of exhibition area and more than 39,000 visitors across Tektónica and SIL."
+        },
+        {
+          "h": "Exhibiting at Tektónica",
+          "p": "Companies apply through the online participation form or the organiser's commercial team; stand and service information follows once participation is confirmed. Companies building their own stand must submit plans for approval. For building products, a stand works best with sample areas that can be handled, seating for technical conversations and a layout that serves both trade and public visitors."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Tektónica ist die internationale Baumesse auf dem Gelände der FIL (Feira Internacional de Lisboa) in Lissabon; Veranstalter ist die FIL. Sie steht Fachbesuchern und der Öffentlichkeit offen.",
+      "sections": [
+        {
+          "h": "Was wird auf der Tektónica gezeigt?",
+          "p": "Die Messe umfasst Bad und Küche, Bodenbeläge, Energieeffizienz, Smart Building, neue Bauverfahren und Baustoffe, Baumaterial, Maschinen und Geräte, Ausstattung für Außenbereiche sowie Dienstleistungen. Zeitgleich findet die portugiesische Immobilienmesse SIL statt; ein Ticket gilt für beide."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die nächste Ausgabe findet vom 22. bis 24. April 2027, jeweils 10:00–19:00 Uhr, auf dem FIL-Gelände im Parque das Nações in Lissabon (Rua do Bojador) statt."
+        },
+        {
+          "h": "Besucher",
+          "p": "Architekten, Ingenieure, Bauunternehmer, Verleger und Installateure, Händler und öffentliche Stellen kommen ebenso wie Privatbesucher mit Ticket; Studierende einschlägiger Studiengänge reisen mit organisierten Studienbesuchen an. Laut Veranstalter zählte die Ausgabe 2026 400 Aussteller aus 15 Ländern, 35.000 m² Fläche und mehr als 39.000 Besucher für Tektónica und SIL zusammen."
+        },
+        {
+          "h": "Ausstellen auf der Tektónica",
+          "p": "Die Anmeldung läuft über das Online-Teilnahmeformular oder das Vertriebsteam des Veranstalters; Stand- und Serviceinformationen folgen nach der Bestätigung. Wer seinen Stand selbst baut, reicht die Pläne zur Genehmigung ein. Für Bauprodukte bewähren sich Musterflächen zum Anfassen, Sitzplätze für technische Gespräche und eine Aufteilung für Fach- und Privatbesucher."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Caféx",
+    "slugs": [
+      "cafex"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://www.cafex-me.com/"
+    ],
+    "tr": {
+      "intro": "Caféx & Hotelier, Kahire'de EIEC'te düzenlenen kafe, restoran, fırın ve konaklama sektörü fuarıdır. Sitede 13. baskı olarak anılıyor; organizatörü Events ME'dir.",
+      "sections": [
+        {
+          "h": "Caféx'te hangi ürünler sergileniyor?",
+          "p": "Yiyecek ve içecek, kahve sanayisi ve kahve ekipmanları, F&B franchise'ları, profesyonel mutfak ve bar ekipmanları, fırın ve pastane, ambalaj, teknoloji çözümleri, üniforma ve marka tasarımı, iç ve dış mekân ile kontrat mobilyası, masa üstü, cam ve çatal bıçak, oda donanımları, otel yönetim sistemleri, tekstil ve yataklar, büfe teşhir ve soğutma, yangına dayanıklı kapılar, hijyen ve çamaşırhane ürünleri fuarda yer alıyor. Programda Caféx Industry Talks, Ulusal Kahve Şampiyonaları ve Mısır Mutfak Yarışması var."
+        },
+        {
+          "h": "Tarihler ve alan",
+          "p": "Fuar 26–28 Nisan 2027'de EIEC'in 3 ve 4 numaralı salonlarında yapılacak. İki fuar başlığının birleşmesiyle sergi alanının 20.000 m²'ye çıkması hedefleniyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör oteller ve tatil köyleri, kafe ve restoranlar, zincirler ve marketler, gıda ve içecek sanayisi, yatırımcılar, kulüp ve hastaneler, catering firmaları, AVM ve yemek alanları, tüccar ve distribütörler ile girişimleri hedefliyor; ayrıca uluslararası otelcilik alıcılarını çekmeyi amaçlıyor."
+        },
+        {
+          "h": "Caféx'te stand açmak",
+          "p": "Katılım koşulları için organizatörün broşürü ve iletişim sayfası kullanılıyor. Kafe ve otel ekipmanı standında ürünün çalışır halde gösterilebildiği bir alan, tadım ve sunum için tezgâh ve alıcıyla oturup konuşulan bir köşe öne çıkar."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Caféx & Hotelier is the trade fair for the café, restaurant, bakery and hospitality industries held at EIEC in Cairo. The site calls it the 13th edition; the organiser is Events ME.",
+      "sections": [
+        {
+          "h": "What is on show at Caféx?",
+          "p": "The fair covers food and beverage, the coffee industry and coffee equipment, F&B franchises, professional kitchen and bar equipment, bakery and pastry, packaging, tech solutions, uniforms and branding, indoor, outdoor and contract furniture, tabletops, glassware and cutlery, room amenities, hotel management systems, linen, textiles and mattresses, buffet display and cold storage, fire-rated doors, and hygiene and laundry products. The programme includes Caféx Industry Talks, the National Coffee Championships and the Egypt Culinary Competition."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair runs 26–28 April 2027 in Halls 3 and 4 at EIEC. With the two show titles combined, the organiser expects exhibition space to double to 20,000 sqm."
+        },
+        {
+          "h": "Who attends",
+          "p": "The organiser targets hotels and resorts, cafés and restaurants, chains and supermarkets, the F&B industry, investors, clubs and hospitals, caterers, malls and food courts, traders, agents and distributors, and F&B start-ups, and aims to bring in international hospitality buyers."
+        },
+        {
+          "h": "Exhibiting at Caféx",
+          "p": "Participation details are available through the organiser's brochure and contact page. For café and hotel equipment, a stand works best when products can be shown running, with a counter for tastings and presentations and a corner for seated buyer meetings."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Caféx & Hotelier ist die Fachmesse für Café-, Restaurant-, Bäckerei- und Hotelbranche im EIEC in Kairo. Die Website nennt sie die 13. Ausgabe; Veranstalter ist Events ME.",
+      "sections": [
+        {
+          "h": "Was wird auf der Caféx gezeigt?",
+          "p": "Die Messe umfasst Food und Beverage, Kaffeeindustrie und Kaffeetechnik, F&B-Franchise, Profi-Küchen- und Barausstattung, Bäckerei und Konditorei, Verpackung, Technologielösungen, Uniformen und Markengestaltung, Innen-, Außen- und Objektmobiliar, Tischkultur, Zimmerausstattung, Hotelmanagementsysteme, Wäsche, Textilien und Matratzen, Buffetvitrinen und Kühlung, Brandschutztüren sowie Hygiene und Wäschereitechnik. Das Programm bietet Caféx Industry Talks, die nationalen Kaffeemeisterschaften und den Egypt Culinary Competition."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet vom 26. bis 28. April 2027 in den Hallen 3 und 4 des EIEC statt. Durch die Zusammenlegung beider Messetitel soll sich die Ausstellungsfläche auf 20.000 m² verdoppeln."
+        },
+        {
+          "h": "Besucher",
+          "p": "Der Veranstalter richtet sich an Hotels und Resorts, Cafés und Restaurants, Ketten und Supermärkte, die F&B-Industrie, Investoren, Clubs und Krankenhäuser, Caterer, Malls und Food Courts, Händler, Agenten und Distributoren sowie F&B-Start-ups und möchte internationale Einkäufer der Hotellerie gewinnen."
+        },
+        {
+          "h": "Ausstellen auf der Caféx",
+          "p": "Teilnahmeinformationen gibt es über die Broschüre und die Kontaktseite des Veranstalters. Für Café- und Hotelausstattung zahlt sich ein Stand aus, auf dem Geräte im Betrieb gezeigt werden, mit einer Theke für Verkostungen und Präsentationen und einer Ecke für Gespräche mit Einkäufern."
+        }
+      ]
+    }
+  },
+  {
+    "name": "CPHI Middle East",
+    "slugs": [
+      "cphi-middle-east"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://www.cphi.com/middle-east/en/home.html"
+    ],
+    "tr": {
+      "intro": "CPHI Middle East, Riyad'da düzenlenen ilaç sektörü fuarıdır. Organizatör Tahaluf markası altındaki Informa Markets'tir; fuar Sağlık Bakanlığı himayesinde yapılıyor ve 2024 baskısından sonra 2027'de geri dönüyor.",
+      "sections": [
+        {
+          "h": "CPHI Middle East'te hangi ürünler sergileniyor?",
+          "p": "Fuarın başlıkları makine ve ekipman, bitmiş dozaj formları, ambalaj ve ilaç taşıyıcı sistemler, sözleşmeli hizmetler, etken maddeler, yardımcı maddeler, entegre ilaç üretimi, doğal ekstraktlar ve ince kimyasallar. Sitede ayrıca sponsorluk ve girişimciler için bir Start-Up Market bölümü yer alıyor."
+        },
+        {
+          "h": "Tarihler ve alan",
+          "p": "Fuar 26–28 Nisan 2027'de Riyad Fuar ve Kongre Merkezi'nde (Malham, Suudi Arabistan) yapılacak. Site LEAP, Global Health Saudi ve CPHI'yi aynı çatı altında anıyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Fuar ilaç sektörü profesyonellerine ve uzmanlarına yönelik. Organizatör 2027 için 60.000 ziyaretçi, 1.000'den fazla katılımcı marka, 110'dan fazla ülke ve 400'den fazla uzman konuşmacı bildiriyor; 2024 baskısında 100'den fazla ülkeden 30.000'den fazla ziyaretçi vardı."
+        },
+        {
+          "h": "CPHI Middle East'te stand açmak",
+          "p": "Stand rezervasyonu organizatörün Book your stand sayfasından yapılıyor. İlaç sektöründe stand, ürün grubuna göre ayrılmış bilgi noktaları, teknik görüşme için kapalı toplantı alanı ve sakin bir karşılama düzeniyle çalışır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "CPHI Middle East is the pharmaceutical industry trade show held in Riyadh. It is organised by Informa Markets under the Tahaluf brand, held under the patronage of the Ministry of Health, and returns in 2027 after its 2024 edition.",
+      "sections": [
+        {
+          "h": "What is on show at CPHI Middle East?",
+          "p": "The show is organised around machinery and equipment, finished dosage, packaging and drug delivery, contract services, APIs, excipients, integrated pharma, natural extracts and fine chemicals. The site also lists sponsorship and a Start-Up Market."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show runs 26–28 April 2027 at the Riyadh Exhibition and Convention Centre in Malham, Saudi Arabia. The site presents LEAP, Global Health Saudi and CPHI under the same alliance."
+        },
+        {
+          "h": "Who attends",
+          "p": "The show is aimed at pharma professionals and specialists. For 2027 the organiser cites 60,000 visitors, 1,000+ exhibiting brands, 110+ countries and 400+ expert speakers; the 2024 edition drew 30,000+ visitors from 100+ countries."
+        },
+        {
+          "h": "Exhibiting at CPHI Middle East",
+          "p": "Stands are booked through the organiser's Book your stand page. In pharma, a stand works with information points split by product group, a closed meeting area for technical talks and a calm reception layout."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die CPHI Middle East ist die Fachmesse der Pharmaindustrie in Riad. Veranstalter ist Informa Markets unter der Marke Tahaluf; die Messe steht unter der Schirmherrschaft des Gesundheitsministeriums und kehrt 2027 nach der Ausgabe 2024 zurück.",
+      "sections": [
+        {
+          "h": "Was wird auf der CPHI Middle East gezeigt?",
+          "p": "Die Messe gliedert sich in Maschinen und Ausrüstung, fertige Darreichungsformen, Verpackung und Drug Delivery, Auftragsdienstleistungen, Wirkstoffe, Hilfsstoffe, integrierte Pharmaproduktion, Naturextrakte und Feinchemikalien. Die Website nennt außerdem Sponsoring und einen Start-Up Market."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet vom 26. bis 28. April 2027 im Riyadh Exhibition and Convention Centre in Malham, Saudi-Arabien, statt. Die Website führt LEAP, Global Health Saudi und CPHI unter einem gemeinsamen Dach."
+        },
+        {
+          "h": "Besucher",
+          "p": "Die Messe richtet sich an Pharmafachleute und Spezialisten. Für 2027 nennt der Veranstalter 60.000 Besucher, über 1.000 ausstellende Marken, mehr als 110 Länder und über 400 Fachreferenten; die Ausgabe 2024 zählte über 30.000 Besucher aus mehr als 100 Ländern."
+        },
+        {
+          "h": "Ausstellen auf der CPHI Middle East",
+          "p": "Die Standbuchung läuft über die Seite Book your stand des Veranstalters. In der Pharmabranche funktioniert ein Stand mit Infopunkten je Produktgruppe, einem geschlossenen Besprechungsbereich für technische Gespräche und einer ruhigen Empfangssituation."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Salón Gourmets",
+    "slugs": [
+      "salon-gourmets"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://salongourmets.com/",
+      "https://www.gourmets.net/salon-gourmets/datos-de-interes-en"
+    ],
+    "tr": {
+      "intro": "Salón Gourmets, Madrid'de IFEMA'da düzenlenen gurme gıda ve içecek fuarıdır. Organizatörü 1976'da kurulan Grupo Gourmets'tir; 2027 baskısı SG40, yani 40. yıl markasıyla duyuruluyor. Fuar yalnızca profesyonellere açıktır.",
+      "sections": [
+        {
+          "h": "Salón Gourmets'te hangi ürünler sergileniyor?",
+          "p": "Fuarda gıda ürünleri, şarap, sert içki, bira, su, kahve ve demlikler dahil içecekler, uzmanlaşmış yayınlar ve ekipman ile profesyonel çözümler gibi ilgili hizmetler yer alıyor."
+        },
+        {
+          "h": "Tarihler ve alan",
+          "p": "Fuar 26–29 Nisan 2027'de IFEMA Madrid'de yapılacak; organizatör beş pavyon ve 66.000 m² sergi alanı belirtiyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Gastronomi, catering, otelcilik ve dağıtım sektörünün profesyonelleri ziyaret edebiliyor. Organizatöre göre önceki baskıda 117.969 profesyonel ziyaretçi, 2.097 katılımcı ve 90 ülkeden 19.264 uluslararası alıcı vardı; Hosted Buyers Programı 6.482 iş görüşmesi düzenledi."
+        },
+        {
+          "h": "Salón Gourmets'te stand açmak",
+          "p": "Markalar, üreticiler ve gurme firmalar fuarda iş yapmak, ürün tanıtmak ve profesyonel alıcılarla buluşmak için katılıyor. Gıda standında ürünün tadılabildiği bir tezgâh, soğutma ve depolama düzeni ve alıcıyla oturulan sakin bir görüşme alanı öne çıkar."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Salón Gourmets is the gourmet food and drink fair held at IFEMA in Madrid. It is organised by Grupo Gourmets, founded in 1976, and the 2027 edition is branded SG40 for its 40th year. The fair is open to professionals only.",
+      "sections": [
+        {
+          "h": "What is on show at Salón Gourmets?",
+          "p": "The fair presents food, beverages including wines, spirits, beers, waters, coffees and infusions, specialised publications, and related services such as equipment and professional solutions."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair takes place on 26–29 April 2027 at IFEMA Madrid; the organiser cites five pavilions and 66,000 m² of exhibition space."
+        },
+        {
+          "h": "Who attends",
+          "p": "Trade professionals in gastronomy, catering, hospitality and distribution may visit. According to the organiser, the previous edition had 117,969 professional visitors, 2,097 exhibitors and 19,264 international buyers from 90 countries, and its Hosted Buyers Programme arranged 6,482 business meetings."
+        },
+        {
+          "h": "Exhibiting at Salón Gourmets",
+          "p": "Brands, producers and gourmet companies exhibit to do business, launch products and meet professional buyers. A food stand works with a counter for tastings, practical cold storage and a quiet meeting area where buyers can sit down."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Der Salón Gourmets ist die Messe für Feinkost und Getränke im IFEMA in Madrid. Veranstalter ist die 1976 gegründete Grupo Gourmets; die Ausgabe 2027 läuft unter dem Namen SG40 zum 40-jährigen Bestehen. Die Messe ist nur für Fachbesucher zugänglich.",
+      "sections": [
+        {
+          "h": "Was wird auf dem Salón Gourmets gezeigt?",
+          "p": "Gezeigt werden Lebensmittel, Getränke wie Wein, Spirituosen, Bier, Wasser, Kaffee und Aufgüsse, Fachpublikationen sowie verwandte Dienstleistungen wie Ausrüstung und professionelle Lösungen."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet vom 26. bis 29. April 2027 im IFEMA Madrid statt; der Veranstalter nennt fünf Pavillons und 66.000 m² Ausstellungsfläche."
+        },
+        {
+          "h": "Besucher",
+          "p": "Fachleute aus Gastronomie, Catering, Hotellerie und Vertrieb können die Messe besuchen. Laut Veranstalter kamen zur vorigen Ausgabe 117.969 Fachbesucher, 2.097 Aussteller und 19.264 internationale Einkäufer aus 90 Ländern; das Hosted-Buyers-Programm organisierte 6.482 Geschäftstreffen."
+        },
+        {
+          "h": "Ausstellen auf dem Salón Gourmets",
+          "p": "Marken, Erzeuger und Feinkostunternehmen stellen aus, um Geschäfte zu machen, Produkte einzuführen und Fachkäufer zu treffen. Ein Lebensmittelstand funktioniert mit einer Theke für Verkostungen, praktischer Kühlung und einem ruhigen Besprechungsbereich für Einkäufer."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Saudi Plastics & Petrochem",
+    "slugs": [
+      "saudi-plastics-and-petrochem"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://saudipp.com/"
+    ],
+    "tr": {
+      "intro": "Saudi Plastics & Petrochem, Riyad'da düzenlenen plastik, kauçuk ve petrokimya fuarıdır; sitede 22. baskı olarak anılıyor. Organizatör Riyadh Exhibitions Company (REC), ortak Messe Düsseldorf'tur ve fuar K fuarının markasıyla yapılıyor.",
+      "sections": [
+        {
+          "h": "Saudi Plastics & Petrochem'de hangi ürünler sergileniyor?",
+          "p": "Makineler, kalıplar, hammaddeler ve kimyasallar, polimer ve kauçuk ürünleri, petrokimyasallar, kauçuk malzemeleri ve kimyasalları, köpük malzemeleri ve köpük teknolojileri fuarın ürün gruplarıdır."
+        },
+        {
+          "h": "Tarihler ve alan",
+          "p": "Fuar 26–29 Nisan 2027'de Riyad Uluslararası Fuar ve Kongre Merkezi'nde (King Abdullah Road) yapılacak. Riyadh International Industry Week kapsamında, aynı yer ve tarihte Saudi Print & Pack ile birlikte düzenleniyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Fuar kamu karar vericilerine, ticari alıcılara, sektör profesyonellerine ve yerli ile yabancı plastik ve petrokimya firmalarına hitap ediyor. Organizatörün 2023 baskısı raporuna göre 20.000 m² alanda 522'den fazla katılımcı ve 16.020'den fazla ziyaretçi vardı."
+        },
+        {
+          "h": "Saudi Plastics & Petrochem'de stand açmak",
+          "p": "Alan rezervasyonu organizatörün Book Your Space bağlantısından yapılıyor; sitede katılımcı listesi, broşür ve sponsorluk seçenekleri de var. Makine ve hammadde standında numune ve parça gösterimi, teknik görüşme için oturma alanı ve ağır ekipman için zemin planı baştan düşünülmeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Saudi Plastics & Petrochem is the plastics, rubber and petrochemicals show held in Riyadh; the site calls it the 22nd edition. The organiser is Riyadh Exhibitions Company (REC) with Messe Düsseldorf as partner, and the show is powered by K.",
+      "sections": [
+        {
+          "h": "What is on show at Saudi Plastics & Petrochem?",
+          "p": "The product groups are machinery, moulds and dies, raw materials and chemicals, polymer and rubber products, petrochemicals, rubber materials and chemicals, foam materials and foam technologies."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show runs 26–29 April 2027 at the Riyadh International Convention & Exhibition Center on King Abdullah Road. It is part of Riyadh International Industry Week and runs concurrently with Saudi Print & Pack at the same venue."
+        },
+        {
+          "h": "Who attends",
+          "p": "The show addresses government decision-makers, trade buyers, industry professionals and local and international plastics and petrochemical companies. According to the organiser's 2023 post-show report, that edition had 20,000 sqm, 522+ exhibitors and 16,020+ visitors."
+        },
+        {
+          "h": "Exhibiting at Saudi Plastics & Petrochem",
+          "p": "Space is booked through the organiser's Book Your Space link; the site also offers an exhibitors list, a brochure and sponsorship options. For machinery and raw materials, plan sample and part displays, seating for technical talks and a floor plan that suits heavy equipment from the start."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Saudi Plastics & Petrochem ist die Messe für Kunststoff, Kautschuk und Petrochemie in Riad; die Website nennt sie die 22. Ausgabe. Veranstalter ist die Riyadh Exhibitions Company (REC), Partner ist die Messe Düsseldorf; die Messe steht im Zeichen der K.",
+      "sections": [
+        {
+          "h": "Was wird auf der Saudi Plastics & Petrochem gezeigt?",
+          "p": "Die Produktgruppen sind Maschinen, Formen und Werkzeuge, Rohstoffe und Chemikalien, Produkte aus Polymeren und Kautschuk, Petrochemikalien, Kautschukmaterialien und -chemikalien, Schaumstoffe und Schaumtechnologien."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet vom 26. bis 29. April 2027 im Riyadh International Convention & Exhibition Center (King Abdullah Road) statt. Sie gehört zur Riyadh International Industry Week und läuft gleichzeitig mit der Saudi Print & Pack am selben Ort."
+        },
+        {
+          "h": "Besucher",
+          "p": "Die Messe richtet sich an Entscheidungsträger aus der Verwaltung, Fachkäufer, Branchenprofis sowie lokale und internationale Kunststoff- und Petrochemieunternehmen. Laut dem Nachbericht des Veranstalters zählte die Ausgabe 2023 20.000 m², über 522 Aussteller und mehr als 16.020 Besucher."
+        },
+        {
+          "h": "Ausstellen auf der Saudi Plastics & Petrochem",
+          "p": "Die Fläche wird über den Link Book Your Space des Veranstalters gebucht; die Website bietet außerdem Ausstellerliste, Broschüre und Sponsoring. Bei Maschinen und Rohstoffen sollten Muster- und Teilepräsentation, Sitzplätze für Fachgespräche und ein für schwere Geräte geeigneter Standplan früh eingeplant werden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Saudi Print & Pack",
+    "slugs": [
+      "saudi-print-and-pack"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://saudi-pp.com/"
+    ],
+    "tr": {
+      "intro": "Saudi Print & Pack, Riyad'da düzenlenen baskı ve ambalaj fuarıdır; sitede 22. baskı olarak anılıyor ve organizatörü Riyadh Exhibitions Company (REC)'tir. Fuar Riyadh International Industry Week'in parçasıdır.",
+      "sections": [
+        {
+          "h": "Saudi Print & Pack'te hangi ürünler sergileniyor?",
+          "p": "Site 17 sergi kategorisi sıralıyor: ön baskı, baskı teknolojileri ve sistemleri, tabela ve grafik, baskı sonrası ve bitirme, kâğıt ve karton, malzeme ve sarf, ambalaj makineleri, gıda, içecek, ilaç ve kozmetik üretim makineleri, ambalaj üretim ve baskı ekipmanları, depolama ve lojistik, ambalaj malzemeleri, otomasyon ve dijitalleşme."
+        },
+        {
+          "h": "Tarihler ve alan",
+          "p": "Fuar 26–29 Nisan 2027'de Riyad Uluslararası Fuar ve Kongre Merkezi'nde (King Abdullah Road) yapılacak; aynı yer ve tarihlerde Saudi Plastics & Petrochem de düzenleniyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Fuar kamu karar vericilerine, ticari alıcılara, sektör profesyonellerine ve yerli ile yabancı baskı ve ambalaj firmalarına hitap ediyor. Organizatörün 2023 baskısı raporuna göre 20.000 m² alanda 522'den fazla katılımcı ve 16.020'den fazla ziyaretçi vardı."
+        },
+        {
+          "h": "Saudi Print & Pack'te stand açmak",
+          "p": "Alan Book Your Space bağlantısıyla ayrılıyor; broşür ve katılımcı listesi sitede. Baskı ve ambalajda ürünün baskı kalitesinin yakından görülebildiği örnek duvarı, makine gösterimi için zemin planı ve alıcıyla oturulan kapalı bir alan iyi çalışır."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Saudi Print & Pack is the printing and packaging show held in Riyadh; the site calls it the 22nd edition and the organiser is Riyadh Exhibitions Company (REC). It is part of Riyadh International Industry Week.",
+      "sections": [
+        {
+          "h": "What is on show at Saudi Print & Pack?",
+          "p": "The site lists 17 exhibit categories: prepress, printing technologies and systems, signage and graphics, post-press and finishing, paper and board, materials and consumables, packaging machines, food, beverage, pharmaceutical and cosmetics production machinery, packaging production and printing equipment, storage and logistics, packaging materials and accessories, and automation and digitalisation."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show runs 26–29 April 2027 at the Riyadh International Convention & Exhibition Center on King Abdullah Road, on the same dates and at the same venue as Saudi Plastics & Petrochem."
+        },
+        {
+          "h": "Who attends",
+          "p": "The show addresses government decision-makers, trade buyers, industry professionals and local and international print and pack companies. According to the organiser's 2023 post-show report, that edition had 20,000 sqm, 522+ exhibitors and 16,020+ visitors."
+        },
+        {
+          "h": "Exhibiting at Saudi Print & Pack",
+          "p": "Space is booked through the Book Your Space link; a brochure and exhibitors list are on the site. In print and packaging, a sample wall where print quality can be seen up close, a floor plan for machine demonstrations and a closed area for seated buyer talks work well."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Saudi Print & Pack ist die Druck- und Verpackungsmesse in Riad; die Website nennt sie die 22. Ausgabe, Veranstalter ist die Riyadh Exhibitions Company (REC). Sie ist Teil der Riyadh International Industry Week.",
+      "sections": [
+        {
+          "h": "Was wird auf der Saudi Print & Pack gezeigt?",
+          "p": "Die Website nennt 17 Ausstellungskategorien: Prepress, Drucktechnologien und -systeme, Beschilderung und Grafik, Weiterverarbeitung und Veredelung, Papier und Karton, Materialien und Verbrauchsmaterial, Verpackungsmaschinen, Produktionsmaschinen für Lebensmittel, Getränke, Pharma und Kosmetik, Verpackungsproduktion und -druck, Lager und Logistik, Verpackungsmaterial und Zubehör sowie Automatisierung und Digitalisierung."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Messe findet vom 26. bis 29. April 2027 im Riyadh International Convention & Exhibition Center (King Abdullah Road) statt, zur selben Zeit und am selben Ort wie die Saudi Plastics & Petrochem."
+        },
+        {
+          "h": "Besucher",
+          "p": "Die Messe richtet sich an Entscheidungsträger aus der Verwaltung, Fachkäufer, Branchenprofis sowie lokale und internationale Druck- und Verpackungsunternehmen. Laut dem Nachbericht des Veranstalters zählte die Ausgabe 2023 20.000 m², über 522 Aussteller und mehr als 16.020 Besucher."
+        },
+        {
+          "h": "Ausstellen auf der Saudi Print & Pack",
+          "p": "Die Fläche wird über den Link Book Your Space gebucht; Broschüre und Ausstellerliste stehen auf der Website. Bei Druck und Verpackung bewähren sich eine Musterwand, an der die Druckqualität aus der Nähe sichtbar ist, ein Standplan für Maschinenvorführungen und ein geschlossener Bereich für Einkäufergespräche."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Saudi Smart Logistics & Warehousing",
+    "slugs": [
+      "saudi-smart-logistics-and-warehousing"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://saudi-smartlogistics.com/"
+    ],
+    "tr": {
+      "intro": "Saudi Smart Logistics & Warehousing, Riyad'da düzenlenen lojistik, depolama ve tedarik zinciri fuarı ve zirvesidir; sitede 5. baskı olarak anılıyor. Organizatörü Riyadh Exhibitions Company (REC)'tir ve fuar Riyadh International Industry Week'in parçasıdır.",
+      "sections": [
+        {
+          "h": "Saudi Smart Logistics & Warehousing'de hangi ürünler sergileniyor?",
+          "p": "Depolama teknolojisi, tesisleri, yazılımı ve ekipmanı, depo yönetim sistemleri, endüstriyel raf sistemleri, soğuk zincir teknolojileri ve hizmetleri, robotik ve otomasyon, forklift ve malzeme taşıma, üçüncü ve dördüncü taraf lojistik, ambalaj, tartı, ölçme ve makineleri fuarın ürün gruplarıdır. Programda International Future of Industry and Supply Chain Summit da yer alıyor."
+        },
+        {
+          "h": "Tarihler ve alan",
+          "p": "Sitede fuar 26–29 Nisan 2027 olarak duyuruluyor, ziyaret saatleri bölümünde ise 6–9 Mayıs yazıyor. Katılım planlamadan önce tarihi resmî siteden teyit edin. Yer Riyad Uluslararası Fuar ve Kongre Merkezi'dir (King Abdullah Road)."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Fuar kamu karar vericilerine, ticari alıcılara, sektör profesyonellerine ve yerli ile yabancı taşımacılık ve lojistik firmalarına hitap ediyor. Organizatörün 2023 baskısı raporuna göre 20.000 m² alanda 522'den fazla katılımcı ve 16.020'den fazla ziyaretçi vardı."
+        },
+        {
+          "h": "Saudi Smart Logistics & Warehousing'de stand açmak",
+          "p": "Alan Book Your Space sayfasından ayrılıyor; broşür, katılımcı listesi ve ayrı bir sponsorluk bölümü sitede. Lojistik ve depolama standında ekipmanın boyutuna uygun zemin planı, yazılım ve otomasyon için demo noktası ve alıcıyla oturulan bir görüşme alanı düşünülmeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Saudi Smart Logistics & Warehousing is the logistics, warehousing and supply chain exhibition and summit held in Riyadh; the site calls it the 5th edition. The organiser is Riyadh Exhibitions Company (REC) and the show is part of Riyadh International Industry Week.",
+      "sections": [
+        {
+          "h": "What is on show at Saudi Smart Logistics & Warehousing?",
+          "p": "The product groups are storage technology, facilities, software and equipment, warehouse management systems, industrial shelving and racking, cold chain technologies and services, robotics and automation, forklifts and materials handling, third- and fourth-party logistics, and packaging, weighing and measuring. The programme also includes the International Future of Industry and Supply Chain Summit."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The site announces 26–29 April 2027, while its opening hours section lists 6–9 May. Confirm the dates on the official site before planning your visit. The venue is the Riyadh International Convention & Exhibition Center on King Abdullah Road."
+        },
+        {
+          "h": "Who attends",
+          "p": "The show addresses government decision-makers, trade buyers, industry professionals and local and international transport and logistics companies. According to the organiser's 2023 post-show report, that edition had 20,000 sqm, 522+ exhibitors and 16,020+ visitors."
+        },
+        {
+          "h": "Exhibiting at Saudi Smart Logistics & Warehousing",
+          "p": "Space is booked through the Book Your Space page; a brochure, exhibitors list and a separate sponsorship section are on the site. For logistics and warehousing, plan a floor layout sized to the equipment, a demo point for software and automation and a seated area for buyer meetings."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Saudi Smart Logistics & Warehousing ist die Ausstellung und der Gipfel für Logistik, Lagerhaltung und Lieferketten in Riad; die Website nennt sie die 5. Ausgabe. Veranstalter ist die Riyadh Exhibitions Company (REC); die Messe gehört zur Riyadh International Industry Week.",
+      "sections": [
+        {
+          "h": "Was wird auf der Saudi Smart Logistics & Warehousing gezeigt?",
+          "p": "Die Produktgruppen sind Lagertechnik, Anlagen, Software und Ausrüstung, Lagerverwaltungssysteme, Industrieregale, Kühlkettentechnologien und -dienstleistungen, Robotik und Automatisierung, Gabelstapler und Fördertechnik, Dritt- und Viertanbieter-Logistik sowie Verpackung, Wiege- und Messtechnik. Das Programm umfasst auch den International Future of Industry and Supply Chain Summit."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Website nennt den 26. bis 29. April 2027, im Bereich Öffnungszeiten stehen jedoch der 6. bis 9. Mai. Bitte den Termin vor der Planung auf der offiziellen Website prüfen. Veranstaltungsort ist das Riyadh International Convention & Exhibition Center (King Abdullah Road)."
+        },
+        {
+          "h": "Besucher",
+          "p": "Die Messe richtet sich an Entscheidungsträger aus der Verwaltung, Fachkäufer, Branchenprofis sowie lokale und internationale Transport- und Logistikunternehmen. Laut dem Nachbericht des Veranstalters zählte die Ausgabe 2023 20.000 m², über 522 Aussteller und mehr als 16.020 Besucher."
+        },
+        {
+          "h": "Ausstellen auf der Saudi Smart Logistics & Warehousing",
+          "p": "Die Fläche wird über die Seite Book Your Space gebucht; Broschüre, Ausstellerliste und ein eigener Sponsoring-Bereich stehen auf der Website. Für Logistik und Lagertechnik sind ein auf die Geräte abgestimmter Standplan, ein Demopunkt für Software und Automatisierung und ein Sitzbereich für Einkäufergespräche einzuplanen."
+        }
+      ]
+    }
   }
 ]
