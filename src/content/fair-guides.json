@@ -20875,5 +20875,443 @@
       ]
     },
     "updated": "2026-12-05"
+  },
+  {
+    "name": "CABSAT",
+    "slugs": [
+      "cabsat"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://cabsat.com/"
+    ],
+    "tr": {
+      "intro": "CABSAT, Dubai'de düzenlenen medya, yayıncılık ve profesyonel ses-görüntü (Pro AV) çözümleri fuarıdır. Organizatör inD, bir DWTC Informa şirketidir; 2027 fuarı 34. baskıdır.",
+      "sections": [
+        {
+          "h": "Kapsam ve temalar",
+          "p": "Fuar dört tema etrafında kurulu: içerik üretimi ve sanal prodüksiyon; medya teknolojisi, bulut ve IP iş akışları; Pro AV, sürükleyici ortamlar ve entegre sistemler; medyada etik, sürdürülebilirlik ve çeşitlilik. Programda SATEXPO eş zamanlı etkinliği, Off The Record Studio 1:1, CoProduction Salon, Contentverse ve Broadcast Pro Manufacturer Awards yer alıyor."
+        },
+        {
+          "h": "Tarih ve alan",
+          "p": "CABSAT, 4–6 Mayıs 2027'de Expo City Dubai içindeki Dubai Exhibition Centre'da, S17 ve S19 salonlarında yapılacak. Saatler 10:00–17:00; son gün 16:00'da kapanıyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatör hedef kitleyi film yapımcıları ve prodüktörler, OTT platformları ve yayıncılar, üst düzey yöneticiler, yayın mühendisleri, uydu operatörleri ve telekom şirketleri, medya yatırımcıları, kamu ve düzenleyici kurumlar ile animasyon ve VFX stüdyoları olarak sıralıyor."
+        },
+        {
+          "h": "CABSAT'ta stand açmak",
+          "p": "Sitede ilgi kaydı, stand rezervasyonu ve zemin planı talebi bağlantıları bulunuyor. Teknoloji standlarında ürün demosu için ses ve ışık kontrollü kapalı bir köşe, görüşme için ayrı oturma alanı ve kablolama payı stand planında baştan düşünülmeli."
+        }
+      ]
+    },
+    "en": {
+      "intro": "CABSAT is the media, broadcast and professional AV (Pro AV) solutions show held in Dubai. The organiser is inD, a DWTC Informa company, and the 2027 show is the 34th edition.",
+      "sections": [
+        {
+          "h": "Scope and themes",
+          "p": "The show is built around four themes: content creation and virtual production; media technology, cloud and IP workflows; Pro AV, immersive environments and integrated systems; and ethics, sustainability and diversity in media. The programme includes the co-located SATEXPO, Off The Record Studio 1:1, CoProduction Salon, Contentverse and the Broadcast Pro Manufacturer Awards."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "CABSAT runs on 4–6 May 2027 at the Dubai Exhibition Centre in Expo City Dubai, Halls S17 and S19. Opening hours are 10:00–17:00, closing at 16:00 on the last day."
+        },
+        {
+          "h": "Who attends",
+          "p": "The organiser lists filmmakers and producers, OTT platforms and broadcasters, C-suite executives, broadcast engineers, satellite operators and telcos, media investors, government and regulatory bodies, and animation and VFX studios."
+        },
+        {
+          "h": "Exhibiting at CABSAT",
+          "p": "The site offers links to register interest, book a stand and request a floorplan. For technology stands, plan an enclosed corner with controlled sound and light for demos, a separate seating area for meetings and room for cabling from the start."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die CABSAT ist die Messe für Medien, Broadcast und professionelle Audio- und Videolösungen (Pro AV) in Dubai. Veranstalter ist inD, ein Unternehmen von DWTC Informa; 2027 findet die 34. Ausgabe statt.",
+      "sections": [
+        {
+          "h": "Umfang und Themen",
+          "p": "Die Messe gliedert sich in vier Themen: Content-Erstellung und Virtual Production; Medientechnologie, Cloud und IP-Workflows; Pro AV, immersive Umgebungen und integrierte Systeme; Ethik, Nachhaltigkeit und Vielfalt in den Medien. Im Programm stehen die parallel stattfindende SATEXPO, Off The Record Studio 1:1, CoProduction Salon, Contentverse und die Broadcast Pro Manufacturer Awards."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die CABSAT findet vom 4. bis 6. Mai 2027 im Dubai Exhibition Centre in der Expo City Dubai statt, in den Hallen S17 und S19. Geöffnet ist von 10:00 bis 17:00 Uhr, am letzten Tag bis 16:00 Uhr."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Der Veranstalter nennt Filmemacher und Produzenten, OTT-Plattformen und Sender, Führungskräfte, Broadcast-Ingenieure, Satellitenbetreiber und Telekomunternehmen, Medieninvestoren, Behörden und Regulierer sowie Animations- und VFX-Studios."
+        },
+        {
+          "h": "Als Aussteller auf der CABSAT",
+          "p": "Auf der Website gibt es Links zur Interessenbekundung, Standbuchung und Anfrage des Hallenplans. Bei Technologiestanden sollten ein abgeschlossener Bereich mit kontrolliertem Ton und Licht für Demos, ein separater Sitzbereich für Gespräche und Platz für Verkabelung von Beginn an eingeplant werden."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Cibus",
+    "slugs": [
+      "cibus"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://www.cibus.it/en/"
+    ],
+    "tr": {
+      "intro": "Cibus, İtalya'nın Parma kentinde düzenlenen, İtalyan agro-gıda sektörüne odaklı uluslararası gıda fuarıdır. Organizatörü Fiere di Parma'dır; 2027 fuarı 4–6 Mayıs'ta yapılacak.",
+      "sections": [
+        {
+          "h": "Ürünler ve kapsam",
+          "p": "Fuarda Made in Italy gıda markaları, birlikler, PDO, PGI ve TSG korumalı ürün üreticileri ile yerel bölgelerden küçük ölçekli ve özel ürünler yer alıyor. Konferans programı ve yenilik eğilimleri de fuar içeriğinin parçası."
+        },
+        {
+          "h": "Tarih ve alan",
+          "p": "Cibus 2027, 4–6 Mayıs'ta Parma'da, Fiere di Parma alanında düzenlenecek."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatöre göre fuarda kurumlar, sektör birlikleri, şirketler ve İtalyan agro-gıda sektörü profesyonelleri bir araya geliyor. 2024 baskısı için organizatör 75.000'den fazla katılımcı, 3.000 marka ve 3.000 alıcı sayısını veriyor."
+        },
+        {
+          "h": "Cibus'ta stand açmak",
+          "p": "Sitede katılımcı iletişim bilgileri, medya kiti ve stand kurulumu yapan firmalar için bir alan bulunuyor. Gıda standlarında tadım ve numune sunumu için temiz, kolay bakım yapılan tezgâhlar, ürün çeşitliliğini gösteren raf düzeni ve alıcıyla oturarak görüşülen bir köşe öne çıkar."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Cibus is the international food exhibition in Parma, Italy, focused on the Italian agri-food sector. It is organised by Fiere di Parma, and the 2027 show runs on 4–6 May.",
+      "sections": [
+        {
+          "h": "Products and scope",
+          "p": "The show presents Made in Italy food brands, consortia, producers of PDO, PGI and TSG protected products, and small-scale and specialty foods from local territories. A conference programme and innovation trends are part of the content."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "Cibus 2027 takes place on 4–6 May in Parma at Fiere di Parma."
+        },
+        {
+          "h": "Who attends",
+          "p": "According to the organiser, institutions, trade associations, companies and professionals of the Italian agri-food sector meet at the show. For the 2024 edition the organiser reports more than 75,000 attendees, 3,000 brands and 3,000 buyers."
+        },
+        {
+          "h": "Exhibiting at Cibus",
+          "p": "The site lists exhibitor contacts, a media kit and an area for stand fitters. Food stands work best with clean, easy-to-maintain counters for tastings and samples, shelving that shows the product range and a seated corner for talking to buyers."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Cibus ist die internationale Lebensmittelmesse in Parma, Italien, mit Schwerpunkt auf der italienischen Agrar- und Lebensmittelbranche. Veranstalter ist Fiere di Parma; die Messe 2027 findet vom 4. bis 6. Mai statt.",
+      "sections": [
+        {
+          "h": "Produkte und Umfang",
+          "p": "Gezeigt werden Made-in-Italy-Lebensmittelmarken, Konsortien, Hersteller geschützter Produkte mit g.U., g.g.A. und g.t.S. sowie kleine Betriebe und Spezialitäten aus den Regionen. Ein Konferenzprogramm und Innovationstrends gehören zum Inhalt."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Cibus 2027 findet vom 4. bis 6. Mai in Parma auf dem Gelände der Fiere di Parma statt."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Laut Veranstalter treffen sich Institutionen, Branchenverbände, Unternehmen und Fachleute der italienischen Agrar- und Lebensmittelbranche. Für die Ausgabe 2024 nennt der Veranstalter mehr als 75.000 Teilnehmer, 3.000 Marken und 3.000 Einkäufer."
+        },
+        {
+          "h": "Als Aussteller auf der Cibus",
+          "p": "Die Website bietet Kontakte für Aussteller, ein Media Kit und einen Bereich für Standbauer. Lebensmittelstände funktionieren am besten mit sauberen, pflegeleichten Theken für Verkostungen und Muster, Regalen, die die Produktbreite zeigen, und einer Sitzecke für Gespräche mit Einkäufern."
+        }
+      ]
+    }
+  },
+  {
+    "name": "EXPOMAFE",
+    "slugs": [
+      "expomafe"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://www.expomafe.com.br/"
+    ],
+    "tr": {
+      "intro": "EXPOMAFE, São Paulo'da düzenlenen makine, ekipman ve endüstriyel otomasyon fuarıdır. Organizatör Informa'dır; ABIMAQ girişimin ortağı olarak yer alıyor. 2027 fuarı 4–8 Mayıs'ta yapılacak.",
+      "sections": [
+        {
+          "h": "Ürün grupları",
+          "p": "Fuar 14 ürün grubunu kapsıyor: bileşenler ve cihazlar, endüstriyel otomasyon, entegre kalite kontrol, hidrolik ve pnömatik ekipman, malzeme taşıma ve depolama, el ve kesici takımlar, takım tezgâhları, makine ve ekipman, eklemeli imalat, metroloji, prototipleme ve 3D yazıcılar, robotik ve üretim hücresi entegrasyonu, kaynak ve kesme, vana, pompa ve kompresörler."
+        },
+        {
+          "h": "Tarih ve alan",
+          "p": "EXPOMAFE 2027, 4–8 Mayıs'ta São Paulo Expo'da (Rod. dos Imigrantes, Km 1,5) yapılacak. Saatler Salı–Cuma 10:00–19:00, Cumartesi 09:00–17:00. Ziyaretçi kaydı ücretsiz."
+        },
+        {
+          "h": "Rakamlar",
+          "p": "Organizatörün sitesindeki rakamlara göre fuarda 65.000'den fazla sektör profesyoneli ziyareti, 1.100 sergileyici marka, 37 ziyaretçi ve 21 sergileyici ülke ile 80.000 m² sergi alanı yer alıyor; sayfada bu rakamların yılı belirtilmiyor."
+        },
+        {
+          "h": "EXPOMAFE'de stand açmak",
+          "p": "Sitede \"Quero Expor\" bölümü ve sergileyici listesi var. Makine standlarında zemin taşıma yükü ve ekipman giriş ölçüleri stand planından önce netleşmeli; ürün çalışırken izlenebilen bir alan ve teknik görüşme için ayrı bir masa planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "EXPOMAFE is the machinery, equipment and industrial automation show held in São Paulo. It is organised by Informa, with ABIMAQ as initiative partner, and the 2027 show runs on 4–8 May.",
+      "sections": [
+        {
+          "h": "Product groups",
+          "p": "The show covers 14 product groups: components and devices, industrial automation, integrated quality control, hydraulic and pneumatic equipment, material handling and storage, hand and cutting tools, machine tools, machinery and equipment, additive manufacturing, metrology, prototyping and 3D printers, robotics and manufacturing cell integration, welding and cutting, and valves, pumps and compressors."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "EXPOMAFE 2027 takes place on 4–8 May at São Paulo Expo (Rod. dos Imigrantes, Km 1.5). Hours are 10:00–19:00 Tuesday to Friday and 09:00–17:00 on Saturday. Visitor registration is free."
+        },
+        {
+          "h": "Figures",
+          "p": "The organiser's site lists more than 65,000 visits from industry professionals, 1,100 exhibiting brands, 37 visiting and 21 exhibiting countries and 80,000 m² of exhibition area; the page does not give a year for these figures."
+        },
+        {
+          "h": "Exhibiting at EXPOMAFE",
+          "p": "The site has a \"Quero Expor\" (I want to exhibit) section and an exhibitor list. For machinery stands, floor load limits and equipment entry dimensions should be settled before the stand is drawn, with an area where machines can be seen running and a separate table for technical talks."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die EXPOMAFE ist die Messe für Maschinen, Ausrüstung und industrielle Automatisierung in São Paulo. Veranstalter ist Informa, ABIMAQ ist Initiativpartner; die Messe 2027 findet vom 4. bis 8. Mai statt.",
+      "sections": [
+        {
+          "h": "Produktgruppen",
+          "p": "Die Messe umfasst 14 Produktgruppen: Komponenten und Geräte, industrielle Automatisierung, integrierte Qualitätskontrolle, Hydraulik und Pneumatik, Materialfluss und Lagertechnik, Hand- und Schneidwerkzeuge, Werkzeugmaschinen, Maschinen und Ausrüstung, additive Fertigung, Messtechnik, Prototyping und 3D-Drucker, Robotik und Fertigungszellen sowie Schweißen und Schneiden, Ventile, Pumpen und Kompressoren."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die EXPOMAFE 2027 findet vom 4. bis 8. Mai im São Paulo Expo (Rod. dos Imigrantes, Km 1,5) statt. Geöffnet ist Dienstag bis Freitag von 10:00 bis 19:00 Uhr und samstags von 09:00 bis 17:00 Uhr. Die Besucherregistrierung ist kostenlos."
+        },
+        {
+          "h": "Zahlen",
+          "p": "Auf der Website des Veranstalters stehen mehr als 65.000 Besuche von Fachleuten, 1.100 ausstellende Marken, 37 Besucher- und 21 Ausstellerländer sowie 80.000 m² Ausstellungsfläche; ein Jahr nennt die Seite dazu nicht."
+        },
+        {
+          "h": "Als Aussteller auf der EXPOMAFE",
+          "p": "Die Seite bietet den Bereich \"Quero Expor\" (Ich möchte ausstellen) und eine Ausstellerliste. Bei Maschinenständen sollten Bodenlast und Einbringmaße vor der Standplanung geklärt sein, dazu ein Bereich, in dem Maschinen im Betrieb gezeigt werden, und ein eigener Tisch für Fachgespräche."
+        }
+      ]
+    }
+  },
+  {
+    "name": "HD Expo + Conference",
+    "slugs": [
+      "hd-expo-conference"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://hdexpo.hospitalitydesign.com/news/hd-expo-2027-were-listening-heres-whats-changing/150748/"
+    ],
+    "tr": {
+      "intro": "HD Expo + Conference, Las Vegas'ta Mandalay Bay'de düzenlenen konaklama tasarımı fuarı ve konferansıdır. 2027 programı 3–5 Mayıs'ı kapsıyor; fuar salonu 4–5 Mayıs'ta açık.",
+      "sections": [
+        {
+          "h": "2027'de ne değişiyor",
+          "p": "Organizatör fuar salonunu iki güne indiriyor (4–5 Mayıs) ve ziyaretçi yoğunluğunu bu günlerde toplamayı hedefliyor. 3 Mayıs, genişletilmiş HD University, eğitim oturumları, sektör söyleşileri ve networking için ayrıldı."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Organizatöre göre fuara ABD'nin 50 eyaletinden ve 34 ülkeden katılımcı geliyor. 2027 için Batı Yakası, Las Vegas, Batı Kanada ve Latin Amerika'daki alıcılar, özellikle otel sahibi grupları ve satın alma yöneticileri hedefleniyor."
+        },
+        {
+          "h": "Görüşme programı",
+          "p": "Hosted Buyer programının üzerine kurulan genişletilmiş VIP görüşmeleri, sergileyiciler ile nitelikli alıcılar arasında yönlendirilmiş birebir toplantılar sunuyor."
+        },
+        {
+          "h": "HD Expo'da stand açmak",
+          "p": "Sitede \"Why Exhibit\" sayfası, katılım formu, sponsorluk seçenekleri ve katılımcı kaynak merkezi bulunuyor. Konaklama tasarımı standlarında malzeme ve ürün numunelerinin elle incelenebildiği, otel sahibi ve tasarımcıyla oturarak görüşülebilen bir düzen öne çıkar."
+        }
+      ]
+    },
+    "en": {
+      "intro": "HD Expo + Conference is the hospitality design show and conference held at Mandalay Bay in Las Vegas. The 2027 programme spans 3–5 May, with the expo hall open on 4–5 May.",
+      "sections": [
+        {
+          "h": "What changes in 2027",
+          "p": "The organiser is shortening the expo hall to two days (4–5 May) to concentrate traffic. 3 May is given to an expanded HD University, education sessions, industry conversations and networking."
+        },
+        {
+          "h": "Who attends",
+          "p": "According to the organiser, attendees come from all 50 US states and 34 countries. For 2027 the focus is on buyers from the West Coast, Las Vegas, Western Canada and Latin America, especially ownership groups and procurement leaders."
+        },
+        {
+          "h": "Meeting programme",
+          "p": "Expanded VIP meetings build on the Hosted Buyer programme and offer facilitated one-to-one conversations between exhibitors and qualified buyers."
+        },
+        {
+          "h": "Exhibiting at HD Expo",
+          "p": "The site has a Why Exhibit page, an inquiry form, sponsorship options and an Exhibitor Resource Center. Hospitality design stands do well with materials and product samples that can be handled and a seated area for talking to owners and designers."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die HD Expo + Conference ist die Messe und Konferenz für Hospitality Design im Mandalay Bay in Las Vegas. Das Programm 2027 umfasst den 3. bis 5. Mai; die Messehalle ist am 4. und 5. Mai geöffnet.",
+      "sections": [
+        {
+          "h": "Was sich 2027 ändert",
+          "p": "Der Veranstalter verkürzt die Messehalle auf zwei Tage (4.–5. Mai), um den Besucherstrom zu bündeln. Der 3. Mai ist einer erweiterten HD University, Weiterbildungsangeboten, Branchengesprächen und Networking gewidmet."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Laut Veranstalter kommen die Teilnehmer aus allen 50 US-Bundesstaaten und 34 Ländern. Für 2027 stehen Einkäufer von der Westküste, aus Las Vegas, Westkanada und Lateinamerika im Fokus, insbesondere Eigentümergruppen und Einkaufsleiter."
+        },
+        {
+          "h": "Gesprächsprogramm",
+          "p": "Erweiterte VIP-Meetings bauen auf dem Hosted-Buyer-Programm auf und bieten moderierte Einzelgespräche zwischen Ausstellern und qualifizierten Einkäufern."
+        },
+        {
+          "h": "Als Aussteller auf der HD Expo",
+          "p": "Die Website bietet eine Seite Why Exhibit, ein Anfrageformular, Sponsoring-Optionen und ein Exhibitor Resource Center. Stände für Hospitality Design wirken mit anfassbaren Material- und Produktmustern und einem Sitzbereich für Gespräche mit Eigentümern und Designern."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Hispack",
+    "slugs": [
+      "hispack"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://www.hispack.com/en/"
+    ],
+    "tr": {
+      "intro": "Hispack, Barselona'da düzenlenen ambalaj, etiketleme ve lojistik fuarıdır. Organizatör Fira de Barcelona'dır; 2027 fuarı 20. baskıdır ve 4–7 Mayıs'ta yapılacak.",
+      "sections": [
+        {
+          "h": "Sektörler",
+          "p": "Fuar beş sektör altında toplanıyor: ambalaj makineleri ve prosesi, etiketleme ve şişeleme, lojistik otomasyonu ve robotik, marka ambalajı, endüstriyel ambalaj."
+        },
+        {
+          "h": "Tarih ve alan",
+          "p": "Hispack 2027, 4–7 Mayıs'ta Barselona'da Gran Via alanında yapılacak. Fuar, Graphispag ile birlikte düzenleniyor; Graphispag 1. salonda, teknoloji ve uluslararası iş alanı 3. salonda yer alıyor."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Ziyaretçi profili nihai ürün üreticileri (gıda ve gıda dışı), teknik departmanlar, karar vericiler ve uluslararası ziyaretçilerden oluşuyor. Etkinlik programında Best in Class, Japan Day, Engineers Day ve rehberli turlar var."
+        },
+        {
+          "h": "Hispack'te stand açmak",
+          "p": "Katılmak isteyen firmalar katılım formunu dolduruyor, ardından organizatör iletişime geçiyor; form gönderildikten sonra indirilebiliyor. Sitede sergileyici kataloğu da var. Ambalaj standlarında ürünün hat üzerinde çalışırken görülebildiği bir alan ve numune ambalajların sergilendiği temiz bir vitrin öne çıkar."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Hispack is the packaging, labelling and logistics show held in Barcelona. It is organised by Fira de Barcelona; the 2027 show is the 20th edition and runs on 4–7 May.",
+      "sections": [
+        {
+          "h": "Sectors",
+          "p": "The show is grouped into five sectors: packaging machinery and process, labelling and bottling, logistics automation and robotics, brand packaging and industrial packaging."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "Hispack 2027 takes place on 4–7 May at the Gran Via venue in Barcelona. It is held together with Graphispag, which occupies Hall 1, with a technology and international business space in Hall 3."
+        },
+        {
+          "h": "Who attends",
+          "p": "The visitor profile covers final product manufacturers (food and non-food), technical departments, decision-makers and international visitors. The activities programme includes Best in Class, Japan Day, Engineers Day and guided itineraries."
+        },
+        {
+          "h": "Exhibiting at Hispack",
+          "p": "Interested companies complete a participation form and the organisers then get in touch; the form can be downloaded once the request is submitted. An exhibitor catalogue is also on the site. Packaging stands work best with an area where the machine can be seen running and a clean showcase for sample packs."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Hispack ist die Messe für Verpackung, Etikettierung und Logistik in Barcelona. Veranstalter ist Fira de Barcelona; 2027 findet die 20. Ausgabe vom 4. bis 7. Mai statt.",
+      "sections": [
+        {
+          "h": "Sektoren",
+          "p": "Die Messe gliedert sich in fünf Sektoren: Verpackungsmaschinen und -prozesse, Etikettierung und Abfüllung, Logistikautomatisierung und Robotik, Markenverpackung sowie Industrieverpackung."
+        },
+        {
+          "h": "Termin und Gelände",
+          "p": "Die Hispack 2027 findet vom 4. bis 7. Mai auf dem Gelände Gran Via in Barcelona statt. Sie wird gemeinsam mit der Graphispag veranstaltet, die Halle 1 belegt; in Halle 3 liegt ein Bereich für Technologie und internationales Geschäft."
+        },
+        {
+          "h": "Besucherprofil",
+          "p": "Zum Besucherprofil gehören Hersteller von Endprodukten (Lebensmittel und Non-Food), technische Abteilungen, Entscheidungsträger und internationale Besucher. Im Aktivitätenprogramm stehen Best in Class, Japan Day, Engineers Day und geführte Rundgänge."
+        },
+        {
+          "h": "Als Aussteller auf der Hispack",
+          "p": "Interessierte Unternehmen füllen ein Teilnahmeformular aus, danach nimmt der Veranstalter Kontakt auf; das Formular lässt sich nach dem Absenden herunterladen. Auf der Website gibt es außerdem einen Ausstellerkatalog. Verpackungsstände funktionieren mit einem Bereich, in dem die Maschine im Betrieb zu sehen ist, und einer sauberen Vitrine für Musterverpackungen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Industry Days (MACH-TECH)",
+    "slugs": [
+      "industry-days-mach-tech"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://iparnapjai.hu/en"
+    ],
+    "tr": {
+      "intro": "Industry Days, Budapeşte'de HUNGEXPO'da düzenlenen uluslararası endüstriyel ticaret fuarıdır. 2027'de 14. kez, 4–7 Mayıs'ta yapılacak.",
+      "sections": [
+        {
+          "h": "Kapsam",
+          "p": "Fuar grubu makine sanayii, kaynak teknolojisi, yüzey işleme, otomasyon, lojistik ve depo teknolojisi, robotik, iş güvenliği, endüstriyel dijitalleşme ve yenilikçi üretim teknolojilerini kapsıyor. 2027 için savunma sanayii ve bir Ekonomi Forumu yeni ekleniyor."
+        },
+        {
+          "h": "Eş zamanlı etkinlik ve tarih",
+          "p": "Fuar, 4–7 Mayıs 2027'de HUNGEXPO Budapeşte Kongre ve Fuar Merkezi'nde yapılacak. Otomotiv tedarikçilerine yönelik uluslararası fuar AUTOMOTIVE HUNGARY aynı dönemde düzenlenen eş etkinlik. 2026'da MACH-TECH de birlikte yapılmıştı."
+        },
+        {
+          "h": "Rakamlar",
+          "p": "Organizatöre göre 2026'da 22 ülkeden 370 sergileyici katıldı ve her dört sergileyiciden biri yurt dışından geldi. 2025'te 15 ülkeden 300'den fazla firma ve 11.000 sektör ziyaretçisi yer aldı."
+        },
+        {
+          "h": "Industry Days'te stand açmak",
+          "p": "Başvurular açık; indirimli başvuru son tarihi 19 Şubat 2027. Sitede başvuru formu ve sergileyici bilgileri var. Makine ve otomasyon standlarında zemin yükü ile ekipman giriş ölçüleri baştan netleşmeli, ürün çalışırken gösterilebilmeli ve teknik görüşme için ayrı bir masa ayrılmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Industry Days is the international industrial trade exhibition held at HUNGEXPO in Budapest. The 14th edition takes place on 4–7 May 2027.",
+      "sections": [
+        {
+          "h": "Scope",
+          "p": "The exhibition group covers the machine industry, welding technology, surface treatment, automation, logistics and warehouse technology, robotics, labour safety, industrial digitisation and innovative manufacturing technologies. New for 2027 are the defence industry and an Economic Forum."
+        },
+        {
+          "h": "Co-event and dates",
+          "p": "The show runs on 4–7 May 2027 at the HUNGEXPO Budapest Congress and Exhibition Center. AUTOMOTIVE HUNGARY, an international trade exhibition for automotive suppliers, is the co-located event. In 2026 MACH-TECH was held alongside it."
+        },
+        {
+          "h": "Figures",
+          "p": "According to the organiser, 370 exhibitors from 22 countries took part in 2026, with about one in four coming from abroad. In 2025 more than 300 companies from 15 countries and 11,000 trade visitors attended."
+        },
+        {
+          "h": "Exhibiting at Industry Days",
+          "p": "Applications are open, with a discounted application deadline of 19 February 2027. The site has an application form and exhibitor information. For machinery and automation stands, settle floor load and equipment entry dimensions early, show products in operation and set aside a separate table for technical talks."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Industry Days sind die internationale Industriemesse im HUNGEXPO in Budapest. Die 14. Ausgabe findet vom 4. bis 7. Mai 2027 statt.",
+      "sections": [
+        {
+          "h": "Umfang",
+          "p": "Die Messegruppe umfasst Maschinenbau, Schweißtechnik, Oberflächenbehandlung, Automatisierung, Logistik- und Lagertechnik, Robotik, Arbeitssicherheit, industrielle Digitalisierung und innovative Fertigungstechnologien. Neu 2027 sind die Rüstungsindustrie und ein Wirtschaftsforum."
+        },
+        {
+          "h": "Parallelveranstaltung und Termin",
+          "p": "Die Messe findet vom 4. bis 7. Mai 2027 im HUNGEXPO Budapest Congress and Exhibition Center statt. AUTOMOTIVE HUNGARY, eine internationale Fachmesse für Automobilzulieferer, ist die parallele Veranstaltung. 2026 lief außerdem die MACH-TECH mit."
+        },
+        {
+          "h": "Zahlen",
+          "p": "Laut Veranstalter nahmen 2026 370 Aussteller aus 22 Ländern teil, etwa jeder vierte kam aus dem Ausland. 2025 waren es mehr als 300 Unternehmen aus 15 Ländern und 11.000 Fachbesucher."
+        },
+        {
+          "h": "Als Aussteller auf den Industry Days",
+          "p": "Die Anmeldung ist geöffnet; die Frist für die ermäßigte Anmeldung endet am 19. Februar 2027. Die Website bietet ein Anmeldeformular und Ausstellerinformationen. Bei Maschinen- und Automatisierungsständen sollten Bodenlast und Einbringmaße früh geklärt werden, Produkte im Betrieb gezeigt und ein eigener Tisch für Fachgespräche vorgesehen werden."
+        }
+      ]
+    }
   }
 ]

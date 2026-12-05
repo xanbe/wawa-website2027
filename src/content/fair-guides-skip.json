@@ -593,5 +593,25 @@
     "slug": "otc-offshore-technology-conference",
     "reason": "otcnet.org ana sayfası mekân, ziyaretçi ve katılımcı sürecini vermiyor, alt sayfa 404; bilgi yetersiz.",
     "date": "2026-12-05"
+  },
+  {
+    "slug": "fabtech-mexico",
+    "reason": "mexico.fabtechexpo.com iki denemede HTTP 403 verdi, bilgi okunamadı",
+    "date": "2026-12-05"
+  },
+  {
+    "slug": "electrolighting-fuari-antalya",
+    "reason": "Resmî site (partnerfuar.com) HTTP 503 verdi",
+    "date": "2026-12-05"
+  },
+  {
+    "slug": "seatrade-maritime-and-logistics-middle-east",
+    "reason": "dwtc.com sayfasında yalnız tarih, salon ve 'trade only' var; ürün grubu ve katılım süreci yok",
+    "date": "2026-12-05"
+  },
+  {
+    "slug": "anfas-fresh-antalya",
+    "reason": "Resmî sayfada mekan, ziyaretçi profili ve katılım süreci yok; yeterli bilgi yok",
+    "date": "2026-12-05"
   }
 ]
