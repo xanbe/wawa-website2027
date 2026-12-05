@@ -553,5 +553,25 @@
     "slug": "oman-petroleum-and-energy-show",
     "reason": "ocec.om yalnız tarihi listeliyor; organizatör, ürün grupları ve katılımcı süreci yok; bilgi yetersiz.",
     "date": "2026-12-05"
+  },
+  {
+    "slug": "oman-sustainability-week",
+    "reason": "ocec.om yalnız etkinlik takvimi satırında tarih veriyor; organizatör, kapsam ve katılımcı süreci yok; bilgi yetersiz.",
+    "date": "2026-12-05"
+  },
+  {
+    "slug": "autostrada-new-infrastructure",
+    "reason": "targikielce.pl etkinlik sayfası 404 veriyor; resmî sayfadan bilgi alınamadı.",
+    "date": "2026-12-05"
+  },
+  {
+    "slug": "emv",
+    "reason": "messe-stuttgart.de/events-tickets sayfası EMV hakkında içerik vermiyor, etkinlik alan adı bu oturumda açılmıyor; bilgi yetersiz.",
+    "date": "2026-12-05"
+  },
+  {
+    "slug": "sial-canada",
+    "reason": "sialcanada.com kayıt sayfası boş yükleniyor, ana sayfa 2027 tarihi, yeri ve katılımcı sürecini vermiyor ve eski yıl tarihi gösteriyor; bilgi yetersiz.",
+    "date": "2026-12-05"
   }
 ]

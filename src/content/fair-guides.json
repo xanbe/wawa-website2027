@@ -20044,5 +20044,397 @@
         }
       ]
     }
+  },
+  {
+    "name": "transport logistic",
+    "slugs": [
+      "transport-logistic"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://messe-muenchen.de/en/events/transport-logistic-2027.html",
+      "https://www.transportlogistic.de/en/"
+    ],
+    "tr": {
+      "intro": "transport logistic, Münih'te düzenlenen lojistik, mobilite, BT ve tedarik zinciri yönetimi fuarıdır. Messe München'in sayfaları fuarı bu alanın uluslararası lider ticaret fuarı olarak tanıtıyor. Bir sonraki fuar 26–29 Nisan 2027 tarihlerinde yapılacak.",
+      "sections": [
+        {
+          "h": "transport logistic'te hangi konular var?",
+          "p": "Fuar dört ana alanda toplanıyor: lojistik, mobilite, BT ve tedarik zinciri yönetimi. Aynı tarihlerde, fuarın bir parçası olarak air cargo Europe de yapılıyor; organizatör yaklaşık 15.000 metrekarelik bu bölümü hava kargo sektörünün dünyadaki en büyük etkinliği olarak tanımlıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 26–29 Nisan 2027 tarihleri arasında Münih'te yapılacak. Organizatörün sayfasına göre 2025 fuarı 12 salon ile açık alanı kapsıyordu."
+        },
+        {
+          "h": "Katılımcı ve ziyaretçi sayıları",
+          "p": "Organizatöre göre 2025 fuarına 73 ülke ve bölgeden 2.719 katılımcı, 130'dan fazla ülke ve bölgeden 77.000 ziyaretçi katıldı; konferans programında 274 uzman yer aldı."
+        },
+        {
+          "h": "transport logistic'te stand açmak",
+          "p": "Katılımcılar için başvuru ve fiyat bilgileri fuarın katılımcı bölümündeki Application & Prices sayfasında yer alıyor; air cargo Europe için ayrı bir katılımcı kayıt sayfası var. Lojistik fuarında stand, kısa görüşmelerde hizmeti anlatacak şekilde kurgulanmalı: harita ya da ağ görseli için net bir duvar, ayakta toplantı için açık bir alan ve ayrı bir görüşme köşesi."
+        }
+      ]
+    },
+    "en": {
+      "intro": "transport logistic is the trade fair for logistics, mobility, IT and supply chain management held in Munich. Messe München presents it as the international leading trade fair in its field. The next edition runs from 26 to 29 April 2027.",
+      "sections": [
+        {
+          "h": "What is covered at transport logistic?",
+          "p": "The fair is built around four areas: logistics, mobility, IT and supply chain management. air cargo Europe takes place on the same dates as part of transport logistic; the organiser describes this section, on about 15,000 square metres, as the world's largest event for the air freight industry."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair takes place in Munich from 26 to 29 April 2027. According to the organiser, the 2025 edition used 12 halls plus an outdoor area."
+        },
+        {
+          "h": "Exhibitor and visitor numbers",
+          "p": "According to the organiser, the 2025 edition had 2,719 exhibitors from 73 countries and regions and 77,000 visitors from more than 130 countries and regions, with 274 experts in the conference programme."
+        },
+        {
+          "h": "Exhibiting at transport logistic",
+          "p": "Application and price information is on the Application & Prices page in the exhibitor section; air cargo Europe has its own exhibitor registration page. At a logistics fair the stand has to explain a service in short conversations: a clear wall for a route map or network graphic, open floor for standing meetings and a separate corner for longer talks."
+        }
+      ]
+    },
+    "de": {
+      "intro": "transport logistic ist die Fachmesse für Logistik, Mobilität, IT und Supply Chain Management in München. Die Messe München stellt sie als internationale Leitmesse ihrer Branche vor. Die nächste Ausgabe findet vom 26. bis 29. April 2027 statt.",
+      "sections": [
+        {
+          "h": "Was zeigt die transport logistic?",
+          "p": "Die Messe gliedert sich in vier Bereiche: Logistik, Mobilität, IT und Supply Chain Management. Zeitgleich und als Teil der transport logistic findet die air cargo Europe statt; der Veranstalter beschreibt diesen Bereich auf rund 15.000 Quadratmetern als weltgrößte Veranstaltung der Luftfrachtbranche."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Messe findet vom 26. bis 29. April 2027 in München statt. Laut Veranstalter belegte die Ausgabe 2025 zwölf Hallen und ein Freigelände."
+        },
+        {
+          "h": "Aussteller und Besucher",
+          "p": "Laut Veranstalter kamen 2025 2.719 Aussteller aus 73 Ländern und Regionen sowie 77.000 Besucher aus mehr als 130 Ländern und Regionen; im Konferenzprogramm traten 274 Experten auf."
+        },
+        {
+          "h": "Als Aussteller auf der transport logistic",
+          "p": "Anmeldung und Preise stehen im Ausstellerbereich unter Application & Prices; für die air cargo Europe gibt es eine eigene Anmeldeseite. Auf einer Logistikmesse muss der Stand eine Dienstleistung in kurzen Gesprächen erklären: eine klare Wand für Streckenkarte oder Netzgrafik, offene Fläche für Stehgespräche und eine abgetrennte Ecke für längere Termine."
+        }
+      ]
+    }
+  },
+  {
+    "name": "CWIEME Berlin",
+    "slugs": [
+      "cwieme-berlin"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://berlin.cwiemeevents.com/articles/cwieme-berlin-2027-save-the-date"
+    ],
+    "tr": {
+      "intro": "CWIEME Berlin, elektrikli üretim zincirini bir araya getiren fuardır; organizatör kendisini elektrifikasyon yeniliklerinin küresel buluşma noktası olarak tanıtıyor. Fuar 27–29 Nisan 2027 tarihlerinde Messe Berlin'de yapılacak.",
+      "sections": [
+        {
+          "h": "CWIEME Berlin'de hangi ürünler sergileniyor?",
+          "p": "Fuar hammaddelerden bileşenlere, proses makinelerinden bitmiş ürünlere ve talebi yaratan kuruluşlara kadar elektrikli üretim değer zincirini kapsıyor. Odak alanlar motorlar, transformatörler ve elektrikli imalat; fuar enerji, mobilite ve imalat sektörleriyle bağlantılı."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar Messe Berlin'in Güney Girişi'nde (Messedamm 22, Berlin) yapılacak. Salı ve çarşamba günleri 09.30–17.00, perşembe günü 09.30–15.00 arasında açık olacak."
+        },
+        {
+          "h": "Eş zamanlı etkinlik",
+          "p": "27–28 Nisan 2027'de yapılacak Grid Delivery Summit, organizatörün tanıtımına göre tamamen yeni bir etkinlik. CWIEME'nin Şangay fuarı ise ayrı olarak 23–25 Haziran 2027'de düzenleniyor."
+        },
+        {
+          "h": "CWIEME Berlin'de stand açmak",
+          "p": "Organizatör katılım ayrıntılarının önümüzdeki aylarda duyurulacağını belirtiyor; başvuru bilgileri sitedeki Exhibit bölümünde yayımlanacak. Makine ve bileşen fuarında stand, ürünün kesit ya da numunesini yakından göstermeli: ışıklı bir sergi yüzeyi, ürün başına net etiket ve teknik konuşma için oturulabilir bir masa."
+        }
+      ]
+    },
+    "en": {
+      "intro": "CWIEME Berlin is the trade show that connects the electrical manufacturing value chain; the organiser presents it as the global meeting place for electrification innovators. The next edition takes place from 27 to 29 April 2027 at Messe Berlin.",
+      "sections": [
+        {
+          "h": "What is shown at CWIEME Berlin?",
+          "p": "The show covers the electrical manufacturing value chain, from raw materials and components to process machinery, finished products and the organisations driving demand. Its focus areas are motors, transformers and electrical manufacturing, linked to energy, mobility and manufacturing."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The show is held at the South Entrance of Messe Berlin (Messedamm 22, Berlin). Opening hours are 09:30 to 17:00 on Tuesday and Wednesday and 09:30 to 15:00 on Thursday."
+        },
+        {
+          "h": "Co-located event",
+          "p": "The Grid Delivery Summit, on 27 and 28 April 2027, is described by the organiser as an all-new event. CWIEME Shanghai is a separate show, scheduled for 23 to 25 June 2027."
+        },
+        {
+          "h": "Exhibiting at CWIEME Berlin",
+          "p": "The organiser says exhibiting details will be announced in the coming months, with application information to appear in the Exhibit section of the website. At a components and machinery show the stand should let visitors look closely at the product: a lit display surface, one clear label per product and a table with seats for technical conversations."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die CWIEME Berlin ist die Fachmesse für die gesamte Wertschöpfungskette der elektrischen Fertigung; der Veranstalter versteht sie als globalen Treffpunkt für Innovatoren der Elektrifizierung. Die nächste Ausgabe findet vom 27. bis 29. April 2027 auf dem Messegelände Berlin statt.",
+      "sections": [
+        {
+          "h": "Was zeigt die CWIEME Berlin?",
+          "p": "Die Messe deckt die Wertschöpfungskette der elektrischen Fertigung ab, von Rohstoffen und Komponenten über Prozessmaschinen und Fertigprodukte bis zu den Unternehmen, die die Nachfrage treiben. Schwerpunkte sind Motoren, Transformatoren und elektrische Fertigung, verbunden mit Energie, Mobilität und Produktion."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Messe findet am Eingang Süd der Messe Berlin (Messedamm 22) statt. Geöffnet ist dienstags und mittwochs von 9.30 bis 17.00 Uhr, donnerstags von 9.30 bis 15.00 Uhr."
+        },
+        {
+          "h": "Parallele Veranstaltung",
+          "p": "Der Grid Delivery Summit am 27. und 28. April 2027 wird vom Veranstalter als völlig neue Veranstaltung beschrieben. Die CWIEME Shanghai ist eine eigene Messe und für den 23. bis 25. Juni 2027 angesetzt."
+        },
+        {
+          "h": "Als Aussteller auf der CWIEME Berlin",
+          "p": "Der Veranstalter kündigt die Details zur Teilnahme für die kommenden Monate an; Anmeldeinformationen erscheinen im Bereich Exhibit der Website. Auf einer Komponenten- und Maschinenmesse sollte der Stand das Produkt aus der Nähe zeigen: eine beleuchtete Präsentationsfläche, ein klares Schild je Produkt und ein Tisch mit Sitzplätzen für technische Gespräche."
+        }
+      ]
+    }
+  },
+  {
+    "name": "European Coatings Show",
+    "slugs": [
+      "european-coatings-show"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://www.european-coatings-show.com/en"
+    ],
+    "tr": {
+      "intro": "European Coatings Show, boya, kaplama, yapıştırıcı, dolgu macunu ve inşaat kimyasalları sektörünün ticaret fuarıdır. Fuar 27–29 Nisan 2027 tarihlerinde Nürnberg'de, Messezentrum 1'de yapılacak.",
+      "sections": [
+        {
+          "h": "Hangi ürünler sergileniyor?",
+          "p": "Resmî site fuarı boyalar, kaplamalar, yapıştırıcılar, dolgu macunları ve inşaat kimyasalları için sektörün önde gelen ticaret fuarı olarak tanımlıyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 27–29 Nisan 2027 tarihlerinde Messezentrum 1'de (90471 Nürnberg) yapılacak. Salı ve çarşamba günleri 09.00–18.00, perşembe günü 09.00–17.00 arasında açık olacak. Fuarın konferansı sitede listeleniyor; konferans tarihleri sayfalarda farklı yazıldığı için resmî siteden teyit edilmesi gerekiyor."
+        },
+        {
+          "h": "European Coatings Show'da stand açmak",
+          "p": "Katılım için sitede Book your stand bölümü, yeni kurulan firmalara yönelik bir start-up katılım seçeneği ve sıkça sorulan sorular sayfası bulunuyor. Boya ve kaplama fuarında renk, ürünün asıl dilidir: numune panoları ve renk kartları için doğru ışıkta bir sergi duvarı, kutu ve ambalaj için raf düzeni ve teknik görüşme için ayrı bir masa planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "The European Coatings Show is the trade fair for paints, coatings, adhesives, sealants and construction chemicals. The next edition takes place from 27 to 29 April 2027 at Messezentrum 1 in Nuremberg.",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "The official site describes the fair as the industry's leading trade fair for paints, coatings, adhesives, sealants and construction chemicals."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair runs from 27 to 29 April 2027 at Messezentrum 1 (90471 Nuremberg). It is open 09:00 to 18:00 on Tuesday and Wednesday and 09:00 to 17:00 on Thursday. A conference is listed on the site; its dates are shown differently on different pages, so confirm them on the official site."
+        },
+        {
+          "h": "Exhibiting at the European Coatings Show",
+          "p": "The site offers a Book your stand section, a start-up participation option for young companies and an FAQ page. At a coatings fair colour is the product's language: plan a display wall with proper light for sample panels and colour cards, a shelf layout for cans and packaging, and a separate table for technical conversations."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die European Coatings Show ist die Fachmesse für Farben, Lacke, Klebstoffe, Dichtstoffe und Bauchemie. Die nächste Ausgabe findet vom 27. bis 29. April 2027 im Messezentrum 1 in Nürnberg statt.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Die offizielle Website beschreibt die Messe als führende Fachmesse der Branche für Farben, Lacke, Klebstoffe, Dichtstoffe und Bauchemie."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Messe findet vom 27. bis 29. April 2027 im Messezentrum 1 (90471 Nürnberg) statt. Geöffnet ist dienstags und mittwochs von 9 bis 18 Uhr, donnerstags von 9 bis 17 Uhr. Eine Konferenz ist auf der Website aufgeführt; ihre Termine sind auf den Seiten unterschiedlich angegeben und sollten auf der offiziellen Website geprüft werden."
+        },
+        {
+          "h": "Als Aussteller auf der European Coatings Show",
+          "p": "Die Website bietet den Bereich Book your stand, eine Start-up-Teilnahme für junge Unternehmen und eine FAQ-Seite. Auf einer Lackmesse ist Farbe die Sprache des Produkts: geplant werden sollten eine Schauwand mit passendem Licht für Musterplatten und Farbkarten, ein Regalaufbau für Gebinde und Verpackungen und ein eigener Tisch für Fachgespräche."
+        }
+      ]
+    }
+  },
+  {
+    "name": "Expo ANTAD",
+    "slugs": [
+      "expo-antad"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://expoantad.com.mx/"
+    ],
+    "tr": {
+      "intro": "Expo ANTAD, üreticileri, distribütörleri, tedarikçileri ve alıcıları buluşturan B2B perakende fuarıdır; sayfa kendisini dünyanın en büyük perakende fuarı olarak tanıtıyor. Bir sonraki fuar 27–29 Nisan 2027 tarihlerinde Meksika'nın Guadalajara kentinde, Expo Guadalajara'da yapılacak.",
+      "sections": [
+        {
+          "h": "Expo ANTAD'da hangi ürünler sergileniyor?",
+          "p": "Fuar altı sektör altında toplanıyor: gıda ve içecek, hijyen, sağlık ve güzellik, uluslararası, genel mal, mobilya ve ekipman ile teknoloji. Katılımcılar üretici, distribütör ve tedarikçilerden; ziyaretçiler alıcı ve profesyonellerden oluşuyor."
+        },
+        {
+          "h": "Ziyaretçi ve katılımcı sayıları",
+          "p": "Organizatörün sitesine göre 2026 fuarına 52.000'den fazla ziyaretçi, 1.800 katılımcı firma ve 70 ülke katıldı; ziyaretçilerin 10'da 7'si lider ya da karar verici. Organizatör tahmini satış hacmini 18.500 milyon peso üzerinde olarak veriyor."
+        },
+        {
+          "h": "Expo ANTAD'da stand açmak",
+          "p": "Stand için sitedeki Solicitar espacio de exhibición seçeneği ya da WhatsApp iletişim bağlantısı kullanılıyor. 2027 katılımcı rehberi henüz yayımlanmadı. Perakende zincirlerine satış yapılan bir fuarda stand, ürünü raf düzeninde göstermeli: gerçek ambalajla kurulmuş bir raf bölümü, ürün gruplarını ayıran net bir yönlendirme ve alıcıyla fiyat ve sevkiyat konuşulacak kapalı bir masa."
+        }
+      ]
+    },
+    "en": {
+      "intro": "Expo ANTAD is a B2B retail show that brings together manufacturers, distributors, suppliers and buyers; the site calls it the largest retail expo in the world. The next edition takes place from 27 to 29 April 2027 at Expo Guadalajara in Guadalajara, Mexico.",
+      "sections": [
+        {
+          "h": "What is shown at Expo ANTAD?",
+          "p": "The show is organised into six sectors: food and beverages, hygiene, health and beauty, international, general merchandise, furniture and equipment, and technology. Exhibitors are manufacturers, distributors and suppliers; visitors are buyers and professionals."
+        },
+        {
+          "h": "Visitor and exhibitor numbers",
+          "p": "According to the organiser's site, the 2026 edition had more than 52,000 visitors, 1,800 exhibiting companies and 70 countries; seven in ten visitors were leaders or decision-makers. The organiser puts estimated sales at more than 18,500 million Mexican pesos."
+        },
+        {
+          "h": "Exhibiting at Expo ANTAD",
+          "p": "Space is requested through the Solicitar espacio de exhibición option on the site or the WhatsApp contact link. The 2027 exhibitor directory has not been published yet. At a fair where retail chains buy, the stand should show the product the way it sits on a shelf: a shelf section built with real packaging, clear signs separating product groups and a closed table for price and delivery talks."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die Expo ANTAD ist eine B2B-Handelsmesse, die Hersteller, Distributoren, Lieferanten und Einkäufer zusammenbringt; die Website nennt sie die größte Retail-Messe der Welt. Die nächste Ausgabe findet vom 27. bis 29. April 2027 in der Expo Guadalajara in Guadalajara, Mexiko, statt.",
+      "sections": [
+        {
+          "h": "Was zeigt die Expo ANTAD?",
+          "p": "Die Messe gliedert sich in sechs Bereiche: Lebensmittel und Getränke, Hygiene, Gesundheit und Schönheit, International, Handelswaren, Möbel und Ausstattung sowie Technologie. Aussteller sind Hersteller, Distributoren und Lieferanten; Besucher sind Einkäufer und Fachleute."
+        },
+        {
+          "h": "Aussteller und Besucher",
+          "p": "Laut Website des Veranstalters kamen 2026 mehr als 52.000 Besucher, 1.800 ausstellende Unternehmen aus 70 Ländern; sieben von zehn Besuchern waren Führungskräfte oder Entscheider. Der Veranstalter beziffert den geschätzten Umsatz auf mehr als 18.500 Millionen mexikanische Pesos."
+        },
+        {
+          "h": "Als Aussteller auf der Expo ANTAD",
+          "p": "Standfläche wird über die Option Solicitar espacio de exhibición auf der Website oder den WhatsApp-Kontakt angefragt. Das Ausstellerverzeichnis 2027 ist noch nicht veröffentlicht. Auf einer Messe, auf der Handelsketten einkaufen, sollte der Stand das Produkt so zeigen, wie es im Regal steht: ein Regalabschnitt mit echten Verpackungen, klare Beschilderung der Produktgruppen und ein geschlossener Tisch für Preis- und Lieferverhandlungen."
+        }
+      ]
+    }
+  },
+  {
+    "name": "FESPA Middle East",
+    "slugs": [
+      "fespa-middle-east"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://www.dwtc.com/en/events/fespa-middle-east-2027/",
+      "https://fespamiddleeast.com/"
+    ],
+    "tr": {
+      "intro": "FESPA Middle East, özel baskı ve tabela fuarıdır; fuarın sitesi bölgenin uzman baskı topluluğunu bir araya getirdiğini ve sergi alanının yanında bir konferans bulunduğunu belirtiyor. Fuar 27–29 Nisan 2027 tarihlerinde Dubai Dünya Ticaret Merkezi'nde yapılacak.",
+      "sections": [
+        {
+          "h": "FESPA Middle East'te hangi ürünler sergileniyor?",
+          "p": "Fuar grafik ve tabela, baskı ve nakış ürünleri ile makineleri kapsıyor; malzemeler de sergileniyor. DWTC sayfası fuarı kâğıt, ambalaj ve baskı sektörü altında listeliyor."
+        },
+        {
+          "h": "Tarihler ve fuar alanı",
+          "p": "Fuar 27–29 Nisan 2027 tarihlerinde, DWTC'nin Za'abeel Hall 6 salonunda yapılacak. Salı ve çarşamba günleri 11.00–19.00, perşembe günü 11.00–18.00 arasında açık olacak. Ziyaretçiler arasında tedarikçiler, distribütörler, alıcılar ve sektör uzmanları anılıyor."
+        },
+        {
+          "h": "FESPA Middle East'te stand açmak",
+          "p": "Katılım için sitedeki Book your stand düğmesi, stand talep formu ya da FESPA'nın Dubai ofisi kullanılabilir; sponsorluk seçenekleri de sitede yer alıyor. Baskı fuarında ürün baskı kalitesidir: yakından bakılacak numune yüzeyleri, makine çalıştırılacaksa güvenli bir demo alanı ve malzeme örnekleri için ışıklı bir duvar planlanmalı."
+        }
+      ]
+    },
+    "en": {
+      "intro": "FESPA Middle East is a speciality print and signage expo; its site says it brings the region's specialist print community together, with a conference alongside the exhibition floor. The next edition takes place from 27 to 29 April 2027 at the Dubai World Trade Centre.",
+      "sections": [
+        {
+          "h": "What is on show at FESPA Middle East?",
+          "p": "The show covers graphics and signage, printing and embroidery products and machinery, with materials also on display. The DWTC listing places the fair under the paper, packaging and printing industry."
+        },
+        {
+          "h": "Dates and venue",
+          "p": "The fair runs from 27 to 29 April 2027 in Za'abeel Hall 6 at DWTC. It is open 11:00 to 19:00 on Tuesday and Wednesday and 11:00 to 18:00 on Thursday. Visitors named on the site include suppliers, distributors, buyers and industry experts."
+        },
+        {
+          "h": "Exhibiting at FESPA Middle East",
+          "p": "Exhibitors can use the Book your stand button, a stand enquiry form or FESPA's Dubai office; sponsorship options are also listed on the site. At a print fair the product is print quality: plan sample surfaces to look at closely, a safe demo area if a machine will run, and a lit wall for material samples."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die FESPA Middle East ist eine Fachmesse für Spezialdruck und Beschilderung; laut Website bringt sie die Druckbranche der Region zusammen, neben der Ausstellung gibt es eine Konferenz. Die nächste Ausgabe findet vom 27. bis 29. April 2027 im Dubai World Trade Centre statt.",
+      "sections": [
+        {
+          "h": "Was zeigt die FESPA Middle East?",
+          "p": "Die Messe umfasst Grafik und Beschilderung, Druck- und Stickprodukte sowie Maschinen; auch Materialien werden gezeigt. Das DWTC ordnet die Messe der Branche Papier, Verpackung und Druck zu."
+        },
+        {
+          "h": "Termine und Gelände",
+          "p": "Die Messe findet vom 27. bis 29. April 2027 in der Za'abeel Hall 6 des DWTC statt. Geöffnet ist dienstags und mittwochs von 11 bis 19 Uhr, donnerstags von 11 bis 18 Uhr. Als Besucher nennt die Website Lieferanten, Distributoren, Einkäufer und Branchenexperten."
+        },
+        {
+          "h": "Als Aussteller auf der FESPA Middle East",
+          "p": "Aussteller können die Schaltfläche Book your stand, eine Standanfrage oder das Dubaier Büro von FESPA nutzen; auch Sponsoringoptionen sind aufgeführt. Auf einer Druckmesse ist die Druckqualität das Produkt: geplant werden sollten Musterflächen zum Anschauen aus der Nähe, ein sicherer Vorführbereich für laufende Maschinen und eine beleuchtete Wand für Materialmuster."
+        }
+      ]
+    }
+  },
+  {
+    "name": "International Powder & Bulk Solids",
+    "slugs": [
+      "international-powder-and-bulk-solids"
+    ],
+    "updated": "2026-12-05",
+    "sources": [
+      "https://www.powderandbulkshow.com/en/home.html"
+    ],
+    "tr": {
+      "intro": "International Powder & Bulk Solids Conference & Exhibition, toz ve dökme katı malzeme taşıma ile kuru proses teknolojilerinin fuarıdır; sayfa kendisini Kuzey Amerika'nın bu alandaki en büyük etkinliği olarak tanıtıyor. Organizatör Informa Markets. Fuar 27–29 Nisan 2027 tarihlerinde Rosemont'ta (Chicago), Donald E. Stephens Convention Center'da yapılacak.",
+      "sections": [
+        {
+          "h": "Hangi ürünler sergileniyor?",
+          "p": "Fuar toz üretimi ve dökme malzeme taşıma ekipmanlarını, teknolojilerini ve çözümlerini kapsıyor. Sitede anılan sektörler tarım, gıda ve içecek, plastik, kimya ve kaplama, ilaç ve tüketici ürünleri, yapı malzemeleri, hayvan yemi ve evcil hayvan maması, enerji ile havacılık."
+        },
+        {
+          "h": "Ziyaretçi profili",
+          "p": "Sayfa hedef kitleyi mühendisler, yöneticiler ve diğer proses profesyonelleri olarak tanımlıyor; sergi alanı ücretsiz sergi olarak anılıyor."
+        },
+        {
+          "h": "International Powder & Bulk Solids'te stand açmak",
+          "p": "Sitede Reserve a Booth düğmesi, Exhibitor Center, katılımcı SSS ve Why Exhibit sayfaları bulunuyor. Mühendislerin geldiği bir fuarda stand, makineyi ve numuneyi anlatmaktan çok görüşmeye hizmet etmeli: ekipman için yük taşıyan zemin ve ölçülü yerleşim, malzeme numuneleri için temiz bir vitrin ve teknik çizim konuşulacak bir masa."
+        }
+      ]
+    },
+    "en": {
+      "intro": "The International Powder & Bulk Solids Conference & Exhibition covers powder and bulk solids handling and dry processing; the site calls it the largest event of its kind in North America. It is run by Informa Markets. The next edition takes place from 27 to 29 April 2027 at the Donald E. Stephens Convention Center in Rosemont (Chicago).",
+      "sections": [
+        {
+          "h": "What is on show?",
+          "p": "The show covers equipment, technologies and solutions for powder manufacturing and bulk material handling. Industries named on the site are agriculture, food and beverage, plastics, chemicals and coatings, pharmaceuticals and consumer goods, building materials, animal feed and pet food, energy and aerospace."
+        },
+        {
+          "h": "Who attends",
+          "p": "The site describes the audience as engineers, executives and other processing professionals, and calls the exhibition floor the Free Expo."
+        },
+        {
+          "h": "Exhibiting at International Powder & Bulk Solids",
+          "p": "The site has a Reserve a Booth button, an Exhibitor Center, exhibitor FAQs and a Why Exhibit page. With an audience of engineers, the stand should serve conversation more than description: a floor plan that fits the weight and size of equipment, a clean display for material samples and a table for talking through technical drawings."
+        }
+      ]
+    },
+    "de": {
+      "intro": "Die International Powder & Bulk Solids Conference & Exhibition behandelt Schüttgut- und Pulverhandling sowie trockene Verfahrenstechnik; die Website nennt sie die größte Veranstaltung dieser Art in Nordamerika. Veranstalter ist Informa Markets. Die nächste Ausgabe findet vom 27. bis 29. April 2027 im Donald E. Stephens Convention Center in Rosemont (Chicago) statt.",
+      "sections": [
+        {
+          "h": "Was wird gezeigt?",
+          "p": "Die Messe umfasst Ausrüstung, Technologien und Lösungen für Pulverherstellung und Schüttguthandling. Auf der Website genannte Branchen sind Landwirtschaft, Lebensmittel und Getränke, Kunststoffe, Chemie und Beschichtungen, Pharma und Konsumgüter, Baustoffe, Tier- und Heimtierfutter, Energie und Luftfahrt."
+        },
+        {
+          "h": "Besucher",
+          "p": "Die Website beschreibt das Publikum als Ingenieure, Führungskräfte und andere Fachleute der Verfahrenstechnik und bezeichnet die Ausstellung als Free Expo."
+        },
+        {
+          "h": "Als Aussteller auf der International Powder & Bulk Solids",
+          "p": "Die Website bietet die Schaltfläche Reserve a Booth, ein Exhibitor Center, Aussteller-FAQs und eine Seite Why Exhibit. Bei einem Publikum aus Ingenieuren soll der Stand das Gespräch unterstützen: ein Grundriss passend zu Gewicht und Größe der Maschinen, eine saubere Vitrine für Materialmuster und ein Tisch für technische Zeichnungen."
+        }
+      ]
+    }
   }
 ]
